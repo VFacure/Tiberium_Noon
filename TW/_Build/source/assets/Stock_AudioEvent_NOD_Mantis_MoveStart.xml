@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="NOD_Mantis_MoveStart"
+		Volume="60%"
+		VolumeShift="-9.999999%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-5"
+			High="5" />
+		<Delay
+			Low="0"
+			High="300" />
+		<Sound
+			Weight="1000">NUManti_movStarta</Sound>
+		<Sound
+			Weight="1000">NUManti_movStartb</Sound>
+		<Sound
+			Weight="1000">NUManti_movStartc</Sound>
+		<Sound
+			Weight="1000">NUManti_movStartd</Sound>
+		<Sound
+			Weight="1000">NUManti_movStarte</Sound>
+		<Sound
+			Weight="1000">NUManti_movStartf</Sound>
+		<Sound
+			Weight="1000">NUManti_movStartg</Sound>
+		<Sound
+			Weight="1000">NUManti_movStarth</Sound>
+		<Sound
+			Weight="1000">NUManti_movStarti</Sound>
+		<Sound
+			Weight="1000">NUManti_movStartj</Sound>
+		<Sound
+			Weight="1000">NUManti_movStartk</Sound>
+		<Sound
+			Weight="1000">NUManti_movStartl</Sound>
+	</AudioEvent>
+</AssetDeclaration>

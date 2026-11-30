@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <AudioEvent id="FSC_GDI_Arbiter_WeaponFireB" Volume="110.000008%" VolumeShift="-10%" PerFileVolumeShift="0%" MinVolume="0%" PlayPercent="100%" Limit="3" Priority="NORMAL" Type="WORLD SHROUDED EVERYONE" Control="INTERRUPT" MinRange="200" MaxRange="1000" LowPassCutoff="0%" ZoomedInOffscreenVolumePercent="50%" ZoomedInOffscreenMinVolumePercent="100%" ZoomedInOffscreenOcclusionPercent="20%" ReverbEffectLevel="100%" DryLevel="100%" SubmixSlider="SOUNDFX">
+    <PitchShift Low="-10" High="-5" />
+    <Sound Weight="1000">AudioFile:FSC_TR_StrK_FireA</Sound>
+    <Sound Weight="1000">AudioFile:FSC_TR_StrK_FireB</Sound>
+    <Sound Weight="1000">AudioFile:FSC_TR_StrK_FireC</Sound>
+    <Sound Weight="1000">AudioFile:FSC_TR_StrK_FireD</Sound>
+  </AudioEvent>
+</AssetDeclaration>

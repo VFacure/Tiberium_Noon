@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="TiberiumCrystal_AmbientDelayedLoop"
+		Volume="60%"
+		VolumeShift="0%"
+		PerFileVolumeShift="-5%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="5"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="LOOP"
+		MinRange="150"
+		MaxRange="600"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PerFilePitchShift
+			Low="-10"
+			High="10" />
+		<Delay
+			Low="300"
+			High="1500" />
+		<Sound
+			Weight="1000">NTiber_crysSelea</Sound>
+		<Sound
+			Weight="1000">NTiber_crysSeleb</Sound>
+		<Sound
+			Weight="1000">NTiber_crysSelec</Sound>
+		<Sound
+			Weight="1000">NTiber_crysSeled</Sound>
+	</AudioEvent>
+</AssetDeclaration>

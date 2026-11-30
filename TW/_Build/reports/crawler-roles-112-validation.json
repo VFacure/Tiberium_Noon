@@ -1,0 +1,172 @@
+{
+  "build": "compile-112-005",
+  "passed": true,
+  "changed_compiled_payloads": [
+    "GameObject:FSC_GDIRhino",
+    "GameObject:FSC_GDIRhino_Elite",
+    "GameObject:FSC_GDIRhino_Heroic",
+    "GameObject:FSC_GDIRhino_Veteran",
+    "GameObject:FSC_GDIThunderhead",
+    "GameObject:FSC_GDIThunderhead_Elite",
+    "GameObject:FSC_GDIThunderhead_Heroic",
+    "GameObject:FSC_GDIThunderhead_Veteran",
+    "GameObject:FSC_NODIndra",
+    "GameObject:FSC_NODPurifier",
+    "GameObject:FSC_NODUnderminer",
+    "GameObject:GDITitan",
+    "LogicCommandSet:FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FSC_GDISupportCrawler_StructureVehicleCommandSet",
+    "LogicCommandSet:FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FSC_NODSupportCrawler_StructureVehicleCommandSet",
+    "LogicCommandSet:GDIReclamatorHubCommandSet",
+    "LogicCommandSet:GDIReclamatorHubPVEGameModeCommandSet",
+    "LogicCommandSet:GDIWarFactoryCommandSet",
+    "LogicCommandSet:GDIWarFactoryPVEGameModeCommandSet",
+    "LogicCommandSet:NODDropZoneCommandSet",
+    "LogicCommandSet:NODDropZonePVEGameModeCommandSet",
+    "LogicCommandSet:NODWarmechFacilityCommandSet",
+    "LogicCommandSet:NODWarmechFacilityPVEGameModeCommandSet"
+  ],
+  "new_native_overrides": [
+    "AttributeModifier:FSC_PurifierInfantryLeadership",
+    "GameObject:GDICDMTower",
+    "GameObject:GDICDMTower2",
+    "GameObject:NODCDMTower",
+    "GameObject:NODCDMTower2",
+    "LogicCommandSet:GDIDropshipBayCommandSet",
+    "LogicCommandSet:NODDropshipBayCommandSet",
+    "WeaponTemplate:GDITitanCannon",
+    "WeaponTemplate:GDITitanForceFireDummyWeapon",
+    "WeaponTemplate:GDITitanRailCannon",
+    "WeaponTemplate:GDITitanRailCannonAccelerated",
+    "WeaponTemplate:GDITitanRailCannonAccelerated_Dummy",
+    "WeaponTemplate:GDITitanRailCannon_Dummy",
+    "WeaponTemplate:GDITitanSonicCannon",
+    "WeaponTemplate:GDITitanSonicCannon_Dummy"
+  ],
+  "moves": {
+    "GDI": [
+      "GDIRhino",
+      "GDIThunderhead"
+    ],
+    "NOD": [
+      "NODIndra",
+      "NODUnderminer"
+    ]
+  },
+  "unit_variants_checked": [
+    "FSC_GDIRhino",
+    "FSC_GDIRhino_Veteran",
+    "FSC_GDIRhino_Heroic",
+    "FSC_GDIRhino_Elite",
+    "FSC_GDIThunderhead_Heroic",
+    "FSC_GDIThunderhead_Veteran",
+    "FSC_GDIThunderhead_Elite",
+    "FSC_GDIThunderhead",
+    "FSC_NODIndra",
+    "FSC_NODUnderminer"
+  ],
+  "uplink_names": {
+    "GDIInfantry": "Orbital Command Uplink (Defensive)",
+    "GDIVehicle": "Orbital Command Uplink (Offensive)",
+    "GDIAircraft": "Orbital Command Uplink (Support)",
+    "NODInfantry": "Subterranean Operations Uplink (Defensive)",
+    "NODVehicle": "Subterranean Operations Uplink (Offensive)",
+    "NODAircraft": "Subterranean Operations Uplink (Support)"
+  },
+  "orders": {
+    "GDI": {
+      "defensive_vehicles": [
+        "Command_FSC_Regular_GDIRhino",
+        "Command_FSC_Regular_GDIThunderhead",
+        "Command_ConstructGDIJetpackTrooper",
+        "Command_ConstructGDIZoneDefenderSquad",
+        "Command_ConstructGDICommando_EA",
+        "Command_ConstructGDITitan",
+        "Command_ConstructGDIArmadillo",
+        "Command_ConstructGDIDisruptor",
+        "Command_ConstructGDIOrcaBattleFortress",
+        "Command_ConstructGDIMCV"
+      ],
+      "support_aircraft": [
+        "Command_ConstructGDIOrca",
+        "Command_ConstructGDIHammerhead",
+        "Command_ConstructGDIFireHawk",
+        "Command_FSC_Construct_GDIArcus",
+        "Command_FSC_Construct_GDIHammerhead_EP1",
+        "Command_FSC_Construct_GDIHurricane",
+        "Command_FSC_Construct_GDIOrca_EP1",
+        "Command_FSC_Construct_GDIPaladin"
+      ],
+      "dropship_infantry": [
+        "Command_FSC_Construct_GDIZoneEnforcerSquad",
+        "Command_FSC_Construct_GDIZoneLancerSquad"
+      ],
+      "dropship_vehicles": [
+        "Command_FSC_Regular_GDIRhino",
+        "Command_FSC_Regular_GDIThunderhead",
+        "Command_ConstructGDIJetpackTrooper",
+        "Command_ConstructGDIZoneDefenderSquad",
+        "Command_ConstructGDICommando_EA",
+        "Command_ConstructGDITitan",
+        "Command_ConstructGDIArmadillo",
+        "Command_ConstructGDIDisruptor",
+        "Command_ConstructGDIOrcaBattleFortress"
+      ]
+    },
+    "NOD": {
+      "defensive_vehicles": [
+        "Command_FSC_Regular_NODIndra",
+        "Command_FSC_Regular_NODUnderminer",
+        "Command_ConstructNODTerrorDrone",
+        "Command_ConstructNODDecimatorSquad",
+        "Command_ConstructNODObliterator",
+        "Command_ConstructNODAvengerTank",
+        "Command_ConstructNODToxinTank",
+        "Command_ConstructNODSpiderDrone",
+        "Command_ConstructNODMantis",
+        "Command_ConstructNODMCV"
+      ],
+      "support_aircraft": [
+        "Command_ConstructNODVenom",
+        "Command_ConstructNODVertigo",
+        "Command_ConstructNODBanshee",
+        "Command_FSC_Construct_NODBasilisk",
+        "Command_FSC_Construct_NODCobra",
+        "Command_FSC_Construct_NODHarpy",
+        "Command_FSC_Construct_NODSalamander",
+        "Command_FSC_Construct_NODSiren",
+        "Command_FSC_Construct_NODViper"
+      ],
+      "dropship_infantry": [
+        "Command_FSC_Construct_NODTemplarSquad"
+      ],
+      "dropship_vehicles": [
+        "Command_FSC_Regular_NODIndra",
+        "Command_FSC_Regular_NODUnderminer",
+        "Command_ConstructNODTerrorDrone",
+        "Command_ConstructNODDecimatorSquad",
+        "Command_ConstructNODObliterator",
+        "Command_ConstructNODAvengerTank",
+        "Command_ConstructNODToxinTank",
+        "Command_ConstructNODSpiderDrone",
+        "Command_ConstructNODMantis"
+      ]
+    }
+  },
+  "normal_infantry_producers_preserved": true,
+  "moved_vehicles_excluded_from_vehicle_factories": true,
+  "dropship_infantry_producers": [
+    "GDICDMTower2",
+    "GDICDMTower",
+    "NODCDMTower",
+    "NODCDMTower2"
+  ],
+  "campaign_paths": 43,
+  "mission_local_queues_checked": 42,
+  "mission_local_menus_checked": 18,
+  "unrelated_compiled_payloads_and_references_unchanged": true,
+  "live_tested": false
+}

@@ -1,0 +1,2927 @@
+{
+ "faction": "NOD",
+ "standard": "DESCRIPTION_STANDARD.md",
+ "entries": [
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODBasilisk",
+   "ids": [
+    "FSC_NODBasilisk"
+   ],
+   "kw_ids": [
+    "FSC_NODBasilisk"
+   ],
+   "type_key": "Type:FSC_NODBasilisk",
+   "desc_key": "Desc:FSC_Unit_NODBasilisk",
+   "kind": "unit",
+   "type": "Heavy Capital Ship. Damage Type: BLAST\\nStrong vs. Infantry, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)\\n     » Electromagnetic Plating (Temple of Redemption)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODBunkerTruck",
+   "ids": [
+    "FSC_NODBunkerTruck"
+   ],
+   "kw_ids": [
+    "FSC_NODBunkerTruck"
+   ],
+   "type_key": "Type:FSC_NODBunkerTruck",
+   "desc_key": "Desc:FSC_NODBunkerTruck",
+   "kind": "unit",
+   "type": "Bunker Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Ceramic Plating (Tech Center)",
+   "notes": [
+    "type: object had no type text, chose \"Bunker Vehicle\""
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODCenturion",
+   "ids": [
+    "FSC_NODCenturion"
+   ],
+   "kw_ids": [
+    "FSC_NODCenturion"
+   ],
+   "type_key": "Type:FSC_NODCenturion",
+   "desc_key": "Desc:FSC_Unit_NODCenturion",
+   "kind": "unit",
+   "type": "Heavy Walker. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Charged Particle Beams (Secret Shrine)\\n     » Electromagnetic Plating (Temple of Redemption)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODCobra",
+   "ids": [
+    "FSC_NODCobra"
+   ],
+   "kw_ids": [
+    "FSC_NODCobra"
+   ],
+   "type_key": "Type:FSC_NODCobra",
+   "desc_key": "Desc:FSC_Unit_NODCobra",
+   "kind": "unit",
+   "type": "Medium Aircraft. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Firestorm Ignition (Tech Lab)\\n     » Electromagnetic Plating (Temple of Redemption)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODCyborgCommando_EP1",
+   "ids": [
+    "FSC_NODCyborgCommando_EP1"
+   ],
+   "kw_ids": [
+    "FSC_NODCyborgCommando_EP1"
+   ],
+   "type_key": "Type:FSC_NODCyborgCommando_EP1",
+   "desc_key": "Desc:FSC_Unit_NODCyborgCommando_EP1",
+   "kind": "unit",
+   "type": "Elite Cyborg Infantry. Damage Type: LASER\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Immune to Tiberium Radiation\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)\\n     » Cybernetic Augmentation (Hand of Nod)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODDefensiveCrawler",
+   "ids": [
+    "FSC_NODDefensiveCrawler"
+   ],
+   "kw_ids": [
+    "FSC_NODDefensiveCrawler"
+   ],
+   "type_key": "Type:FSC_NODDefensiveCrawler",
+   "desc_key": "Desc:FSC_NODDefensiveCrawler",
+   "kind": "unit",
+   "type": "Construction Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Deploys to train Infantry and produce Vehicles\\n     » Researches Subterranean Uplink (Defensive)\\nUpgrades:\\n     » Weaponized Crawlers (Defensive) (Deployed crawler)",
+   "notes": [],
+   "unverified": [
+    "Deploys to train Infantry and produce Vehicles",
+    "Researches Subterranean Uplink (Defensive)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODDefensiveCrawler_Deployed",
+   "ids": [
+    "FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "kw_ids": [
+    "FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "type_key": "Type:FSC_NODDefensiveCrawler_Deployed",
+   "desc_key": "Desc:FSC_NODDefensiveCrawler_Deployed",
+   "kind": "structure",
+   "type": "Armed Production Structure. Damage Type: LASER\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Built at: None\\nPower: +15\\nRequires: None\\nProduces:\\n     » Avenger Tank\\n     » Cyborg Decimator\\n     » Cyborg Obliterator\\n     » Indra\\n     » Liquefier Tank\\n     » Mantis\\n     » Spider Drone\\n     » Templar\\n     » and 2 more\\nResearches:\\n     » Subterranean Operations Uplink (Defensive)\\n     » Weaponized Crawlers (Defensive)\\nUnlocks:\\n     » None\\nAbilities:\\n     » Deploys to train Infantry and produce Vehicles\\nUpgrades:\\n     » Weaponized Crawlers (Defensive) (Deployed crawler)",
+   "notes": [],
+   "unverified": [
+    "Deploys to train Infantry and produce Vehicles",
+    "Researches Subterranean Uplink (Defensive)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODDevilsTongue",
+   "ids": [
+    "FSC_NODDevilsTongue"
+   ],
+   "kw_ids": [
+    "FSC_NODDevilsTongue"
+   ],
+   "type_key": "Type:FSC_NODDevilsTongue",
+   "desc_key": "Desc:FSC_NODDevilsTongue",
+   "kind": "unit",
+   "type": "Medium Tank. Damage Type: BLAST\\nStrong vs. Infantry, Structures.",
+   "desc": "Abilities:\\n     » Can clear garrisoned Structures\\n     » Summoned by Montauk\\nUpgrades:\\n     » Purifying Flame (Secret Shrine)\\n     » Electromagnetic Plating (Temple of Redemption)",
+   "notes": [],
+   "unverified": [
+    "Can clear garrisoned Structures",
+    "Summoned by Montauk"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODEiffel",
+   "ids": [
+    "FSC_NODEiffel"
+   ],
+   "kw_ids": [
+    "FSC_NODEiffel"
+   ],
+   "type_key": "Type:FSC_NODEiffel",
+   "desc_key": "Desc:FSC_Unit_NODEiffel",
+   "kind": "unit",
+   "type": "Superheavy Walker. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)\\n     » Blue Tiberium Catalyst (Chemical Plant)\\n     » Electromagnetic Plating (Temple of Redemption)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODEnlightened",
+   "ids": [
+    "FSC_NODEnlightened"
+   ],
+   "kw_ids": [
+    "FSC_NODEnlightened"
+   ],
+   "type_key": "Type:FSC_NODEnlightened",
+   "desc_key": "Desc:FSC_NODEnlightened",
+   "kind": "unit",
+   "type": "Advanced Cyborg Infantry. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Immune to Tiberium Radiation\\nUpgrades:\\n     » Charged Particle Beams (Secret Shrine)\\n     » Cybernetic Augmentation (Hand of Nod)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODEnlightenedSquad",
+   "ids": [
+    "FSC_NODEnlightenedSquad"
+   ],
+   "kw_ids": [
+    "FSC_NODEnlightenedSquad"
+   ],
+   "type_key": "Type:FSC_NODEnlightened",
+   "desc_key": "Desc:FSC_Unit_NODEnlightenedSquad",
+   "kind": "unit",
+   "type": "Advanced Cyborg Infantry. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Immune to Tiberium Radiation\\nUpgrades:\\n     » Charged Particle Beams (Secret Shrine)\\n     » Cybernetic Augmentation (Hand of Nod)",
+   "notes": [
+    "squad: damage, abilities and upgrades read from its member FSC_NODEnlightened"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODFlameColumn",
+   "ids": [
+    "FSC_NODFlameColumn"
+   ],
+   "kw_ids": [
+    "FSC_NODFlameColumn"
+   ],
+   "type_key": "Type:FSC_NODFlameColumn",
+   "desc_key": "Desc:FSC_Unit_NODFlameColumn",
+   "kind": "structure",
+   "type": "Advanced Base Defense. Damage Type: BLAST\\nStrong vs. Infantry, Aircraft, Structures.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -20\\nRequires: Tiberium Chemical Plant\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\nUpgrades:\\n     » Firestorm Ignition (Tech Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODFlameTank_EP1",
+   "ids": [
+    "FSC_NODFlameTank_EP1"
+   ],
+   "kw_ids": [
+    "FSC_NODFlameTank_EP1"
+   ],
+   "type_key": "Type:FSC_NODFlameTank_EP1",
+   "desc_key": "Desc:FSC_Unit_NODFlameTank_EP1",
+   "kind": "unit",
+   "type": "Medium Tank. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Electromagnetic Plating (Temple of Redemption)\\n     » Purifying Flame (Secret Shrine)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODHarpy",
+   "ids": [
+    "FSC_NODHarpy"
+   ],
+   "kw_ids": [
+    "FSC_NODHarpy"
+   ],
+   "type_key": "Type:FSC_NODHarpy",
+   "desc_key": "Desc:FSC_Unit_NODHarpy",
+   "kind": "unit",
+   "type": "Light Aircraft. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Detects Stealth\\nUpgrades:\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Red Tiberium Core (Chemical Plant)\\n     » Electromagnetic Plating (Temple of Redemption)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODHighConfessor",
+   "ids": [
+    "FSC_NODHighConfessor"
+   ],
+   "kw_ids": [
+    "FSC_NODHighConfessor"
+   ],
+   "type_key": "Type:FSC_NODHighConfessor",
+   "desc_key": "Desc:FSC_Unit_NODHighConfessor",
+   "kind": "unit",
+   "type": "Elite Infantry. Damage Type: BLAST\\nStrong vs. Infantry, Structures.",
+   "desc": "Abilities:\\n     » Detects Stealth\\nUpgrades:\\n     » Charged Particle Beams (Secret Shrine)",
+   "notes": [
+    "ability \"Detects Stealth\" is not backed by the object data (kept from the old text, check live)"
+   ],
+   "unverified": [],
+   "contradicted": [
+    "Detects Stealth"
+   ]
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODIgnitor",
+   "ids": [
+    "FSC_NODIgnitor"
+   ],
+   "kw_ids": [
+    "FSC_NODIgnitor"
+   ],
+   "type_key": "Type:FSC_NODIgnitor",
+   "desc_key": "Desc:FSC_Unit_NODIgnitor",
+   "kind": "structure",
+   "type": "Elite Base Defense. Damage Type: CANNON, BLAST\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -30\\nRequires: Tiberium Chemical Plant\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODIndra",
+   "ids": [
+    "FSC_NODIndra"
+   ],
+   "kw_ids": [
+    "FSC_NODIndra"
+   ],
+   "type_key": "Type:FSC_NODIndra",
+   "desc_key": "Desc:FSC_NODIndra",
+   "kind": "unit",
+   "type": "Medium Artillery. Damage Type: BLAST\\nStrong vs. Infantry, Structures.",
+   "desc": "Abilities:\\n     » Deploys to disable ground targets (EMP lasso)\\nUpgrades:\\n     » Firestorm Ignition (Tech Lab)\\n     » Electromagnetic Plating (Temple of Redemption)",
+   "notes": [
+    "type: was \"EMP Artillery\", set to \"Medium Artillery\""
+   ],
+   "unverified": [
+    "Deploys to disable ground targets (EMP lasso)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODMantis",
+   "ids": [
+    "FSC_NODMantis"
+   ],
+   "kw_ids": [
+    "FSC_NODMantis"
+   ],
+   "type_key": "Type:FSC_NODMantis",
+   "desc_key": "Desc:FSC_CallinUnit_FSC_NODMantis",
+   "kind": "unit",
+   "type": "Light Vehicle. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Switches between sequential and burst fire\\nUpgrades:\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Purifying Laser (Temple of Redemption)",
+   "notes": [],
+   "unverified": [
+    "Switches between sequential and burst fire"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODMetaUnit",
+   "ids": [
+    "FSC_NODMetaUnit"
+   ],
+   "kw_ids": [
+    "FSC_NODMetaUnit"
+   ],
+   "type_key": "Type:FSC_NODMetaUnit",
+   "desc_key": "Desc:FSC_NODMetaUnit",
+   "kind": "unit",
+   "type": "Superheavy Walker. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Ceramic Plating (Tech Center)\\n     » Purifying Laser (Temple of Redemption)\\n     » Blue Tiberium Catalyst (Chemical Plant)",
+   "notes": [
+    "type: object had no type text, chose \"Superheavy Walker\""
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODMontauk",
+   "ids": [
+    "FSC_NODMontauk"
+   ],
+   "kw_ids": [
+    "FSC_NODMontauk"
+   ],
+   "type_key": "Type:FSC_NODMontauk",
+   "desc_key": "Desc:FSC_Unit_NODMontauk",
+   "kind": "unit",
+   "type": "Superheavy Tank. Damage Type: LASER\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)\\n     » Electromagnetic Plating (Temple of Redemption)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODObeliskOfRevelation",
+   "ids": [
+    "FSC_NODObeliskOfRevelation"
+   ],
+   "kw_ids": [
+    "FSC_NODObeliskOfRevelation"
+   ],
+   "type_key": "Type:FSC_NODObeliskOfRevelation",
+   "desc_key": "Desc:FSC_Unit_NODObeliskOfRevelation",
+   "kind": "structure",
+   "type": "Advanced Base Defense. Damage Type: LASER\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -25\\nRequires: Tiberium Chemical Plant\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODOffensiveCrawler",
+   "ids": [
+    "FSC_NODOffensiveCrawler"
+   ],
+   "kw_ids": [
+    "FSC_NODOffensiveCrawler"
+   ],
+   "type_key": "Type:FSC_NODOffensiveCrawler",
+   "desc_key": "Desc:FSC_NODOffensiveCrawler",
+   "kind": "unit",
+   "type": "Construction Vehicle. Damage Type: LASER, BLAST\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Deploys to produce units and Tiberium Silos\\nUpgrades:\\n     » Weaponized Crawlers (Offensive) (Deployed crawler)\\n     » Firestorm Ignition (Tech Lab)",
+   "notes": [
+    "damage types set by hand from the weapon names (BLaser, flame weapon); laser nugget damage not readable"
+   ],
+   "unverified": [
+    "Deploys to produce units and Tiberium Silos"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODOffensiveCrawler_Deployed",
+   "ids": [
+    "FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "kw_ids": [
+    "FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "type_key": "Type:FSC_NODOffensiveCrawler_Deployed",
+   "desc_key": "Desc:FSC_NODOffensiveCrawler_Deployed",
+   "kind": "structure",
+   "type": "Armed Production Structure. Damage Type: LASER, BLAST\\nStrong vs. Vehicles, Structures.",
+   "desc": "Built at: None\\nPower: +15\\nRequires: None\\nProduces:\\n     » Centurion\\n     » Dark Twilight\\n     » Eiffel\\n     » Flame Tank MK.II\\n     » Montauk\\n     » Phantom\\n     » Reckoner\\n     » Redeemer Warmech\\n     » and 4 more\\nResearches:\\n     » Subterranean Operations Uplink (Offensive)\\n     » Weaponized Crawlers (Offensive)\\nUnlocks:\\n     » None\\nAbilities:\\n     » Deploys to produce units and Tiberium Silos\\nUpgrades:\\n     » Weaponized Crawlers (Offensive) (Deployed crawler)\\n     » Firestorm Ignition (Tech Lab)",
+   "notes": [
+    "damage types set by hand from the weapon names (BLaser, flame weapon); laser nugget damage not readable"
+   ],
+   "unverified": [
+    "Deploys to produce units and Tiberium Silos"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODPurifier",
+   "ids": [
+    "FSC_NODPurifier"
+   ],
+   "kw_ids": [
+    "FSC_NODPurifier"
+   ],
+   "type_key": "Type:FSC_NODPurifier",
+   "desc_key": "Desc:FSC_CallinUnit_FSC_NODPurifier",
+   "kind": "unit",
+   "type": "Heavy Walker. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Boosts nearby allied Infantry (speed and armor)\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)\\n     » Purifying Flame (Secret Shrine)",
+   "notes": [],
+   "unverified": [
+    "Boosts nearby allied Infantry (speed and armor)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODRaiderTank_EP1",
+   "ids": [
+    "FSC_NODRaiderTank_EP1"
+   ],
+   "kw_ids": [
+    "FSC_NODRaiderTank_EP1"
+   ],
+   "type_key": "Type:FSC_NODRaiderTank_EP1",
+   "desc_key": "Desc:FSC_NODRaiderTank_EP1",
+   "kind": "unit",
+   "type": "Medium Tank. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Summoned by Montauk\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)\\n     » Electromagnetic Plating (Temple of Redemption)",
+   "notes": [],
+   "unverified": [
+    "Summoned by Montauk"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODReaperSquad",
+   "ids": [
+    "FSC_NODReaperSquad"
+   ],
+   "kw_ids": [
+    "FSC_NODReaperSquad"
+   ],
+   "type_key": "Type:NODReaper",
+   "desc_key": "Desc:FSC_Unit_NODReaperSquad",
+   "kind": "unit",
+   "type": "Advanced Cyborg Infantry. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » Immune to Tiberium Radiation\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)",
+   "notes": [
+    "squad: damage, abilities and upgrades read from its member NODReaper"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODSalamander",
+   "ids": [
+    "FSC_NODSalamander"
+   ],
+   "kw_ids": [
+    "FSC_NODSalamander"
+   ],
+   "type_key": "Type:FSC_NODSalamander",
+   "desc_key": "Desc:FSC_Unit_NODSalamander",
+   "kind": "unit",
+   "type": "Heavy Aircraft. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Red Tiberium Core (Chemical Plant)\\n     » Electromagnetic Plating (Temple of Redemption)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODScorpionTank_EP1",
+   "ids": [
+    "FSC_NODScorpionTank_EP1"
+   ],
+   "kw_ids": [
+    "FSC_NODScorpionTank_EP1"
+   ],
+   "type_key": "Type:FSC_NODScorpionTank_EP1",
+   "desc_key": "Desc:FSC_Unit_NODScorpionTank_EP1",
+   "kind": "unit",
+   "type": "Medium Tank. Damage Type: LASER\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)\\n     » Electromagnetic Plating (Temple of Redemption)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODSiren",
+   "ids": [
+    "FSC_NODSiren"
+   ],
+   "kw_ids": [
+    "FSC_NODSiren"
+   ],
+   "type_key": "Type:FSC_NODSiren",
+   "desc_key": "Desc:FSC_Unit_NODSiren",
+   "kind": "unit",
+   "type": "Medium Aircraft. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Red Tiberium Core (Chemical Plant)\\n     » Purifying Laser (Temple of Redemption)\\n     » Electromagnetic Plating (Temple of Redemption)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODStealthTank_EP1",
+   "ids": [
+    "FSC_NODStealthTank_EP1"
+   ],
+   "kw_ids": [
+    "FSC_NODStealthTank_EP1"
+   ],
+   "type_key": "Type:FSC_NODStealthTank_EP1",
+   "desc_key": "Desc:FSC_Unit_NODStealthTank_EP1",
+   "kind": "unit",
+   "type": "Hit and Run Tank. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Red Tiberium Core (Chemical Plant)\\n     » Electromagnetic Plating (Temple of Redemption)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODSupportCrawler",
+   "ids": [
+    "FSC_NODSupportCrawler"
+   ],
+   "kw_ids": [
+    "FSC_NODSupportCrawler"
+   ],
+   "type_key": "Type:FSC_NODSupportCrawler",
+   "desc_key": "Desc:FSC_NODSupportCrawler",
+   "kind": "unit",
+   "type": "Construction Aircraft. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Deploys to produce units and Tiberium Silos\\nUpgrades:\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Red Tiberium Core (Chemical Plant)\\n     » Weaponized Crawlers (Support) (Deployed crawler)",
+   "notes": [],
+   "unverified": [
+    "Deploys to produce units and Tiberium Silos"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODSupportCrawler_StructureAircraft",
+   "ids": [
+    "FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "kw_ids": [
+    "FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "type_key": "Type:NODSupportCrawler_Structure",
+   "desc_key": "Desc:FSC_NODSupportCrawler_StructureAircraft",
+   "kind": "structure",
+   "type": "Armed Production Structure. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Built at: None\\nPower: +15\\nRequires: None\\nProduces:\\n     » Attack Bike\\n     » Banshee Bomber\\n     » Basilisk\\n     » Cobra\\n     » Harpy\\n     » MCV\\n     » Raider Buggy\\n     » Salamander\\n     » and 4 more\\nResearches:\\n     » Subterranean Operations Uplink (Support)\\n     » Weaponized Crawlers (Support)\\nUnlocks:\\n     » None\\nAbilities:\\n     » Deploys to produce units and Tiberium Silos\\nUpgrades:\\n     » Weaponized Crawlers (Support) (Deployed crawler)\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Red Tiberium Core (Chemical Plant)",
+   "notes": [
+    "type: object had no type text, chose \"Armed Production Structure\""
+   ],
+   "unverified": [
+    "Deploys to produce units and Tiberium Silos"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODTemplar",
+   "ids": [
+    "FSC_NODTemplar"
+   ],
+   "kw_ids": [
+    "FSC_NODTemplar"
+   ],
+   "type_key": "Type:FSC_NODTemplar",
+   "desc_key": "Desc:FSC_NODTemplar",
+   "kind": "unit",
+   "type": "Heavy Infantry. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Immune to Tiberium Radiation\\n     » Call for Transport (Air Tower)\\n     » Detects Stealth (100m)\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)",
+   "notes": [
+    "ability \"Detects Stealth (100m)\" is not backed by the object data (kept from the old text, check live)"
+   ],
+   "unverified": [
+    "Call for Transport (Air Tower)"
+   ],
+   "contradicted": [
+    "Detects Stealth (100m)"
+   ]
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODTemplarSquad",
+   "ids": [
+    "FSC_NODTemplarSquad"
+   ],
+   "kw_ids": [
+    "FSC_NODTemplarSquad"
+   ],
+   "type_key": "Type:FSC_NODTemplar",
+   "desc_key": "Desc:FSC_Unit_NODTemplarSquad",
+   "kind": "unit",
+   "type": "Heavy Infantry. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Immune to Tiberium Radiation\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)",
+   "notes": [
+    "squad: damage, abilities and upgrades read from its member FSC_NODTemplar"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODTrebuchetBattery",
+   "ids": [
+    "FSC_NODTrebuchetBattery"
+   ],
+   "kw_ids": [
+    "FSC_NODTrebuchetBattery"
+   ],
+   "type_key": "Type:FSC_NODTrebuchetBattery",
+   "desc_key": "Desc:FSC_Unit_NODTrebuchetBattery",
+   "kind": "structure",
+   "type": "Advanced Base Defense. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -10\\nRequires: Tiberium Chemical Plant\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\nUpgrades:\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Red Tiberium Core (Chemical Plant)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODUnderminer",
+   "ids": [
+    "FSC_NODUnderminer"
+   ],
+   "kw_ids": [
+    "FSC_NODUnderminer"
+   ],
+   "type_key": "Type:FSC_NODUnderminer",
+   "desc_key": "Desc:FSC_NODUnderminer",
+   "kind": "unit",
+   "type": "Medium Artillery. Damage Type: LASER\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)\\n     » Electromagnetic Plating (Temple of Redemption)\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Red Tiberium Core (Chemical Plant)",
+   "notes": [
+    "type: was \"Subterranean Artillery\", set to \"Medium Artillery\""
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODViper",
+   "ids": [
+    "FSC_NODViper"
+   ],
+   "kw_ids": [
+    "FSC_NODViper"
+   ],
+   "type_key": "Type:FSC_NODViper",
+   "desc_key": "Desc:FSC_Unit_NODViper",
+   "kind": "unit",
+   "type": "Light Aircraft. Damage Type: LASER\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Firestorm Ignition (Tech Lab)\\n     » Purifying Laser (Temple of Redemption)\\n     » Electromagnetic Plating (Temple of Redemption)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_NODWidow",
+   "ids": [
+    "FSC_NODWidow"
+   ],
+   "kw_ids": [
+    "FSC_NODWidow"
+   ],
+   "type_key": "Type:FSC_NODWidow",
+   "desc_key": "Desc:FSC_NODWidow",
+   "kind": "unit",
+   "type": "Heavy Walker. Damage Type: LASER\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Carries a garrison of Infantry\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)\\n     » Electromagnetic Plating (Temple of Redemption)",
+   "notes": [],
+   "unverified": [
+    "Carries a garrison of Infantry"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_SupplyAirliftNOD",
+   "ids": [
+    "FSC_SupplyAirliftNOD",
+    "FSC_SupplyDepartureNOD",
+    "NODCarryallVehicle",
+    "NODCarryallVehicle_PhantomStealthTank"
+   ],
+   "kw_ids": [
+    "FSC_SupplyAirliftNOD",
+    "FSC_SupplyDepartureNOD",
+    "NODCarryallVehicle",
+    "NODCarryallVehicle_PhantomStealthTank"
+   ],
+   "type_key": "Type:NODCarryall",
+   "desc_key": "Desc:NODCarryallVehicle",
+   "kind": "unit",
+   "type": "Transport Aircraft. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Garrison Vehicle\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: object had no type text, chose \"Transport Aircraft\"",
+    "squad: damage, abilities and upgrades read from its member FSC_SupplyBallast",
+    "shared label: the text of FSC_SupplyAirliftNOD is used for FSC_SupplyAirliftNOD, FSC_SupplyDepartureNOD, NODCarryallVehicle, NODCarryallVehicle_PhantomStealthTank; their own drafts differ in: NODCarryallVehicle_PhantomStealthTank"
+   ],
+   "unverified": [
+    "Garrison Vehicle"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODArmageddonBomber",
+   "ids": [
+    "NODArmageddonBomber",
+    "NODVertigo_AirDispersion",
+    "NODVertigo_DeployMines",
+    "NODVertigo_SeedTiberium",
+    "NODVertigo_SeedTiberiumBlue"
+   ],
+   "kw_ids": [
+    "NODArmageddonBomber",
+    "NODVertigo_AirDispersion",
+    "NODVertigo_DeployMines",
+    "NODVertigo_SeedTiberium",
+    "NODVertigo_SeedTiberiumBlue"
+   ],
+   "type_key": "Desc:ArmageddonBomber",
+   "desc_key": "",
+   "kind": "unit",
+   "type": "Heavy Aircraft. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: object had no type text, chose \"Heavy Aircraft\"",
+    "shared label: the text of NODArmageddonBomber is used for NODArmageddonBomber, NODVertigo_AirDispersion, NODVertigo_DeployMines, NODVertigo_SeedTiberium, NODVertigo_SeedTiberiumBlue; their own drafts differ in: NODVertigo_AirDispersion, NODVertigo_DeployMines, NODVertigo_SeedTiberium, NODVertigo_SeedTiberiumBlue"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODAttackBike",
+   "ids": [
+    "NODAttackBike"
+   ],
+   "kw_ids": [
+    "NODAttackBike"
+   ],
+   "type_key": "Type:NODAttackBike",
+   "desc_key": "Desc:NODAttackBike",
+   "kind": "unit",
+   "type": "Light Vehicle. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Catalyst (Chemical Plant)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODAvatar",
+   "ids": [
+    "NODAvatar"
+   ],
+   "kw_ids": [
+    "NODAvatar"
+   ],
+   "type_key": "Type:NODAvatarWarmech",
+   "desc_key": "Desc:NODAvatarWarmech",
+   "kind": "unit",
+   "type": "Heavy Walker. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Can clear garrisoned Structures\\n     » Select Upgrade Modules\\nUpgrades:\\n     » Secondary Laser Module (Purifier Warmech)\\n     » Web Launcher Module (Purifier Warmech)\\n     » Stealth Generator Module (Purifier Warmech)\\n     » Purifying Laser (Temple of Redemption)\\n     » Propaganda Speakers (Operations Center)\\n     » Purifying Flame (Secret Shrine)\\n     » Energy Shield Module (Purifier Warmech)",
+   "notes": [
+    "type: was \"Heavy Walker. Main Damage Type: CANNON\", set to \"Heavy Walker\""
+   ],
+   "unverified": [
+    "Can clear garrisoned Structures",
+    "Select Upgrade Modules"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODAvengerTank",
+   "ids": [
+    "NODAvengerTank"
+   ],
+   "kw_ids": [
+    "NODAvengerTank"
+   ],
+   "type_key": "Type:NODAvengerTank",
+   "desc_key": "Desc:NODAvengerTank",
+   "kind": "unit",
+   "type": "Medium Tank. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Dig In/Out\\n     » Immune to Tiberium slow-down effects\\nUpgrades:\\n     » Firestorm Ignition (Tech Lab)",
+   "notes": [],
+   "unverified": [
+    "Dig In/Out",
+    "Immune to Tiberium slow-down effects"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODBanshee",
+   "ids": [
+    "NODBanshee"
+   ],
+   "kw_ids": [
+    "NODBanshee"
+   ],
+   "type_key": "Type:NODBanshee",
+   "desc_key": "Desc:NODBanshee",
+   "kind": "unit",
+   "type": "Heavy Aircraft. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Explosive Tiberium Mixture (Air Tower)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODBeamCannon",
+   "ids": [
+    "NODBeamCannon"
+   ],
+   "kw_ids": [
+    "NODBeamCannon"
+   ],
+   "type_key": "Type:NODBeamCannon",
+   "desc_key": "Desc:NODBeamCannon",
+   "kind": "unit",
+   "type": "Medium Artillery. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Dig In/Out\\n     » Reflector Beam\\n     » Charge Defenses (up to 3)\\n     » Immune to Tiberium slow-down effects\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Charge Defenses (up to 3)",
+    "Dig In/Out",
+    "Immune to Tiberium slow-down effects",
+    "Reflector Beam"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODBlackHand",
+   "ids": [
+    "NODBlackHand",
+    "NODBlackHandSquad",
+    "NODBlackHandSquad_Veteran",
+    "NODBlackTemplar"
+   ],
+   "kw_ids": [
+    "NODBlackHand",
+    "NODBlackHandSquad",
+    "NODBlackHandSquad_Veteran",
+    "NODBlackTemplar"
+   ],
+   "type_key": "Type:NODBlackHand",
+   "desc_key": "Desc:NODBlackHand",
+   "kind": "unit",
+   "type": "Elite Infantry. Damage Type: GRENADE, BLAST\\nStrong vs. Infantry, Structures.",
+   "desc": "Abilities:\\n     » Can clear garrisoned Structures\\n     » Call for Transport (Air Tower)\\n     » Heals and empowers nearby allied Infantry\\nUpgrades:\\n     » Purifying Flame (Secret Shrine)\\n     » Cybernetic Augmentation (Hand of Nod)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Can clear garrisoned Structures",
+    "Heals and empowers nearby allied Infantry"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODCarryall",
+   "ids": [
+    "NODCarryall",
+    "NODCarryallInfantry",
+    "NODCarryallInfantry_TemplarDrop"
+   ],
+   "kw_ids": [
+    "NODCarryall",
+    "NODCarryallInfantry",
+    "NODCarryallInfantry_TemplarDrop"
+   ],
+   "type_key": "Type:NODCarryall",
+   "desc_key": "Desc:NODCarryall",
+   "kind": "unit",
+   "type": "Transport Aircraft. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: object had no type text, chose \"Transport Aircraft\"",
+    "shared label: the text of NODCarryall is used for NODCarryall, NODCarryallInfantry, NODCarryallInfantry_TemplarDrop; their own drafts differ in: NODCarryallInfantry_TemplarDrop"
+   ],
+   "unverified": [
+    "Can heal garrisoned Infantry",
+    "Garrison Infantry"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODCommando",
+   "ids": [
+    "NODCommando"
+   ],
+   "kw_ids": [
+    "NODCommando"
+   ],
+   "type_key": "Type:NODCommando",
+   "desc_key": "Desc:NODCommando",
+   "kind": "unit",
+   "type": "Commando. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Deploy Artillery Beacon\\n     » Stealthed\\n     » Immune to Mind Control\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Liquefied Contamination Mix (Chemical Plant)\\n     » Cybernetic Augmentation (Hand of Nod)",
+   "notes": [
+    "ability \"Stealthed\" is not backed by the object data (kept from the old text, check live)"
+   ],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Deploy Artillery Beacon",
+    "Immune to Mind Control"
+   ],
+   "contradicted": [
+    "Stealthed"
+   ]
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODCompoundLaserCannonSpawn",
+   "ids": [
+    "NODCompoundLaserCannonSpawn",
+    "NODLaserCannonSpawn"
+   ],
+   "kw_ids": [
+    "NODCompoundLaserCannonSpawn",
+    "NODLaserCannonSpawn"
+   ],
+   "type_key": "Type:NODLaserCannon",
+   "desc_key": "Desc:NODLaserCannonSpawn",
+   "kind": "structure",
+   "type": "Base Defense. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » None\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODCompoundNODShredderTurret",
+   "ids": [
+    "NODCompoundNODShredderTurret",
+    "NODShredderTurret"
+   ],
+   "kw_ids": [
+    "NODCompoundNODShredderTurret",
+    "NODShredderTurret"
+   ],
+   "type_key": "Type:NODShredderTurret",
+   "desc_key": "Desc:NODShredderTurretSpawn",
+   "kind": "structure",
+   "type": "Base Defense. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » None\\nUpgrades:\\n     » Charged Particle Beams (Secret Shrine)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODCompoundRocketBunkerSpawn",
+   "ids": [
+    "NODCompoundRocketBunkerSpawn",
+    "NODRocketBunkerSpawn"
+   ],
+   "kw_ids": [
+    "NODCompoundRocketBunkerSpawn",
+    "NODRocketBunkerSpawn"
+   ],
+   "type_key": "Type:NODRocketBunker",
+   "desc_key": "Desc:NODRocketBunkerSpawn",
+   "kind": "structure",
+   "type": "Base Defense. Damage Type: ROCKET\\nStrong vs. Aircraft.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » None\\nUpgrades:\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Catalyst (Chemical Plant)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODConfessor",
+   "ids": [
+    "NODConfessor",
+    "NODConfessorSquad"
+   ],
+   "kw_ids": [
+    "NODConfessor",
+    "NODConfessorSquad"
+   ],
+   "type_key": "Type:NODConfessorSquad",
+   "desc_key": "Desc:NODConfessorSquad",
+   "kind": "unit",
+   "type": "Support Infantry. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Hallucinogenic Grenades\\n     » Heals and empowers nearby allied Infantry\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Cybernetic Augmentation (Hand of Nod)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Hallucinogenic Grenades",
+    "Heals and empowers nearby allied Infantry"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODConstructionYard",
+   "ids": [
+    "NODConstructionYard",
+    "NODConstructionYardPVEGameMode"
+   ],
+   "kw_ids": [
+    "NODConstructionYard",
+    "NODConstructionYardPVEGameMode"
+   ],
+   "type_key": "Type:NODConstructionYard",
+   "desc_key": "Desc:NODConstructionYard",
+   "kind": "structure",
+   "type": "Production Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: +15\\nRequires: None\\nProduces:\\n     » Eye of Kane\\n     » Flame Column\\n     » Ignitor\\n     » Incinerator Tower\\n     » Obelisk Of Revelation\\n     » Paladin Tank\\n     » Temple of Redemption\\n     » Trebuchet Battery\\n     » and 2 more\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Enables Radar\\n     » Provides structure production queues\\nUpgrades:\\n     » Laser Fencing (Tech Lab)",
+   "notes": [
+    "type: object had no type text, chose \"Production Structure\"",
+    "shared label: the text of NODConstructionYard is used for NODConstructionYard, NODConstructionYardPVEGameMode; their own drafts differ in: NODConstructionYardPVEGameMode"
+   ],
+   "unverified": [
+    "Provides structure production queues"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODCrane",
+   "ids": [
+    "NODCrane",
+    "NODCranePVEGameMode"
+   ],
+   "kw_ids": [
+    "NODCrane",
+    "NODCranePVEGameMode"
+   ],
+   "type_key": "Type:NODCrane",
+   "desc_key": "Desc:NODCrane",
+   "kind": "structure",
+   "type": "Support Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: -10\\nRequires: None\\nProduces:\\n     » Flame Column\\n     » Ignitor\\n     » Incinerator Tower\\n     » Money Crate\\n     » Obelisk Of Revelation\\n     » Temple of Redemption\\n     » Trebuchet Battery\\n     » Voice of Kane\\n     » and 1 more\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Provides an extra structure queue\\nUpgrades:\\n     » Laser Fencing (Tech Lab)",
+   "notes": [
+    "type: object had no type text, chose \"Support Structure\"",
+    "shared label: the text of NODCrane is used for NODCrane, NODCranePVEGameMode; their own drafts differ in: NODCranePVEGameMode"
+   ],
+   "unverified": [
+    "Provides an extra structure queue"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODCyborgCommando",
+   "ids": [
+    "NODCyborgCommando"
+   ],
+   "kw_ids": [
+    "NODCyborgCommando"
+   ],
+   "type_key": "Type:NODCyborgCommando",
+   "desc_key": "Desc:NODCyborgCommando",
+   "kind": "unit",
+   "type": "Commando. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » EMP Blast\\n     » Heals in Tiberium\\n     » Immune to Suppression\\n     » Immune to Mind Control\\n     » Immune to Tiberium Radiation\\n     » Can clear garrisoned Structures\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Purifying Flame (Secret Shrine)",
+   "notes": [
+    "type: was \"Cybernetic Commando. Main Damage Type: CANNON\", set to \"Commando\""
+   ],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Can clear garrisoned Structures",
+    "EMP Blast",
+    "Immune to Mind Control",
+    "Immune to Suppression",
+    "Immune to Tiberium Radiation"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODCyborgInfantry",
+   "ids": [
+    "NODCyborgInfantry",
+    "NODCyborgInfantrySquad"
+   ],
+   "kw_ids": [
+    "NODCyborgInfantry",
+    "NODCyborgInfantrySquad"
+   ],
+   "type_key": "Type:NODCyborgInfantry",
+   "desc_key": "Desc:NODCyborgInfantry",
+   "kind": "unit",
+   "type": "Basic Cyborg Infantry. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Heals in Tiberium\\n     » Immune to Suppression\\n     » Immune to Tiberium Radiation\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Charged Particle Beams (Secret Shrine)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Immune to Suppression",
+    "Immune to Tiberium Radiation"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODDarkTwilight",
+   "ids": [
+    "NODDarkTwilight"
+   ],
+   "kw_ids": [
+    "NODDarkTwilight"
+   ],
+   "type_key": "Type:NODDarkTwilight",
+   "desc_key": "Desc:NODDarkTwilight",
+   "kind": "unit",
+   "type": "Superheavy Walker. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Propaganda Speakers (Operations Center)\\n     » Blue Tiberium Core (Chemical Plant)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODDecimator",
+   "ids": [
+    "NODDecimator",
+    "NODDecimatorSquad"
+   ],
+   "kw_ids": [
+    "NODDecimator",
+    "NODDecimatorSquad"
+   ],
+   "type_key": "Type:NODDecimator",
+   "desc_key": "Desc:NODDecimator",
+   "kind": "unit",
+   "type": "Elite Cyborg Infantry. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Launches Web Nets at Infantry\\n     » Heals in Tiberium\\n     » Immune to Suppression\\n     » Immune to Tiberium Radiation\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Catalyst (Chemical Plant)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Immune to Suppression",
+    "Immune to Tiberium Radiation",
+    "Launches Web Nets at Infantry"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODDropZone",
+   "ids": [
+    "NODDropZone",
+    "NODDropZonePVEGameMode"
+   ],
+   "kw_ids": [
+    "NODDropZone",
+    "NODDropZonePVEGameMode"
+   ],
+   "type_key": "Type:NODDropZone",
+   "desc_key": "Desc:NODDropZone",
+   "kind": "structure",
+   "type": "Production Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: -8\\nRequires: Power Plant, Tiberium Refinery\\nProduces:\\n     » Centurion\\n     » Eiffel\\n     » Flame Tank MK.II\\n     » Montauk\\n     » Phantom\\n     » Reckoner\\n     » Scorpion Tank MK.II\\n     » Specter Artillery\\n     » and 2 more\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Repairs nearby Vehicles\\nUpgrades:\\n     » Laser Fencing (Tech Lab)",
+   "notes": [
+    "type: object had no type text, chose \"Production Structure\"",
+    "shared label: the text of NODDropZone is used for NODDropZone, NODDropZonePVEGameMode; their own drafts differ in: NODDropZonePVEGameMode"
+   ],
+   "unverified": [
+    "Repairs nearby Vehicles"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODEmissary",
+   "ids": [
+    "NODEmissary",
+    "NODEmissaryPVEGameMode"
+   ],
+   "kw_ids": [
+    "NODEmissary",
+    "NODEmissaryPVEGameMode"
+   ],
+   "type_key": "Type:NODEmissary",
+   "desc_key": "Desc:NODEmissary",
+   "kind": "unit",
+   "type": "Utility Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Unpacks into an Outpost\\n     » Call for Transport (Air Tower)\\n     » Heals and empowers nearby allied Infantry\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: object had no type text, chose \"Utility Vehicle\""
+   ],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Heals and empowers nearby allied Infantry",
+    "Unpacks into an Outpost"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODFanatic",
+   "ids": [
+    "NODFanatic",
+    "NODFanaticSquad"
+   ],
+   "kw_ids": [
+    "NODFanatic",
+    "NODFanaticSquad"
+   ],
+   "type_key": "Type:NODFanatic",
+   "desc_key": "Desc:NODFanatic",
+   "kind": "unit",
+   "type": "Suicide Infantry. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Immune to Suppression\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Cybernetic Augmentation (Hand of Nod)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Immune to Suppression"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODFlameTank",
+   "ids": [
+    "NODFlameTank"
+   ],
+   "kw_ids": [
+    "NODFlameTank"
+   ],
+   "type_key": "Type:NODFlameTank",
+   "desc_key": "Desc:NODFlameTank",
+   "kind": "unit",
+   "type": "Medium Tank. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Can clear garrisoned Structures\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Purifying Flame (Secret Shrine)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Can clear garrisoned Structures"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODHandOfNOD",
+   "ids": [
+    "NODHandOfNOD",
+    "NODHandOfNODPVEGameMode"
+   ],
+   "kw_ids": [
+    "NODHandOfNOD",
+    "NODHandOfNODPVEGameMode"
+   ],
+   "type_key": "Type:NODHandOfNOD",
+   "desc_key": "Desc:NODHandofNOD",
+   "kind": "structure",
+   "type": "Production Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: -7\\nRequires: Power Plant\\nProduces:\\n     » Cyborg Decimator\\n     » Cyborg Obliterator\\n     » Templar\\nResearches:\\n     » Cybernetic Augmentation\\nUnlocks:\\n     » Laser Turret\\n     » Secret Shrine\\nAbilities:\\n     » None\\nUpgrades:\\n     » Laser Fencing (Tech Lab)",
+   "notes": [
+    "type: object had no type text, chose \"Production Structure\"",
+    "shared label: the text of NODHandOfNOD is used for NODHandOfNOD, NODHandOfNODPVEGameMode; their own drafts differ in: NODHandOfNODPVEGameMode",
+    "B-19 part 2: Cyborg Decimator and Cyborg Obliterator moved here from the Dropship Bay / Defensive Crawler vehicle queue (infantry queue now)"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODHangar",
+   "ids": [
+    "NODHangar"
+   ],
+   "kw_ids": [
+    "NODHangar"
+   ],
+   "type_key": "Type:NODHangar",
+   "desc_key": "Desc:NODHangar",
+   "kind": "structure",
+   "type": "Production Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: -8\\nRequires: Operations Center\\nProduces:\\n     » Banshee Bomber\\n     » Basilisk\\n     » Cobra\\n     » Harpy\\n     » Salamander\\n     » Siren\\n     » Viper\\nResearches:\\n     » Explosive Tiberium Mixture\\n     » Stealth Generators\\nUnlocks:\\n     » None\\nAbilities:\\n     » Repairs nearby Aircraft\\nUpgrades:\\n     » Stealth Generators (Air Tower)\\n     » Explosive Tiberium Mixture (Air Tower)\\n     » Laser Fencing (Tech Lab)",
+   "notes": [
+    "type: object had no type text, chose \"Production Structure\""
+   ],
+   "unverified": [
+    "Repairs nearby Aircraft"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODHarvester",
+   "ids": [
+    "NODHarvester",
+    "NODHarvesterPVEGameMode"
+   ],
+   "kw_ids": [
+    "NODHarvester",
+    "NODHarvesterPVEGameMode"
+   ],
+   "type_key": "Type:NODHarvester",
+   "desc_key": "Desc:NODHarvester",
+   "kind": "unit",
+   "type": "Utility Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Stealthed\\n     » Call for Transport (Air Tower)\\n     » Gathers Tiberium for a Tiberium Refinery\\nUpgrades:\\n     » Disruption Modules (Temple of Redemption)",
+   "notes": [
+    "type: object had no type text, chose \"Utility Vehicle\""
+   ],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Gathers Tiberium for a Tiberium Refinery"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODIncineratorTower",
+   "ids": [
+    "NODIncineratorTower"
+   ],
+   "kw_ids": [
+    "NODIncineratorTower"
+   ],
+   "type_key": "Type:NODIncineratorTower",
+   "desc_key": "Desc:NODIncineratorTower",
+   "kind": "structure",
+   "type": "Advanced Artillery Base Defense. Damage Type: BLAST\\nStrong vs. Infantry, Structures.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -20\\nRequires: Tiberium Chemical Plant\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\n     » Can clear garrisoned Structures\\n     » Limit: one Incinerator Tower at a time\\nUpgrades:\\n     » None",
+   "notes": [
+    "damage type BLAST set by hand: the heat ray is a linear-damage nugget the data walk cannot read (flame weapons are BLAST since round 6)"
+   ],
+   "unverified": [
+    "Can clear garrisoned Structures",
+    "Limit: one Incinerator Tower at a time"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODLaserCannon",
+   "ids": [
+    "NODLaserCannon"
+   ],
+   "kw_ids": [
+    "NODLaserCannon"
+   ],
+   "type_key": "Type:NODLaserCannon",
+   "desc_key": "Desc:NODLaserCannon",
+   "kind": "structure",
+   "type": "Base Defense. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Built at: None\\nPower: -10\\nRequires: Hand of Nod\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\nUpgrades:\\n     » Quad Turrets (Operations Center)\\n     » Purifying Laser (Temple of Redemption)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODLeviathan",
+   "ids": [
+    "NODLeviathan"
+   ],
+   "kw_ids": [
+    "NODLeviathan"
+   ],
+   "type_key": "Type:NODLeviathan",
+   "desc_key": "Desc:NODLeviathan",
+   "kind": "unit",
+   "type": "Heavy Artillery Cruiser. Damage Type: GRENADE\\nStrong vs. Infantry, Aircraft.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Propaganda Speakers (Operations Center)\\n     » Firestorm Ignition (Tech Lab)",
+   "notes": [
+    "type: was \"Heavy Artillery Cruiser. Main Damage Type: GRENADE\", set to \"Heavy Artillery Cruiser\"",
+    "damage type and strong vs. read from the spawned units"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODMCV",
+   "ids": [
+    "NODMCV",
+    "NODMCVPVEGameMode"
+   ],
+   "kw_ids": [
+    "NODMCV",
+    "NODMCVPVEGameMode"
+   ],
+   "type_key": "Type:NODMCV",
+   "desc_key": "Desc:NODMCV",
+   "kind": "unit",
+   "type": "Construction Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Unpacks into a Construction Yard\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: object had no type text, chose \"Construction Vehicle\""
+   ],
+   "unverified": [
+    "Unpacks into a Construction Yard"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODMantis",
+   "ids": [
+    "NODMantis"
+   ],
+   "kw_ids": [
+    "NODMantis"
+   ],
+   "type_key": "Type:NODMantis",
+   "desc_key": "Desc:NODMantis",
+   "kind": "unit",
+   "type": "Light Aircraft. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Detects Stealth\\nUpgrades:\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Catalyst (Chemical Plant)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODMilitant",
+   "ids": [
+    "NODMilitant",
+    "NODMilitantSquad"
+   ],
+   "kw_ids": [
+    "NODMilitant",
+    "NODMilitantSquad"
+   ],
+   "type_key": "Type:NODMilitantRifle",
+   "desc_key": "Desc:NODMilitantRifle",
+   "kind": "unit",
+   "type": "Basic Infantry. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Cybernetic Augmentation (Hand of Nod)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODMilitantRocket",
+   "ids": [
+    "NODMilitantRocket",
+    "NODMilitantRocketSquad"
+   ],
+   "kw_ids": [
+    "NODMilitantRocket",
+    "NODMilitantRocketSquad"
+   ],
+   "type_key": "Type:NODMilitantRocket",
+   "desc_key": "Desc:NODMilitantRocket",
+   "kind": "unit",
+   "type": "Basic Infantry. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Catalyst (Chemical Plant)\\n     » Cybernetic Augmentation (Hand of Nod)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODMiniMCVOutpost",
+   "ids": [
+    "NODMiniMCVOutpost",
+    "NODMiniMCVOutpostPVEGameMode"
+   ],
+   "kw_ids": [
+    "NODMiniMCVOutpost",
+    "NODMiniMCVOutpostPVEGameMode"
+   ],
+   "type_key": "Type:Outpost",
+   "desc_key": "Desc:NODOutpost",
+   "kind": "structure",
+   "type": "Support Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Pack Up Emissary\\n     » Heals and empowers nearby allied Infantry\\n     » Provides additional Ground Control\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: was \"Utility Platform. Weaponless\", set to \"Support Structure\""
+   ],
+   "unverified": [
+    "Heals and empowers nearby allied Infantry",
+    "Pack Up Emissary",
+    "Provides additional Ground Control"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODMoneyCrate",
+   "ids": [
+    "NODMoneyCrate"
+   ],
+   "kw_ids": [
+    "NODMoneyCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:PlayerMoneyCrate",
+   "kind": "structure",
+   "type": "Support Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Crane\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Provides resource donations to allies\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: was \"Crate\", set to \"Support Structure\""
+   ],
+   "unverified": [
+    "Provides resource donations to allies"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODNukeFacilityPowerPlant",
+   "ids": [
+    "NODNukeFacilityPowerPlant",
+    "NODPowerPlantPVEGameMode"
+   ],
+   "kw_ids": [
+    "NODNukeFacilityPowerPlant",
+    "NODPowerPlantPVEGameMode"
+   ],
+   "type_key": "Type:NODPowerPlant",
+   "desc_key": "Desc:NODPowerPlantPVEGameMode",
+   "kind": "structure",
+   "type": "Power Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: +30\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » None\\nUpgrades:\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Laser Fencing (Tech Lab)",
+   "notes": [
+    "type: object had no type text, chose \"Power Structure\"",
+    "shared label: the text of NODNukeFacilityPowerPlant is used for NODNukeFacilityPowerPlant, NODPowerPlantPVEGameMode; their own drafts differ in: NODPowerPlantPVEGameMode"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODObelisk",
+   "ids": [
+    "NODObelisk"
+   ],
+   "kw_ids": [
+    "NODObelisk"
+   ],
+   "type_key": "Type:NODObelisk",
+   "desc_key": "Desc:NODObelisk",
+   "kind": "structure",
+   "type": "Advanced Base Defense. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Built at: None\\nPower: -15\\nRequires: Tech Lab\\nProduces:\\n     » None\\nResearches:\\n     » Crystal of Darkness\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\n     » Crystal of Darkness\\n     » Charged by Beam Cannons (up to 3)\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)\\n     » Crystal of Darkness (Obelisk of Light)",
+   "notes": [],
+   "unverified": [
+    "Charged by Beam Cannons (up to 3)",
+    "Crystal of Darkness"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODObliterator",
+   "ids": [
+    "NODObliterator"
+   ],
+   "kw_ids": [
+    "NODObliterator"
+   ],
+   "type_key": "Type:NODObliterator",
+   "desc_key": "Desc:NODObliterator",
+   "kind": "unit",
+   "type": "Advanced Cyborg Infantry. Damage Type: ROCKET\\nStrong vs. Vehicles.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Heals in Tiberium\\n     » Immune to Suppression\\n     » Immune to Tiberium Radiation\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Blue Tiberium Core (Chemical Plant)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Immune to Suppression",
+    "Immune to Tiberium Radiation"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODOperationsCenter",
+   "ids": [
+    "NODOperationsCenter"
+   ],
+   "kw_ids": [
+    "NODOperationsCenter"
+   ],
+   "type_key": "Type:NODOperationsCenter",
+   "desc_key": "Desc:NODOperationsCenter",
+   "kind": "structure",
+   "type": "Advanced Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: -10\\nRequires: Power Plant, Tiberium Refinery\\nProduces:\\n     » None\\nResearches:\\n     » Propaganda Speakers\\n     » Quad Turrets\\nUnlocks:\\n     » Air Tower\\n     » Beam Cannon\\n     » Black Hand Squad\\n     » Deployed Reckoner\\n     » Fanatics\\n     » Flame Tank\\n     » Phantom\\n     » Reckoner\\n     » and 3 more\\nAbilities:\\n     » Enables Radar\\nUpgrades:\\n     » Quad Turrets (Operations Center)\\n     » Propaganda Speakers (Operations Center)\\n     » Laser Fencing (Tech Lab)",
+   "notes": [
+    "type: object had no type text, chose \"Advanced Tech Structure\""
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODParkedBeamCannon",
+   "ids": [
+    "NODParkedBeamCannon",
+    "NODParkedFlameTank",
+    "NODParkedMCV",
+    "NODParkedRaiderBuggy",
+    "NODParkedRaiderTank",
+    "NODParkedStealthTank"
+   ],
+   "kw_ids": [
+    "NODParkedBeamCannon",
+    "NODParkedFlameTank",
+    "NODParkedMCV",
+    "NODParkedRaiderBuggy",
+    "NODParkedRaiderTank",
+    "NODParkedStealthTank"
+   ],
+   "type_key": "Type:NODUnmannedVehicle",
+   "desc_key": "",
+   "kind": "unit",
+   "type": "Utility Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: was \"Unmanned Vehicle Unit\", set to \"Utility Vehicle\"",
+    "shared label: the text of NODParkedBeamCannon is used for NODParkedBeamCannon, NODParkedFlameTank, NODParkedMCV, NODParkedRaiderBuggy, NODParkedRaiderTank, NODParkedStealthTank; their own drafts differ in: NODParkedFlameTank, NODParkedMCV, NODParkedRaiderBuggy, NODParkedRaiderTank, NODParkedStealthTank"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODParkedCarryall",
+   "ids": [
+    "NODParkedCarryall",
+    "NODParkedVenom",
+    "NODParkedVertigoBomber"
+   ],
+   "kw_ids": [
+    "NODParkedCarryall",
+    "NODParkedVenom",
+    "NODParkedVertigoBomber"
+   ],
+   "type_key": "Type:NODUnmannedAircraft",
+   "desc_key": "",
+   "kind": "unit",
+   "type": "Transport Aircraft. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: was \"Unmanned Aircraft Unit\", set to \"Transport Aircraft\"",
+    "shared label: the text of NODParkedCarryall is used for NODParkedCarryall, NODParkedVenom, NODParkedVertigoBomber; their own drafts differ in: NODParkedVenom, NODParkedVertigoBomber"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODPhantom",
+   "ids": [
+    "NODPhantom"
+   ],
+   "kw_ids": [
+    "NODPhantom"
+   ],
+   "type_key": "Type:NODPhantom",
+   "desc_key": "Desc:NODPhantom",
+   "kind": "unit",
+   "type": "Utility Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Unpack Phantom\\n     » Deploy into a Stealth Generator\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: was \"Utility Vehicle. Weaponless\", set to \"Utility Vehicle\""
+   ],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Deploy into a Stealth Generator",
+    "Unpack Phantom"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODPowerPlant",
+   "ids": [
+    "NODPowerPlant"
+   ],
+   "kw_ids": [
+    "NODPowerPlant"
+   ],
+   "type_key": "Type:NODPowerPlant",
+   "desc_key": "Desc:NODPowerPlant",
+   "kind": "structure",
+   "type": "Power Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: +20\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » Hand of Nod\\n     » Operations Center\\n     » Shredder Turret\\n     » War Factory\\nAbilities:\\n     » None\\nUpgrades:\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Laser Fencing (Tech Lab)",
+   "notes": [
+    "type: object had no type text, chose \"Power Structure\""
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODPropagandaTower",
+   "ids": [
+    "NODPropagandaTower"
+   ],
+   "kw_ids": [
+    "NODPropagandaTower"
+   ],
+   "type_key": "Type:NODPropagandaTower",
+   "desc_key": "Desc:NODPropagandaTower",
+   "kind": "structure",
+   "type": "Support Structure. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -7\\nRequires: Secret Shrine\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Heals and empowers nearby allied Infantry\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Heals and empowers nearby allied Infantry"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODPummeler",
+   "ids": [
+    "NODPummeler",
+    "NODPummelerSquad",
+    "NODPummelerSquad_Veteran"
+   ],
+   "kw_ids": [
+    "NODPummeler",
+    "NODPummelerSquad",
+    "NODPummelerSquad_Veteran"
+   ],
+   "type_key": "Type:NODPummeler",
+   "desc_key": "Desc:NODPummeler",
+   "kind": "unit",
+   "type": "Elite Cyborg Infantry. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » EMP Blast\\n     » Heals in Tiberium\\n     » Immune to Suppression\\n     » Immune to Tiberium Radiation\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Firestorm Ignition (Tech Lab)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "EMP Blast",
+    "Immune to Suppression",
+    "Immune to Tiberium Radiation"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODRaiderTank",
+   "ids": [
+    "NODRaiderTank"
+   ],
+   "kw_ids": [
+    "NODRaiderTank"
+   ],
+   "type_key": "Type:NODScorpionTank",
+   "desc_key": "Desc:NODScorpionTank",
+   "kind": "unit",
+   "type": "Light Tank. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)\\n     » Firestorm Ignition (Tech Lab)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODReaper",
+   "ids": [
+    "NODReaper"
+   ],
+   "kw_ids": [
+    "NODReaper"
+   ],
+   "type_key": "Type:NODReaper",
+   "desc_key": "Desc:NODReaper",
+   "kind": "unit",
+   "type": "Advanced Cyborg Infantry. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Heals in Tiberium\\n     » Immune to Suppression\\n     » Immune to Tiberium Radiation\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Immune to Suppression",
+    "Immune to Tiberium Radiation"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODReckoner",
+   "ids": [
+    "NODReckoner"
+   ],
+   "kw_ids": [
+    "NODReckoner"
+   ],
+   "type_key": "Type:NODReckoner",
+   "desc_key": "Desc:NODReckoner",
+   "kind": "unit",
+   "type": "Transport Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Deploy Reckoner\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\n     » Deploy into a permanent Bunker\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Propaganda Speakers (Operations Center)",
+   "notes": [
+    "type: was \"Transport Vehicle. Weaponless\", set to \"Transport Vehicle\""
+   ],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Can heal garrisoned Infantry",
+    "Deploy Reckoner",
+    "Deploy into a permanent Bunker",
+    "Garrison Infantry"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODReckonerDeployed",
+   "ids": [
+    "NODReckonerDeployed"
+   ],
+   "kw_ids": [
+    "NODReckonerDeployed"
+   ],
+   "type_key": "Type:NODReckonerDeployed",
+   "desc_key": "Desc:NODReckonerDeployed",
+   "kind": "unit",
+   "type": "Bunker Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\n     » Immune to Hallucinogenic effects\\nUpgrades:\\n     » Propaganda Speakers (Operations Center)",
+   "notes": [
+    "type: was \"Bunker Vehicle. Weaponless\", set to \"Bunker Vehicle\""
+   ],
+   "unverified": [
+    "Can heal garrisoned Infantry",
+    "Garrison Infantry",
+    "Immune to Hallucinogenic effects"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODRedeemer",
+   "ids": [
+    "NODRedeemer"
+   ],
+   "kw_ids": [
+    "NODRedeemer"
+   ],
+   "type_key": "Type:NODRedeemer",
+   "desc_key": "Desc:NODRedeemer",
+   "kind": "unit",
+   "type": "Superheavy Walker. Damage Type: ROCKET, GRENADE, CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » Rage Generator\\n     » Rage Generator: nearby enemies attack their allies\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)\\n     » Purifying Flame (Secret Shrine)\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Catalyst (Chemical Plant)",
+   "notes": [
+    "type: was \"Superheavy Walker. Main Damage Type: CANNON\", set to \"Superheavy Walker\""
+   ],
+   "unverified": [
+    "Rage Generator",
+    "Rage Generator: nearby enemies attack their allies"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODRefinery",
+   "ids": [
+    "NODRefinery",
+    "NODRefineryPVEGameMode"
+   ],
+   "kw_ids": [
+    "NODRefinery",
+    "NODRefineryPVEGameMode"
+   ],
+   "type_key": "Type:NODRefinery",
+   "desc_key": "Desc:NODRefinery",
+   "kind": "structure",
+   "type": "Resource Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: -15\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » Operations Center\\n     » Stealthed Harvester\\n     » War Factory\\nAbilities:\\n     » Comes with a Stealthed Harvester\\n     » Processes Tiberium\\n     » Stores 3000 Tiberium\\nUpgrades:\\n     » Laser Fencing (Tech Lab)",
+   "notes": [
+    "type: object had no type text, chose \"Resource Structure\"",
+    "shared label: the text of NODRefinery is used for NODRefinery, NODRefineryPVEGameMode; their own drafts differ in: NODRefineryPVEGameMode"
+   ],
+   "unverified": [
+    "Comes with a Stealthed Harvester",
+    "Processes Tiberium",
+    "Stores 3000 Tiberium"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODRocketBunker",
+   "ids": [
+    "NODRocketBunker"
+   ],
+   "kw_ids": [
+    "NODRocketBunker"
+   ],
+   "type_key": "Type:NODRocketBunker",
+   "desc_key": "Desc:NODRocketBunker",
+   "kind": "structure",
+   "type": "Base Defense. Damage Type: GUN\\nStrong vs. Aircraft.",
+   "desc": "Built at: None\\nPower: -8\\nRequires: Operations Center\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\nUpgrades:\\n     » Quad Turrets (Operations Center)\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Catalyst (Chemical Plant)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODSaboteur",
+   "ids": [
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "kw_ids": [
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "type_key": "Type:NODSaboteur",
+   "desc_key": "Desc:NODSaboteur",
+   "kind": "unit",
+   "type": "Special Infantry. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Place Booby Trap\\n     » Repair Bridge\\n     » Capture Walker Husk\\n     » Capture or Repair Structure\\n     » Repairs nearby Vehicles and Structures\\n     » Stealthed while standing still\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Cybernetic Augmentation (Hand of Nod)",
+   "notes": [
+    "type: object had no type text, chose \"Special Infantry\"",
+    "ability \"Stealthed while standing still\" is not backed by the object data (kept from the old text, check live)"
+   ],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Capture Walker Husk",
+    "Capture or Repair Structure",
+    "Place Booby Trap",
+    "Repair Bridge",
+    "Repairs nearby Vehicles and Structures"
+   ],
+   "contradicted": [
+    "Stealthed while standing still"
+   ]
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODScorpionBuggy",
+   "ids": [
+    "NODScorpionBuggy"
+   ],
+   "kw_ids": [
+    "NODScorpionBuggy"
+   ],
+   "type_key": "Type:NODRaiderBuggy",
+   "desc_key": "Desc:NODRaiderBuggy",
+   "kind": "unit",
+   "type": "Light Vehicle. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » EMP Burst\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Charged Particle Beams (Secret Shrine)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "EMP Burst"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODSecretShrine",
+   "ids": [
+    "NODSecretShrine"
+   ],
+   "kw_ids": [
+    "NODSecretShrine"
+   ],
+   "type_key": "Type:NODSecretShrine",
+   "desc_key": "Desc:NODSecretShrine",
+   "kind": "structure",
+   "type": "Advanced Production Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: -8\\nRequires: Hand of Nod\\nProduces:\\n     » Cyborg Commando\\n     » Cyborg Gunners\\n     » Cyborg Pummelers\\n     » Cyborg Reaper\\n     » Tiberium Troopers\\nResearches:\\n     » Black Templars\\n     » Charged Particle Beams\\n     » Purifying Flame\\nUnlocks:\\n     » Cobra Commando\\n     » Phantom\\n     » Shadow Team\\n     » Voice of Kane\\nAbilities:\\n     » Replenishes Infantry Squads\\nUpgrades:\\n     » Charged Particle Beams (Secret Shrine)\\n     » Black Templars (Secret Shrine)\\n     » Purifying Flame (Secret Shrine)\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Laser Fencing (Tech Lab)",
+   "notes": [
+    "type: object had no type text, chose \"Advanced Production Structure\""
+   ],
+   "unverified": [
+    "Replenishes Infantry Squads"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODShadow",
+   "ids": [
+    "NODShadow",
+    "NODShadowSquad",
+    "NODShadowSquad_Veteran"
+   ],
+   "kw_ids": [
+    "NODShadow",
+    "NODShadowSquad",
+    "NODShadowSquad_Veteran"
+   ],
+   "type_key": "Type:NODShadow",
+   "desc_key": "Desc:NODShadow",
+   "kind": "unit",
+   "type": "Elite Infantry. Damage Type: SNIPER\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Stealthed\\n     » Glider Pack\\n     » Detects Stealth\\n     » Explosive Charge\\n     » Deploy Artillery Beacon\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)\\n     » Cybernetic Augmentation (Hand of Nod)",
+   "notes": [
+    "ability \"Stealthed\" is not backed by the object data (kept from the old text, check live)",
+    "ability \"Detects Stealth\" is not backed by the object data (kept from the old text, check live)"
+   ],
+   "unverified": [
+    "Deploy Artillery Beacon",
+    "Explosive Charge",
+    "Glider Pack"
+   ],
+   "contradicted": [
+    "Detects Stealth",
+    "Stealthed"
+   ]
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODShredderTurretHub",
+   "ids": [
+    "NODShredderTurretHub"
+   ],
+   "kw_ids": [
+    "NODShredderTurretHub"
+   ],
+   "type_key": "Type:NODShredderTurret",
+   "desc_key": "Desc:NODShredderTurret",
+   "kind": "structure",
+   "type": "Base Defense. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Built at: None\\nPower: -8\\nRequires: Power Plant\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\nUpgrades:\\n     » Quad Turrets (Operations Center)\\n     » Charged Particle Beams (Secret Shrine)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODSpecterArtillery",
+   "ids": [
+    "NODSpecterArtillery"
+   ],
+   "kw_ids": [
+    "NODSpecterArtillery"
+   ],
+   "type_key": "Type:NODSpecterArtillery",
+   "desc_key": "Desc:NODSpecterArtillery",
+   "kind": "unit",
+   "type": "Stealth Artillery. Damage Type: BLAST\\nStrong vs. Infantry, Structures.",
+   "desc": "Abilities:\\n     » Bombard Spotted Target\\n     » Stealthed\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Firestorm Ignition (Tech Lab)",
+   "notes": [],
+   "unverified": [
+    "Bombard Spotted Target",
+    "Call for Transport (Air Tower)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODSpiderDrone",
+   "ids": [
+    "NODSpiderDrone"
+   ],
+   "kw_ids": [
+    "NODSpiderDrone"
+   ],
+   "type_key": "Type:NODSpiderDrone",
+   "desc_key": "Desc:NODSpiderDrone",
+   "kind": "unit",
+   "type": "Hit and Run Drone. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Stealthed\\n     » Reflector Beam\\n     » Charge Defenses (up to 3)\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Charge Defenses (up to 3)",
+    "Reflector Beam"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODSpySatellite",
+   "ids": [
+    "NODSpySatellite"
+   ],
+   "kw_ids": [
+    "NODSpySatellite"
+   ],
+   "type_key": "Type:NODSpySatellite",
+   "desc_key": "Desc:NODSpySatellite",
+   "kind": "structure",
+   "type": "Strategic Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard\\nPower: -40\\nRequires: Tiberium Chemical Plant\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Global Stealth Scan\\n     » Removes the shroud and Reveals the whole map\\nUpgrades:\\n     » Laser Fencing (Tech Lab)",
+   "notes": [],
+   "unverified": [
+    "Global Stealth Scan",
+    "Removes the shroud and Reveals the whole map"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODStealthTank",
+   "ids": [
+    "NODStealthTank",
+    "NODStealthTank_Veteran"
+   ],
+   "kw_ids": [
+    "NODStealthTank",
+    "NODStealthTank_Veteran"
+   ],
+   "type_key": "Type:NODStealthTank",
+   "desc_key": "Desc:NODStealthTank",
+   "kind": "unit",
+   "type": "Hit and Run Tank. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Stealthed\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Blue Tiberium Catalyst (Chemical Plant)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODTechAssemblyPlant",
+   "ids": [
+    "NODTechAssemblyPlant"
+   ],
+   "kw_ids": [
+    "NODTechAssemblyPlant"
+   ],
+   "type_key": "Type:NODTechAssemblyPlant",
+   "desc_key": "Desc:NODTechAssemblyPlant",
+   "kind": "structure",
+   "type": "Advanced Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: -12\\nRequires: Operations Center\\nProduces:\\n     » None\\nResearches:\\n     » Firestorm Ignition\\n     » Laser Fencing\\n     » Tiberium Core Missiles\\nUnlocks:\\n     » Cobra Commando\\n     » Cyborg Pummelers\\n     » Obelisk of Light\\n     » Purifier Warmech\\n     » Redeemer Warmech\\n     » Specter Artillery\\n     » Stealth Tank\\n     » Temple of Nod\\n     » and 4 more\\nAbilities:\\n     » None\\nUpgrades:\\n     » Purifying Laser (Temple of Redemption)\\n     » Tiberium Core Missiles (Tech Lab)\\n     » Firestorm Ignition (Tech Lab)\\n     » Laser Fencing (Tech Lab)\\n     » Blue Tiberium Catalyst (Chemical Plant)",
+   "notes": [
+    "type: object had no type text, chose \"Advanced Tech Structure\""
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODTemple",
+   "ids": [
+    "NODTemple"
+   ],
+   "kw_ids": [
+    "NODTemple"
+   ],
+   "type_key": "Type:NODTemple",
+   "desc_key": "Desc:NODTemple",
+   "kind": "structure",
+   "type": "Advanced Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -15\\nRequires: Tech Lab\\nProduces:\\n     » None\\nResearches:\\n     » Commandeer Technology\\n     » Disruption Modules\\n     » Electromagnetic Plating\\n     » Purifying Laser\\nUnlocks:\\n     » Leviathan Airship\\nAbilities:\\n     » None\\nUpgrades:\\n     » Laser Fencing (Tech Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODTempleOfNOD",
+   "ids": [
+    "NODTempleOfNOD",
+    "NODTempleOfNODPVEGameMode"
+   ],
+   "kw_ids": [
+    "NODTempleOfNOD",
+    "NODTempleOfNODPVEGameMode"
+   ],
+   "type_key": "Type:NODTempleofNod",
+   "desc_key": "Desc:NODTempleofNod",
+   "kind": "structure",
+   "type": "Strategic Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: -20\\nRequires: Tech Lab\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Launches the Nuclear Missile Superweapon\\nUpgrades:\\n     » Laser Fencing (Tech Lab)",
+   "notes": [
+    "type: object had no type text, chose \"Strategic Structure\"",
+    "shared label: the text of NODTempleOfNOD is used for NODTempleOfNOD, NODTempleOfNODPVEGameMode; their own drafts differ in: NODTempleOfNODPVEGameMode"
+   ],
+   "unverified": [
+    "Launches the Nuclear Missile Superweapon"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODTerrorDrone",
+   "ids": [
+    "NODTerrorDrone"
+   ],
+   "kw_ids": [
+    "NODTerrorDrone"
+   ],
+   "type_key": "Type:NODTerrorDrone",
+   "desc_key": "Desc:NODTerrorDrone",
+   "kind": "unit",
+   "type": "Light Vehicle. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Infects Vehicles (damage over time)\\n     » Immune to Hallucinogenic effects\\n     » Immune to Mind Control\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Disruption Modules (Temple of Redemption)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Immune to Hallucinogenic effects",
+    "Immune to Mind Control",
+    "Infects Vehicles (damage over time)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODTiberiumLiquidationFacility",
+   "ids": [
+    "NODTiberiumLiquidationFacility"
+   ],
+   "kw_ids": [
+    "NODTiberiumLiquidationFacility"
+   ],
+   "type_key": "Type:NODTiberiumLiquidationFacility",
+   "desc_key": "Desc:NODTiberiumLiquidationFacility",
+   "kind": "structure",
+   "type": "Advanced Resource Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: -15\\nRequires: Tech Lab\\nProduces:\\n     » None\\nResearches:\\n     » Blue Tiberium Catalyst\\n     » Blue Tiberium Core\\n     » Liquefied Contamination Mix\\n     » Red Tiberium Core\\nUnlocks:\\n     » Banshee Bomber\\n     » Cyborg Commando\\n     » Cyborg Reaper\\n     » Dark Twilight\\n     » Eye of Kane\\n     » Flame Column\\n     » Ignitor\\n     » Incinerator Tower\\n     » and 2 more\\nAbilities:\\n     » Provides a constant flow of resources\\n     » Stores 30000 Tiberium\\nUpgrades:\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Laser Fencing (Tech Lab)",
+   "notes": [
+    "type: was \"Advanced Tech and Resource Structure\", set to \"Advanced Resource Structure\""
+   ],
+   "unverified": [
+    "Provides a constant flow of resources",
+    "Stores 30000 Tiberium"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODTiberiumSilo",
+   "ids": [
+    "NODTiberiumSilo"
+   ],
+   "kw_ids": [
+    "NODTiberiumSilo"
+   ],
+   "type_key": "Type:NODTiberiumSilo",
+   "desc_key": "Desc:FSC_NODTiberiumSiloIncome",
+   "kind": "structure",
+   "type": "Resource Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Stores Tiberium\\n     » Generates $40 per second\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: object had no type text, chose \"Resource Structure\""
+   ],
+   "unverified": [
+    "Generates $40 per second",
+    "Stores Tiberium"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODTiberiumTrooper",
+   "ids": [
+    "NODTiberiumTrooper",
+    "NODTiberiumTrooperSquad"
+   ],
+   "kw_ids": [
+    "NODTiberiumTrooper",
+    "NODTiberiumTrooperSquad"
+   ],
+   "type_key": "Type:NODTiberiumTrooper",
+   "desc_key": "Desc:NODTiberiumTrooper",
+   "kind": "unit",
+   "type": "Elite Cyborg Infantry. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Immune to Tiberium Radiation\\n     » Can clear garrisoned Structures\\n     » Weapon can spawn Visceroids\\n     » Weapon slows enemy Treaded Vehicles, Walkers\\n     » Weapon heals Tiberium-Based allies\\n     » Call for Transport (Air Tower)\\nUpgrades:\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Liquefied Contamination Mix (Chemical Plant)\\n     » Cybernetic Augmentation (Hand of Nod)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Air Tower)",
+    "Can clear garrisoned Structures",
+    "Immune to Tiberium Radiation",
+    "Weapon can spawn Visceroids",
+    "Weapon heals Tiberium-Based allies",
+    "Weapon slows enemy Treaded Vehicles, Walkers"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODToxinTank",
+   "ids": [
+    "NODToxinTank"
+   ],
+   "kw_ids": [
+    "NODToxinTank"
+   ],
+   "type_key": "Type:NODToxinTank",
+   "desc_key": "Desc:NODToxinTank",
+   "kind": "unit",
+   "type": "Medium Tank. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Subterranean Move\\n     » Can clear garrisoned Structures\\n     » Immune to Tiberium slow-down effects\\n     » Weapon can spawn Visceroids\\n     » Weapon slows enemy Treaded Vehicles, Walkers\\n     » Weapon heals Tiberium-Based allies\\nUpgrades:\\n     » Blue Tiberium Core (Chemical Plant)\\n     » Liquefied Contamination Mix (Chemical Plant)",
+   "notes": [],
+   "unverified": [
+    "Can clear garrisoned Structures",
+    "Immune to Tiberium slow-down effects",
+    "Subterranean Move",
+    "Weapon can spawn Visceroids",
+    "Weapon heals Tiberium-Based allies",
+    "Weapon slows enemy Treaded Vehicles, Walkers"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODVenom",
+   "ids": [
+    "NODVenom"
+   ],
+   "kw_ids": [
+    "NODVenom"
+   ],
+   "type_key": "Type:NODVenom",
+   "desc_key": "Desc:NODVenom",
+   "kind": "unit",
+   "type": "Light Aircraft. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Activate Stealth Generator\\n     » Acts as a reflector for Beam Cannons\\nUpgrades:\\n     » Charged Particle Beams (Secret Shrine)\\n     » Activate Stealth Generator (Venom)",
+   "notes": [],
+   "unverified": [
+    "Activate Stealth Generator",
+    "Acts as a reflector for Beam Cannons"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODVertigo",
+   "ids": [
+    "NODVertigo"
+   ],
+   "kw_ids": [
+    "NODVertigo"
+   ],
+   "type_key": "Type:NODVertigo",
+   "desc_key": "Desc:NODVertigo",
+   "kind": "unit",
+   "type": "Stealth Bomber. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Deploy Disruption Pod\\n     » Stealthed\\nUpgrades:\\n     » Firestorm Ignition (Tech Lab)",
+   "notes": [],
+   "unverified": [
+    "Deploy Disruption Pod"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODWallHub",
+   "ids": [
+    "NODWallHub"
+   ],
+   "kw_ids": [
+    "NODWallHub"
+   ],
+   "type_key": "Type:GenericWallHub",
+   "desc_key": "Desc:GenericWallHub",
+   "kind": "structure",
+   "type": "Base Defense. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Enables wall construction\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Enables wall construction"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODWallSegment",
+   "ids": [
+    "NODWallSegment"
+   ],
+   "kw_ids": [
+    "NODWallSegment"
+   ],
+   "type_key": "Type:GenericWallSegment",
+   "desc_key": "",
+   "kind": "structure",
+   "type": "Base Defense. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NOD",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NODWarmechFacility",
+   "ids": [
+    "NODWarmechFacility",
+    "NODWarmechFacilityPVEGameMode"
+   ],
+   "kw_ids": [
+    "NODWarmechFacility",
+    "NODWarmechFacilityPVEGameMode"
+   ],
+   "type_key": "Type:NODWarmechFacility",
+   "desc_key": "Desc:NODWarmechFacility",
+   "kind": "structure",
+   "type": "Advanced Production Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -10\\nRequires: Tech Lab\\nProduces:\\n     » Centurion\\n     » Dark Twilight\\n     » Eiffel\\n     » Flame Tank MK.II\\n     » Montauk\\n     » Phantom\\n     » Reckoner\\n     » Redeemer Warmech\\n     » and 4 more\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Repairs nearby Vehicles\\nUpgrades:\\n     » Laser Fencing (Tech Lab)",
+   "notes": [
+    "shared label: the text of NODWarmechFacility is used for NODWarmechFacility, NODWarmechFacilityPVEGameMode; their own drafts differ in: NODWarmechFacilityPVEGameMode"
+   ],
+   "unverified": [
+    "Repairs nearby Vehicles"
+   ],
+   "contradicted": []
+  }
+ ]
+}

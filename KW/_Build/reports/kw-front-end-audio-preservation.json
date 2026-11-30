@@ -1,0 +1,45 @@
+{
+  "changed_fields": [
+    {
+      "field": "LowLODShellMusic",
+      "firestorm": "MP3MusicTrack:IonStorm",
+      "kw": "MusicTrack:ShellLowLOD"
+    },
+    {
+      "field": "HighLODShellMusic",
+      "firestorm": "MP3MusicTrack:IonStorm",
+      "kw": "MusicTrack:ShellLowLOD"
+    },
+    {
+      "field": "ScoreScreenMusic",
+      "firestorm": "MP3MusicTrack:KaneBlessed",
+      "kw": "Multisound:ScoreScreenMusic"
+    },
+    {
+      "field": "ShellMapLoadMusic",
+      "firestorm": "MP3MusicTrack:TSMenu",
+      "kw": "Multisound:Music_BaseBuilding_Unknown"
+    },
+    {
+      "field": "FullScreenSubMenuMusic",
+      "firestorm": "MP3MusicTrack:TSMenu",
+      "kw": "Multisound:Music_BaseBuilding_Unknown"
+    },
+    {
+      "field": "SaveFileLoadMusic",
+      "firestorm": "MP3MusicTrack:TSMap",
+      "kw": "MusicTrack:TEMP_RAM_Music360_LoadScreen"
+    },
+    {
+      "field": "CreditsMusic",
+      "firestorm": "MP3MusicTrack:KaneBlessed",
+      "kw": "Multisound:Music_Credits"
+    },
+    {
+      "field": "VolumeSampleMusic",
+      "firestorm": "MP3MusicTrack:VolumeSampleMusic_FS",
+      "kw": "MusicTrack:VolumeSampleMusic"
+    }
+  ],
+  "reason": "Owner requested stock KW front end; retain only Firestorm tactical HUD changes."
+}

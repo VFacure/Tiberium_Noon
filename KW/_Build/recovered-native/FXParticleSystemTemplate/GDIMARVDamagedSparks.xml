@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXParticleSystemTemplate
+		id="GDIMARVDamagedSparks"
+		Priority="MEDIUM_OR_ABOVE"
+		Shader="ADDITIVE"
+		Type="GPU_PARTICLE"
+		ParticleTexture="FXBlast02"
+		Drawable=""
+		SlaveSystem=""
+		PerParticleAttachedSystem=""
+		SystemLifetime="0"
+		SortLevel="1"
+		EmitterSound=""
+		IsOneShot="False"
+		IsGroundAligned="False"
+		IsEmitAboveGroundOnly="False"
+		IsParticleUpTowardsEmitter="False"
+		UseMaximumHeight="False">
+		<SlavePosOffset
+			x="0"
+			y="0"
+			z="0" />
+		<Lifetime
+			Type="UNIFORM"
+			Low="5"
+			High="10" />
+		<Size
+			Type="UNIFORM"
+			Low="10"
+			High="20" />
+		<StartSizeRate
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<BurstDelay
+			Type="UNIFORM"
+			Low="90"
+			High="100" />
+		<BurstCount
+			Type="UNIFORM"
+			Low="2"
+			High="2" />
+		<InitialDelay
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<Alphas>
+			<Alpha
+				Type="UNIFORM"
+				Low="0.75"
+				High="1"
+				RelativeAge="4%"
+				Frame="2" />
+			<Alpha
+				Type="UNIFORM"
+				Low="-0.5"
+				High="0"
+				RelativeAge="9%"
+				Frame="3" />
+		</Alphas>
+		<Colors
+			HouseColorSaturation="1"
+			UseHouseColor="False">
+			<Color
+				RelativeAge="0%"
+				Frame="1">
+				<Color
+					r="0.603922"
+					g="0.352941"
+					b="0.247059" />
+			</Color>
+			<Color
+				RelativeAge="100%"
+				Frame="2">
+				<Color
+					r="0"
+					g="0"
+					b="0" />
+			</Color>
+			<ColorScale
+				Type="CONSTANT"
+				Low="0"
+				High="0" />
+		</Colors>
+		<Physics>
+			<Default
+				Gravity="0"
+				Swirly="False"
+				ParticlesAttachToBone="False">
+				<VelocityDamping
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<DriftVelocity
+					x="0"
+					y="0"
+					z="0" />
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu
+				Shader="GPUParticle.fx"
+				FramesPerRow="1"
+				TotalFrames="1"
+				DetailTexture=""
+				SpeedMultiplier="1"
+				GeometryType="SIMPLE_QUAD"
+				SortParticles="False" />
+		</Draw>
+		<Volume>
+			<Point
+				IsHollow="False" />
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x
+						Type="UNIFORM"
+						Low="0"
+						High="0" />
+					<y
+						Type="UNIFORM"
+						Low="0"
+						High="0" />
+					<z
+						Type="UNIFORM"
+						Low="0"
+						High="0" />
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event />
+		<Update>
+			<Default
+				Rotation="ROTATION_OFF">
+				<SizeRate
+					Type="UNIFORM"
+					Low="5"
+					High="5" />
+				<SizeRateDamping
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+				<AngleZ
+					Type="UNIFORM"
+					Low="-1"
+					High="1" />
+				<AngularRateZ
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDamping
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngleXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularRateXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDampingXY
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

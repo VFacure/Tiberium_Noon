@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_UseTunnelDown" TargetType="LOCATION" Flags="NEEDS_OBJECT_FILTER NO_FORBIDDEN_OBJECTS PATHABLE_ONLY NOT_CLIFF_CELL IGNORE_MAP_EXTENTS" ReloadTime="10s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="30" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="IN_STASIS" MaxCastRange="1000000" MinCastRange="2000" ForbiddenObjectRange="15" NameOfVoiceNameToUseAsInitiateIntendToDoVoice="AF16ECF6" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="False">
+    <ObjectFilter Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="">
+      <IncludeThing>TiberiumCrystal</IncludeThing>
+      <IncludeThing>TiberiumCrystalBlue</IncludeThing>
+      <IncludeThing>TiberiumCrystalRed</IncludeThing>
+    </ObjectFilter>
+    <ForbiddenObjectFilter Rule="ANY" Relationship="ENEMIES" Alignment="NONE" Include="STRUCTURE VEHICLE" Exclude="" />
+    <GameDependency RequiredModelConditionsAny="" ForbiddenModelConditions="" RequiredObjectStatusAny="RIDER2">
+      <NeededUpgrade>Upgrade_ChannelingNetwork</NeededUpgrade>
+    </GameDependency>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_GUVEHICLEF_MIRRORPLATING_SKN" Hierarchy="GUVEHICLEF_SKL">
+    <SubObject BoneIndex="0" SubObjectID="GUVEHICLEF">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUVEHICLEF_MIRRORPLATING_SKN.GUVEHICLEF</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_GUVEHICLEF_MIRRORPLATING_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="17" SubObjectID="UGRAIL_01">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUVEHICLEF_MIRRORPLATING_SKN.UGRAIL_01</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="17" SubObjectID="UGRAILACCELERATOR_01">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUVEHICLEF_MIRRORPLATING_SKN.UGRAILACCELERATOR_01</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="14" SubObjectID="UGRAILACCELERATOR_BARREL">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUVEHICLEF_MIRRORPLATING_SKN.UGRAILACCELERATOR_BARREL</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="14" SubObjectID="UGRAIL_BARREL">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUVEHICLEF_MIRRORPLATING_SKN.UGRAIL_BARREL</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="16" SubObjectID="MUZZLEFLASH_01">
+      <RenderObject>
+        <Mesh>W3DMesh:GUVEHICLEF_SKN.MUZZLEFLASH_01</Mesh>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

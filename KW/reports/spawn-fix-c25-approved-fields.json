@@ -1,0 +1,23 @@
+{
+  "purpose": "Reviewed C-25 field changes: squad members of the two infantry squads moved to the INFANTRY queue by B-19 take the INFANTRY queue too (KW spawn bug). See docs/KW_SPAWN_BUG.md.",
+  "fields": [
+    {
+      "asset": "GameObject:GDIZoneDefender",
+      "path": "@ProductionQueueType",
+      "before": "VEHICLE",
+      "after": "INFANTRY",
+      "squad": "GDIZoneDefenderSquad",
+      "file": "_Build\\source\\kw-converted\\render_GameObject_GDIZoneDefender.xml",
+      "state": "patched"
+    },
+    {
+      "asset": "GameObject:NODDecimator",
+      "path": "@ProductionQueueType",
+      "before": "VEHICLE",
+      "after": "INFANTRY",
+      "squad": "NODDecimatorSquad",
+      "file": "_Build\\source\\kw-converted\\render_GameObject_NODDecimator.xml",
+      "state": "patched"
+    }
+  ]
+}

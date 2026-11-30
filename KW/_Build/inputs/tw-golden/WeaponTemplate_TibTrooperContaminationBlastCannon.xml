@@ -1,0 +1,345 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <WeaponTemplate id="TibTrooperContaminationBlastCannon" Name="TibTrooperContaminationBlastCannon" AttackRange="350" MinimumAttackRange="0" RangeBonusMinHeight="0" RangeBonus="0" RangeBonusPerFoot="0" RequestAssistRange="0" AcceptableAimDelta="10d" AimDirection="0d" ScatterRadius="0" ScatterLength="0" ScatterTargetScalar="0" WeaponSpeed="150" MinWeaponSpeed="99999" MaxWeaponSpeed="99999" IdleAfterFiringDelaySeconds="-1s" HoldAfterFiringDelaySeconds="0s" WeaponRecoil="0d" MinTargetPitch="-180d" MaxTargetPitch="180d" FiringLoopSound="NOD_TiberiumTrooper_GoopWeaponLoop" FireFX="" FireVeteranFX="" FireFlankFX="" PreAttackFX="" ClipSize="25" ContinuousFireOne="99999" ContinuousFireTwo="99999" ContinuousFireCoastSeconds="0s" AutoReloadWhenIdleSeconds="0s" ShotsPerBarrel="0" RequiredFiringObjectStatus="" ForbiddenFiringObjectStatus="USER_PARALYZED" ContinueAttackRange="0" SuspendFXDelaySeconds="0s" HitPercentage="100%" HitPassengerPercentage="100%" HealthProportionalResolution="0" MaxAttackPassengers="0" RestrictedHeightRange="0" Flags="NONE" PreAttackType="PER_CLIP" ReAcquireDetailType="PER_CLIP" AutoReloadsClip="AUTO" SingleAmmoReloadedNotFullSound="" ClipReloadedSound="" RadiusDamageAffects="ALLIES ENEMIES NEUTRALS" ProjectileCollidesWith="STRUCTURES" AntiMask="ANTI_GROUND ANTI_STRUCTURE" ProjectileStreamName="" ScatterIndependently="False" DisableScatterForTargetsOnWall="False" ScaleWeaponSpeed="False" CanBeDodged="False" HoldDuringReload="False" CanFireWhileMoving="True" CanFireWhileCharging="False" FiringLoopSoundContinuesDuringReload="True" DamageDealtAtSelfPosition="False" CheckStatusFlagsInRangeChecks="True" ProjectileSelf="False" MeleeWeapon="False" ChaseWeapon="False" LeechRangeWeapon="False" HitStoredTarget="False" CapableOfFollowingWaypoints="False" ShowsAmmoPips="False" AllowAttackGarrisonedBldgs="False" PlayFXWhenStealthed="False" IgnoreLinearFirstTarget="False" ForceDisplayPercentReady="False" IsAimingWeapon="False" NoVictimNeeded="False" RotatingTurret="False" PassengerProportionalAttack="False" FinishAttackOnceStarted="True" CannotTargetCastleVictims="False" RequireFollowThru="False" ShareTimers="False" ShouldPlayUnderAttackEvaEvent="True" InstantLoadClipOnActivate="False" LockWhenUsing="False" BombardType="False" UseInnateAttributes="False" StopFiringOnCanBeInvisible="False" ContactWeapon="False">
+    <FiringDuration MinSeconds="0.1s" MaxSeconds="0.1s" />
+    <ClipReloadTime MinSeconds="0s" MaxSeconds="0s" />
+    <Nuggets>
+      <ActivateStreamNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="" Lifetime="0.75s" StreamId="1" />
+      <DamageAndSpawnNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="DYING" Damage="1" DamageTaperOff="-1" Radius="25" MinRadius="0" DamageArc="360d" DamageMaxHeight="-1" DamageMaxHeightAboveTerrain="-1" FlankingBonus="0" FlankedScalar="1" DelayTimeSeconds="0s" DamageType="GRENADE" DeathType="POISONED" DamageFXType="GDI_RIFLE" DamageSubType="NORMAL" DrainLifeMultiplier="1" DamageSpeed="0" VictimShroudRevealer="" DamageArcInverted="False" AcceptDamageAdd="True" OnlyKillOwnerWhenTriggered="False" DrainLife="False" CylinderAOE="False" SpawnProbability="0.2" SpawnedModelConditionFlags="EMOTION_DISSIDENT" SpawnTemplate="">
+        <SpecialObjectFilter Rule="NONE" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="INFANTRY" Exclude="HORDE">
+          <ExcludeThing>Viceroid</ExcludeThing>
+          <ExcludeThing>MutantFiend</ExcludeThing>
+          <ExcludeThing>MutantFiendTamed</ExcludeThing>
+          <ExcludeThing>MutantFiendBlue</ExcludeThing>
+          <ExcludeThing>MutantFiendRed</ExcludeThing>
+          <ExcludeThing>MutantViceroid</ExcludeThing>
+          <ExcludeThing>NODReaper</ExcludeThing>
+          <ExcludeThing>NODCyborgCommando</ExcludeThing>
+          <ExcludeThing>NODDecimator</ExcludeThing>
+          <ExcludeThing>NODObliterator</ExcludeThing>
+          <ExcludeThing>AlienBuzzers</ExcludeThing>
+          <ExcludeThing>AlienBuzzers_Slaved</ExcludeThing>
+          <ExcludeThing>AlienRazorDrones</ExcludeThing>
+          <ExcludeThing>AlienAssimilator</ExcludeThing>
+          <ExcludeThing>AlienShockTrooper</ExcludeThing>
+          <ExcludeThing>AlienRavager</ExcludeThing>
+          <ExcludeThing>AlienMastermind</ExcludeThing>
+          <ExcludeThing>AlienHunter</ExcludeThing>
+          <ExcludeThing>AlienHiveStalker</ExcludeThing>
+          <ExcludeThing>AlienCultist</ExcludeThing>
+          <ExcludeThing>AlienGroundShaker</ExcludeThing>
+        </SpecialObjectFilter>
+      </DamageAndSpawnNugget>
+      <DamageAndSpawnNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="DYING" Damage="1" DamageTaperOff="-1" Radius="25" MinRadius="0" DamageArc="360d" DamageMaxHeight="-1" DamageMaxHeightAboveTerrain="-1" FlankingBonus="0" FlankedScalar="1" DelayTimeSeconds="1s" DamageType="GRENADE" DeathType="POISONED" DamageFXType="GDI_RIFLE" DamageSubType="NORMAL" DrainLifeMultiplier="1" DamageSpeed="0" VictimShroudRevealer="" DamageArcInverted="False" AcceptDamageAdd="True" OnlyKillOwnerWhenTriggered="False" DrainLife="False" CylinderAOE="False" SpawnProbability="0.2" SpawnedModelConditionFlags="EMOTION_DISSIDENT" SpawnTemplate="">
+        <SpecialObjectFilter Rule="NONE" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="INFANTRY" Exclude="HORDE">
+          <ExcludeThing>Viceroid</ExcludeThing>
+          <ExcludeThing>MutantFiend</ExcludeThing>
+          <ExcludeThing>MutantFiendTamed</ExcludeThing>
+          <ExcludeThing>MutantFiendBlue</ExcludeThing>
+          <ExcludeThing>MutantFiendRed</ExcludeThing>
+          <ExcludeThing>MutantViceroid</ExcludeThing>
+          <ExcludeThing>NODReaper</ExcludeThing>
+          <ExcludeThing>NODCyborgCommando</ExcludeThing>
+          <ExcludeThing>NODDecimator</ExcludeThing>
+          <ExcludeThing>NODObliterator</ExcludeThing>
+          <ExcludeThing>AlienBuzzers</ExcludeThing>
+          <ExcludeThing>AlienBuzzers_Slaved</ExcludeThing>
+          <ExcludeThing>AlienRazorDrones</ExcludeThing>
+          <ExcludeThing>AlienAssimilator</ExcludeThing>
+          <ExcludeThing>AlienShockTrooper</ExcludeThing>
+          <ExcludeThing>AlienRavager</ExcludeThing>
+          <ExcludeThing>AlienMastermind</ExcludeThing>
+          <ExcludeThing>AlienHunter</ExcludeThing>
+          <ExcludeThing>AlienHiveStalker</ExcludeThing>
+          <ExcludeThing>AlienCultist</ExcludeThing>
+          <ExcludeThing>AlienGroundShaker</ExcludeThing>
+        </SpecialObjectFilter>
+      </DamageAndSpawnNugget>
+      <DamageAndSpawnNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="DYING" Damage="1" DamageTaperOff="-1" Radius="25" MinRadius="0" DamageArc="360d" DamageMaxHeight="-1" DamageMaxHeightAboveTerrain="-1" FlankingBonus="0" FlankedScalar="1" DelayTimeSeconds="2s" DamageType="GRENADE" DeathType="POISONED" DamageFXType="GDI_RIFLE" DamageSubType="NORMAL" DrainLifeMultiplier="1" DamageSpeed="0" VictimShroudRevealer="" DamageArcInverted="False" AcceptDamageAdd="True" OnlyKillOwnerWhenTriggered="False" DrainLife="False" CylinderAOE="False" SpawnProbability="0.2" SpawnedModelConditionFlags="EMOTION_DISSIDENT" SpawnTemplate="">
+        <SpecialObjectFilter Rule="NONE" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="INFANTRY" Exclude="HORDE">
+          <ExcludeThing>Viceroid</ExcludeThing>
+          <ExcludeThing>MutantFiend</ExcludeThing>
+          <ExcludeThing>MutantFiendTamed</ExcludeThing>
+          <ExcludeThing>MutantFiendBlue</ExcludeThing>
+          <ExcludeThing>MutantFiendRed</ExcludeThing>
+          <ExcludeThing>MutantViceroid</ExcludeThing>
+          <ExcludeThing>NODReaper</ExcludeThing>
+          <ExcludeThing>NODCyborgCommando</ExcludeThing>
+          <ExcludeThing>NODDecimator</ExcludeThing>
+          <ExcludeThing>NODObliterator</ExcludeThing>
+          <ExcludeThing>AlienBuzzers</ExcludeThing>
+          <ExcludeThing>AlienBuzzers_Slaved</ExcludeThing>
+          <ExcludeThing>AlienRazorDrones</ExcludeThing>
+          <ExcludeThing>AlienAssimilator</ExcludeThing>
+          <ExcludeThing>AlienShockTrooper</ExcludeThing>
+          <ExcludeThing>AlienRavager</ExcludeThing>
+          <ExcludeThing>AlienMastermind</ExcludeThing>
+          <ExcludeThing>AlienHunter</ExcludeThing>
+          <ExcludeThing>AlienHiveStalker</ExcludeThing>
+          <ExcludeThing>AlienCultist</ExcludeThing>
+          <ExcludeThing>AlienGroundShaker</ExcludeThing>
+        </SpecialObjectFilter>
+      </DamageAndSpawnNugget>
+      <DamageAndSpawnNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="DYING" Damage="1" DamageTaperOff="-1" Radius="25" MinRadius="0" DamageArc="360d" DamageMaxHeight="-1" DamageMaxHeightAboveTerrain="-1" FlankingBonus="0" FlankedScalar="1" DelayTimeSeconds="3s" DamageType="GRENADE" DeathType="POISONED" DamageFXType="GDI_RIFLE" DamageSubType="NORMAL" DrainLifeMultiplier="1" DamageSpeed="0" VictimShroudRevealer="" DamageArcInverted="False" AcceptDamageAdd="True" OnlyKillOwnerWhenTriggered="False" DrainLife="False" CylinderAOE="False" SpawnProbability="0.2" SpawnedModelConditionFlags="EMOTION_DISSIDENT" SpawnTemplate="">
+        <SpecialObjectFilter Rule="NONE" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="INFANTRY" Exclude="HORDE">
+          <ExcludeThing>Viceroid</ExcludeThing>
+          <ExcludeThing>MutantFiend</ExcludeThing>
+          <ExcludeThing>MutantFiendTamed</ExcludeThing>
+          <ExcludeThing>MutantFiendBlue</ExcludeThing>
+          <ExcludeThing>MutantFiendRed</ExcludeThing>
+          <ExcludeThing>MutantViceroid</ExcludeThing>
+          <ExcludeThing>NODReaper</ExcludeThing>
+          <ExcludeThing>NODCyborgCommando</ExcludeThing>
+          <ExcludeThing>NODDecimator</ExcludeThing>
+          <ExcludeThing>NODObliterator</ExcludeThing>
+          <ExcludeThing>AlienBuzzers</ExcludeThing>
+          <ExcludeThing>AlienBuzzers_Slaved</ExcludeThing>
+          <ExcludeThing>AlienRazorDrones</ExcludeThing>
+          <ExcludeThing>AlienAssimilator</ExcludeThing>
+          <ExcludeThing>AlienShockTrooper</ExcludeThing>
+          <ExcludeThing>AlienRavager</ExcludeThing>
+          <ExcludeThing>AlienMastermind</ExcludeThing>
+          <ExcludeThing>AlienHunter</ExcludeThing>
+          <ExcludeThing>AlienHiveStalker</ExcludeThing>
+          <ExcludeThing>AlienCultist</ExcludeThing>
+          <ExcludeThing>AlienGroundShaker</ExcludeThing>
+        </SpecialObjectFilter>
+      </DamageAndSpawnNugget>
+      <DamageNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="" Damage="1" DamageTaperOff="-1" Radius="25" MinRadius="0" DamageArc="360d" DamageMaxHeight="-1" DamageMaxHeightAboveTerrain="-1" FlankingBonus="0" FlankedScalar="1" DelayTimeSeconds="0s" DamageType="GRENADE" DeathType="POISONED" DamageFXType="GDI_RIFLE" DamageSubType="NORMAL" DrainLifeMultiplier="1" DamageSpeed="0" VictimShroudRevealer="" DamageArcInverted="False" AcceptDamageAdd="True" OnlyKillOwnerWhenTriggered="False" DrainLife="False" CylinderAOE="False">
+        <SpecialObjectFilter Rule="ALL" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="" Exclude="INFANTRY HORDE">
+          <IncludeThing>MutantFiend</IncludeThing>
+          <IncludeThing>MutantFiendTamed</IncludeThing>
+          <IncludeThing>MutantFiendBlue</IncludeThing>
+          <IncludeThing>MutantFiendRed</IncludeThing>
+          <IncludeThing>MutantViceroid</IncludeThing>
+          <IncludeThing>NODReaper</IncludeThing>
+          <IncludeThing>NODCyborgCommando</IncludeThing>
+          <IncludeThing>NODDecimator</IncludeThing>
+          <IncludeThing>NODObliterator</IncludeThing>
+          <IncludeThing>AlienBuzzers</IncludeThing>
+          <IncludeThing>AlienBuzzers_Slaved</IncludeThing>
+          <IncludeThing>AlienRazorDrones</IncludeThing>
+          <IncludeThing>AlienAssimilator</IncludeThing>
+          <IncludeThing>AlienShockTrooper</IncludeThing>
+          <IncludeThing>AlienRavager</IncludeThing>
+          <IncludeThing>AlienMastermind</IncludeThing>
+          <IncludeThing>AlienHunter</IncludeThing>
+          <IncludeThing>AlienHiveStalker</IncludeThing>
+          <IncludeThing>AlienCultist</IncludeThing>
+          <IncludeThing>AlienGroundShaker</IncludeThing>
+        </SpecialObjectFilter>
+        <DamageScalarDetails Scalar="50%">
+          <Filter Rule="ANY" Relationship="" Alignment="NONE" Include="AIRCRAFT VEHICLE" Exclude="" />
+        </DamageScalarDetails>
+      </DamageNugget>
+      <DamageNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="" Damage="1" DamageTaperOff="-1" Radius="25" MinRadius="0" DamageArc="360d" DamageMaxHeight="-1" DamageMaxHeightAboveTerrain="-1" FlankingBonus="0" FlankedScalar="1" DelayTimeSeconds="1s" DamageType="GRENADE" DeathType="POISONED" DamageFXType="GDI_RIFLE" DamageSubType="NORMAL" DrainLifeMultiplier="1" DamageSpeed="0" VictimShroudRevealer="" DamageArcInverted="False" AcceptDamageAdd="True" OnlyKillOwnerWhenTriggered="False" DrainLife="False" CylinderAOE="False">
+        <SpecialObjectFilter Rule="ALL" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="" Exclude="INFANTRY HORDE">
+          <IncludeThing>MutantFiend</IncludeThing>
+          <IncludeThing>MutantFiendTamed</IncludeThing>
+          <IncludeThing>MutantFiendBlue</IncludeThing>
+          <IncludeThing>MutantFiendRed</IncludeThing>
+          <IncludeThing>MutantViceroid</IncludeThing>
+          <IncludeThing>NODReaper</IncludeThing>
+          <IncludeThing>NODCyborgCommando</IncludeThing>
+          <IncludeThing>NODDecimator</IncludeThing>
+          <IncludeThing>NODObliterator</IncludeThing>
+          <IncludeThing>AlienBuzzers</IncludeThing>
+          <IncludeThing>AlienBuzzers_Slaved</IncludeThing>
+          <IncludeThing>AlienRazorDrones</IncludeThing>
+          <IncludeThing>AlienAssimilator</IncludeThing>
+          <IncludeThing>AlienShockTrooper</IncludeThing>
+          <IncludeThing>AlienRavager</IncludeThing>
+          <IncludeThing>AlienMastermind</IncludeThing>
+          <IncludeThing>AlienHunter</IncludeThing>
+          <IncludeThing>AlienHiveStalker</IncludeThing>
+          <IncludeThing>AlienCultist</IncludeThing>
+          <IncludeThing>AlienGroundShaker</IncludeThing>
+        </SpecialObjectFilter>
+        <DamageScalarDetails Scalar="50%">
+          <Filter Rule="ANY" Relationship="" Alignment="NONE" Include="AIRCRAFT VEHICLE" Exclude="" />
+        </DamageScalarDetails>
+      </DamageNugget>
+      <DamageNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="" Damage="1" DamageTaperOff="-1" Radius="25" MinRadius="0" DamageArc="360d" DamageMaxHeight="-1" DamageMaxHeightAboveTerrain="-1" FlankingBonus="0" FlankedScalar="1" DelayTimeSeconds="2s" DamageType="GRENADE" DeathType="POISONED" DamageFXType="GDI_RIFLE" DamageSubType="NORMAL" DrainLifeMultiplier="1" DamageSpeed="0" VictimShroudRevealer="" DamageArcInverted="False" AcceptDamageAdd="True" OnlyKillOwnerWhenTriggered="False" DrainLife="False" CylinderAOE="False">
+        <SpecialObjectFilter Rule="ALL" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="" Exclude="INFANTRY HORDE">
+          <IncludeThing>MutantFiend</IncludeThing>
+          <IncludeThing>MutantFiendTamed</IncludeThing>
+          <IncludeThing>MutantFiendBlue</IncludeThing>
+          <IncludeThing>MutantFiendRed</IncludeThing>
+          <IncludeThing>MutantViceroid</IncludeThing>
+          <IncludeThing>NODReaper</IncludeThing>
+          <IncludeThing>NODCyborgCommando</IncludeThing>
+          <IncludeThing>NODDecimator</IncludeThing>
+          <IncludeThing>NODObliterator</IncludeThing>
+          <IncludeThing>AlienBuzzers</IncludeThing>
+          <IncludeThing>AlienBuzzers_Slaved</IncludeThing>
+          <IncludeThing>AlienRazorDrones</IncludeThing>
+          <IncludeThing>AlienAssimilator</IncludeThing>
+          <IncludeThing>AlienShockTrooper</IncludeThing>
+          <IncludeThing>AlienRavager</IncludeThing>
+          <IncludeThing>AlienMastermind</IncludeThing>
+          <IncludeThing>AlienHunter</IncludeThing>
+          <IncludeThing>AlienHiveStalker</IncludeThing>
+          <IncludeThing>AlienCultist</IncludeThing>
+          <IncludeThing>AlienGroundShaker</IncludeThing>
+        </SpecialObjectFilter>
+        <DamageScalarDetails Scalar="50%">
+          <Filter Rule="ANY" Relationship="" Alignment="NONE" Include="AIRCRAFT VEHICLE" Exclude="" />
+        </DamageScalarDetails>
+      </DamageNugget>
+      <DamageNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="" Damage="1" DamageTaperOff="-1" Radius="25" MinRadius="0" DamageArc="360d" DamageMaxHeight="-1" DamageMaxHeightAboveTerrain="-1" FlankingBonus="0" FlankedScalar="1" DelayTimeSeconds="3s" DamageType="GRENADE" DeathType="POISONED" DamageFXType="GDI_RIFLE" DamageSubType="NORMAL" DrainLifeMultiplier="1" DamageSpeed="0" VictimShroudRevealer="" DamageArcInverted="False" AcceptDamageAdd="True" OnlyKillOwnerWhenTriggered="False" DrainLife="False" CylinderAOE="False">
+        <SpecialObjectFilter Rule="ALL" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="" Exclude="INFANTRY HORDE">
+          <IncludeThing>MutantFiend</IncludeThing>
+          <IncludeThing>MutantFiendTamed</IncludeThing>
+          <IncludeThing>MutantFiendBlue</IncludeThing>
+          <IncludeThing>MutantFiendRed</IncludeThing>
+          <IncludeThing>MutantViceroid</IncludeThing>
+          <IncludeThing>NODReaper</IncludeThing>
+          <IncludeThing>NODCyborgCommando</IncludeThing>
+          <IncludeThing>NODDecimator</IncludeThing>
+          <IncludeThing>NODObliterator</IncludeThing>
+          <IncludeThing>AlienBuzzers</IncludeThing>
+          <IncludeThing>AlienBuzzers_Slaved</IncludeThing>
+          <IncludeThing>AlienRazorDrones</IncludeThing>
+          <IncludeThing>AlienAssimilator</IncludeThing>
+          <IncludeThing>AlienShockTrooper</IncludeThing>
+          <IncludeThing>AlienRavager</IncludeThing>
+          <IncludeThing>AlienMastermind</IncludeThing>
+          <IncludeThing>AlienHunter</IncludeThing>
+          <IncludeThing>AlienHiveStalker</IncludeThing>
+          <IncludeThing>AlienCultist</IncludeThing>
+          <IncludeThing>AlienGroundShaker</IncludeThing>
+        </SpecialObjectFilter>
+        <DamageScalarDetails Scalar="50%">
+          <Filter Rule="ANY" Relationship="" Alignment="NONE" Include="AIRCRAFT VEHICLE" Exclude="" />
+        </DamageScalarDetails>
+      </DamageNugget>
+      <DamageNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="" Damage="1" DamageTaperOff="-1" Radius="25" MinRadius="0" DamageArc="360d" DamageMaxHeight="-1" DamageMaxHeightAboveTerrain="-1" FlankingBonus="0" FlankedScalar="1" DelayTimeSeconds="0s" DamageType="GRENADE" DeathType="POISONED" DamageFXType="GDI_RIFLE" DamageSubType="NORMAL" DrainLifeMultiplier="1" DamageSpeed="0" VictimShroudRevealer="" DamageArcInverted="False" AcceptDamageAdd="True" OnlyKillOwnerWhenTriggered="False" DrainLife="False" CylinderAOE="False">
+        <SpecialObjectFilter Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="">
+          <IncludeThing>Viceroid</IncludeThing>
+        </SpecialObjectFilter>
+      </DamageNugget>
+      <DamageNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="" Damage="1" DamageTaperOff="-1" Radius="25" MinRadius="0" DamageArc="360d" DamageMaxHeight="-1" DamageMaxHeightAboveTerrain="-1" FlankingBonus="0" FlankedScalar="1" DelayTimeSeconds="0.5s" DamageType="HEALING" DeathType="NORMAL" DamageFXType="UNDEFINED" DamageSubType="NORMAL" DrainLifeMultiplier="1" DamageSpeed="0" VictimShroudRevealer="" DamageArcInverted="False" AcceptDamageAdd="True" OnlyKillOwnerWhenTriggered="False" DrainLife="False" CylinderAOE="False">
+        <SpecialObjectFilter Rule="NONE" Relationship="ALLIES" Alignment="NONE" Include="" Exclude="">
+          <IncludeThing>MutantFiend</IncludeThing>
+          <IncludeThing>MutantFiendBlue</IncludeThing>
+          <IncludeThing>MutantFiendRed</IncludeThing>
+          <IncludeThing>MutantMarauder</IncludeThing>
+          <IncludeThing>MutantFiendTamed</IncludeThing>
+          <IncludeThing>MutantSalvager</IncludeThing>
+          <IncludeThing>MutantViceroid</IncludeThing>
+          <IncludeThing>MutantSkirmisher</IncludeThing>
+          <IncludeThing>MutantGhostStalker</IncludeThing>
+          <IncludeThing>NODCyborgInfantry</IncludeThing>
+          <IncludeThing>NODPummeler</IncludeThing>
+          <IncludeThing>NODReaper</IncludeThing>
+          <IncludeThing>NODCyborgCommando</IncludeThing>
+          <IncludeThing>NODDecimator</IncludeThing>
+          <IncludeThing>NODObliterator</IncludeThing>
+          <IncludeThing>AlienDronePlatform</IncludeThing>
+          <IncludeThing>AlienPowerProjector</IncludeThing>
+          <IncludeThing>AlienTiberiumTower</IncludeThing>
+          <IncludeThing>AlienPortal</IncludeThing>
+          <IncludeThing>AlienGateway</IncludeThing>
+          <IncludeThing>AlienControlCenter</IncludeThing>
+          <IncludeThing>AlienWarpBeacon</IncludeThing>
+          <IncludeThing>AlienStatisChamber</IncludeThing>
+          <IncludeThing>AlienReactor</IncludeThing>
+          <IncludeThing>AlienSignalTransmitter</IncludeThing>
+          <IncludeThing>AlienFoundry</IncludeThing>
+          <IncludeThing>AlienWarpChasm</IncludeThing>
+          <IncludeThing>AlienStormObelisk</IncludeThing>
+          <IncludeThing>AlienBuzzerHive</IncludeThing>
+          <IncludeThing>AlienPhotonCannon</IncludeThing>
+          <IncludeThing>AlienPlasmaMissileBattery</IncludeThing>
+          <IncludeThing>AlienSporePod</IncludeThing>
+          <IncludeThing>AlienStormColumn</IncludeThing>
+          <IncludeThing>AlienRiftGenerator</IncludeThing>
+          <IncludeThing>AlienPhaseGenerator</IncludeThing>
+          <IncludeThing>AlienWallHub</IncludeThing>
+          <IncludeThing>AlienWallSegment</IncludeThing>
+          <IncludeThing>Alien_ControlNode</IncludeThing>
+          <IncludeThing>AlienMiniMCVOutpost</IncludeThing>
+          <IncludeThing>AlienLightningSpike</IncludeThing>
+          <IncludeThing>AlienControlNode</IncludeThing>
+          <IncludeThing>AlienPhaseGenerator</IncludeThing>
+          <IncludeThing>AlienTiberiumTowerSPNoHarvester</IncludeThing>
+          <IncludeThing>AlienBuzzers</IncludeThing>
+          <IncludeThing>AlienBuzzers_Slaved</IncludeThing>
+          <IncludeThing>AlienRazorDrones</IncludeThing>
+          <IncludeThing>AlienAssimilator</IncludeThing>
+          <IncludeThing>AlienShockTrooper</IncludeThing>
+          <IncludeThing>AlienRavager</IncludeThing>
+          <IncludeThing>AlienMastermind</IncludeThing>
+          <IncludeThing>AlienHunter</IncludeThing>
+          <IncludeThing>AlienHiveStalker</IncludeThing>
+          <IncludeThing>AlienCultist</IncludeThing>
+          <IncludeThing>AlienGroundShaker</IncludeThing>
+          <IncludeThing>AlienGunWalker</IncludeThing>
+          <IncludeThing>AlienContaminator</IncludeThing>
+          <IncludeThing>AlienRazorback</IncludeThing>
+          <IncludeThing>AlienRazorback_Flying</IncludeThing>
+          <IncludeThing>AlienSeekerTank</IncludeThing>
+          <IncludeThing>AlienHarvester</IncludeThing>
+          <IncludeThing>AlienDevourerTank</IncludeThing>
+          <IncludeThing>AlienCorrupter</IncludeThing>
+          <IncludeThing>AlienStingray</IncludeThing>
+          <IncludeThing>AlienMechapede</IncludeThing>
+          <IncludeThing>AlienMobileWarpBeacon</IncludeThing>
+          <IncludeThing>AlienAnnihilatorTripod</IncludeThing>
+          <IncludeThing>AlienEradicatorHexapod</IncludeThing>
+          <IncludeThing>AlienPlanetaryAnnihilator</IncludeThing>
+          <IncludeThing>AlienExplorer</IncludeThing>
+          <IncludeThing>AlienGuardianTank</IncludeThing>
+          <IncludeThing>AlienIrradiator</IncludeThing>
+          <IncludeThing>AlienReaver</IncludeThing>
+          <IncludeThing>AlienMCV</IncludeThing>
+          <IncludeThing>AlienMCVUnpacking</IncludeThing>
+          <IncludeThing>AlienStormrider</IncludeThing>
+          <IncludeThing>AlienWraith</IncludeThing>
+          <IncludeThing>AlienDevastatorWarship</IncludeThing>
+          <IncludeThing>AlienPlanetaryAssaultCarrier</IncludeThing>
+          <IncludeThing>AlienInvaderFighter</IncludeThing>
+          <IncludeThing>AlienConquerorBattleship</IncludeThing>
+          <IncludeThing>AlienBattleshipFighter</IncludeThing>
+          <IncludeThing>AlienScourgeGunship</IncludeThing>
+          <IncludeThing>AlienMothership</IncludeThing>
+        </SpecialObjectFilter>
+      </DamageNugget>
+      <ProjectileNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="" WarheadTemplate="TiberiumTrooperTioxinBlastWarhead" ProjectileTemplate="NODBlackHandFlamerProjectile" WeaponLaunchBoneSlotOverride="NO_WEAPON">
+        <SpecialObjectFilter Rule="ALL" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="" Exclude="" />
+      </ProjectileNugget>
+      <ProjectileNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="" WarheadTemplate="NODTibTrooperContaminationFieldSpawnerWeapon" ProjectileTemplate="NODBlackHandFlamerProjectile" WeaponLaunchBoneSlotOverride="NO_WEAPON">
+        <SpecialObjectFilter Rule="ALL" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="" Exclude="" />
+      </ProjectileNugget>
+      <AttributeModifierNugget PartitionFilterTestType="CIRCLE" ForbiddenTargetObjectStatus="IN_STASIS" ForbiddenTargetModelCondition="USER_20" AttributeModifierName="AttributeModifier_TibGoo" AttributeModifierOwnerName="" DamageFXType="GDI_CANNON" Radius="25" DamageArc="360d" AntiCategories="" AntiFX="">
+        <SpecialObjectFilter Rule="NONE" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="VEHICLE" Exclude="HARVESTER">
+          <ExcludeThing>GDIFalcon</ExcludeThing>
+          <ExcludeThing>GDISandstorm</ExcludeThing>
+          <ExcludeThing>GDISonicTank</ExcludeThing>
+          <ExcludeThing>GDIDisruptor</ExcludeThing>
+          <ExcludeThing>GDIMARV</ExcludeThing>
+          <ExcludeThing>NODAvengerTank</ExcludeThing>
+          <ExcludeThing>NODBeamCannon</ExcludeThing>
+          <ExcludeThing>NODToxinTank</ExcludeThing>
+          <ExcludeThing>AlienGunWalker</ExcludeThing>
+          <ExcludeThing>AlienContaminator</ExcludeThing>
+          <ExcludeThing>AlienRazorback</ExcludeThing>
+          <ExcludeThing>AlienRazorback_Flying</ExcludeThing>
+          <ExcludeThing>AlienSeekerTank</ExcludeThing>
+          <ExcludeThing>AlienDevourerTank</ExcludeThing>
+          <ExcludeThing>AlienCorrupter</ExcludeThing>
+          <ExcludeThing>AlienStingray</ExcludeThing>
+          <ExcludeThing>AlienMechapede</ExcludeThing>
+          <ExcludeThing>AlienMobileWarpBeacon</ExcludeThing>
+          <ExcludeThing>AlienAnnihilatorTripod</ExcludeThing>
+          <ExcludeThing>AlienEradicatorHexapod</ExcludeThing>
+          <ExcludeThing>AlienPlanetaryAnnihilator</ExcludeThing>
+          <ExcludeThing>AlienExplorer</ExcludeThing>
+          <ExcludeThing>AlienGuardianTank</ExcludeThing>
+          <ExcludeThing>AlienIrradiator</ExcludeThing>
+          <ExcludeThing>AlienReaver</ExcludeThing>
+        </SpecialObjectFilter>
+      </AttributeModifierNugget>
+    </Nuggets>
+  </WeaponTemplate>
+</AssetDeclaration>

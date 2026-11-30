@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="ALI_Mechapede_SoundDie"
+		Volume="100%"
+		VolumeShift="-20%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-15"
+			High="40" />
+		<Sound
+			Weight="1000">AUMecha_sounDiea</Sound>
+		<Sound
+			Weight="1000">AUMecha_sounDieb</Sound>
+		<Sound
+			Weight="1000">AUMecha_sounDiec</Sound>
+		<Sound
+			Weight="1000">AUMecha_sounDied</Sound>
+		<Sound
+			Weight="1000">AUMecha_sounDiee</Sound>
+		<Sound
+			Weight="1000">AUMecha_sounDief</Sound>
+		<Sound
+			Weight="1000">AUMecha_sounDieg</Sound>
+	</AudioEvent>
+</AssetDeclaration>

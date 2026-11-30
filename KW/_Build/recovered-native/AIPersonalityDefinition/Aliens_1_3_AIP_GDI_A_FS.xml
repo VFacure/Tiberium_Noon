@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIPersonalityDefinition
+		id="Aliens_1_3_AIP_GDI_A_FS"
+		PersonalityType="Aliens_1_3_AIP_GDI_A_FS"
+		PersonalityUIName="Personality:Optimal"
+		SecondsTillTargetsCanExpire="15"
+		ChanceForTargetToExpire="50%"
+		ChanceForUnitsToUpgrade="50%"
+		MaxBuildingsToBeDefensiveTarget_Small="1"
+		MaxBuildingsToBeDefensiveTarget_Med="4"
+		ChanceToUseAllUnitsForDefenseTarget_Small="9.999999%"
+		ChanceToUseAllUnitsForDefenseTarget_Med="25%"
+		ChanceToUseAllUnitsForDefenseTarget_Large="75%"
+		DesiredExcessPowerBuffer="0"
+		BaseCompactness="0.5"
+		DefaultThreatFindRadius="300"
+		UnitBuilderCostEffectivenessWeight="1"
+		UnitBuilderMoneyVersusTimePreference="0.5"
+		UnitBuilderOverallOffensivePreference="100%"
+		UnitBuilderOverallDefensivePreference="100%"
+		UnitBuilderEnemyTowerWeight="100%"
+		Expansion_TiberiumSearchRadius="500"
+		Expansion_MaxTiberiumRemaining="3000"
+		ReactiveDefenseRadius="1200"
+		RepairBuildingsAtDifficulty="EASY MEDIUM HARD"
+		EmergencyManagerHandleNoPowerAtDifficulty=""
+		EmergencyManagerHandleNoIncomeAtDifficulty=""
+		EmergencyManagerHandleNoConyardAtDifficulty=""
+		StructureSaveChanceEasy="0"
+		StructureSaveChanceMedium="0"
+		StructureSaveChanceHard="0"
+		MinHarvesters="0"
+		TimeToBeConsideredIdle="1"
+		SkirmishPersonality="False">
+		<Side>GDI</Side>
+	</AIPersonalityDefinition>
+</AssetDeclaration>

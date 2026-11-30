@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="G_4_4_AlienAntiStructureEndGame_Medium"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<ScriptedFlagHeuristic
+				FlagName="A_A_ActivateAntiStructureEndGameHeuristic" />
+			<IntervalHeuristic
+				IntervalTime="45s"
+				ActiveTime="60s" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="ClosestStructureHeuristic"
+			WeightMultiplier="1"
+			TargetType="Structure" />
+		<TargetHeuristic
+			TargetHeuristic="BaseDefenseHeuristic"
+			WeightMultiplier="1"
+			TargetType="Defensive" />
+		<Tactic
+			Tactic="DefenseAvoidanceAttack"
+			TargetType="SpreadTarget"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="10"
+				MaxUnits="14"
+				IncludeKindOf="CAN_ATTACK"
+				ExcludeKindOf="AIRCRAFT"
+				AlwaysRecruit="True"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

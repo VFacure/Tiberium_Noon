@@ -1,0 +1,558 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXList
+		id="FX_NOD_BlueTiberiumVeinDetonation"
+		CullTracking="0s"
+		CullTrackingMin="0"
+		CullTrackingMax="0"
+		PlayEvenIfShrouded="False"
+		Tailorable="False">
+		<NuggetList>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="TibVeinGeyserMasterBlue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="False"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="TibVeinDetCracksDecalMaster"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="TibVeinDetDebris"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="TibVeinDetDirt"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="TibVeinDetDirtRing"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="TibVeinDetDistort"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="TibVeinDetDistort2"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="TibVeinDetDust"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="TibVeinDetDustRing"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="TibVeinDetRumble"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="TibVeinDetRumbleDust"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="TibVeinBlueDetShardRing"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="TibVeinBlueDetTib"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<CameraShakerVolume
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Radius="5000"
+				Duration="8s"
+				Amplitude="0.9d" />
+		</NuggetList>
+	</FXList>
+</AssetDeclaration>

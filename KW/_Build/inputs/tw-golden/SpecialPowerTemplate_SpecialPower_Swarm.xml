@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_Swarm" TargetType="LOCATION" Flags="NO_FORBIDDEN_OBJECTS PATHABLE_ONLY NOT_CLIFF_CELL SHARED_SYNC IS_PLAYER_POWER NOT_ON_BRIDGE" ReloadTime="150s" InitiateSound="" InitiateAtLocationSound="ALI_BuzzerSwarm" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="40" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="40" EvaEventToPlayWhenSelectingTarget="SelectLocation" RestrictionType="UNRESTRICTED" Money="-1200" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="True">
+    <ObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <ForbiddenObjectFilter Rule="ANY" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="INFANTRY VEHICLE" Exclude="">
+      <IncludeThing>GDIArmadilloDeployed</IncludeThing>
+      <IncludeThing>GDIOrcaBattleFortressUnpacking</IncludeThing>
+      <IncludeThing>GDIOrcaBattleFortressDeployed</IncludeThing>
+      <IncludeThing>NODPhantomDeployed</IncludeThing>
+      <IncludeThing>NODReckonerDeployed</IncludeThing>
+      <IncludeThing>AlienMCVUnpacking</IncludeThing>
+    </ForbiddenObjectFilter>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

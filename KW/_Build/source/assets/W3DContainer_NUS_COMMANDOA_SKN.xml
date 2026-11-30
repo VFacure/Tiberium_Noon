@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_NUS_COMMANDOA_SKN" Hierarchy="FSC_NUS_COMMANDOA_SKL">
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_NUS_COMMANDOA_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="NODCOMMANDODMG">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUS_COMMANDOA_SKN.NODCOMMANDODMG</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="NODCOMMANDO">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUS_COMMANDOA_SKN.NODCOMMANDO</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="3" SubObjectID="UPGRADE">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUS_COMMANDOA_SKN.UPGRADE</Mesh>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

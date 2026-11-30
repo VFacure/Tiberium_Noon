@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPowerCallForTransportNOD" TargetType="NONE" Flags="" ReloadTime="120s" InitiateSound="" InitiateAtLocationSound="NOD_Nightwind_VoiceCreate" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="0" PreventConditions="HIJACKED" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="0" RestrictionType="UNRESTRICTED" Money="-250" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="True">
+    <ObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <GameDependency RequiredModelConditionsAny="" ForbiddenModelConditions="DEPLOYED" RequiredObjectStatusAny="">
+      <RequiredObject>NODHangar</RequiredObject>
+    </GameDependency>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

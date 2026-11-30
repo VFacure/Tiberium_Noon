@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXList
+		id="FX_TwilightNuclearBombHitBlue"
+		CullTracking="0s"
+		CullTrackingMin="0"
+		CullTrackingMax="0"
+		PlayEvenIfShrouded="False"
+		Tailorable="False">
+		<NuggetList>
+			<DynamicDecal
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="True"
+				PlayIfSourceIsStealthed="True"
+				Decal="EXNukeDecal"
+				Shader="ALPHA"
+				Size="200"
+				OpacityStart="0"
+				OpacityPeak="1"
+				OpacityEnd="0"
+				OpacityFadeTimeOne="4s"
+				OpacityFadeTimeTwo="50s"
+				OpacityPeakTime="140s"
+				StartingDelay="0s"
+				Lifetime="20s"
+				OrientToObject="True">
+				<Color
+					R="120"
+					G="120"
+					B="240" />
+				<Offset
+					x="0"
+					y="0" />
+			</DynamicDecal>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="NODDarkTwilightNukeBlastDist"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="NODDarkTwilightNukeTopDustBlue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="NODDarkTwilightNukeBlast01Blue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="NODDarkTwilightNukeBlast03Blue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="NODDarkTwilightNukeBlast04Blue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="NODDarkTwilightNukeColumnDist"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="NODDarkTwilightNukeColumnDustBlue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="NODDarkTwilightNukeColumnFireBlue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="NODDarkTwilightNukeBaseGlowBlue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="NODDarkTwilightNukeBaseFireBlue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="NODDarkTwilightNukeBaseDist"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="NODDarkTwilightNukeBaseSWBlue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="NODDarkTwilightNukeBaseSW2Blue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ViewShake
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Type="STRONG" />
+			<Sound
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Value="NODDarkTwilight_Nuclear_Explosion" />
+		</NuggetList>
+	</FXList>
+</AssetDeclaration>

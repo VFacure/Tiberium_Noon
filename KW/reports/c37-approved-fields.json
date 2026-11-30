@@ -1,0 +1,3101 @@
+{
+ "purpose": "C-37: reviewed gameplay field changes (approved tech coverage proposal, Air Supremacy removal, Jump Jets; docs/TECH_COVERAGE_IMPLEMENTED.md)",
+ "fields": [
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/StatusBitsUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/StatusBitsUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_GDIArmoryRailgunTechAccelerator"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/StatusBitsUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/StatusBitsUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/StatusBitsUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/StatusBitsUpgrade[0]@StatusToClear",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/StatusBitsUpgrade[0]@StatusToSet",
+   "before": null,
+   "after": "WEAPON_UPGRADED_02"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/StatusBitsUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/StatusBitsUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/StatusBitsUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C37_RailAccelerator"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/WeaponSetUpdate[0]/WeaponSlotHardpoint[0]/Weapon[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/WeaponSetUpdate[0]/WeaponSlotHardpoint[0]/Weapon[1]@IsPlayerUpgradePermanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/WeaponSetUpdate[0]/WeaponSlotHardpoint[0]/Weapon[1]@ObjectStatus",
+   "before": null,
+   "after": "WEAPON_UPGRADED_02"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/WeaponSetUpdate[0]/WeaponSlotHardpoint[0]/Weapon[1]@Ordering",
+   "before": null,
+   "after": "PRIMARY_WEAPON"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/WeaponSetUpdate[0]/WeaponSlotHardpoint[0]/Weapon[1]@Template",
+   "before": null,
+   "after": "FSC_C37_GDIZoneTrooperRailgunAccelerated"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/WeaponSetUpdate[0]/WeaponSlotHardpoint[0]/Weapon[1]@Upgrade",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_GDIArmoryRailgunTechAccelerator"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooperSquad",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_GDIArmoryRailgunTechAccelerator"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooperSquad_Veteran",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_GDIArmoryRailgunTechAccelerator"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_GDIEnhancedResonanceTech"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@AttributeModifier",
+   "before": null,
+   "after": "AttributeModifier_ImprovedResonanceTech"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@id",
+   "before": null,
+   "after": "ModuleTag_C37_Resonance"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_GDIEnhancedResonanceTech"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_GDILaserRangeFinderUpgrade"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@AttributeModifier",
+   "before": null,
+   "after": "AttributeModifier_LaserRangeFinderMech"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@id",
+   "before": null,
+   "after": "ModuleTag_C37_LaserRangeFinder"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_GDILaserRangeFinderUpgrade"
+  },
+  {
+   "asset": "GameObject:NODBeamCannon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODBeamCannon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_NODElectromagneticPlating"
+  },
+  {
+   "asset": "GameObject:NODBeamCannon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_NODEPPlatingArmorEffect"
+  },
+  {
+   "asset": "GameObject:NODBeamCannon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODBeamCannon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODBeamCannon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODBeamCannon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODBeamCannon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODBeamCannon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@id",
+   "before": null,
+   "after": "ModuleTag_C37_EMPlating"
+  },
+  {
+   "asset": "GameObject:NODBeamCannon",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_FSC_NODElectromagneticPlating"
+  },
+  {
+   "asset": "GameObject:NODFlameTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODFlameTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_NODElectromagneticPlating"
+  },
+  {
+   "asset": "GameObject:NODFlameTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_NODEPPlatingArmorEffect"
+  },
+  {
+   "asset": "GameObject:NODFlameTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODFlameTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODFlameTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODFlameTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODFlameTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODFlameTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C37_EMPlating"
+  },
+  {
+   "asset": "GameObject:NODFlameTank",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_FSC_NODElectromagneticPlating"
+  },
+  {
+   "asset": "GameObject:NODSpecterArtillery",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODSpecterArtillery",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_NODElectromagneticPlating"
+  },
+  {
+   "asset": "GameObject:NODSpecterArtillery",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_NODEPPlatingArmorEffect"
+  },
+  {
+   "asset": "GameObject:NODSpecterArtillery",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODSpecterArtillery",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODSpecterArtillery",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODSpecterArtillery",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODSpecterArtillery",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODSpecterArtillery",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C37_EMPlating"
+  },
+  {
+   "asset": "GameObject:NODSpecterArtillery",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_FSC_NODElectromagneticPlating"
+  },
+  {
+   "asset": "GameObject:NODVertigo",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODVertigo",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_NODElectromagneticPlating"
+  },
+  {
+   "asset": "GameObject:NODVertigo",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_NODEPPlatingArmorEffect"
+  },
+  {
+   "asset": "GameObject:NODVertigo",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODVertigo",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODVertigo",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODVertigo",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODVertigo",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODVertigo",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C37_EMPlating"
+  },
+  {
+   "asset": "GameObject:NODVertigo",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_FSC_NODElectromagneticPlating"
+  },
+  {
+   "asset": "GameObject:NODHarvester",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODHarvester",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_NODElectromagneticPlating"
+  },
+  {
+   "asset": "GameObject:NODHarvester",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_NODEPPlatingArmorEffect"
+  },
+  {
+   "asset": "GameObject:NODHarvester",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODHarvester",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODHarvester",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODHarvester",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODHarvester",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODHarvester",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C37_EMPlating"
+  },
+  {
+   "asset": "GameObject:NODHarvester",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_FSC_NODElectromagneticPlating"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_NODElectromagneticPlating"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_NODEPPlatingArmorEffect"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C37_EMPlating"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]/InvisibilityNugget[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]/InvisibilityNugget[0]@CamouflageLevel",
+   "before": null,
+   "after": "0"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]/InvisibilityNugget[0]@EnteringStealthFX",
+   "before": null,
+   "after": "FX_NODStealthTransitionOn"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]/InvisibilityNugget[0]@ForbiddenConditionExceptions",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]/InvisibilityNugget[0]@ForbiddenConditions",
+   "before": null,
+   "after": "REALLYDAMAGED PREATTACK_A FIRING_A FIRING_OR_PREATTACK_A RELOADING_A MOVING USING_WEAPON_A"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]/InvisibilityNugget[0]@ForbiddenStatus",
+   "before": null,
+   "after": "IS_FIRING_WEAPON USING_ABILITY IS_AIMING_WEAPON SPECIAL_ABILITY_PACKING_UNPACKING_OR_USING"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]/InvisibilityNugget[0]@ForbiddenWeaponSets",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]/InvisibilityNugget[0]@HintDetectableStates",
+   "before": null,
+   "after": "IS_ATTACKING"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]/InvisibilityNugget[0]@InvisibilityType",
+   "before": null,
+   "after": "STEALTH"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]/InvisibilityNugget[0]@LeavingStealthFX",
+   "before": null,
+   "after": "FX_NODStealthTransitionOff"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]/InvisibilityNugget[0]@NoStealthForAttackWindow",
+   "before": null,
+   "after": "0s"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]/InvisibilityNugget[0]@Options",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]@BroadcastRange",
+   "before": null,
+   "after": "0"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]@OpacityMax",
+   "before": null,
+   "after": "100%"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]@OpacityMin",
+   "before": null,
+   "after": "40%"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]@Options",
+   "before": null,
+   "after": "STARTS_ACTIVE"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]@UpdatePeriod",
+   "before": null,
+   "after": "0.1s"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/InvisibilityUpdate[1]@id",
+   "before": null,
+   "after": "ModuleTag_C37_DisruptionStealth"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/StealthUpgrade[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/StealthUpgrade[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_NODDisruptionModules"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/StealthUpgrade[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/StealthUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/StealthUpgrade[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/StealthUpgrade[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/StealthUpgrade[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/Behaviors[0]/StealthUpgrade[1]@id",
+   "before": null,
+   "after": "ModuleTag_C37_DisruptionStealthUpgrade"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/DisplayUpgrade[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_NODElectromagneticPlating"
+  },
+  {
+   "asset": "GameObject:NODPhantom",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_NODDisruptionModules"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantrySquad",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantrySquad",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_CyberneticAugmentation"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantrySquad",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "AttributeModifier_CyberneticAugmentation"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantrySquad",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantrySquad",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantrySquad",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantrySquad",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantrySquad",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantrySquad",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C37_CyberneticAugmentation"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantrySquad",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_CyberneticAugmentation"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_CyberneticAugmentation"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "AttributeModifier_CyberneticAugmentation"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C37_CyberneticAugmentation"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_CyberneticAugmentation"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_CyberneticAugmentation"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "AttributeModifier_CyberneticAugmentation"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C37_CyberneticAugmentation"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_CyberneticAugmentation"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_AlienAdvancedArticulators"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@AttributeModifier",
+   "before": null,
+   "after": "AttributeModifier_AdvancedArticulators"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@id",
+   "before": null,
+   "after": "ModuleTag_C37_AdvancedArticulators"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_AlienAdvancedArticulators"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_IonStormArmor"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "AttributeModifier_IonStormArmor"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C37_IonStormArmor"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/DisplayUpgrade[1]#",
+   "before": null,
+   "after": "Upgrade_IonStormArmor"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DamageAmountRequired",
+   "before": null,
+   "after": "-1"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DeathTypes",
+   "before": null,
+   "after": "ALL"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DeathTypesForbidden",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@ExemptStatus",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@MaxKillerAngle",
+   "before": null,
+   "after": "-1d"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@MinKillerAngle",
+   "before": null,
+   "after": "1d"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@RequiredStatus",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/SpawnTemplate[0]#",
+   "before": null,
+   "after": "IonStorm"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_AlienIonAtmosphere"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@AggregateHealth",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@CanReclaimOrphans",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@CombineOnCreate",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@DamageTypesToPropagateToSlaves",
+   "before": null,
+   "after": "ALL"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@ExitByBudding",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@FadeInTime",
+   "before": null,
+   "after": "0s"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@InitialBurst",
+   "before": null,
+   "after": "1"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@InitialDelay",
+   "before": null,
+   "after": "0s"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@IsOneShotData",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnBasedOnModelConditionState",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnsOnCaptured",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnsOnDisabled",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@PassExperienceToSpawned",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RespectCommandLimit",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@ShareUpgrades",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnInsideBuilding",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnNumberData",
+   "before": null,
+   "after": "1"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnReplaceDelayData",
+   "before": null,
+   "after": "0.1s"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnedRequireSpawner",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@id",
+   "before": null,
+   "after": "ModuleTag_C37_IonAtmosphereStorm"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DamageAmountRequired",
+   "before": null,
+   "after": "-1"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DeathTypes",
+   "before": null,
+   "after": "ALL"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DeathTypesForbidden",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@ExemptStatus",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@MaxKillerAngle",
+   "before": null,
+   "after": "-1d"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@MinKillerAngle",
+   "before": null,
+   "after": "1d"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@RequiredStatus",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/SpawnTemplate[0]#",
+   "before": null,
+   "after": "IonStorm"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_AlienIonAtmosphere"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@AggregateHealth",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@CanReclaimOrphans",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@CombineOnCreate",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@DamageTypesToPropagateToSlaves",
+   "before": null,
+   "after": "ALL"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@ExitByBudding",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@FadeInTime",
+   "before": null,
+   "after": "0s"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@InitialBurst",
+   "before": null,
+   "after": "1"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@InitialDelay",
+   "before": null,
+   "after": "0s"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@IsOneShotData",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnBasedOnModelConditionState",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnsOnCaptured",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnsOnDisabled",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@PassExperienceToSpawned",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RespectCommandLimit",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@ShareUpgrades",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnInsideBuilding",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnNumberData",
+   "before": null,
+   "after": "1"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnReplaceDelayData",
+   "before": null,
+   "after": "0.1s"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnedRequireSpawner",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienMiniMCVOutpost",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@id",
+   "before": null,
+   "after": "ModuleTag_C37_IonAtmosphereStorm"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DamageAmountRequired",
+   "before": null,
+   "after": "-1"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DeathTypes",
+   "before": null,
+   "after": "ALL"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DeathTypesForbidden",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@ExemptStatus",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@MaxKillerAngle",
+   "before": null,
+   "after": "-1d"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@MinKillerAngle",
+   "before": null,
+   "after": "1d"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@RequiredStatus",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/SpawnTemplate[0]#",
+   "before": null,
+   "after": "IonStorm"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_AlienIonAtmosphere"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@AggregateHealth",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@CanReclaimOrphans",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@CombineOnCreate",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@DamageTypesToPropagateToSlaves",
+   "before": null,
+   "after": "ALL"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@ExitByBudding",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@FadeInTime",
+   "before": null,
+   "after": "0s"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@InitialBurst",
+   "before": null,
+   "after": "1"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@InitialDelay",
+   "before": null,
+   "after": "0s"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@IsOneShotData",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnBasedOnModelConditionState",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnsOnCaptured",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnsOnDisabled",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@PassExperienceToSpawned",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RespectCommandLimit",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@ShareUpgrades",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnInsideBuilding",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnNumberData",
+   "before": null,
+   "after": "1"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnReplaceDelayData",
+   "before": null,
+   "after": "0.1s"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnedRequireSpawner",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@id",
+   "before": null,
+   "after": "ModuleTag_C37_IonAtmosphereStorm"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DamageAmountRequired",
+   "before": null,
+   "after": "-1"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DeathTypes",
+   "before": null,
+   "after": "ALL"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DeathTypesForbidden",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@ExemptStatus",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@MaxKillerAngle",
+   "before": null,
+   "after": "-1d"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@MinKillerAngle",
+   "before": null,
+   "after": "1d"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@RequiredStatus",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/SpawnTemplate[0]#",
+   "before": null,
+   "after": "IonStorm"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_AlienIonAtmosphere"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@AggregateHealth",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@CanReclaimOrphans",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@CombineOnCreate",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@DamageTypesToPropagateToSlaves",
+   "before": null,
+   "after": "ALL"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@ExitByBudding",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@FadeInTime",
+   "before": null,
+   "after": "0s"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@InitialBurst",
+   "before": null,
+   "after": "1"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@InitialDelay",
+   "before": null,
+   "after": "0s"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@IsOneShotData",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnBasedOnModelConditionState",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnsOnCaptured",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnsOnDisabled",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@PassExperienceToSpawned",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RespectCommandLimit",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@ShareUpgrades",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnInsideBuilding",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnNumberData",
+   "before": null,
+   "after": "1"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnReplaceDelayData",
+   "before": null,
+   "after": "0.1s"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnedRequireSpawner",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@id",
+   "before": null,
+   "after": "ModuleTag_C37_IonAtmosphereStorm"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DamageAmountRequired",
+   "before": null,
+   "after": "-1"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DeathTypes",
+   "before": null,
+   "after": "ALL"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DeathTypesForbidden",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@ExemptStatus",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@MaxKillerAngle",
+   "before": null,
+   "after": "-1d"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@MinKillerAngle",
+   "before": null,
+   "after": "1d"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@RequiredStatus",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/SpawnTemplate[0]#",
+   "before": null,
+   "after": "IonStorm"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_AlienIonAtmosphere"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@AggregateHealth",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@CanReclaimOrphans",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@CombineOnCreate",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@DamageTypesToPropagateToSlaves",
+   "before": null,
+   "after": "ALL"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@ExitByBudding",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@FadeInTime",
+   "before": null,
+   "after": "0s"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@InitialBurst",
+   "before": null,
+   "after": "1"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@InitialDelay",
+   "before": null,
+   "after": "0s"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@IsOneShotData",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnBasedOnModelConditionState",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnsOnCaptured",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnsOnDisabled",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@PassExperienceToSpawned",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RespectCommandLimit",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@ShareUpgrades",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnInsideBuilding",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnNumberData",
+   "before": null,
+   "after": "1"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnReplaceDelayData",
+   "before": null,
+   "after": "0.1s"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnedRequireSpawner",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@id",
+   "before": null,
+   "after": "ModuleTag_C37_IonAtmosphereStorm"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]/Die[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]/Die[0]@DamageAmountRequired",
+   "before": null,
+   "after": "-1"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]/Die[0]@DeathTypes",
+   "before": null,
+   "after": "ALL"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]/Die[0]@DeathTypesForbidden",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]/Die[0]@ExemptStatus",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]/Die[0]@MaxKillerAngle",
+   "before": null,
+   "after": "-1d"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]/Die[0]@MinKillerAngle",
+   "before": null,
+   "after": "1d"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]/Die[0]@RequiredStatus",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]/SpawnTemplate[0]#",
+   "before": null,
+   "after": "IonStorm"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_AlienIonAtmosphere"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@AggregateHealth",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@CanReclaimOrphans",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@CombineOnCreate",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@DamageTypesToPropagateToSlaves",
+   "before": null,
+   "after": "ALL"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@ExitByBudding",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@FadeInTime",
+   "before": null,
+   "after": "0s"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@InitialBurst",
+   "before": null,
+   "after": "1"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@InitialDelay",
+   "before": null,
+   "after": "0s"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@IsOneShotData",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@KillSpawnBasedOnModelConditionState",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@KillSpawnsOnCaptured",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@KillSpawnsOnDisabled",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@PassExperienceToSpawned",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@RespectCommandLimit",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@ShareUpgrades",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@SpawnInsideBuilding",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@SpawnNumberData",
+   "before": null,
+   "after": "1"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@SpawnReplaceDelayData",
+   "before": null,
+   "after": "0.1s"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@SpawnedRequireSpawner",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/Behaviors[0]/SpawnBehavior[2]@id",
+   "before": null,
+   "after": "ModuleTag_C37_IonAtmosphereStorm"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DamageAmountRequired",
+   "before": null,
+   "after": "-1"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DeathTypes",
+   "before": null,
+   "after": "ALL"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@DeathTypesForbidden",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@ExemptStatus",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@MaxKillerAngle",
+   "before": null,
+   "after": "-1d"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@MinKillerAngle",
+   "before": null,
+   "after": "1d"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/Die[0]@RequiredStatus",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/SpawnTemplate[0]#",
+   "before": null,
+   "after": "IonStorm"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_AlienIonAtmosphere"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@AggregateHealth",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@CanReclaimOrphans",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@CombineOnCreate",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@DamageTypesToPropagateToSlaves",
+   "before": null,
+   "after": "ALL"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@ExitByBudding",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@FadeInTime",
+   "before": null,
+   "after": "0s"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@InitialBurst",
+   "before": null,
+   "after": "1"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@InitialDelay",
+   "before": null,
+   "after": "0s"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@IsOneShotData",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnBasedOnModelConditionState",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnsOnCaptured",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@KillSpawnsOnDisabled",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@PassExperienceToSpawned",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@RespectCommandLimit",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@ShareUpgrades",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnInsideBuilding",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnNumberData",
+   "before": null,
+   "after": "1"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnReplaceDelayData",
+   "before": null,
+   "after": "0.1s"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@SpawnedRequireSpawner",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/Behaviors[0]/SpawnBehavior[1]@id",
+   "before": null,
+   "after": "ModuleTag_C37_IonAtmosphereStorm"
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]#",
+   "before": "",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]/TriggeredBy[0]#",
+   "before": "Upgrade_AirSupremacyLevelup",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@DoFlash",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@LevelCap",
+   "before": "4",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@LevelsToGain",
+   "before": "1",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@Permanent",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@RequiresAllConflictingTriggers",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@RequiresAllTriggers",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@WaypointMode",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@WaypointModeTerminal",
+   "before": "True",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@id",
+   "before": "D0BB7535",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]#",
+   "before": "",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]/TriggeredBy[0]#",
+   "before": "Upgrade_GDIAirSupremacy",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@AddConditionFlags",
+   "before": "USER_2",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@AddTempConditionFlag",
+   "before": "TOPPLED",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@Permanent",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@RemoveConditionFlags",
+   "before": "",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@RequiresAllTriggers",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@TempConditionTime",
+   "before": "0s",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@WaypointMode",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@WaypointModeTerminal",
+   "before": "True",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@id",
+   "before": "9DA688BE",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]#",
+   "before": "",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]/TriggeredBy[0]#",
+   "before": "Upgrade_AirSupremacyLevelup",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@DoFlash",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@LevelCap",
+   "before": "4",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@LevelsToGain",
+   "before": "1",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@Permanent",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@RequiresAllConflictingTriggers",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@RequiresAllTriggers",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@WaypointMode",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@WaypointModeTerminal",
+   "before": "True",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@id",
+   "before": "D0BB7535",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[1]#",
+   "before": "",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[1]/TriggeredBy[0]#",
+   "before": "Upgrade_GDIAirSupremacy",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[1]@AddConditionFlags",
+   "before": "USER_2",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[1]@AddTempConditionFlag",
+   "before": "TOPPLED",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[1]@Permanent",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[1]@RemoveConditionFlags",
+   "before": "",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[1]@RequiresAllTriggers",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[1]@TempConditionTime",
+   "before": "0s",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[1]@WaypointMode",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[1]@WaypointModeTerminal",
+   "before": "True",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[1]@id",
+   "before": "9DA688BE",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]#",
+   "before": "",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]/TriggeredBy[0]#",
+   "before": "Upgrade_AirSupremacyLevelup",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@DoFlash",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@LevelCap",
+   "before": "4",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@LevelsToGain",
+   "before": "1",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@Permanent",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@RequiresAllConflictingTriggers",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@RequiresAllTriggers",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@WaypointMode",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@WaypointModeTerminal",
+   "before": "True",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/LevelUpUpgrade[3]@id",
+   "before": "D0BB7535",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]#",
+   "before": "",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]/TriggeredBy[0]#",
+   "before": "Upgrade_GDIAirSupremacy",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@AddConditionFlags",
+   "before": "USER_2",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@AddTempConditionFlag",
+   "before": "TOPPLED",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@Permanent",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@RemoveConditionFlags",
+   "before": "",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@RequiresAllTriggers",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@TempConditionTime",
+   "before": "0s",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@WaypointMode",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@WaypointModeTerminal",
+   "before": "True",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/ModelConditionUpgrade[2]@id",
+   "before": "9DA688BE",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[0]/TriggeredBy[0]#",
+   "before": "Upgrade_GDIAirSupremacy",
+   "after": "Upgrade_FirehawkStratofighterBooster"
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[0]@ShowSubObjects",
+   "before": "UG_Hardpoints UG_Hardpoints01 UG_Hardpoints02 UG_Hardpoints03",
+   "after": "UG_Boost"
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[0]@id",
+   "before": "38A0CF2E",
+   "after": "FC07E93F"
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[1]#",
+   "before": "",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[1]/TriggeredBy[0]#",
+   "before": "Upgrade_FirehawkStratofighterBooster",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[1]@FadeTimeInSeconds",
+   "before": "0.5",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[1]@HideSubObjectsOnRemove",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[1]@Permanent",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[1]@RecolorHouse",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[1]@RequiresAllTriggers",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[1]@ShowSubObjects",
+   "before": "UG_Boost",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[1]@SkipFadeOnCreate",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[1]@UnHideSubObjectsOnRemove",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[1]@WaitBeforeFadeInSeconds",
+   "before": "0",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[1]@WaypointMode",
+   "before": "False",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[1]@WaypointModeTerminal",
+   "before": "True",
+   "after": null
+  },
+  {
+   "asset": "GameObject:GDIAirTower",
+   "path": "/Behaviors[0]/SubObjectsUpgrade[1]@id",
+   "before": "FC07E93F",
+   "after": null
+  }
+ ]
+}

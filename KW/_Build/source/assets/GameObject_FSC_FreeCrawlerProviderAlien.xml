@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <GameObject id="FSC_FreeCrawlerProviderAlien" KindOf="IMMOBILE UNATTACKABLE NO_COLLIDE NOT_AUTOACQUIRABLE IGNORE_FOR_VICTORY" Side="Neutral" EditorSorting="SYSTEM" CommandPoints="0">
+    <Behaviors>
+      <ReplaceSelfUpgrade id="ModuleTag_ConsumeChoice" NewObjectUnpackTime="0s" DisabledDuringUnpack="False">
+        <TriggeredBy>Upgrade_FSC_FreeCrawlerRetire</TriggeredBy>
+        <ReplacementTemplate>FSC_FreeCrawlerSpent</ReplacementTemplate>
+      </ReplaceSelfUpgrade>
+      <OCLSpecialPower id="ModuleTag_FreePortals" SpecialPowerTemplate="SpecialPower_FSC_FreeAlienMobilePortals" OCL="OCL_FSC_FreeAlienMobilePortals" CreateLocation="CREATE_AT_LOCATION" AvailableAtStart="True" />
+      <GrantUpgradeCreate id="ModuleTag_FreeProviderPresent" UpgradeToGrant="Upgrade_FSC_AlienFreeProviderCreated" />
+    </Behaviors>
+    <Body>
+      <HighlanderBody id="ModuleTag_Body" MaxHealth="1" />
+    </Body>
+    <AI>
+      <AIUpdate id="ModuleTag_AI" AutoAcquireEnemiesWhenIdle="NO" />
+    </AI>
+    <VisionInfo VisionRange="0" ShroudClearingRange="0" />
+  </GameObject>
+</AssetDeclaration>

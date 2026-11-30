@@ -1,0 +1,462 @@
+<?xml version="1.0"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <GameObject id="FSC_GDIThunderhead" KindOf="SELECTABLE CAN_ATTACK CAN_CAST_REFLECTIONS PRELOAD SCORE ATTACK_NEEDS_LINE_OF_SIGHT CAN_REVERSE_MOVE VEHICLE CAN_BE_FAVORITE_UNIT" Description="Desc:FSC_GDIThunderhead" TypeDescription="TYPE:FSC_GDIThunderhead" RadarPriority="UNIT" BuildCompletion="INVALID" FenceWidth="0" FenceXOffset="0" RemoveTerrainRadius="0" EmotionRange="0" PlacementViewAngle="0d" BuildFadeInOnCreateTimeSeconds="0s" FactoryExitWidth="0" FactoryExtraBibWidth="0" Side="GDI" EditorName="GDIThunderhead" EditorSorting="UNIT" BountyValue="0" BuildTime="22" BuildFadeInOnCreateTime="0" EnergyProduction="0" EnergyBonus="0" CommandSet="FSC_GDIThunderheadCommandSet" SelectPortrait="FSC_Portrait_GDIThunderhead" ButtonImage="FSC_Portrait_GDIThunderhead" VoicePriority="199" MinZIncreaseForVoiceMoveToHigherGround="-1" CrowdResponse="" CampnessValue="0" CampnessValueRadius="600" Scale="1" HealthBoxScale="1.5" HealthBoxHeightOffset="10" OcclusionDelay="0" LiveCameraPitch="0" FormationWidth="1" FormationDepth="1" InstanceScaleFuzziness="0" ThreatRadius="-1" RamPower="0" RamZMult="1" ShockwaveResistance="100" CommandPoints="100" CommandPointBonus="0" VoiceAttackChargeTimeout="0" MaxDistanceForEngaged="0" EngagedStateTimeout="0" ThreatLevel="10" SlopeLimitIndex="0" PathfindDiameter="-1" SupplyOverride="0" DisplayMeleeDamage="-1" DisplayRangedDamage="-1" HeroSortOrder="2147483647" FiringArc="360" CamouflageDetectionMultiplier="1" SelectionPriority="2147483647" ProductionQueueType="VEHICLE" BuildPlacementTypeFlag="INVALID" BuildOnRequiredObjectKindOf="" UnitCategory="VEHICLE" WeaponCategory="CANNON" HasFiredRecentlyTime="2s" UnitTypeIcon="" ReinvisibilityDelay="7s" CaptureTime="0s" BuildCost="2200" RefundValue="0" ThreatValue="0" MaxSimultaneousOfType="0" TransportSlotCount="1" IsTrainable="True" IsForbidden="False" IsPrerequisite="False" IsGrabbable="False" IsHarvestable="False" StructureRubbleHeight="0" ForceLuaRegistration="False" ShowHealthInSelectionDecal="False" KeepSelectableWhenDead="False" IsAutoBuilt="False" CanPathThroughGates="True" ShouldClearShotsOnIdle="False" BuildInProximityToSamePlayerStucture="True">
+    <DisplayName>Name:FSC_GDIThunderhead</DisplayName>
+    <GameDependency>
+      <NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Infantry</NeededUpgrade>
+    </GameDependency>
+    <ArmorSet Armor="FSC_GenericVehicleArmor_HeavyHoverTech" DamageFX="VehicleDamageFX" Conditions="" />
+    <ArmorSet Armor="FSC_GenericVehicleArmor_GDIMirrorPlating_HeavyHoverTech" DamageFX="VehicleDamageFX" Conditions="PLAYER_UPGRADE" />
+    <LocomotorSet Speed="55" Condition="NORMAL" Locomotor="FSC_GDIThunderheadLocomotor" />
+    <SkirmishAIInformation BaseBuildingLocation="FRONT" ConquerMetricsOverrideDamageType="UNDEFINED" ConquerMetricsOverrideAntiMask="ANTI_GROUND" UnitBuilderStandardCombatUnit="True" />
+    <Draws>
+      <ScriptedModelDraw id="50DF2C46" InitialRecoilSpeed="16" MaxRecoilDistance="4" RecoilDamping="1" RecoilSettleSpeed="1.2" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" ExtraPublicBone="Bone_Gun Hull Chassis GAK_Tire07 GAK_Tire02 GAK_Tire06 GAK_Tire04 Bone_LR Bone_LF Bone_RR Bone_RF FXExhaust01 FXExhaust02 FXExhaust03 FXExhaust04 FXWeapon_L01 FXWeapon_L02 FXWeapon_A FXWeapon_B" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="True" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False" SetAnimsToLastFrameOnConstructionComplete="True">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FSC_GUL_VEHICLEJ_SKN" ExtraMesh="False" />
+          <WeaponFireFXBone WeaponSlotID="1" WeaponSlotType="PRIMARY_WEAPON" BoneName="FXWeapon01" />
+          <WeaponFireFXBone WeaponSlotID="2" WeaponSlotType="PRIMARY_WEAPON" BoneName="FXWeapon_A" />
+          <WeaponFireFXBone WeaponSlotID="3" WeaponSlotType="PRIMARY_WEAPON" BoneName="FXWeapon_B" />
+          <WeaponRecoilBone WeaponSlotID="1" WeaponSlotType="PRIMARY_WEAPON" BoneName="BONE_GUN" />
+          <WeaponLaunchBone WeaponSlotID="1" WeaponSlotType="PRIMARY_WEAPON" BoneName="FXWeapon01" />
+          <WeaponLaunchBone WeaponSlotID="2" WeaponSlotType="PRIMARY_WEAPON" BoneName="FXWeapon_A" />
+          <WeaponLaunchBone WeaponSlotID="3" WeaponSlotType="PRIMARY_WEAPON" BoneName="FXWeapon_B" />
+          <WeaponLaunchBone WeaponSlotID="4" WeaponSlotType="PRIMARY_WEAPON" BoneName="FXWeapon_A" />
+          <WeaponLaunchBone WeaponSlotID="5" WeaponSlotType="PRIMARY_WEAPON" BoneName="FXWeapon_B" />
+          <Turret TurretNameKey="TURRET" TurretArtAngle="0d" TurretArtPitch="0d" TurretID="1" />
+          <Turret TurretNameKey="LM_Turret01" TurretArtAngle="0d" TurretPitch="LM_Pitch01" TurretArtPitch="0d" TurretID="2" />
+          <Turret TurretNameKey="LM_Turret02" TurretArtAngle="0d" TurretPitch="LM_Pitch02" TurretArtPitch="0d" TurretID="3" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="FORMATION_PREVIEW" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FSC_GUL_VEHICLEJ_SKN" ExtraMesh="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DYING USER_5" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FSC_GUL_VEHICLEJ_MIRRORPLATING_SKN" ExtraMesh="False" />
+          <Texture Original="FSC_GUL_VehicleD" New="FSC_GUL_VehicleD_DMG" />
+          <Texture Original="FSC_GUL_VehicleAK" New="FSC_GUL_VehicleAK_DMG" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="REALLYDAMAGED USER_5" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FSC_GUL_VEHICLEJ_MIRRORPLATING_SKN" ExtraMesh="False" />
+          <Texture Original="FSC_GUL_VehicleD" New="FSC_GUL_VehicleD_DMG" />
+          <Texture Original="FSC_GUL_VehicleAK" New="FSC_GUL_VehicleAK_DMG" />
+          <ParticleSysBone BoneName="BONE_CONTACT_POINT_02" FXParticleSystemTemplate="GDIVehicle_DamageFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BONE_CONTACT_POINT_02" FXParticleSystemTemplate="GDIVehicle_DamageSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="GAK_Tire04" FXParticleSystemTemplate="GDIVehicle_DamageSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="GAK_Tire04" FXParticleSystemTemplate="GDIVehicle_DamageFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="GAK_Tire08" FXParticleSystemTemplate="GDIVehicle_DamageFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DAMAGED USER_5" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FSC_GUL_VEHICLEJ_MIRRORPLATING_SKN" ExtraMesh="False" />
+          <ParticleSysBone BoneName="GAK_Tire04" FXParticleSystemTemplate="GDIVehicle_DamageSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_5" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FSC_GUL_VEHICLEJ_MIRRORPLATING_SKN" ExtraMesh="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DYING" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FSC_GUL_VEHICLEJ_SKN" ExtraMesh="False" />
+          <Texture Original="FSC_GUL_VehicleD" New="FSC_GUL_VehicleD_DMG" />
+          <Texture Original="FSC_GUL_VehicleAK" New="FSC_GUL_VehicleAK_DMG" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="REALLYDAMAGED" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FSC_GUL_VEHICLEJ_SKN" ExtraMesh="False" />
+          <Texture Original="FSC_GUL_VehicleD" New="FSC_GUL_VehicleD_DMG" />
+          <Texture Original="FSC_GUL_VehicleAK" New="FSC_GUL_VehicleAK_DMG" />
+          <ParticleSysBone BoneName="BONE_CONTACT_POINT_02" FXParticleSystemTemplate="GDIVehicle_DamageFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BONE_CONTACT_POINT_02" FXParticleSystemTemplate="GDIVehicle_DamageSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="GAK_Tire04" FXParticleSystemTemplate="GDIVehicle_DamageSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="GAK_Tire04" FXParticleSystemTemplate="GDIVehicle_DamageFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="GAK_Tire08" FXParticleSystemTemplate="GDIVehicle_DamageFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DAMAGED" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FSC_GUL_VEHICLEJ_SKN" ExtraMesh="False" />
+          <ParticleSysBone BoneName="GAK_Tire04" FXParticleSystemTemplate="GDIVehicle_DamageSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <AnimationState ParseCondStateType="PARSE_DEFAULT" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False" />
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="UNPACKING" Flags="START_FRAME_LAST" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_GUL_VEHICLEJ_DEPLYA" AnimationMode="ONCE_BACKWARDS" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="ACCELERATE" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_GUL_VEHICLEJ_ACLA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="10" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="MOVING" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_GUL_VEHICLEJ_MOVA" AnimationMode="LOOP" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DYING" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_GUL_VEHICLEJ_DIEA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="11" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Animation AnimationName="FSC_GUL_VEHICLEJ_DIEB" AnimationMode="ONCE" Distance="0" AnimationBlendTime="18" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+      </ScriptedModelDraw>
+      <ScriptedModelDraw id="48B82EDC" InitialRecoilSpeed="2" MaxRecoilDistance="0.4" RecoilDamping="3" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" AttachToBoneInAnotherModule="FXExhaust01" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="False" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False" SetAnimsToLastFrameOnConstructionComplete="True">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FXINVISBONE" ExtraMesh="False" />
+        </ModelConditionState>
+        <AnimationState ParseCondStateType="PARSE_DEFAULT" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False" />
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="AFFECTED_BY_EMP" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False" />
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="MOVING" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <ParticleSysBone BoneName="InvisBone01" FXParticleSystemTemplate="FSC_GDIVehicleAKExhaust" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+      </ScriptedModelDraw>
+      <ScriptedModelDraw id="F4D33FE0" InitialRecoilSpeed="2" MaxRecoilDistance="0.4" RecoilDamping="3" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" AttachToBoneInAnotherModule="FXExhaust02" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="False" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False" SetAnimsToLastFrameOnConstructionComplete="True">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FXINVISBONE" ExtraMesh="False" />
+        </ModelConditionState>
+        <AnimationState ParseCondStateType="PARSE_DEFAULT" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False" />
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="AFFECTED_BY_EMP" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False" />
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="MOVING" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <ParticleSysBone BoneName="InvisBone01" FXParticleSystemTemplate="FSC_GDIVehicleAKExhaust" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+      </ScriptedModelDraw>
+      <ScriptedModelDraw id="E6A911EC" InitialRecoilSpeed="2" MaxRecoilDistance="0.4" RecoilDamping="3" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" AttachToBoneInAnotherModule="FXExhaust03" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="False" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False" SetAnimsToLastFrameOnConstructionComplete="True">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FXINVISBONE" ExtraMesh="False" />
+        </ModelConditionState>
+        <AnimationState ParseCondStateType="PARSE_DEFAULT" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False" />
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="AFFECTED_BY_EMP" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False" />
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="MOVING" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <ParticleSysBone BoneName="InvisBone01" FXParticleSystemTemplate="FSC_GDIVehicleAKExhaust" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+      </ScriptedModelDraw>
+      <ScriptedModelDraw id="8CC6791D" InitialRecoilSpeed="2" MaxRecoilDistance="0.4" RecoilDamping="3" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" AttachToBoneInAnotherModule="FXExhaust04" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="False" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False" SetAnimsToLastFrameOnConstructionComplete="True">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FXINVISBONE" ExtraMesh="False" />
+        </ModelConditionState>
+        <AnimationState ParseCondStateType="PARSE_DEFAULT" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False" />
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="AFFECTED_BY_EMP" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False" />
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="MOVING" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <ParticleSysBone BoneName="InvisBone01" FXParticleSystemTemplate="FSC_GDIVehicleAKExhaust" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+      </ScriptedModelDraw>
+      <ScriptedModelDraw id="4E13585F" InitialRecoilSpeed="2" MaxRecoilDistance="0.4" RecoilDamping="3" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" AttachToBoneInAnotherModule="FXWEAPON01" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="False" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False" SetAnimsToLastFrameOnConstructionComplete="True">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FXINVISBONE" ExtraMesh="False" />
+        </ModelConditionState>
+        <AnimationState ParseCondStateType="PARSE_DEFAULT" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False" />
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="AFFECTED_BY_EMP" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False" />
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="PREATTACK_A" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <ParticleSysBone BoneName="InvisBone01" FXParticleSystemTemplate="FSC_GDILaser_MedChargeup_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="InvisBone01" FXParticleSystemTemplate="FSC_GDILaser_MedChargeup_Rings" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="InvisBone01" FXParticleSystemTemplate="FSC_GDILaser_MedChargeup_Sparks" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+      </ScriptedModelDraw>
+      <LaserDraw id="B18ACFA5" Texture1_UTile="1" Texture1_VTile="0.5" Texture2_UTile="1" Texture2_VTile="0.03" Texture1_UScrollRate="0" Texture1_VScrollRate="2" Texture2_UScrollRate="0" Texture2_VScrollRate="0" Texture1_NumFrames="1" Texture1_FrameRate="30" Texture2_NumFrames="1" Texture2_FrameRate="30" LaserWidth="30" WeaponSlotID="1" LaserStateID="1" UseDistortionShader="False">
+        <FXShader ShaderName="Laser.fx" TechniqueName="" TechniqueIndex="0">
+          <Constants>
+            <Texture Name="Texture1">
+              <Value>FSC_FXGDIThunderhead_Laser</Value>
+            </Texture>
+            <Texture Name="Texture2">
+              <Value>FXLaserOverlay</Value>
+            </Texture>
+          </Constants>
+        </FXShader>
+        <ObjectStatusValidation ForbiddenStatus="WEAPON_UPGRADED_03" RequiredStatus="" />
+      </LaserDraw>
+      <LaserDraw id="9CA87EF1" Texture1_UTile="1" Texture1_VTile="0.5" Texture2_UTile="1" Texture2_VTile="0.03" Texture1_UScrollRate="0" Texture1_VScrollRate="2" Texture2_UScrollRate="0" Texture2_VScrollRate="0" Texture1_NumFrames="1" Texture1_FrameRate="30" Texture2_NumFrames="1" Texture2_FrameRate="30" LaserWidth="30" WeaponSlotID="1" LaserStateID="1" UseDistortionShader="False">
+        <FXShader ShaderName="Laser.fx" TechniqueName="" TechniqueIndex="0">
+          <Constants>
+            <Texture Name="Texture1">
+              <Value>FSC_FXGDIThunderhead_LaserHeroic</Value>
+            </Texture>
+            <Texture Name="Texture2">
+              <Value>FXLaserOverlay</Value>
+            </Texture>
+          </Constants>
+        </FXShader>
+        <ObjectStatusValidation ForbiddenStatus="" RequiredStatus="WEAPON_UPGRADED_03" />
+      </LaserDraw>
+      <LaserDraw id="670525C8" Texture1_UTile="1" Texture1_VTile="5" Texture2_UTile="1" Texture2_VTile="0.03" Texture1_UScrollRate="0" Texture1_VScrollRate="4" Texture2_UScrollRate="0" Texture2_VScrollRate="0" Texture1_NumFrames="1" Texture1_FrameRate="30" Texture2_NumFrames="1" Texture2_FrameRate="30" LaserWidth="15" WeaponSlotID="1" LaserStateID="2" UseDistortionShader="False">
+        <FXShader ShaderName="Laser.fx" TechniqueName="" TechniqueIndex="0">
+          <Constants>
+            <Texture Name="Texture1">
+              <Value>FSC_FXAlienLaser_GravitySwirl</Value>
+            </Texture>
+            <Texture Name="Texture2">
+              <Value>FXLaserOverlay</Value>
+            </Texture>
+          </Constants>
+        </FXShader>
+        <ObjectStatusValidation ForbiddenStatus="WEAPON_UPGRADED_03" RequiredStatus="" />
+      </LaserDraw>
+      <LaserDraw id="54B07085" Texture1_UTile="1" Texture1_VTile="5" Texture2_UTile="1" Texture2_VTile="0.03" Texture1_UScrollRate="0" Texture1_VScrollRate="4" Texture2_UScrollRate="0" Texture2_VScrollRate="0" Texture1_NumFrames="1" Texture1_FrameRate="30" Texture2_NumFrames="1" Texture2_FrameRate="30" LaserWidth="15" WeaponSlotID="1" LaserStateID="2" UseDistortionShader="False">
+        <FXShader ShaderName="Laser.fx" TechniqueName="" TechniqueIndex="0">
+          <Constants>
+            <Texture Name="Texture1">
+              <Value>FSC_FXAlienLaser_GravitySwirlHeroic</Value>
+            </Texture>
+            <Texture Name="Texture2">
+              <Value>FXLaserOverlay</Value>
+            </Texture>
+          </Constants>
+        </FXShader>
+        <ObjectStatusValidation ForbiddenStatus="" RequiredStatus="WEAPON_UPGRADED_03" />
+      </LaserDraw>
+      <LaserDraw id="B6009D97" Texture1_UTile="1" Texture1_VTile="0.8" Texture2_UTile="1" Texture2_VTile="0.08" Texture1_UScrollRate="0" Texture1_VScrollRate="3" Texture2_UScrollRate="0" Texture2_VScrollRate="0" Texture1_NumFrames="1" Texture1_FrameRate="30" Texture2_NumFrames="1" Texture2_FrameRate="30" LaserWidth="10" WeaponSlotID="-1" LaserStateID="3" UseDistortionShader="False">
+        <FXShader ShaderName="Laser.fx" TechniqueName="" TechniqueIndex="0">
+          <Constants>
+            <Texture Name="Texture1">
+              <Value>FSC_FXGDILaser_Targeter</Value>
+            </Texture>
+            <Texture Name="Texture2">
+              <Value>FXLaserOverlay</Value>
+            </Texture>
+            <Float Name="ColorEmissive">
+              <Value>1.5</Value>
+              <Value>1.5</Value>
+              <Value>1.5</Value>
+            </Float>
+          </Constants>
+        </FXShader>
+        <ObjectStatusValidation ForbiddenStatus="WEAPON_UPGRADED_03" RequiredStatus="" />
+      </LaserDraw>
+      <LaserDraw id="06BBC86B" Texture1_UTile="1" Texture1_VTile="0.8" Texture2_UTile="1" Texture2_VTile="0.08" Texture1_UScrollRate="0" Texture1_VScrollRate="3" Texture2_UScrollRate="0" Texture2_VScrollRate="0" Texture1_NumFrames="1" Texture1_FrameRate="30" Texture2_NumFrames="1" Texture2_FrameRate="30" LaserWidth="10" WeaponSlotID="-1" LaserStateID="3" UseDistortionShader="False">
+        <FXShader ShaderName="Laser.fx" TechniqueName="" TechniqueIndex="0">
+          <Constants>
+            <Texture Name="Texture1">
+              <Value>FSC_FXGDILaser_TargeterHeroic</Value>
+            </Texture>
+            <Texture Name="Texture2">
+              <Value>FXLaserOverlay</Value>
+            </Texture>
+            <Float Name="ColorEmissive">
+              <Value>1.5</Value>
+              <Value>1.5</Value>
+              <Value>1.5</Value>
+            </Float>
+          </Constants>
+        </FXShader>
+        <ObjectStatusValidation ForbiddenStatus="" RequiredStatus="WEAPON_UPGRADED_03" />
+      </LaserDraw>
+      <LaserDraw id="B28833F4" Texture1_UTile="1" Texture1_VTile="0.8" Texture2_UTile="1" Texture2_VTile="0.08" Texture1_UScrollRate="0" Texture1_VScrollRate="3" Texture2_UScrollRate="0" Texture2_VScrollRate="0" Texture1_NumFrames="1" Texture1_FrameRate="30" Texture2_NumFrames="1" Texture2_FrameRate="30" LaserWidth="10" WeaponSlotID="-1" LaserStateID="4" UseDistortionShader="False">
+        <FXShader ShaderName="Laser.fx" TechniqueName="" TechniqueIndex="0">
+          <Constants>
+            <Texture Name="Texture1">
+              <Value>FSC_FXGDILaser_Targeter</Value>
+            </Texture>
+            <Texture Name="Texture2">
+              <Value>FXLaserOverlay</Value>
+            </Texture>
+            <Float Name="ColorEmissive">
+              <Value>1.5</Value>
+              <Value>1.5</Value>
+              <Value>1.5</Value>
+            </Float>
+          </Constants>
+        </FXShader>
+        <ObjectStatusValidation ForbiddenStatus="WEAPON_UPGRADED_03" RequiredStatus="" />
+      </LaserDraw>
+      <LaserDraw id="F8DD6930" Texture1_UTile="1" Texture1_VTile="0.8" Texture2_UTile="1" Texture2_VTile="0.08" Texture1_UScrollRate="0" Texture1_VScrollRate="3" Texture2_UScrollRate="0" Texture2_VScrollRate="0" Texture1_NumFrames="1" Texture1_FrameRate="30" Texture2_NumFrames="1" Texture2_FrameRate="30" LaserWidth="10" WeaponSlotID="-1" LaserStateID="4" UseDistortionShader="False">
+        <FXShader ShaderName="Laser.fx" TechniqueName="" TechniqueIndex="0">
+          <Constants>
+            <Texture Name="Texture1">
+              <Value>FSC_FXGDILaser_TargeterHeroic</Value>
+            </Texture>
+            <Texture Name="Texture2">
+              <Value>FXLaserOverlay</Value>
+            </Texture>
+            <Float Name="ColorEmissive">
+              <Value>1.5</Value>
+              <Value>1.5</Value>
+              <Value>1.5</Value>
+            </Float>
+          </Constants>
+        </FXShader>
+        <ObjectStatusValidation ForbiddenStatus="" RequiredStatus="WEAPON_UPGRADED_03" />
+      </LaserDraw>
+    </Draws>
+    <Behaviors>
+      <AttributeModifierPoolUpdate id="513BC476" />
+      <SquishCollide id="8CCB269A" CrushAnimTime="1s" CrushKillDelay="0.5s" UseDirectionCheck="True" />
+      <FireWeaponWhenDead id="DDED328F" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" DelayTime="0s" DeathWeapon="CatalystInfantryDeathWeapon" FocusFireKindOfFlag="" InitiallyActive="True" ActiveDuringConstruction="False" ContinueToBezierDestination="False">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="CATALYST" DeathTypesForbidden="" />
+      </FireWeaponWhenDead>
+      <AutoHealBehavior id="C07BF5C0" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" HealingAmount="100" HealingDelay="0.5s" StartHealingDelay="1s" Radius="0" KindOf="" HealFXList="" SpawnFXList="" RespawnMinimumDelay="0s" InitiallyActive="False" AffectsWholePlayer="False" AffectsContained="False" HealOnlyIfNotUnderAttack="False" HealOnlyIfNotInCombat="False" HealOnlyOthers="False" NonStackable="False" RespawnNearbyHordeMembers="False">
+        <TriggeredBy>Upgrade_Veterancy_HEROIC</TriggeredBy>
+      </AutoHealBehavior>
+      <AttributeModifierUpgrade id="AA36A1AA" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AttributeModifier="Modifier_MultifunctionUpgradeCenterSpeed">
+        <TriggeredBy>Upgrade_MultifunctionUpgradeCenterSpeed</TriggeredBy>
+      </AttributeModifierUpgrade>
+      <AttributeModifierUpgrade id="81C6F752" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AttributeModifier="Modifier_MultifunctionUpgradeCenterDamage">
+        <TriggeredBy>Upgrade_MultifunctionUpgradeCenterDamage</TriggeredBy>
+      </AttributeModifierUpgrade>
+      <AttributeModifierUpgrade id="E35F7EC4" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AttributeModifier="Modifier_MultifunctionUpgradeCenterArmor">
+        <TriggeredBy>Upgrade_MultifunctionUpgradeCenterArmor</TriggeredBy>
+      </AttributeModifierUpgrade>
+      <StancesBehavior id="54CA416E" StanceTemplate="Generic" />
+      <LevelUpUpgrade id="A92BDFEA" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" LevelsToGain="1" LevelCap="4" DoFlash="True">
+        <TriggeredBy>Upgrade_ProductionVeterancy_VETERAN</TriggeredBy>
+      </LevelUpUpgrade>
+      <LevelUpUpgrade id="5C3F216A" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" LevelsToGain="2" LevelCap="4" DoFlash="True">
+        <TriggeredBy>Upgrade_ProductionVeterancy_ELITE</TriggeredBy>
+      </LevelUpUpgrade>
+      <LevelUpUpgrade id="379F3CE2" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" LevelsToGain="3" LevelCap="4" DoFlash="True">
+        <TriggeredBy>Upgrade_ProductionVeterancy_HEROIC</TriggeredBy>
+      </LevelUpUpgrade>
+      <InvisibilityUpdate id="3BD7F2F5" Options="" UpdatePeriod="0.5s" BroadcastRange="0" OpacityMin="40%" OpacityMax="100%">
+        <InvisibilityNugget ForbiddenConditions="PREATTACK_A FIRING_A FIRING_OR_PREATTACK_A RELOADING_A PREATTACK_B FIRING_B FIRING_OR_PREATTACK_B RELOADING_B PREATTACK_C FIRING_C FIRING_OR_PREATTACK_C RELOADING_C USING_WEAPON_A USING_WEAPON_B USING_WEAPON_C" ForbiddenConditionExceptions="" ForbiddenWeaponSets="" ForbiddenStatus="IS_FIRING_WEAPON USING_ABILITY IS_AIMING_WEAPON SPECIAL_ABILITY_PACKING_UNPACKING_OR_USING" CamouflageLevel="0" InvisibilityType="STEALTH" Options="" EnteringStealthFX="" LeavingStealthFX="" HintDetectableStates="IS_ATTACKING" NoStealthForAttackWindow="0s" />
+        <RequiresUpgrade>Upgrade_CloakingFieldInvisibility</RequiresUpgrade>
+      </InvisibilityUpdate>
+      <StealthUpgrade id="F2B9DFBE" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True">
+        <TriggeredBy>Upgrade_CloakingFieldInvisibility</TriggeredBy>
+      </StealthUpgrade>
+      <WeaponSetUpdate id="720F4A50">
+        <WeaponSlotTurret ID="1" InterleavedStyle="INTERLEAVE_RANDOM" WeaponChoiceCriteria="PREFER_MOST_DAMAGE" AllowInterleavedFiring="False">
+          <Weapon Ordering="PRIMARY_WEAPON" Template="FSC_GDIThunderhead_LaserResonatorWeapon" Upgrade="" ObjectStatus="" IsPlayerUpgradePermanent="False" />
+          <TurretSettings TurretTurnRate="90" TurretPitchRate="75" MinimumPitch="0d" PitchHeight="50%" ControlledWeaponSlots="" MinIdleScanTime="1s" MaxIdleScanTime="5s" MinIdleScanAngle="0" MaxIdleScanAngle="180" MaxDeflectionClockwise="180d" MaxDeflectionAntiClockwise="180d" NaturalTurretAngle="0d" AllowsPitch="False" RecenterWhenOutOfTurnRange="True">
+            <TurretAITargetChooserData IdleScanDelay="0.8s" ReacquireDelay="5s" StartupDelay="0s" SympathyRange="25" CheckVisionRange="False" CanPickDynamicTargets="True" RotateToTargetWhenAiming="True" CanAutoAcquireNonAutoAcquirable="False" TargetingCompareList="DefaultTurretTargetingCompareList" ActiveWhenPerformingSpecialAbility="False" CanAcquireDynamicIfAssignedOutOfRange="True" CanPickTargetsOutOfTurretAngle="False" />
+          </TurretSettings>
+        </WeaponSlotTurret>
+        <WeaponSlotTurret ID="2" InterleavedStyle="INTERLEAVE_RANDOM" WeaponChoiceCriteria="PREFER_MOST_DAMAGE" AllowInterleavedFiring="False">
+          <Weapon Ordering="PRIMARY_WEAPON" Template="FSC_GDIThunderhead_RocketWeapon_AG" Upgrade="" ObjectStatus="" IsPlayerUpgradePermanent="False" />
+          <Weapon Ordering="PRIMARY_WEAPON" Template="FSC_GDIThunderhead_RocketWeapon_AG_HEATFS" Upgrade="" ObjectStatus="WEAPON_UPGRADED_01" IsPlayerUpgradePermanent="False" />
+          <TurretSettings TurretTurnRate="120" TurretPitchRate="0" MinimumPitch="0d" PitchHeight="50%" ControlledWeaponSlots="" MinIdleScanTime="1s" MaxIdleScanTime="5s" MinIdleScanAngle="0" MaxIdleScanAngle="90" MaxDeflectionClockwise="180d" MaxDeflectionAntiClockwise="180d" NaturalTurretAngle="0d" AllowsPitch="False" RecenterWhenOutOfTurnRange="True">
+            <TurretAITargetChooserData IdleScanDelay="0.8s" ReacquireDelay="5s" StartupDelay="0s" SympathyRange="25" CheckVisionRange="False" CanPickDynamicTargets="True" RotateToTargetWhenAiming="True" CanAutoAcquireNonAutoAcquirable="False" TargetingCompareList="DefaultTurretTargetingCompareList" ActiveWhenPerformingSpecialAbility="False" CanAcquireDynamicIfAssignedOutOfRange="True" CanPickTargetsOutOfTurretAngle="False" />
+          </TurretSettings>
+        </WeaponSlotTurret>
+        <WeaponSlotTurret ID="3" InterleavedStyle="INTERLEAVE_RANDOM" WeaponChoiceCriteria="PREFER_MOST_DAMAGE" AllowInterleavedFiring="False">
+          <Weapon Ordering="PRIMARY_WEAPON" Template="FSC_GDIThunderhead_RocketWeapon_AG" Upgrade="" ObjectStatus="" IsPlayerUpgradePermanent="False" />
+          <Weapon Ordering="PRIMARY_WEAPON" Template="FSC_GDIThunderhead_RocketWeapon_AG_HEATFS" Upgrade="" ObjectStatus="WEAPON_UPGRADED_01" IsPlayerUpgradePermanent="False" />
+          <TurretSettings TurretTurnRate="120" TurretPitchRate="0" MinimumPitch="0d" PitchHeight="50%" ControlledWeaponSlots="" MinIdleScanTime="1s" MaxIdleScanTime="5s" MinIdleScanAngle="0" MaxIdleScanAngle="90" MaxDeflectionClockwise="180d" MaxDeflectionAntiClockwise="180d" NaturalTurretAngle="0d" AllowsPitch="False" RecenterWhenOutOfTurnRange="True">
+            <TurretAITargetChooserData IdleScanDelay="0.8s" ReacquireDelay="5s" StartupDelay="0s" SympathyRange="25" CheckVisionRange="False" CanPickDynamicTargets="True" RotateToTargetWhenAiming="True" CanAutoAcquireNonAutoAcquirable="False" TargetingCompareList="DefaultTurretTargetingCompareList" ActiveWhenPerformingSpecialAbility="False" CanAcquireDynamicIfAssignedOutOfRange="True" CanPickTargetsOutOfTurretAngle="False" />
+          </TurretSettings>
+        </WeaponSlotTurret>
+        <WeaponSlotHierarchicalTurret ID="4" InterleavedStyle="INTERLEAVE_RANDOM" WeaponChoiceCriteria="PREFER_MOST_DAMAGE" AllowInterleavedFiring="False" ParentID="2">
+          <Weapon Ordering="PRIMARY_WEAPON" Template="FSC_GDIThunderhead_LaserTargeter_A" Upgrade="" ObjectStatus="" IsPlayerUpgradePermanent="False" />
+          <TurretSettings TurretTurnRate="120" TurretPitchRate="0" MinimumPitch="0d" PitchHeight="50%" ControlledWeaponSlots="" MinIdleScanTime="1s" MaxIdleScanTime="5s" MinIdleScanAngle="0" MaxIdleScanAngle="90" MaxDeflectionClockwise="180d" MaxDeflectionAntiClockwise="180d" NaturalTurretAngle="0d" AllowsPitch="False" RecenterWhenOutOfTurnRange="True">
+            <TurretAITargetChooserData IdleScanDelay="0.8s" ReacquireDelay="5s" StartupDelay="0s" SympathyRange="25" CheckVisionRange="False" CanPickDynamicTargets="True" RotateToTargetWhenAiming="True" CanAutoAcquireNonAutoAcquirable="False" TargetingCompareList="DefaultTurretTargetingCompareList" ActiveWhenPerformingSpecialAbility="False" CanAcquireDynamicIfAssignedOutOfRange="True" CanPickTargetsOutOfTurretAngle="False" />
+          </TurretSettings>
+        </WeaponSlotHierarchicalTurret>
+        <WeaponSlotHierarchicalTurret ID="5" InterleavedStyle="INTERLEAVE_RANDOM" WeaponChoiceCriteria="PREFER_MOST_DAMAGE" AllowInterleavedFiring="False" ParentID="3">
+          <Weapon Ordering="PRIMARY_WEAPON" Template="FSC_GDIThunderhead_LaserTargeter_B" Upgrade="" ObjectStatus="" IsPlayerUpgradePermanent="False" />
+          <TurretSettings TurretTurnRate="120" TurretPitchRate="0" MinimumPitch="0d" PitchHeight="50%" ControlledWeaponSlots="" MinIdleScanTime="1s" MaxIdleScanTime="5s" MinIdleScanAngle="0" MaxIdleScanAngle="90" MaxDeflectionClockwise="180d" MaxDeflectionAntiClockwise="180d" NaturalTurretAngle="0d" AllowsPitch="False" RecenterWhenOutOfTurnRange="True">
+            <TurretAITargetChooserData IdleScanDelay="0.8s" ReacquireDelay="5s" StartupDelay="0s" SympathyRange="25" CheckVisionRange="False" CanPickDynamicTargets="True" RotateToTargetWhenAiming="True" CanAutoAcquireNonAutoAcquirable="False" TargetingCompareList="DefaultTurretTargetingCompareList" ActiveWhenPerformingSpecialAbility="False" CanAcquireDynamicIfAssignedOutOfRange="True" CanPickTargetsOutOfTurretAngle="False" />
+          </TurretSettings>
+        </WeaponSlotHierarchicalTurret>
+      </WeaponSetUpdate>
+      <LaserState id="14BDCE42" LaserId="1" />
+      <LaserState id="D33C9A3D" LaserId="2" />
+      <LaserState id="405A7EB0" LaserId="3" />
+      <LaserState id="47DDFB29" LaserId="4" />
+      <Physics id="6D41764B" MaxXRotationVelocity="360" MaxYRotationVelocity="360" MaxZRotationVelocity="360" GravityMultiplier="1" ShockStunnedTimeLow="5" ShockStunnedTimeHigh="10" ShockStandingTime="5" FirstHeight="1.3" SecondHeight="1.3" FirstPercentIndent="33%" SecondPercentIndent="66%" BounceCount="2" BounceDistance="5" BounceFirstHeight="1.3" BounceSecondHeight="1.3" BounceFirstPercentIndent="33%" BounceSecondPercentIndent="66%" GroundHitFX="" GroundBounceFX="" FirstPercentHeight="33%" SecondPercentHeight="66%" CurveFlattenMinDist="0" TumbleRandomly="False" AllowBouncing="False" KillWhenRestingOnGround="False" OrientToFlightPath="False" IgnoreTerrainHeight="False" />
+      <ProductionUpdate id="ED4A53AD" MaxQueueEntries="99" NumDoorAnimations="0" DoorOpeningTime="0s" DoorOpeningTimeMetaUnit="0s" DoorWaitOpenTime="0s" DoorCloseTime="0s" ConstructionCompleteDuration="0" DisabledTypesToProcess="" UnitInvulnerableTime="0" SpecialPrepModelconditionTime="0" BonusForType="" SpeedBonusAudioLoop="" Type="INVALID" ProductionTimeDelayScalar="0s" GiveNoXP="False" VeteranUnitsFromVeteranFactory="False" SetBonusModelConditionOnSpeedBonus="False" SecondaryQueue="False" IgnorePreReqs="False" />
+      <SlowDeath id="73542D4A" SinkRate="3" ProbabilityModifier="10" ModifierBonusPerOverkillPercent="0%" SinkDelay="1.5s" SinkDelayVariance="0s" DestructionDelay="8s" DestructionDelayVariance="0s" DecayBeginTime="0s" FlingForce="0" FlingForceVariance="0" FlingPitch="0d" FlingPitchVariance="0d" DeathFlags="" FadeTime="0s" FadeDelay="0s" DeathTypes="" DeathObjectStatusBits="" ShadowWhenDead="False" Fade="False">
+        <OCL Type="INITIAL">
+          <OCL />
+        </OCL>
+        <Sound Type="INITIAL" List="GDI_Generic_VoiceDieMS" />
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="TOPPLED" />
+      </SlowDeath>
+      <FXListBehavior id="C74C39D8">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="" />
+        <Event Index="onDeath" FX="FX_GDIMammothExplode" MinThreshold="0" MaxThreshold="0" Direction="Default" OrientToObject="True" ForceUseDoFXObj="False" />
+      </FXListBehavior>
+      <SpecialPower id="DC3024FE" SpecialPowerTemplate="SpecialPower_GrantUnpackUpgrade" AntiCategory="" AntiFX="" AttributeModifier="" AttributeModifierRange="0" AttributeModifierFX="" WeatherDuration="0" InitiateFX="" TriggerFX="" SetModelCondition="TOPPLED" SetModelConditionTime="0s" GiveLevels="0" ChangeWeather="NORMAL" OnTriggerRechargeSpecialPower="" BurnDecayModifier="0" MaxDistanceFromCommandCenter="0" UpdateModuleStartsAttack="True" StartsPaused="False" ReEnableAntiCategory="False" AttributeModifierAffectsSelf="False" AttributeModifierWeatherBased="False" TargetEnemy="False" TargetAllSides="False" DisableDuringAnimDuration="False" IdleWhenStartingPower="False" AffectGood="False" AffectEvil="False" AffectAllies="True" AvailableAtStart="True" AdjustVictim="False" UseDistanceFromCommandCenter="False" ChildModuleHandlesFX="False">
+        <AttributeModifierAffects id="DC3024FE" Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+        <RequirementsFilterMP id="DC3024FE" Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+        <RequirementsFilterStrategic id="DC3024FE" Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+      </SpecialPower>
+      <GiveOrRestoreUpgradeSpecialPower id="596013F6" GrabPassengerHealGain="0%" SpecialPowerTemplate="SpecialPower_GrantUnpackUpgrade" StartAbilityRange="1E+07" AbilityAbortRange="1E+07" PreparationTime="0s" PersistentPrepTime="0s" PersistentCount="-1" PackTime="0s" UnpackTime="0s" PreTriggerUnstealthTime="0s" Options="" PackUnpackVariationFactor="0" ParalyzeDurationWhenCompleted="0s" ParalyzeDurationWhenAborted="0s" SpecialObject="" MaxSpecialObjects="1" EffectDuration="0s" EffectValue="1" EffectRange="0" FleeRangeAfterCompletion="0" DisableFXParticleSystem="" PackSound="" UnpackSound="" PrepSoundLoop="" TriggerSound="" ActiveLoopSound="" AwardXPForTriggering="0" SkillPointsForTriggering="-1" UnpackingVariation="0" FreezeAfterTriggerDuration="0s" RequiredConditions="" RejectedConditions="" SetObjectStatusOnTrigger="" ClearObjectStatusOnExit="" TriggerAttributeModifier="" AttributeModifierDuration="0s" ChainedButton="" RequireAndSpendTiberiumOnCaster="0" DisabledTypesToProcess="HELD" DisabledTypesToContinueSoundsFor="HELD" StartRechargeOnExit="False" GoIdleInStartPreparation="True" FaceTarget="False" UpgradeToGive="Upgrade_UnPack" WeaponFlags="" />
+      <ReplaceSelfUpgrade id="FC1FA9EE" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" NewObjectUnpackTime="0.7s" DisabledDuringUnpack="True" CheckBuildAssistant="True">
+        <TriggeredBy>Upgrade_UnPack</TriggeredBy>
+        <ReplacementTemplate>FSC_GDIThunderhead_Deployed</ReplacementTemplate>
+      </ReplaceSelfUpgrade>
+      <ReplaceSelfUpgrade id="CE14D29D" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" NewObjectUnpackTime="0s" DisabledDuringUnpack="True" CheckBuildAssistant="False">
+        <TriggeredBy>Upgrade_Veterancy_VETERAN</TriggeredBy>
+        <ReplacementTemplate>FSC_GDIThunderhead_Veteran</ReplacementTemplate>
+      </ReplaceSelfUpgrade>
+      <ReplaceSelfUpgrade id="6EDCE017" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" NewObjectUnpackTime="0s" DisabledDuringUnpack="True" CheckBuildAssistant="False">
+        <TriggeredBy>Upgrade_Veterancy_ELITE</TriggeredBy>
+        <ReplacementTemplate>FSC_GDIThunderhead_Elite</ReplacementTemplate>
+      </ReplaceSelfUpgrade>
+      <ReplaceSelfUpgrade id="690E599D" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" NewObjectUnpackTime="0s" DisabledDuringUnpack="True" CheckBuildAssistant="False">
+        <TriggeredBy>Upgrade_Veterancy_HEROIC</TriggeredBy>
+        <ReplacementTemplate>FSC_GDIThunderhead_Heroic</ReplacementTemplate>
+      </ReplaceSelfUpgrade>
+      <AISpecialPowerUpdate id="99995BBC" CommandButtonName="FSC_Command_UnPackThunderhead" SecondaryCommandButtonName="" SpecialPowerAIType="SPECIAL_POWER_RANGED_AOE_ATTACK" SpecialPowerRadius="500" ReinforceDistance="0" SpellMakesAStructure="" SpecificUnit="" UnitKindOf="" AllyUnitInclude="" AllyUnitExclude="" EnemyUnitInclude="AIRCRAFT" EnemyUnitExclude="" MinimumCutoff="0" UpdateTime="1s" MaxFrequency="0" RandomizeTargetLocation="True" />
+      <AutoHealBehavior id="7D722C24" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" HealingAmount="10" HealingDelay="3s" StartHealingDelay="5s" Radius="0" KindOf="" HealFXList="" SpawnFXList="" RespawnMinimumDelay="0s" InitiallyActive="False" AffectsWholePlayer="False" AffectsContained="False" HealOnlyIfNotUnderAttack="True" HealOnlyIfNotInCombat="True" HealOnlyOthers="False" NonStackable="False" RespawnNearbyHordeMembers="False">
+        <TriggeredBy>Upgrade_Veterancy_HEROIC</TriggeredBy>
+      </AutoHealBehavior>
+      <AttributeModifierUpgrade id="CA8A230C" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AttributeModifier="FSC_AttributeModifier_GDIMirrorPlatingArmorEffect">
+        <TriggeredBy>Upgrade_AdaptiveArmor</TriggeredBy>
+      </AttributeModifierUpgrade>
+      <AudioLoopUpgrade id="CFACF361" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" SoundToPlay="AudioEvent:FSC_GDI_MirrorPlating_Upgrade" KillAfterMS="0">
+        <TriggeredBy>Upgrade_AdaptiveArmor</TriggeredBy>
+      </AudioLoopUpgrade>
+      <ModelConditionUpgrade id="A0FE77D3" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AddConditionFlags="USER_5" RemoveConditionFlags="" AddTempConditionFlag="TOPPLED" TempConditionTime="0s">
+        <TriggeredBy>Upgrade_AdaptiveArmor</TriggeredBy>
+      </ModelConditionUpgrade>
+      <ArmorUpgrade id="B3D566DB" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" ArmorSetFlag="PLAYER_UPGRADE" KillArmorUpgrade="False" IgnoreArmorUpgrade="False">
+        <TriggeredBy>Upgrade_AdaptiveArmor</TriggeredBy>
+      </ArmorUpgrade>
+      <MaxHealthUpgrade id="7A4F1E62" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AddMaxHealth="1000" ChangeType="ADD_CURRENT_HEALTH_TOO">
+        <TriggeredBy>Upgrade_AdaptiveArmor</TriggeredBy>
+      </MaxHealthUpgrade>
+      <StatusBitsUpgrade id="F1030481" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" StatusToSet="WEAPON_UPGRADED_01" StatusToClear="" ApplyToContained="False">
+        <TriggeredBy>Upgrade_ThermobaricMissiles</TriggeredBy>
+      </StatusBitsUpgrade>
+      <AudioLoopUpgrade id="BCA6E65A" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" SoundToPlay="AudioEvent:GDI_RailCannon_Upgrade" KillAfterMS="0">
+        <TriggeredBy>Upgrade_ThermobaricMissiles</TriggeredBy>
+      </AudioLoopUpgrade>
+      <AutoHealBehavior id="FBA9274A" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" HealingAmount="30" HealingDelay="1s" StartHealingDelay="3s" Radius="0" KindOf="" HealFXList="" SpawnFXList="" RespawnMinimumDelay="0s" InitiallyActive="False" AffectsWholePlayer="False" AffectsContained="False" HealOnlyIfNotUnderAttack="False" HealOnlyIfNotInCombat="False" HealOnlyOthers="False" NonStackable="False" RespawnNearbyHordeMembers="False">
+        <TriggeredBy>Upgrade_SelfRepair</TriggeredBy>
+      </AutoHealBehavior>
+      <AudioLoopUpgrade id="81834EB3" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" SoundToPlay="AudioEvent:FSC_GDI_AFR_Upgrade" KillAfterMS="0">
+        <TriggeredBy>Upgrade_SelfRepair</TriggeredBy>
+      </AudioLoopUpgrade>
+      <StatusBitsUpgrade id="D305500E" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" StatusToSet="WEAPON_UPGRADED_03" StatusToClear="" ApplyToContained="False">
+        <TriggeredBy>Upgrade_Veterancy_HEROIC</TriggeredBy>
+      </StatusBitsUpgrade>
+      <GrantUpgradeCreate id="ModuleTag_FSC_RegularReady" UpgradeToGrant="Upgrade_FSC_Ready" />
+      <OCLUpdate id="ModuleTag_FR_AIControllerSeed" OCL="OCL_FR_InitControllerGDI" MinDelay="1" MaxDelay="1" Amount="1" />
+      <OCLSpecialPower id="ModuleTag_FR_AIHost_ModuleTag_AIOffensive" SpecialPowerTemplate="SpecialPower_FR_AIGDIOffensiveCrawler" OCL="OCL_FR_AIGDIOffensiveCrawler" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_FR_AIHost_ModuleTag_AIUseOffensive" CommandButtonName="Command_FR_AIGDIOffensiveCrawler" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+      <OCLSpecialPower id="ModuleTag_FR_AIHost_ModuleTag_AIDefensive" SpecialPowerTemplate="SpecialPower_FR_AIGDIDefensiveCrawler" OCL="OCL_FR_AIGDIDefensiveCrawler" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_FR_AIHost_ModuleTag_AIUseDefensive" CommandButtonName="Command_FR_AIGDIDefensiveCrawler" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+      <OCLSpecialPower id="ModuleTag_FR_AIHost_ModuleTag_AISupport" SpecialPowerTemplate="SpecialPower_FR_AIGDISupportCrawler" OCL="OCL_FR_AIGDISupportCrawler" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_FR_AIHost_ModuleTag_AIUseSupport" CommandButtonName="Command_FR_AIGDISupportCrawler" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+      <OCLSpecialPower id="ModuleTag_FR_AIHost_ModuleTag_AIStartingFunds" SpecialPowerTemplate="SpecialPower_FR_AIStartingFundsGDI" OCL="OCL_FSC_EmergencyRequisitionsGDI" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_FR_AIHost_ModuleTag_AIUseStartingFunds" CommandButtonName="Command_FR_AIStartingFundsGDI" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+    </Behaviors>
+    <AI>
+      <AIUpdate id="12FA48BA" AutoAcquireEnemiesWhenIdle="YES" StopChaseDistance="500" HoldGroundCloseRangeDistance="0" MinCowerTime="0s" MaxCowerTime="0s" RampageTime="0s" BurningDeathTime="0s" TimeToEjectPassengersOnRampage="0" ComboLocomotorSet="NORMAL" ComboLocoAttackDistance="80" IdleTargetTime="0s" MaxCombineChildren="1" SpawnOffsetRadius="0" StandGround="False" CanAttackWhileContained="False" RampageRequiresAflame="False" FadeOnPortals="False">
+        <UnitAITargetChooserData IdleScanDelay="0.8s" ReacquireDelay="5s" StartupDelay="0s" SympathyRange="100" CheckVisionRange="False" CanPickDynamicTargets="False" RotateToTargetWhenAiming="False" CanAutoAcquireNonAutoAcquirable="False" TargetingCompareList="DefaultTargetingCompareList" />
+      </AIUpdate>
+    </AI>
+    <Body>
+      <ActiveBody id="56A57BBD" MaxHealth="8000" MaxHealthDamaged="0" MaxHealthReallyDamaged="0" InitialHealth="-1" RecoveryTime="0" DodgePercent="0" EnteringDamagedTransitionTime="0s" EnteringReallyDamagedTransitionTime="0s" GrabFX="" GrabDamage="200" HealingBuffFX="" DamagedAttributeModifier="" ReallyDamagedAttributeModifier="" CheerRadius="200" BurningDeathFX="" SecondChanceUpgrade="" SecondChanceHeal="0" UseDefaultDamageSettings="True" RemoveUpgradesOnDeath="False" BurningDeathBehavior="False" />
+    </Body>
+    <ClientBehaviors>
+      <AnimationSoundClientBehavior id="7A2074AA" MaxUpdateRangeCap="0">
+        <Sound Sound="AudioEvent:FSC_GDI_Rhino_VehAG_UndeployAnimation1" ExcludedMC="DYING" Animation="FSC_GUL_VEHICLEJ_DEPLYA" Frame="27" />
+        <Sound Sound="AudioEvent:FSC_GDI_Rhino_VehAG_DeployAnimation2" ExcludedMC="DYING" Animation="FSC_GUL_VEHICLEJ_DEPLYA" Frame="20" />
+        <Sound Sound="AudioEvent:FSC_GDI_Rhino_VehAG_UndeployAnimation3" ExcludedMC="DYING" Animation="FSC_GUL_VEHICLEJ_DEPLYA" Frame="15" />
+        <Sound Sound="AudioEvent:FSC_GDI_Rhino_VehAG_UndeployAnimation4" ExcludedMC="DYING" Animation="FSC_GUL_VEHICLEJ_DEPLYA" Frame="5" />
+        <Sound Sound="AudioEvent:FSC_GDI_Rhino_VehAG_UndeployAnimation5" ExcludedMC="DYING" Animation="FSC_GUL_VEHICLEJ_DEPLYA" Frame="1" />
+      </AnimationSoundClientBehavior>
+      <ModelConditionAudioLoopClientBehavior id="FA825188">
+        <ModelConditionSound Sound="AudioEvent:FSC_GDI_Thunderhead_LaserPreFireSonata" RequiredFlags="PREATTACK_A" ExcludedFlags="" />
+      </ModelConditionAudioLoopClientBehavior>
+    </ClientBehaviors>
+    <Geometry IsSmall="False">
+      <Shape Type="BOX" ContactPointGeneration="VEHICLE" MajorRadius="37.5" MinorRadius="25.5" Height="38" FrontAngle="0d" Active="True" UsedForHealthBox="True" />
+    </Geometry>
+    <AudioArrayVoice>
+      <AudioEntry Sound="AudioEvent:FSC_GDI_Thunderhead_VoiceAttack" AudioType="voiceAttack" />
+      <AudioEntry Sound="AudioEvent:FSC_GDI_Thunderhead_VoiceCreate" AudioType="voiceCreated" />
+      <AudioEntry Sound="AudioEvent:FSC_GDI_Thunderhead_VoiceMoveAttack" AudioType="voiceAttackAfterMoving" />
+      <AudioEntry Sound="AudioEvent:FSC_GDI_Thunderhead_VoiceMove" AudioType="voiceMove" />
+      <AudioEntry Sound="AudioEvent:FSC_GDI_Thunderhead_VoiceMove" AudioType="voiceGuard" />
+      <AudioEntry Sound="AudioEvent:FSC_GDI_Thunderhead_VoiceRetreat" AudioType="voiceRetreatToCastle" />
+      <AudioEntry Sound="Multisound:FSC_GDI_Thunderhead_VoiceSelectMS" AudioType="voiceSelect" />
+      <AudioEntry Sound="Multisound:FSC_GDI_Thunderhead_VoiceSelectBattleMS" AudioType="voiceSelectBattle" />
+    </AudioArrayVoice>
+    <AudioArraySound>
+      <AudioEntry Sound="AudioEvent:FSC_GDI_Thunderhead_MoveStart" AudioType="soundMoveStart" />
+      <AudioEntry Sound="AudioEvent:MammothIdleLoop" AudioType="soundAmbient" />
+    </AudioArraySound>
+    <EvaEvents EvaEventDieOwner="UnitLost" EvaEventDamagedOwner="UnitUnderAttack" EvaEventDamagedFromShroudedSourceOwner="UnitUnderAttackFromShroudedUnit" EvaEventDamagedByFireOwner="GenericUnitBeingBurned" EvaEventSecondDamageFarFromFirstScanRange="600" EvaEventSecondDamageFarFromFirstTimeoutMS="155" EvaEventAmbushed="UnitAmbushed" EvaEnemyObjectSightedEvent="GenericEnemyUnitSighted" EvaEventDetectedEnemy="EnemyStealthUnitDiscovered" EvaEventAvailableForProduction="NewConstructionOptions" EvaEventProductionStarted="UnitConstructionStarted" EvaEventBuildOnHold="BuildOnHold" EvaEventBuildCancelled="BuildCancelled" EvaEventPromotedOwner="UnitPromoted" />
+    <ShadowInfo Type="VOLUME" Texture="" AdditionalTexture="" SizeX="0" SizeY="0" OffsetX="0" OffsetY="0" OpacityStart="0" OpacityFadeInTime="0s" OpacityPeak="1" OpacityFadeOutTime="0s" OpacityEnd="0" MaxHeight="20" SunAngle="0" OverrideLODVisibility="False" UseHouseColor="False" IsRotatingWithObject="True" LocalPlayerOnly="False" />
+    <VisionInfo VisionRange="575" ShroudClearingRange="400" VisionSide="100%" VisionRear="100%" VisionBonusTestRadius="100" VisionBonusTestSegments="8" VisionBonusPercentPerFoot="0%" MaxVisionBonusPercent="50%" MinVisionBonusPercent="-50%" />
+    <CrusherInfo CrushKnockback="0" CrushZFactor="1" MinCrushVelocityPercent="1%" CrushDecelerationPercent="0%" CrushWeapon="" CrushRevengeWeapon="" CrusherLevel="3" CrushableLevel="3" MountedCrusherLevel="255" MountedCrushableLevel="255" CrushEqualLevelProps="False" UseCrushAttack="True" CrushOnlyWhileCharging="False" CrushAllies="False" />
+    <DisplayUpgrade>Upgrade_AdaptiveArmor</DisplayUpgrade>
+    <DisplayUpgrade>Upgrade_ThermobaricMissiles</DisplayUpgrade>
+  </GameObject>
+</AssetDeclaration>

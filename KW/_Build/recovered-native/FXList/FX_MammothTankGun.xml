@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXList
+		id="FX_MammothTankGun"
+		CullTracking="0s"
+		CullTrackingMin="0"
+		CullTrackingMax="0"
+		PlayEvenIfShrouded="False"
+		Tailorable="False">
+		<NuggetList>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="GDIMammothGunDust"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="GDIMammothGunFire"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="GDIMammothGunFireRecoil"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="GDIMammothGunGlow"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="TankShellEject"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="-48"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="JuggSmoke"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="-48"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<Sound
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Value="GDI_MammothTank_CannonFireMS2" />
+		</NuggetList>
+	</FXList>
+</AssetDeclaration>

@@ -1,0 +1,47 @@
+{
+ "tool": "tools/author_c38.py",
+ "files": [
+  {
+   "file": "_Build\\source\\assets\\LogicCommandSet_GDIZoneLancerSquadCommandSet.xml",
+   "before_sha256": "797735590fee3d75e1c8d41b0a5ba027af1eece76ef1770d9b3e996564446a63",
+   "after_sha256": "9c8f6ff674688ac5e36ec70bd844a0a8c8ccab372a90ebaa79e338a34d1f6158"
+  },
+  {
+   "file": "_Build\\source\\kw-generated\\TechCoverageC37.xml",
+   "before_sha256": "526c75d9b71ef44536c72923169e82a789aa65c543484bcb966efec5d9696c59",
+   "after_sha256": "d9d56a79518ba6ed84d1a2b93eebcb7e7fee4ffc7bd2ab465c7da025b9257015"
+  },
+  {
+   "file": "_Build\\source\\kw-converted\\render_GameObject_GDIZoneLancer.xml",
+   "before_sha256": "44399b4018dffff078ea504a266dafe52096743cb127ed03bc1dc2d494ba4ea8",
+   "after_sha256": "d9c785e1b5c1179d62b7c9fbc031b79615570e7443a6d96cb6092b0568a82b7c"
+  },
+  {
+   "file": "_Build\\source\\kw-converted\\render_GameObject_GDIZoneEnforcer.xml",
+   "before_sha256": "ba370095b71684f376d7c6199d50f4ea9f1b7927ff21bf5c4d4227b3f086061c",
+   "after_sha256": "cd312fb1feb18d058d5b51f753e94fb139c6788be8d4cfaa75957a18fecbbc11"
+  }
+ ],
+ "edits": [
+  {
+   "object": "FSC_GDIZoneLancerSquadCommandSet",
+   "edit": "jump buttons in stock order",
+   "item": "J"
+  },
+  {
+   "object": "FSC_C37_GDIZoneEnforcerSquadCommandSet",
+   "edit": "jump buttons in stock order",
+   "item": "J"
+  },
+  {
+   "object": "FSC_GDIZoneLancer",
+   "edit": "jump draw states + fumes (FSC_GUS_INFANTRYT_FLYA, no landing anim, jet bone T_BACKPACK)",
+   "item": "J"
+  },
+  {
+   "object": "FSC_GDIZoneEnforcer",
+   "edit": "jump draw states + fumes (FSC_GUS_INFANTRYS_FLYA, FSC_GUS_INFANTRYS_JMP3, jet bone FXJUMPJET01)",
+   "item": "J"
+  }
+ ]
+}

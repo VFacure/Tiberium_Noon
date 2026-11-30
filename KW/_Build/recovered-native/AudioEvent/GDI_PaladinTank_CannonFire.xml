@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="GDI_PaladinTank_CannonFire"
+		Volume="79.99999%"
+		VolumeShift="-9.999999%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-10"
+			High="-10" />
+		<Sound
+			Weight="1000">GBComma_wea1firea</Sound>
+		<Sound
+			Weight="1000">GBComma_wea1fireb</Sound>
+		<Sound
+			Weight="1000">GBComma_wea1firec</Sound>
+		<Sound
+			Weight="1000">GBComma_wea1fired</Sound>
+		<Sound
+			Weight="1000">GBComma_wea1firee</Sound>
+		<Sound
+			Weight="1000">GBComma_wea1firef</Sound>
+		<Sound
+			Weight="1000">GBComma_wea1fireg</Sound>
+		<Sound
+			Weight="1000">GBComma_wea1fireh</Sound>
+		<Sound
+			Weight="1000">GBComma_wea1firei</Sound>
+		<Sound
+			Weight="1000">GBComma_wea1firej</Sound>
+	</AudioEvent>
+</AssetDeclaration>

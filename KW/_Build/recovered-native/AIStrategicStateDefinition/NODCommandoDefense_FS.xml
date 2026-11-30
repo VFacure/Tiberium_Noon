@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="NODCommandoDefense_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<ConstantHeuristic
+				Weight="1" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="CommandoUnitHeuristic"
+			WeightMultiplier="1"
+			TargetType="SpecialDefense" />
+		<Tactic
+			Tactic="SimpleAttack"
+			TargetType="SpecialDefense"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="2"
+				MaxUnits="2"
+				IncludeKindOf="CAN_ATTACK"
+				ExcludeKindOf=""
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False">
+				<CreateUnits
+					MinUnits="1"
+					MaxUnits="1"
+					UnitName="NODVenom"
+					ExperienceLevel="1" />
+				<CreateUnits
+					MinUnits="1"
+					MaxUnits="1"
+					UnitName="NODScorpionBuggy"
+					ExperienceLevel="1" />
+			</TeamTemplate>
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

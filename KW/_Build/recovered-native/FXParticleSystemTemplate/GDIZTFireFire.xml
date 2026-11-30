@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXParticleSystemTemplate
+		id="GDIZTFireFire"
+		Priority="ALWAYS_RENDER"
+		Shader="ADDITIVE"
+		Type="GPU_PARTICLE"
+		ParticleTexture="FXFireScroll"
+		Drawable=""
+		SlaveSystem=""
+		PerParticleAttachedSystem=""
+		SystemLifetime="270"
+		SortLevel="0"
+		EmitterSound=""
+		IsOneShot="False"
+		IsGroundAligned="False"
+		IsEmitAboveGroundOnly="False"
+		IsParticleUpTowardsEmitter="False"
+		UseMaximumHeight="False">
+		<SlavePosOffset
+			x="0"
+			y="0"
+			z="0" />
+		<Lifetime
+			Type="UNIFORM"
+			Low="5"
+			High="15" />
+		<Size
+			Type="UNIFORM"
+			Low="5"
+			High="10" />
+		<StartSizeRate
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<BurstDelay
+			Type="CONSTANT"
+			Low="8"
+			High="8" />
+		<BurstCount
+			Type="UNIFORM"
+			Low="20"
+			High="20" />
+		<InitialDelay
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<Colors
+			HouseColorSaturation="1"
+			UseHouseColor="False">
+			<Color
+				RelativeAge="9.999999%"
+				Frame="2">
+				<Color
+					r="0.309804"
+					g="0.309804"
+					b="0.309804" />
+			</Color>
+			<Color
+				RelativeAge="100%"
+				Frame="3">
+				<Color
+					r="0"
+					g="0"
+					b="0" />
+			</Color>
+			<ColorScale
+				Type="CONSTANT"
+				Low="0"
+				High="0" />
+		</Colors>
+		<Wind
+			Motion="NOT_USED"
+			Strength="2"
+			FullStrengthDist="75"
+			ZeroStrengthDist="200"
+			AngleChangeMin="0.15"
+			AngleChangeMax="0.45"
+			PingPongStartAngleMin="0"
+			PingPongStartAngleMax="0.7853982"
+			PingPongEndAngleMin="5.49779"
+			PingPongEndAngleMax="6.283185"
+			TurbulenceAmplitude="0"
+			TurbulenceFrequency="0" />
+		<Physics>
+			<Default
+				Gravity="0"
+				Swirly="False"
+				ParticlesAttachToBone="False">
+				<VelocityDamping
+					Type="UNIFORM"
+					Low="0.95"
+					High="0.97" />
+				<DriftVelocity
+					x="0"
+					y="0"
+					z="0.05" />
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu
+				Shader="GPUParticleLit.fx"
+				FramesPerRow="4"
+				TotalFrames="16"
+				DetailTexture=""
+				SpeedMultiplier="0.75"
+				GeometryType="CENTERED_QUAD"
+				SortParticles="False" />
+		</Draw>
+		<Volume>
+			<Cylinder
+				IsHollow="True"
+				Radius="2"
+				RadiusRate="0"
+				Length="0">
+				<Offset
+					x="0"
+					y="0"
+					z="1" />
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x
+						Type="UNIFORM"
+						Low="-2"
+						High="0" />
+					<y
+						Type="UNIFORM"
+						Low="-0.5"
+						High="0.5" />
+					<z
+						Type="UNIFORM"
+						Low="-0.5"
+						High="0.5" />
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event />
+		<Update>
+			<Default
+				Rotation="ROTATION_OFF">
+				<SizeRate
+					Type="UNIFORM"
+					Low="0.2"
+					High="0.3" />
+				<SizeRateDamping
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+				<AngleZ
+					Type="UNIFORM"
+					Low="-2"
+					High="2" />
+				<AngularRateZ
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDamping
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngleXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularRateXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDampingXY
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

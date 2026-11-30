@@ -1,0 +1,170 @@
+{
+ "stream": {
+  "passed": true,
+  "changed": [
+   "GameObject:FSC_GDIZoneEnforcer",
+   "GameObject:FSC_GDIZoneLancer",
+   "LogicCommandSet:FSC_C37_GDIZoneEnforcerSquadCommandSet",
+   "LogicCommandSet:FSC_GDIZoneLancerSquadCommandSet"
+  ],
+  "added": [],
+  "removed": [],
+  "unexpected": [],
+  "not_changed": [],
+  "equal": 45463
+ },
+ "queues": {
+  "passed": true,
+  "compiled": {
+   "FSC_GDIZoneLancerSquadCommandSet": [
+    "Command_GDICallForTransportInfantry",
+    "Command_ZoneTrooperSquadGetToJumpJetRange",
+    "Command_ZoneTrooperSquadFireJumpJets",
+    "Command_Stop",
+    "Command_AttackMove"
+   ],
+   "FSC_C37_GDIZoneEnforcerSquadCommandSet": [
+    "Command_GDICallForTransportInfantry",
+    "Command_ZoneTrooperSquadGetToJumpJetRange",
+    "Command_ZoneTrooperSquadFireJumpJets",
+    "Command_Stop",
+    "Command_AttackMove"
+   ]
+  }
+ },
+ "draws": {
+  "passed": true,
+  "FSC_GDIZoneLancer": {
+   "particles_now": [
+    "FXParticleSystemTemplate:GDIZTFireFire",
+    "FXParticleSystemTemplate:GDIZTJumpStartFire",
+    "FXParticleSystemTemplate:GDIZTJumpTrailFire",
+    "FXParticleSystemTemplate:GDIZTJumpTrailSmoke"
+   ],
+   "particles_before": [],
+   "state_names_in_payload": true,
+   "animations_referenced": [
+    "W3DAnimation:FSC_GUS_INFANTRYT_FLYA"
+   ],
+   "ok": true
+  },
+  "FSC_GDIZoneEnforcer": {
+   "particles_now": [
+    "FXParticleSystemTemplate:GDIZTFireFire",
+    "FXParticleSystemTemplate:GDIZTJumpStartFire",
+    "FXParticleSystemTemplate:GDIZTJumpTrailFire",
+    "FXParticleSystemTemplate:GDIZTJumpTrailSmoke"
+   ],
+   "particles_before": [],
+   "state_names_in_payload": true,
+   "animations_referenced": [
+    "W3DAnimation:FSC_GUS_INFANTRYS_FLYA",
+    "W3DAnimation:FSC_GUS_INFANTRYS_JMP3"
+   ],
+   "ok": true
+  }
+ },
+ "atlas": {
+  "passed": true,
+  "pixels_less_opaque_than_stock_now": 0,
+  "pixels_less_opaque_than_stock_before": 3204,
+  "timer_cell_alpha_stock_before_now": [
+   156.588134765625,
+   0.0,
+   156.588134765625
+  ],
+  "movie_code_and_geometry_byte_identical": true,
+  "other_aptui_byte_identical": true,
+  "other_families": [
+   "tacticalhud",
+   "tacticalhudbuildqueuepage",
+   "tacticalhudcommandmodebar",
+   "tacticalhudcommoncommandbar",
+   "tacticalhudmaincommandbar",
+   "tacticalhudradar",
+   "tacticalhudselectiondetails",
+   "tacticalplayerpowercommandbutton"
+  ]
+ },
+ "entries": {
+  "passed": true,
+  "changed": [
+   "cnc3.csf",
+   "data/aptui/standardcommandbutton.bin",
+   "data/maps/official/cm_1_1_rio_insurrection/map_2.bin",
+   "data/maps/official/cm_1_1_rio_insurrection/map_2.imp",
+   "data/maps/official/cm_1_1_rio_insurrection/map_2.manifest",
+   "data/maps/official/cm_1_1_rio_insurrection/map_2.relo",
+   "data/maps/official/cm_1_2_steel_talons/map_2.bin",
+   "data/maps/official/cm_1_2_steel_talons/map_2.imp",
+   "data/maps/official/cm_1_2_steel_talons/map_2.manifest",
+   "data/maps/official/cm_1_2_steel_talons/map_2.relo",
+   "data/maps/official/cm_1_3_brother_marcion/map_2.bin",
+   "data/maps/official/cm_1_3_brother_marcion/map_2.imp",
+   "data/maps/official/cm_1_3_brother_marcion/map_2.manifest",
+   "data/maps/official/cm_1_3_brother_marcion/map_2.relo",
+   "data/maps/official/cm_1_4_tib_research/map_2.bin",
+   "data/maps/official/cm_1_4_tib_research/map_2.imp",
+   "data/maps/official/cm_1_4_tib_research/map_2.manifest",
+   "data/maps/official/cm_1_4_tib_research/map_2.relo",
+   "data/maps/official/cm_2_1_capture_tech/map.bin",
+   "data/maps/official/cm_2_1_capture_tech/map.imp",
+   "data/maps/official/cm_2_1_capture_tech/map.manifest",
+   "data/maps/official/cm_2_1_capture_tech/map.relo",
+   "data/maps/official/cm_2_2_treasury_raid/map_2.bin",
+   "data/maps/official/cm_2_2_treasury_raid/map_2.imp",
+   "data/maps/official/cm_2_2_treasury_raid/map_2.manifest",
+   "data/maps/official/cm_2_2_treasury_raid/map_2.relo",
+   "data/maps/official/cm_2_3_capture_giraud/map_2.bin",
+   "data/maps/official/cm_2_3_capture_giraud/map_2.imp",
+   "data/maps/official/cm_2_3_capture_giraud/map_2.manifest",
+   "data/maps/official/cm_2_3_capture_giraud/map_2.relo",
+   "data/maps/official/cm_2_4_marv/map_2.bin",
+   "data/maps/official/cm_2_4_marv/map_2.imp",
+   "data/maps/official/cm_2_4_marv/map_2.manifest",
+   "data/maps/official/cm_2_4_marv/map_2.relo",
+   "data/maps/official/cm_2_5_temple_prime/map_2.bin",
+   "data/maps/official/cm_2_5_temple_prime/map_2.imp",
+   "data/maps/official/cm_2_5_temple_prime/map_2.manifest",
+   "data/maps/official/cm_2_5_temple_prime/map_2.relo",
+   "data/maps/official/cm_2_6_traveler59/map_2.bin",
+   "data/maps/official/cm_2_6_traveler59/map_2.imp",
+   "data/maps/official/cm_2_6_traveler59/map_2.manifest",
+   "data/maps/official/cm_2_6_traveler59/map_2.relo",
+   "data/maps/official/cm_2_7_tacitus_a/map_2.bin",
+   "data/maps/official/cm_2_7_tacitus_a/map_2.imp",
+   "data/maps/official/cm_2_7_tacitus_a/map_2.manifest",
+   "data/maps/official/cm_2_7_tacitus_a/map_2.relo",
+   "data/maps/official/cm_3_1_marked_of_kane/map_2.bin",
+   "data/maps/official/cm_3_1_marked_of_kane/map_2.imp",
+   "data/maps/official/cm_3_1_marked_of_kane/map_2.manifest",
+   "data/maps/official/cm_3_1_marked_of_kane/map_2.relo",
+   "data/maps/official/cm_3_2_tacitus_b/map_2.bin",
+   "data/maps/official/cm_3_2_tacitus_b/map_2.imp",
+   "data/maps/official/cm_3_2_tacitus_b/map_2.manifest",
+   "data/maps/official/cm_3_2_tacitus_b/map_2.relo",
+   "data/maps/official/map_sp_tutorial_pc/map_2.bin",
+   "data/maps/official/map_sp_tutorial_pc/map_2.imp",
+   "data/maps/official/map_sp_tutorial_pc/map_2.manifest",
+   "data/maps/official/map_sp_tutorial_pc/map_2.relo",
+   "data/static_l_mod.manifest",
+   "data/static_mod.bin",
+   "data/static_mod.imp",
+   "data/static_mod.manifest",
+   "data/static_mod.relo",
+   "data/stringhashes.bin",
+   "data/stringhashes.imp",
+   "data/stringhashes.manifest",
+   "data/stringhashes.relo"
+  ],
+  "unexplained_changed": [],
+  "other_added_or_removed": [],
+  "cdata_renamed": 5919,
+  "cdata_renamed_byte_identical": 5919,
+  "csf_labels_changed": [
+   "version:format2"
+  ],
+  "version_label": " Tiberium Noon V0.1.5"
+ },
+ "passed": true
+}

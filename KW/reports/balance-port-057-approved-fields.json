@@ -1,0 +1,8 @@
+{
+  "purpose": "Reviewed field changes of the TW balance overhaul ported to KW (M-13) that the source-parity audit would otherwise flag. Each row is documented in Tiberium_Noon_TW/_Balance (r6-impl-nod.md, r6-impl-scrin-armors.md) and in PORT_BALANCE_LOG.md.",
+  "fields": [
+    {"asset": "GameObject:FSC_NODTrebuchetBattery", "path": "/ArmorSet[0]@Armor", "before": "GenericBuildingArmor", "after": "FSC_GenericDefenseStructureArmor"},
+    {"asset": "GameObject:FSC_AlienPhantasm", "path": "/ArmorSet[0]@Armor", "before": "GenericVehicleArmor", "after": "FSC_GenericAlienVehicleArmor"},
+    {"asset": "GameObject:FSC_AlienShardWalker", "path": "/ArmorSet[0]@Armor", "before": "GenericVehicleArmor", "after": "FSC_GenericAlienVehicleArmor"}
+  ]
+}

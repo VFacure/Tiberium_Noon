@@ -1,0 +1,661 @@
+{
+ "checks": [
+  {
+   "check": "stream: 071 minus removed plus new, same order",
+   "passed": true,
+   "detail": "(26292, 26288, 6, 2)"
+  },
+  {
+   "check": "exactly the logged assets changed",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "removed assets are gone",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "nothing references a removed asset",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Disruption Tower untouched",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "AIStrategicStateDefinition:NODIsolation_FS: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "AIStrategicStateDefinition:NODIsolation_FS: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:AlienSporePod: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:AlienSporePod: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FR_AI_FSC_GDIDefensiveCrawler_Deployed: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FR_AI_FSC_GDIDefensiveCrawler_Deployed: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FR_AI_FSC_GDIOffensiveCrawler_Deployed: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FR_AI_FSC_GDIOffensiveCrawler_Deployed: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FR_AI_FSC_GDISupportCrawler_StructureAircraft: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FR_AI_FSC_GDISupportCrawler_StructureAircraft: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FR_AI_FSC_NODDefensiveCrawler_Deployed: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FR_AI_FSC_NODDefensiveCrawler_Deployed: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FR_AI_FSC_NODOffensiveCrawler_Deployed: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FR_AI_FSC_NODOffensiveCrawler_Deployed: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FR_AI_FSC_NODSupportCrawler_StructureAircraft: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FR_AI_FSC_NODSupportCrawler_StructureAircraft: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIDefensiveCrawler_Deployed: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIDefensiveCrawler_Deployed: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIMammothTank_EP1: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIMammothTank_EP1: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIOffensiveCrawler_Deployed: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIOffensiveCrawler_Deployed: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIRhino: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIRhino: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIRhino_Elite: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIRhino_Elite: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIRhino_Heroic: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIRhino_Heroic: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIRhino_Veteran: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIRhino_Veteran: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDISupportCrawler_StructureAircraft: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDISupportCrawler_StructureAircraft: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIThunderhead: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIThunderhead: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIThunderhead_Elite: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIThunderhead_Elite: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIThunderhead_Heroic: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIThunderhead_Heroic: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIThunderhead_Veteran: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_GDIThunderhead_Veteran: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_NODDefensiveCrawler_Deployed: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_NODDefensiveCrawler_Deployed: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_NODEiffel: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_NODEiffel: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_NODMantis: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_NODMantis: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_NODOffensiveCrawler_Deployed: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_NODOffensiveCrawler_Deployed: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_NODSupportCrawler_StructureAircraft: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_NODSupportCrawler_StructureAircraft: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_NODWidow: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:FSC_NODWidow: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:GDIArmadillo: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:GDIArmadillo: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:GDIArmadilloDeployed: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:GDIArmadilloDeployed: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:GDITiberiumSilo: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:GDITiberiumSilo: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:GDIZoneDefenderSquad: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:GDIZoneDefenderSquad: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:NODTiberiumSilo: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "GameObject:NODTiberiumSilo: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "ObjectCreationList:OCL_FSC_EmergencyRequisitionsAlien: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "ObjectCreationList:OCL_FSC_EmergencyRequisitionsAlien: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "WeaponTemplate:FSC_GDIThunderhead_LaserResonatorWeapon: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "WeaponTemplate:FSC_GDIThunderhead_LaserResonatorWeapon: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "WeaponTemplate:FSC_GDIThunderhead_LaserResonatorWeapon_Deployed: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "WeaponTemplate:FSC_GDIThunderhead_LaserResonatorWeapon_Deployed: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "WeaponTemplate:FSC_GDIZoneLancerLaserRefractor: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "WeaponTemplate:FSC_GDIZoneLancerLaserRefractor: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "WeaponTemplate:GDIFalconRocketWeapon: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "WeaponTemplate:GDIFalconRocketWeapon: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "WeaponTemplate:GDIFalconThermobaricRocketWeapon: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "WeaponTemplate:GDIFalconThermobaricRocketWeapon: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "WeaponTemplate:GDIZoneDefenderSonicCannonWarhead: only the intended lines differ",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "WeaponTemplate:GDIZoneDefenderSonicCannonWarhead: every intended change is there",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "the rewritten command sets are the author's",
+   "passed": true,
+   "detail": "([], 40)"
+  },
+  {
+   "check": "only the <Cmd> list of a command set changed",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "validate_queue_order on the decompile of the new stream (+ unchanged sets)",
+   "passed": true,
+   "detail": "313 command sets, 48 build queues checked, 0 violations\n"
+  },
+  {
+   "check": "GDI Dropship Bay = Defensive Crawler (units and order)",
+   "passed": true,
+   "detail": "(['GDIRifleSoldierSquad', 'GDIMissileSoldierSquad', 'GDIEngineer', 'GDIGrenadeSoldierSquad', 'GDISniperSquad', 'GDIZoneTrooperSquad', 'GDICommando', 'GDIPredator', 'GDIHarvester', 'GDIMCV', 'GDIMedicSquad', 'GDIZoneRaiderSquad', 'FSC_GDIZoneEnforcerSquad', 'GDIZoneDefenderSquad', 'FSC_GDIZoneLancerSquad', 'GDIJetpackTrooper', 'GDICommando_EA', 'GDIFalcon', 'GDIMRT', 'GDITitan', 'GDIArmadillo', 'GDIDisruptor', 'GDIOrcaBattleFortress'], ['GDIRifleSoldierSquad', 'GDIMissileSoldierSquad', 'GDIEngineer', 'GDIGrenadeSoldierSquad', 'GDISniperSquad', 'GDIZoneTrooperSquad', 'GDICommando', 'GDIPredator', 'GDIHarvester', 'GDIMCV', 'GDIMedicSquad', 'GDIZoneRaiderSquad', 'FSC_GDIZoneEnforcerSquad', 'GDIZoneDefenderSquad', 'FSC_GDIZoneLancerSquad', 'GDIJetpackTrooper', 'GDICommando_EA', 'GDIFalcon', 'GDIMRT', 'GDITitan', 'GDIArmadillo', 'GDIDisruptor', 'GDIOrcaBattleFortress'])"
+  },
+  {
+   "check": "GDI Defensive Crawler AI copy = the crawler",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "NOD Dropship Bay = Defensive Crawler (units and order)",
+   "passed": true,
+   "detail": "(['NODMilitantSquad', 'NODMilitantRocketSquad', 'NODSaboteur', 'NODFanaticSquad', 'NODBlackHandSquad', 'NODShadowSquad', 'NODCommando', 'NODAttackBike', 'NODScorpionBuggy', 'NODRaiderTank', 'NODHarvester', 'NODMCV', 'FSC_NODTemplarSquad', 'NODDecimatorSquad', 'NODObliterator', 'NODSpiderDrone', 'NODTerrorDrone', 'NODAvengerTank', 'NODToxinTank', 'FSC_NODIndra', 'FSC_NODUnderminer', 'FSC_NODMantis'], ['NODMilitantSquad', 'NODMilitantRocketSquad', 'NODSaboteur', 'NODFanaticSquad', 'NODBlackHandSquad', 'NODShadowSquad', 'NODCommando', 'NODAttackBike', 'NODScorpionBuggy', 'NODRaiderTank', 'NODHarvester', 'NODMCV', 'FSC_NODTemplarSquad', 'NODDecimatorSquad', 'NODObliterator', 'NODSpiderDrone', 'NODTerrorDrone', 'NODAvengerTank', 'NODToxinTank', 'FSC_NODIndra', 'FSC_NODUnderminer', 'FSC_NODMantis'])"
+  },
+  {
+   "check": "NOD Defensive Crawler AI copy = the crawler",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Barracks has Zone Defender and Zone Commando",
+   "passed": true,
+   "detail": "['GDIRifleSoldierSquad', 'GDIMissileSoldierSquad', 'GDIEngineer', 'GDIGrenadeSoldierSquad', 'GDISniperSquad', 'GDIZoneTrooperSquad', 'GDICommando', 'GDIMedicSquad', 'GDIZoneRaiderSquad', 'FSC_GDIZoneEnforcerSquad', 'GDIZoneDefenderSquad', 'FSC_GDIZoneLancerSquad', 'GDICommando_EA']"
+  },
+  {
+   "check": "Mammoth MK.II, Eiffel and the aerial Mantis are in no queue",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "epic units only in the hubs",
+   "passed": true,
+   "detail": "['GDIReclamatorHubCommandSet', 'GDIReclamatorHubPVEGameModeCommandSet', 'NODWarmechFacilityCommandSet', 'NODWarmechFacilityPVEGameModeCommandSet']"
+  },
+  {
+   "check": "Rhino and Thunderhead only in the Reclamator Hub",
+   "passed": true,
+   "detail": "['GDIReclamatorHubCommandSet']"
+  },
+  {
+   "check": "FSC_GDIDefensiveCrawler_DeployedCommandSet has the Wall Hub",
+   "passed": true,
+   "detail": "FSC_GDIDefensiveCrawler_DeployedCommandSet"
+  },
+  {
+   "check": "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet has the Wall Hub",
+   "passed": true,
+   "detail": "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet"
+  },
+  {
+   "check": "FSC_GDIOffensiveCrawler_DeployedCommandSet has the Wall Hub",
+   "passed": true,
+   "detail": "FSC_GDIOffensiveCrawler_DeployedCommandSet"
+  },
+  {
+   "check": "FR_AI_FSC_GDIOffensiveCrawler_DeployedCommandSet has the Wall Hub",
+   "passed": true,
+   "detail": "FR_AI_FSC_GDIOffensiveCrawler_DeployedCommandSet"
+  },
+  {
+   "check": "FSC_GDISupportCrawler_StructureAircraftCommandSet has the Wall Hub",
+   "passed": true,
+   "detail": "FSC_GDISupportCrawler_StructureAircraftCommandSet"
+  },
+  {
+   "check": "FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet has the Wall Hub",
+   "passed": true,
+   "detail": "FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet"
+  },
+  {
+   "check": "FSC_NODDefensiveCrawler_DeployedCommandSet has the Wall Hub",
+   "passed": true,
+   "detail": "FSC_NODDefensiveCrawler_DeployedCommandSet"
+  },
+  {
+   "check": "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet has the Wall Hub",
+   "passed": true,
+   "detail": "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet"
+  },
+  {
+   "check": "FSC_NODOffensiveCrawler_DeployedCommandSet has the Wall Hub",
+   "passed": true,
+   "detail": "FSC_NODOffensiveCrawler_DeployedCommandSet"
+  },
+  {
+   "check": "FR_AI_FSC_NODOffensiveCrawler_DeployedCommandSet has the Wall Hub",
+   "passed": true,
+   "detail": "FR_AI_FSC_NODOffensiveCrawler_DeployedCommandSet"
+  },
+  {
+   "check": "FSC_NODSupportCrawler_StructureAircraftCommandSet has the Wall Hub",
+   "passed": true,
+   "detail": "FSC_NODSupportCrawler_StructureAircraftCommandSet"
+  },
+  {
+   "check": "FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet has the Wall Hub",
+   "passed": true,
+   "detail": "FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet"
+  },
+  {
+   "check": "Nod Defensive Crawler builds the ground Mantis",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Mobile Warp Chamber builds the Carrier and the Devastator",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "archive: same entries",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "archive: only data/mod.* and data/mod_l.* differ",
+   "passed": true,
+   "detail": ""
+  }
+ ],
+ "failed": [],
+ "diffed": {
+  "AIStrategicStateDefinition:NODIsolation_FS": {
+   "changed_lines": 6
+  },
+  "GameObject:AlienSporePod": {
+   "changed_lines": 2
+  },
+  "GameObject:FR_AI_FSC_GDIDefensiveCrawler_Deployed": {
+   "changed_lines": 2
+  },
+  "GameObject:FR_AI_FSC_GDIOffensiveCrawler_Deployed": {
+   "changed_lines": 2
+  },
+  "GameObject:FR_AI_FSC_GDISupportCrawler_StructureAircraft": {
+   "changed_lines": 2
+  },
+  "GameObject:FR_AI_FSC_NODDefensiveCrawler_Deployed": {
+   "changed_lines": 2
+  },
+  "GameObject:FR_AI_FSC_NODOffensiveCrawler_Deployed": {
+   "changed_lines": 2
+  },
+  "GameObject:FR_AI_FSC_NODSupportCrawler_StructureAircraft": {
+   "changed_lines": 2
+  },
+  "GameObject:FSC_GDIDefensiveCrawler_Deployed": {
+   "changed_lines": 2
+  },
+  "GameObject:FSC_GDIMammothTank_EP1": {
+   "changed_lines": 6
+  },
+  "GameObject:FSC_GDIOffensiveCrawler_Deployed": {
+   "changed_lines": 2
+  },
+  "GameObject:FSC_GDIRhino": {
+   "changed_lines": 2
+  },
+  "GameObject:FSC_GDIRhino_Elite": {
+   "changed_lines": 2
+  },
+  "GameObject:FSC_GDIRhino_Heroic": {
+   "changed_lines": 2
+  },
+  "GameObject:FSC_GDIRhino_Veteran": {
+   "changed_lines": 2
+  },
+  "GameObject:FSC_GDISupportCrawler_StructureAircraft": {
+   "changed_lines": 2
+  },
+  "GameObject:FSC_GDIThunderhead": {
+   "changed_lines": 2
+  },
+  "GameObject:FSC_GDIThunderhead_Elite": {
+   "changed_lines": 2
+  },
+  "GameObject:FSC_GDIThunderhead_Heroic": {
+   "changed_lines": 2
+  },
+  "GameObject:FSC_GDIThunderhead_Veteran": {
+   "changed_lines": 2
+  },
+  "GameObject:FSC_NODDefensiveCrawler_Deployed": {
+   "changed_lines": 2
+  },
+  "GameObject:FSC_NODEiffel": {
+   "changed_lines": 6
+  },
+  "GameObject:FSC_NODMantis": {
+   "changed_lines": 6
+  },
+  "GameObject:FSC_NODOffensiveCrawler_Deployed": {
+   "changed_lines": 2
+  },
+  "GameObject:FSC_NODSupportCrawler_StructureAircraft": {
+   "changed_lines": 2
+  },
+  "GameObject:FSC_NODWidow": {
+   "changed_lines": 2
+  },
+  "GameObject:GDIArmadillo": {
+   "changed_lines": 2
+  },
+  "GameObject:GDIArmadilloDeployed": {
+   "changed_lines": 2
+  },
+  "GameObject:GDITiberiumSilo": {
+   "changed_lines": 4
+  },
+  "GameObject:GDIZoneDefenderSquad": {
+   "changed_lines": 2
+  },
+  "GameObject:NODTiberiumSilo": {
+   "changed_lines": 4
+  },
+  "ObjectCreationList:OCL_FSC_EmergencyRequisitionsAlien": {
+   "changed_lines": 2
+  },
+  "WeaponTemplate:FSC_GDIThunderhead_LaserResonatorWeapon": {
+   "changed_lines": 2
+  },
+  "WeaponTemplate:FSC_GDIThunderhead_LaserResonatorWeapon_Deployed": {
+   "changed_lines": 2
+  },
+  "WeaponTemplate:FSC_GDIZoneLancerLaserRefractor": {
+   "changed_lines": 4
+  },
+  "WeaponTemplate:GDIFalconRocketWeapon": {
+   "changed_lines": 4
+  },
+  "WeaponTemplate:GDIFalconThermobaricRocketWeapon": {
+   "changed_lines": 4
+  },
+  "WeaponTemplate:GDIZoneDefenderSonicCannonWarhead": {
+   "changed_lines": 19
+  }
+ }
+}

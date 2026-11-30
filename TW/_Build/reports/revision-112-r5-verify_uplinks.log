@@ -1,0 +1,70 @@
+{
+  "build": "compile-112-004",
+  "runtime_tested": false,
+  "imported_buildables_verified": 35,
+  "producer_commandsets_verified": 26,
+  "maps_verified": 43,
+  "campaign_price_overrides": 258,
+  "local_menu_patches": 109,
+  "native_prerequisites_and_equivalence_verified": 1370,
+  "native_objects_exact_original_payloads": 1335,
+  "critical_native_tech_and_power_objects_exact": false,
+  "native_tech_prerequisites_preserved": false,
+  "native_dropship_uplink_exceptions": [
+    "GDIJetpackTrooper",
+    "GDIZoneDefenderSquad",
+    "GDICommando_EA",
+    "GDITitan",
+    "GDIArmadillo",
+    "GDIDisruptor",
+    "GDIOrcaBattleFortress",
+    "NODTerrorDrone",
+    "NODDecimatorSquad",
+    "NODObliterator",
+    "NODAvengerTank",
+    "NODToxinTank",
+    "NODSpiderDrone",
+    "NODMantis"
+  ],
+  "authorized_callin_provider_changes": [
+    "GDIAdvancedLab",
+    "GDIArmory",
+    "GDISpaceCommandUplink",
+    "NODTechAssemblyPlant",
+    "NODTemple",
+    "NODTiberiumLiquidationFacility"
+  ],
+  "native_prerequisite_aliases": 0,
+  "native_permission_patches": 0,
+  "unit_unlock_callbacks": 0,
+  "normal_top_buildings_grant_no_imported_unlock": true,
+  "full_mcv_defense_tab_counts": {
+    "GDI": 14,
+    "NOD": 16
+  },
+  "weaponized_and_army_research_preserved": true,
+  "live_testing_owner": "user; game not launched",
+  "uplink_gated_units": 32,
+  "building_gated_imported_defenses": {
+    "FSC_GDIArbalest": "GDISpaceCommandUplink",
+    "FSC_GDIArbiter": "GDISpaceCommandUplink",
+    "FSC_GDIAvalanche": "GDISpaceCommandUplink",
+    "FSC_NODFlameColumn": "NODTiberiumLiquidationFacility",
+    "FSC_NODIgnitor": "NODTiberiumLiquidationFacility",
+    "FSC_NODObeliskOfRevelation": "NODTiberiumLiquidationFacility",
+    "FSC_NODTrebuchetBattery": "NODTiberiumLiquidationFacility"
+  },
+  "support_ground_vehicle_rosters": {
+    "GDI": {
+      "imported": 7,
+      "native": 15,
+      "vehicle_uplink_research": false
+    },
+    "NOD": {
+      "imported": 6,
+      "native": 16,
+      "vehicle_uplink_research": false
+    }
+  },
+  "paid_crawler_reload_seconds": 240
+}

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_SpotBeaconBombard" TargetType="LOCATION" Flags="NEEDS_OBJECT_FILTER NO_FORBIDDEN_MODEL_STATES WATER_OK LIMIT_DISTANCE FOGGED_SHROUDED_CELLS_OK TARGET_NEEDS_OBJECT_STATUS FIND_REACHABLE_TARGETS IGNORE_MAP_EXTENTS" ReloadTime="20s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="100" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="MOVING TRANSPORT_MOVING" RequiredTargetObjectStatus="CAN_SPOT_FOR_BOMBARD" DisallowedTargetObjectStatus="IN_STASIS CLONED" MaxCastRange="999999" MinCastRange="150" ForbiddenObjectRange="0" EvaEventToPlayWhenSelectingTarget="SelectSpecialPowerTarget" NameOfVoiceNameToUseAsInitiateIntendToDoVoice="933DCB8B" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="500" WaypointModeTerminal="True">
+    <ObjectFilter Rule="ALL" Relationship="ALLIES" Alignment="NONE" Include="" Exclude="" />
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <GameDependency RequiredModelConditionsAny="" ForbiddenModelConditions="" RequiredObjectStatusAny="">
+      <ForbiddenUpgrade>Upgrade_FirestormIgnition</ForbiddenUpgrade>
+      <ObjectFilter Rule="NONE" Relationship="ALLIES" Alignment="NONE" Include="" Exclude="">
+        <IncludeThing>GDISniper</IncludeThing>
+        <IncludeThing>GDIZoneTrooper</IncludeThing>
+        <IncludeThing>GDIZoneRaider</IncludeThing>
+        <IncludeThing>GDIZoneDefender</IncludeThing>
+        <IncludeThing>GDICommando</IncludeThing>
+        <IncludeThing>GDICommando_EA</IncludeThing>
+        <IncludeThing>NODShadowSquadBeacon</IncludeThing>
+        <IncludeThing>AlienMothership</IncludeThing>
+      </ObjectFilter>
+    </GameDependency>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

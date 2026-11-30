@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXParticleSystemTemplate
+		id="IonCannonAfterFireLightning"
+		Priority="MEDIUM_OR_ABOVE"
+		Shader="ADDITIVE"
+		Type="GPU_PARTICLE"
+		ParticleTexture="FXIonLightning_5x5"
+		Drawable=""
+		SlaveSystem=""
+		PerParticleAttachedSystem=""
+		SystemLifetime="600"
+		SortLevel="1"
+		EmitterSound=""
+		IsOneShot="False"
+		IsGroundAligned="False"
+		IsEmitAboveGroundOnly="False"
+		IsParticleUpTowardsEmitter="False"
+		UseMaximumHeight="False">
+		<SlavePosOffset
+			x="0"
+			y="0"
+			z="0" />
+		<Lifetime
+			Type="UNIFORM"
+			Low="35"
+			High="65" />
+		<Size
+			Type="UNIFORM"
+			Low="25"
+			High="75" />
+		<StartSizeRate
+			Type="UNIFORM"
+			Low="2"
+			High="2" />
+		<BurstDelay
+			Type="UNIFORM"
+			Low="10"
+			High="30" />
+		<BurstCount
+			Type="UNIFORM"
+			Low="1"
+			High="3" />
+		<InitialDelay
+			Type="UNIFORM"
+			Low="225"
+			High="225" />
+		<Colors
+			HouseColorSaturation="1"
+			UseHouseColor="False">
+			<Color
+				RelativeAge="50%"
+				Frame="2">
+				<Color
+					r="0.501961"
+					g="0.501961"
+					b="0.501961" />
+			</Color>
+			<Color
+				RelativeAge="100%"
+				Frame="3">
+				<Color
+					r="0"
+					g="0"
+					b="0" />
+			</Color>
+			<ColorScale
+				Type="UNIFORM"
+				Low="1.5"
+				High="3" />
+		</Colors>
+		<Physics>
+			<Default
+				Gravity="0"
+				Swirly="False"
+				ParticlesAttachToBone="False">
+				<VelocityDamping
+					Type="UNIFORM"
+					Low="0.8"
+					High="0.9" />
+				<DriftVelocity
+					x="0"
+					y="0"
+					z="0" />
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu
+				Shader="GPUParticle.fx"
+				FramesPerRow="5"
+				TotalFrames="25"
+				DetailTexture=""
+				SpeedMultiplier="0.35"
+				GeometryType="SIMPLE_QUAD"
+				SortParticles="False" />
+		</Draw>
+		<Volume>
+			<Cylinder
+				IsHollow="False"
+				Radius="300"
+				RadiusRate="0"
+				Length="50">
+				<Offset
+					x="0"
+					y="0"
+					z="75" />
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Outward>
+				<Speed
+					Type="UNIFORM"
+					Low="-1"
+					High="-1" />
+				<OtherSpeed
+					Type="UNIFORM"
+					Low="0"
+					High="0" />
+			</Outward>
+		</Velocity>
+		<Event />
+		<Update>
+			<Default
+				Rotation="ROTATION_OFF">
+				<SizeRate
+					Type="UNIFORM"
+					Low="1"
+					High="3" />
+				<SizeRateDamping
+					Type="UNIFORM"
+					Low="0.8"
+					High="0.95" />
+				<AngleZ
+					Type="UNIFORM"
+					Low="-0.2"
+					High="0.2" />
+				<AngularRateZ
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDamping
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngleXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularRateXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDampingXY
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

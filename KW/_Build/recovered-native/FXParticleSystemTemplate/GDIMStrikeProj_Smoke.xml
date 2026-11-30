@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXParticleSystemTemplate
+		id="GDIMStrikeProj_Smoke"
+		Priority="HIGH_OR_ABOVE"
+		Shader="ALPHA"
+		Type="GPU_PARTICLE"
+		ParticleTexture="FXsmokeplume"
+		Drawable=""
+		SlaveSystem=""
+		PerParticleAttachedSystem=""
+		SystemLifetime="0"
+		SortLevel="0"
+		EmitterSound=""
+		IsOneShot="False"
+		IsGroundAligned="False"
+		IsEmitAboveGroundOnly="False"
+		IsParticleUpTowardsEmitter="False"
+		UseMaximumHeight="False">
+		<SlavePosOffset
+			x="0"
+			y="0"
+			z="0" />
+		<Lifetime
+			Type="UNIFORM"
+			Low="15"
+			High="20" />
+		<Size
+			Type="UNIFORM"
+			Low="12"
+			High="12" />
+		<StartSizeRate
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<BurstDelay
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<BurstCount
+			Type="UNIFORM"
+			Low="6"
+			High="6" />
+		<InitialDelay
+			Type="UNIFORM"
+			Low="3"
+			High="3" />
+		<Alphas>
+			<Alpha
+				Type="UNIFORM"
+				Low="0.5"
+				High="0.5"
+				RelativeAge="9%"
+				Frame="2" />
+			<Alpha
+				Type="UNIFORM"
+				Low="0"
+				High="0"
+				RelativeAge="100%"
+				Frame="3" />
+		</Alphas>
+		<Colors
+			HouseColorSaturation="1"
+			UseHouseColor="False">
+			<Color
+				RelativeAge="0%"
+				Frame="1">
+				<Color
+					r="0.627451"
+					g="0.627451"
+					b="0.627451" />
+			</Color>
+			<Color
+				RelativeAge="9.999999%"
+				Frame="2">
+				<Color
+					r="0.505882"
+					g="0.505882"
+					b="0.505882" />
+			</Color>
+			<Color
+				RelativeAge="100%"
+				Frame="3">
+				<Color
+					r="0.607843"
+					g="0.607843"
+					b="0.607843" />
+			</Color>
+			<ColorScale
+				Type="CONSTANT"
+				Low="0"
+				High="0" />
+		</Colors>
+		<Physics>
+			<Default
+				Gravity="0"
+				Swirly="False"
+				ParticlesAttachToBone="False">
+				<VelocityDamping
+					Type="UNIFORM"
+					Low="0.7"
+					High="0.85" />
+				<DriftVelocity
+					x="0"
+					y="0"
+					z="0" />
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu
+				Shader="GPUParticle.fx"
+				FramesPerRow="1"
+				TotalFrames="1"
+				DetailTexture=""
+				SpeedMultiplier="1"
+				GeometryType="SIMPLE_QUAD"
+				SortParticles="False" />
+		</Draw>
+		<Volume>
+			<Line
+				IsHollow="False">
+				<StartPoint
+					x="0"
+					y="0"
+					z="4" />
+				<EndPoint
+					x="0"
+					y="0"
+					z="4" />
+			</Line>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x
+						Type="UNIFORM"
+						Low="-2"
+						High="2" />
+					<y
+						Type="UNIFORM"
+						Low="-2"
+						High="2" />
+					<z
+						Type="UNIFORM"
+						Low="-2"
+						High="-2" />
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event />
+		<Update>
+			<Default
+				Rotation="ROTATION_OFF">
+				<SizeRate
+					Type="UNIFORM"
+					Low="0.25"
+					High="0.55" />
+				<SizeRateDamping
+					Type="UNIFORM"
+					Low="0.95"
+					High="0.99" />
+				<AngleZ
+					Type="UNIFORM"
+					Low="0"
+					High="7" />
+				<AngularRateZ
+					Type="UNIFORM"
+					Low="-0.02"
+					High="0.02" />
+				<AngularDamping
+					Type="UNIFORM"
+					Low="0.99"
+					High="0.99" />
+				<AngleXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularRateXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDampingXY
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

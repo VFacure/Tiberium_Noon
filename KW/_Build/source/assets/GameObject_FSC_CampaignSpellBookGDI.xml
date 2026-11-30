@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <GameObject id="FSC_CampaignSpellBookGDI" KindOf="UNATTACKABLE SPELL_BOOK NOT_AUTOACQUIRABLE" RadarPriority="INVALID" BuildCompletion="INVALID" FenceWidth="0" FenceXOffset="0" RemoveTerrainRadius="0" EmotionRange="0" PlacementViewAngle="0d" BuildFadeInOnCreateTimeSeconds="0s" FactoryExitWidth="0" FactoryExtraBibWidth="0" Side="GDI" EditorName="PlayerSpellBook" EditorSorting="MISC_MAN_MADE" BountyValue="0" BuildTime="0" BuildFadeInOnCreateTime="0" EnergyProduction="0" EnergyBonus="0" CommandSet="PlayerSpellBookCommandSet" SelectPortrait="" ButtonImage="" VoicePriority="0" MinZIncreaseForVoiceMoveToHigherGround="-1" CrowdResponse="" CampnessValue="0" CampnessValueRadius="600" Scale="1" HealthBoxScale="1.5" HealthBoxHeightOffset="10" OcclusionDelay="0" LiveCameraPitch="0" FormationWidth="1" FormationDepth="1" InstanceScaleFuzziness="0" ThreatRadius="-1" RamPower="0" RamZMult="1" ShockwaveResistance="0" CommandPoints="0" CommandPointBonus="0" VoiceAttackChargeTimeout="0" MaxDistanceForEngaged="0" EngagedStateTimeout="0" ThreatLevel="1" SlopeLimitIndex="0" PathfindDiameter="-1" SupplyOverride="0" DisplayMeleeDamage="-1" DisplayRangedDamage="-1" HeroSortOrder="2147483647" FiringArc="360" CamouflageDetectionMultiplier="1" SelectionPriority="2147483647" ProductionQueueType="INVALID" BuildPlacementTypeFlag="INVALID" BuildOnRequiredObjectKindOf="" UnitCategory="NONE" WeaponCategory="NONE" HasFiredRecentlyTime="2s" UnitTypeIcon="" ReinvisibilityDelay="4s" BuildCost="0" RefundValue="0" ThreatValue="0" MaxSimultaneousOfType="0" TransportSlotCount="0" IsTrainable="True" IsForbidden="False" IsPrerequisite="False" IsGrabbable="False" IsHarvestable="False" StructureRubbleHeight="0" ForceLuaRegistration="False" ShowHealthInSelectionDecal="False" KeepSelectableWhenDead="False" IsAutoBuilt="False" CanPathThroughGates="True" ShouldClearShotsOnIdle="False" BuildInProximityToSamePlayerStucture="True">
+    <ArmorSet Armor="NoArmor" DamageFX="" Conditions="" />
+    <Draws>
+      <ScriptedModelDraw id="50DF2C46" InitialRecoilSpeed="2" MaxRecoilDistance="3" RecoilDamping="0.4" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="False" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="" ExtraMesh="False" />
+        </ModelConditionState>
+      </ScriptedModelDraw>
+    </Draws>
+    <Behaviors>
+      <PlayerPowerManager id="D586E5B0" SpecialPowerTemplate="SpecialPowerEMPControlCenter" />
+      <PlayerPowerManager id="A5E3614C" SpecialPowerTemplate="SpecialPower_BattleshipSpotTargetBombard" />
+      <PlayerPowerManager id="17BABEB9" SpecialPowerTemplate="SpecialPowerRadarScan" />
+      <PlayerPowerManager id="FC1B318E" SpecialPowerTemplate="SpecialPowerBombingRun" />
+      <PlayerPowerManager id="7CA79715" SpecialPowerTemplate="SpecialPowerCallSupportGDIAirborne" />
+      <PlayerPowerManager id="85C5D528" SpecialPowerTemplate="SpecialPowerCallSupportBloodhound" />
+      <PlayerPowerManager id="13082C65" SpecialPowerTemplate="SpecialPowerCallSupportHunterKillerTeam" />
+      <PlayerPowerManager id="15582689" SpecialPowerTemplate="SpecialPowerCallSupportMedicSupportTeam" />
+      <PlayerPowerManager id="0A162F5B" SpecialPowerTemplate="SpecialPower_CallSupportColossusStrike" />
+      <PlayerPowerManager id="4C84AA8F" SpecialPowerTemplate="SpecialPowerGDI_SpaceCommandDropPods" />
+      <PlayerPowerManager id="6142DEB1" SpecialPowerTemplate="SpecialPowerGDI_SpaceCommandShockwaveArtillery" />
+      <PlayerPowerManager id="17321CD7" SpecialPowerTemplate="SpecialPower_SummonGDIKodiak" />
+      <PlayerPowerManager id="0C280A57" SpecialPowerTemplate="SpecialPower_SupersonicAirAttack" />
+      <PlayerPowerManager id="3FB94CEC" SpecialPowerTemplate="SpecialPower_MjolnirStrike" />
+      <PlayerPowerManager id="A6809740" SpecialPowerTemplate="SpecialPowerIonCannonControlIonCannon" />
+      <PlayerPowerManager id="E59DAA48" SpecialPowerTemplate="SpecialPowerCloneObjectSelect" />
+      <PlayerPowerManager id="AE9EDE42" SpecialPowerTemplate="SpecialPowerCloneObjectSpawn" />
+      <PlayerPowerManager id="67848943" SpecialPowerTemplate="SpecialPowerDispatchRadarJammingMissile" />
+      <PlayerPowerManager id="E8FE6567" SpecialPowerTemplate="SpecialPowerCallSpyPlane" />
+      <PlayerPowerManager id="69AFDC8E" SpecialPowerTemplate="SpecialPowerCallSupportTemplarDrop" />
+      <PlayerPowerManager id="D3C96EA7" SpecialPowerTemplate="SpecialPower_BurrowMines" />
+      <PlayerPowerManager id="A0A4570B" SpecialPowerTemplate="SpecialPowerRedShadowStrikeTeam" />
+      <PlayerPowerManager id="D0B2737C" SpecialPowerTemplate="SpecialPower_CloakingField" />
+      <PlayerPowerManager id="CB3687A7" SpecialPowerTemplate="SpecialPowerCallSupportPhantomArmy" />
+      <PlayerPowerManager id="2B48313D" SpecialPowerTemplate="SpecialPowerLaunchCatalystMissile" />
+      <PlayerPowerManager id="27F05251" SpecialPowerTemplate="SpecialPowerSeedTiberium" />
+      <PlayerPowerManager id="ACE73CC6" SpecialPowerTemplate="SpecialPowerTibVeinDetonation" />
+      <PlayerPowerManager id="5E9279FD" SpecialPowerTemplate="SpecialPower_SummonNODLeviathan" />
+      <PlayerPowerManager id="383C564C" SpecialPowerTemplate="SpecialPower_Redemption" />
+      <PlayerPowerManager id="03AF1DF6" SpecialPowerTemplate="SpecialPowerAirDispersion" />
+      <PlayerPowerManager id="DA07988E" SpecialPowerTemplate="SpecialPowerComputerCounterMeasures" />
+      <PlayerPowerManager id="86FFE70A" SpecialPowerTemplate="SpecialPowerNuclearMissile" />
+      <PlayerPowerManager id="4FB725ED" SpecialPowerTemplate="SpecialPowerAlienRepairDrones" />
+      <PlayerPowerManager id="D755B69F" SpecialPowerTemplate="SpecialPowerAlienIchorPod" />
+      <PlayerPowerManager id="B314E0C9" SpecialPowerTemplate="SpecialPower_SpectralScan" />
+      <PlayerPowerManager id="13D6F5E7" SpecialPowerTemplate="SpecialPower_TiberiumVibrationScan" />
+      <PlayerPowerManager id="296C41CC" SpecialPowerTemplate="SpecialPower_Swarm" />
+      <PlayerPowerManager id="14AFB35E" SpecialPowerTemplate="SpecialPower_LightningSpike" />
+      <PlayerPowerManager id="144229D3" SpecialPowerTemplate="SpecialPower_CrystalShield" />
+      <PlayerPowerManager id="C6559DF6" SpecialPowerTemplate="SpecialPower_PhaseField" />
+      <PlayerPowerManager id="7062062C" SpecialPowerTemplate="SpecialPower_AlienSeedTiberium" />
+      <PlayerPowerManager id="88F52C97" SpecialPowerTemplate="SpecialPower_WormHole" />
+      <PlayerPowerManager id="8A7B79FC" SpecialPowerTemplate="SpecialPower_SummonMothership" />
+      <PlayerPowerManager id="953883B2" SpecialPowerTemplate="SpecialPower_TemporalWormhole" />
+      <PlayerPowerManager id="C3EFBE2D" SpecialPowerTemplate="SpecialPower_AlienBlinkPods" />
+      <PlayerPowerManager id="18C249D7" SpecialPowerTemplate="SpecialPower_IonSuperstorm" />
+      <PlayerPowerManager id="952A1F92" SpecialPowerTemplate="SpecialPower_OverlordsWrathWeapon" />
+      <PlayerPowerManager id="F7A39447" SpecialPowerTemplate="SpecialPower_RiftGeneratorWeapon" />
+      <PlayerPowerManager id="ModuleTag_FSC_GDIOffensiveCrawler" SpecialPowerTemplate="SpecialPower_FSC_SpawnGDIOffensiveCrawler" />
+      <PlayerPowerManager id="ModuleTag_FSC_GDIDefensiveCrawler" SpecialPowerTemplate="SpecialPower_FSC_SpawnGDIDefensiveCrawler" />
+      <PlayerPowerManager id="ModuleTag_FSC_GDISupportCrawler" SpecialPowerTemplate="SpecialPower_FSC_SpawnGDISupportCrawler" />
+      <PlayerPowerManager id="ModuleTag_FSC_NODOffensiveCrawler" SpecialPowerTemplate="SpecialPower_FSC_SpawnNODOffensiveCrawler" />
+      <PlayerPowerManager id="ModuleTag_FSC_NODDefensiveCrawler" SpecialPowerTemplate="SpecialPower_FSC_SpawnNODDefensiveCrawler" />
+      <PlayerPowerManager id="ModuleTag_FSC_NODSupportCrawler" SpecialPowerTemplate="SpecialPower_FSC_SpawnNODSupportCrawler" />
+      <PlayerPowerManager id="ModuleTag_FSC_FreeGDIOffensiveCrawler" SpecialPowerTemplate="SpecialPower_FSC_FreeGDIOffensiveCrawler" />
+      <PlayerPowerManager id="ModuleTag_FSC_FreeGDIDefensiveCrawler" SpecialPowerTemplate="SpecialPower_FSC_FreeGDIDefensiveCrawler" />
+      <PlayerPowerManager id="ModuleTag_FSC_FreeGDISupportCrawler" SpecialPowerTemplate="SpecialPower_FSC_FreeGDISupportCrawler" />
+      <PlayerPowerManager id="ModuleTag_FSC_FreeNODOffensiveCrawler" SpecialPowerTemplate="SpecialPower_FSC_FreeNODOffensiveCrawler" />
+      <PlayerPowerManager id="ModuleTag_FSC_FreeNODDefensiveCrawler" SpecialPowerTemplate="SpecialPower_FSC_FreeNODDefensiveCrawler" />
+      <PlayerPowerManager id="ModuleTag_FSC_FreeNODSupportCrawler" SpecialPowerTemplate="SpecialPower_FSC_FreeNODSupportCrawler" />
+      <PlayerPowerManager id="ModuleTag_Manager_SpecialPowerGDI_SpaceCommandRaiderPods" SpecialPowerTemplate="FSC_SpecialPowerGDI_SpaceCommandRaiderPods" />
+      <PlayerPowerManager id="ModuleTag_Manager_SpecialPowerGDIRainingMammoths" SpecialPowerTemplate="FSC_SpecialPowerGDIRainingMammoths" />
+      <PlayerPowerManager id="ModuleTag_Manager_SpecialPowerGDIDropPodSM_GDIZoneShatterer" SpecialPowerTemplate="FSC_SpecialPowerGDIDropPodSM_GDIZoneShatterer" />
+      <PlayerPowerManager id="ModuleTag_Manager_SpecialPowerGDIJuggernautDelivery" SpecialPowerTemplate="FSC_SpecialPowerGDIJuggernautDelivery" />
+      <PlayerPowerManager id="ModuleTag_Manager_SpecialPowerNODDrillerPodSummonEiffel" SpecialPowerTemplate="FSC_SpecialPowerNODDrillerPodSummonEiffel" />
+      <PlayerPowerManager id="ModuleTag_Manager_SpecialPowerNODDrillerPodSMFaithfulLiberators" SpecialPowerTemplate="FSC_SpecialPowerNODDrillerPodSMFaithfulLiberators" />
+      <PlayerPowerManager id="ModuleTag_Manager_SpecialPowerNODDrillerPodSummonFlameTank" SpecialPowerTemplate="FSC_SpecialPowerNODDrillerPodSummonFlameTank" />
+      <PlayerPowerManager id="ModuleTag_Manager_SpecialPowerNODDrillerPodSummonMantis" SpecialPowerTemplate="FSC_SpecialPowerNODDrillerPodSummonMantis" />
+      <PlayerPowerManager id="ModuleTag_Manager_SpecialPowerNODDrillerPodSummonStealthTank_EP1" SpecialPowerTemplate="FSC_SpecialPowerNODDrillerPodSummonStealthTank_EP1" />
+      <PlayerPowerManager id="ModuleTag_Manager_SpecialPowerNODDrillerPodSummonPurifier" SpecialPowerTemplate="FSC_SpecialPowerNODDrillerPodSummonPurifier" />
+    </Behaviors>
+    <AI>
+      <AIUpdate id="12FA48BA" AutoAcquireEnemiesWhenIdle="NO" StopChaseDistance="500" HoldGroundCloseRangeDistance="0" MinCowerTime="0s" MaxCowerTime="0s" RampageTime="0s" BurningDeathTime="0s" TimeToEjectPassengersOnRampage="0" ComboLocomotorSet="NORMAL" ComboLocoAttackDistance="80" IdleTargetTime="0s" MaxCombineChildren="1" SpawnOffsetRadius="0" StandGround="False" CanAttackWhileContained="False" RampageRequiresAflame="False" FadeOnPortals="False" />
+    </AI>
+    <Body>
+      <HighlanderBody id="B313F576" MaxHealth="1" MaxHealthDamaged="0" MaxHealthReallyDamaged="0" InitialHealth="-1" RecoveryTime="0" DodgePercent="0" EnteringDamagedTransitionTime="0s" EnteringReallyDamagedTransitionTime="0s" GrabFX="" GrabDamage="200" HealingBuffFX="" DamagedAttributeModifier="" ReallyDamagedAttributeModifier="" CheerRadius="200" BurningDeathFX="" UseDefaultDamageSettings="True" RemoveUpgradesOnDeath="False" BurningDeathBehavior="False" />
+    </Body>
+  </GameObject>
+</AssetDeclaration>

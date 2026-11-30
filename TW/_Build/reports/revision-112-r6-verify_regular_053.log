@@ -1,0 +1,48 @@
+{
+  "build": "compile-112-005",
+  "regular_roots": {
+    "FSC_GDIRhino": {
+      "kind": "NeededUpgrade",
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry"
+    },
+    "FSC_GDIThunderhead": {
+      "kind": "NeededUpgrade",
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry"
+    },
+    "FSC_NODIndra": {
+      "kind": "NeededUpgrade",
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry"
+    },
+    "FSC_NODUnderminer": {
+      "kind": "NeededUpgrade",
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry"
+    },
+    "FSC_NODWidow": {
+      "kind": "NeededUpgrade",
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle"
+    },
+    "FSC_AlienPhantasm": {
+      "kind": "RequiredObject",
+      "gate": "AlienSignalTransmitter"
+    },
+    "FSC_AlienShardWalker": {
+      "kind": "RequiredObject",
+      "gate": "AlienSignalTransmitter"
+    }
+  },
+  "menus_verified": 20,
+  "crane_defenses": [
+    "GDITerraformingStation",
+    "NODObelisk",
+    "AlienStormColumn"
+  ],
+  "excluded": [
+    "Slingshot",
+    "Prodigy",
+    "Awakened",
+    "Firehawk Mk.II",
+    "Vertigo SXII"
+  ],
+  "scrin_ship_variants": "not added; overlapping native roles; optional decision pending",
+  "runtime_tested": false
+}

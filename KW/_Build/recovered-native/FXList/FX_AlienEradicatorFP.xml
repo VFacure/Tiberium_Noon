@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXList
+		id="FX_AlienEradicatorFP"
+		CullTracking="0s"
+		CullTrackingMin="0"
+		CullTrackingMax="0"
+		PlayEvenIfShrouded="False"
+		Tailorable="False">
+		<NuggetList>
+			<DynamicDecal
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Decal="FXAlienFP2"
+				Shader="ALPHA"
+				Size="20"
+				OpacityStart="0"
+				OpacityPeak="1"
+				OpacityEnd="0"
+				OpacityFadeTimeOne="0s"
+				OpacityFadeTimeTwo="4s"
+				OpacityPeakTime="1s"
+				StartingDelay="0s"
+				Lifetime="15s"
+				OrientToObject="True">
+				<Color
+					R="1"
+					G="1"
+					B="1" />
+				<Offset
+					x="0"
+					y="0" />
+			</DynamicDecal>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="AlienFootprintDust_Large"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="True"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ViewShake
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Type="SUBTLE" />
+			<Sound
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Value="ALI_Eradicator_Footstep" />
+		</NuggetList>
+	</FXList>
+</AssetDeclaration>

@@ -1,0 +1,66 @@
+{
+  "build": "compile-112-055",
+  "checks": [
+    {
+      "check": "control: the alias recipe reproduces the 052 archive mod_l byte for byte",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mod_l: same entries, in the same order, as the 053 mod stream",
+      "passed": true,
+      "detail": "26298 vs 26298"
+    },
+    {
+      "check": "mod_l: every entry carries the mod stream hashes, references and name",
+      "passed": true,
+      "detail": "0 mismatches []"
+    },
+    {
+      "check": "mod_l: every payload empty (alias only)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mod_l: header loader sizes equal the mod stream header",
+      "passed": true,
+      "detail": "{\"binary_bytes\": [448878926, 448878926], \"max_binary\": [1456768, 1456768], \"max_relo\": [46572, 46572], \"max_imp\": [5296, 5296]}"
+    },
+    {
+      "check": "mod_l: references mod.manifest, global.manifest and static.manifest",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mod_l: version file is _L",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mod_l: contains ArmorTemplate:FSC_GenericWalkerArmor_GDIMastodon (missing in 053)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mod_l: the entries that change versus deployed 053 are the round-6 assets only (119 = 118 stale + 1 missing)",
+      "passed": true,
+      "detail": "119 changed"
+    },
+    {
+      "check": "archive: only data/mod_l.* differs from 053; data/mod.*, scripts, ini, art and the 43 maps identical",
+      "passed": true,
+      "detail": "['data/mod_l.bin', 'data/mod_l.imp', 'data/mod_l.manifest', 'data/mod_l.relo']"
+    },
+    {
+      "check": "runtime: project-root addon BIG is the 053 or the 055 build",
+      "passed": true,
+      "detail": "a4da05eecb9f8136"
+    }
+  ],
+  "passed": true,
+  "failed": [],
+  "runtime_tested": false,
+  "mod_l_entries_fixed": 119,
+  "archive": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\ai-candidates\\compile-112-055.big",
+  "archive_sha256": "a4da05eecb9f8136725d2f04887268396b91eae77f5cdc3097123feee24b5c1d"
+}

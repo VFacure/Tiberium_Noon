@@ -1,0 +1,256 @@
+<?xml version="1.0"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <GameObject id="FSC_NODCobra" KindOf="SELECTABLE CAN_ATTACK CAN_CAST_REFLECTIONS AIRCRAFT PRELOAD NO_COLLIDE SCORE ATTACK_NEEDS_LINE_OF_SIGHT PRODUCED_AT_HELIPAD HIDE_IF_FOGGED VEHICLE ASSAULT_AIRCRAFT LINE_OF_SIGHT_IGNORES_BUILDINGS CAN_BE_FAVORITE_UNIT" Description="Desc:FSC_Unit_NODCobra" TypeDescription="Type:FSC_NODCobra" RadarPriority="UNIT" BuildCompletion="APPEARS_AT_RALLY_POINT" FenceWidth="0" FenceXOffset="0" RemoveTerrainRadius="0" EmotionRange="0" PlacementViewAngle="0d" BuildFadeInOnCreateTimeSeconds="0s" FactoryExitWidth="0" FactoryExtraBibWidth="0" Side="NOD" EditorName="NODCobra" EditorSorting="UNIT" BountyValue="0" BuildTime="16" BuildFadeInOnCreateTime="0" EnergyProduction="0" EnergyBonus="0" CommandSet="FSC_NODCobraCommandSet" SelectPortrait="FSC_Portrait_NODCobra" ButtonImage="FSC_Portrait_NODCobra" VoicePriority="175" MinZIncreaseForVoiceMoveToHigherGround="-1" CrowdResponse="" CampnessValue="0" CampnessValueRadius="600" Scale="1" HealthBoxScale="1.5" HealthBoxHeightOffset="30" OcclusionDelay="0" LiveCameraPitch="0" FormationWidth="1" FormationDepth="1" InstanceScaleFuzziness="0" ThreatRadius="-1" RamPower="0" RamZMult="1" ShockwaveResistance="100" CommandPoints="100" CommandPointBonus="0" VoiceAttackChargeTimeout="0" MaxDistanceForEngaged="0" EngagedStateTimeout="0" ThreatLevel="1" SlopeLimitIndex="0" PathfindDiameter="-1" SupplyOverride="0" DisplayMeleeDamage="-1" DisplayRangedDamage="-1" HeroSortOrder="2147483647" FiringArc="360" CamouflageDetectionMultiplier="1" SelectionPriority="2147483647" ProductionQueueType="AIRCRAFT" BuildPlacementTypeFlag="INVALID" BuildOnRequiredObjectKindOf="" UnitCategory="AIRCRAFT" WeaponCategory="NONE" HasFiredRecentlyTime="2s" UnitTypeIcon="" ReinvisibilityDelay="7s" CaptureTime="0s" BuildCost="1600" RefundValue="0" ThreatValue="0" MaxSimultaneousOfType="0" TransportSlotCount="1" IsTrainable="True" IsForbidden="False" IsPrerequisite="False" IsGrabbable="False" IsHarvestable="False" StructureRubbleHeight="0" ForceLuaRegistration="False" ShowHealthInSelectionDecal="False" KeepSelectableWhenDead="False" IsAutoBuilt="False" CanPathThroughGates="True" ShouldClearShotsOnIdle="False" BuildInProximityToSamePlayerStucture="True">
+    <DisplayName>Name:FSC_NODCobra</DisplayName>
+    <ArmorSet Armor="GenericAircraftArmor" DamageFX="VehicleDamageFX" Conditions="" />
+    <LocomotorSet Speed="10" Condition="TAXIING" Locomotor="BasicHelicopterTaxiLocomotor" />
+    <LocomotorSet Speed="160" Condition="NORMAL" Locomotor="FSC_NODCobraLocomotor" />
+    <SkirmishAIInformation BaseBuildingLocation="FRONT" ConquerMetricsOverrideDamageType="UNDEFINED" ConquerMetricsOverrideAntiMask="ANTI_GROUND" UnitBuilderStandardCombatUnit="True" />
+    <Draws>
+      <ScriptedModelDraw id="50DF2C46" InitialRecoilSpeed="5" MaxRecoilDistance="2" RecoilDamping="2" RecoilSettleSpeed="2" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" ExtraPublicBone="FXWeapon01 NAD_Gun_A NAD_Gun_B NAD_Engine_L NAD_Engine_R" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="True" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False" SetAnimsToLastFrameOnConstructionComplete="True">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FSC_NUM_AIRCRAFTD_SKN" ExtraMesh="False" />
+          <WeaponFireFXBone WeaponSlotID="1" WeaponSlotType="PRIMARY_WEAPON" BoneName="FXWeapon01" />
+          <WeaponRecoilBone WeaponSlotID="1" WeaponSlotType="PRIMARY_WEAPON" BoneName="FXWeapon01" />
+          <WeaponLaunchBone WeaponSlotID="1" WeaponSlotType="PRIMARY_WEAPON" BoneName="FXWeapon01" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="Venomexhaust" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_R" FXParticleSystemTemplate="Venomexhaust" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="ROOTTRANSFORM" FXParticleSystemTemplate="FSC_GDIHoverDust_Small" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="ROOTTRANSFORM" FXParticleSystemTemplate="FSC_GDIHoverRocks_Small" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <Turret TurretNameKey="NAD_Gun_A" TurretArtAngle="0d" TurretPitch="NAD_Gun_B" TurretArtPitch="0d" TurretID="1" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="FORMATION_PREVIEW" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FSC_NUM_AIRCRAFTD_FP" ExtraMesh="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DYING USER_14" PortraitImage="" ButtonImage="" RetainSubObjects="False" />
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="REALLYDAMAGED USER_14" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FSC_NUM_AIRCRAFTD_EP_SKN" ExtraMesh="False" />
+          <Texture Original="FSC_NUM_AircraftD" New="FSC_NUM_AircraftD_D" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="Venomexhaust" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_R" FXParticleSystemTemplate="Venomexhaust" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="VenomDamagedFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="VenomDamagedSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="ROOTTRANSFORM" FXParticleSystemTemplate="FSC_GDIHoverDust_Small" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="ROOTTRANSFORM" FXParticleSystemTemplate="FSC_GDIHoverRocks_Small" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DAMAGED USER_14" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FSC_NUM_AIRCRAFTD_EP_SKN" ExtraMesh="False" />
+          <Texture Original="FSC_NUM_AircraftD" New="FSC_NUM_AircraftD_D" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="Venomexhaust" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_R" FXParticleSystemTemplate="Venomexhaust" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="VenomDamagedSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="ROOTTRANSFORM" FXParticleSystemTemplate="FSC_GDIHoverDust_Small" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="ROOTTRANSFORM" FXParticleSystemTemplate="FSC_GDIHoverRocks_Small" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_14" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FSC_NUM_AIRCRAFTD_EP_SKN" ExtraMesh="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DYING" PortraitImage="" ButtonImage="" RetainSubObjects="False" />
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="REALLYDAMAGED" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FSC_NUM_AIRCRAFTD_SKN" ExtraMesh="False" />
+          <Texture Original="FSC_NUM_AircraftD" New="FSC_NUM_AircraftD_D" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="Venomexhaust" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_R" FXParticleSystemTemplate="Venomexhaust" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="VenomDamagedFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="VenomDamagedSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="ROOTTRANSFORM" FXParticleSystemTemplate="FSC_GDIHoverDust_Small" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="ROOTTRANSFORM" FXParticleSystemTemplate="FSC_GDIHoverRocks_Small" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DAMAGED" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FSC_NUM_AIRCRAFTD_SKN" ExtraMesh="False" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="Venomexhaust" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_R" FXParticleSystemTemplate="Venomexhaust" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="VenomDamagedSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="ROOTTRANSFORM" FXParticleSystemTemplate="FSC_GDIHoverDust_Small" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="ROOTTRANSFORM" FXParticleSystemTemplate="FSC_GDIHoverRocks_Small" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <AnimationState ParseCondStateType="PARSE_DEFAULT" Flags="RESTART_ANIM_WHEN_COMPLETE" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUM_AIRCRAFTD_AIDA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="90" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="MOVING TURN_LEFT_HIGH_SPEED" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUM_AIRCRAFTD_TRNL" AnimationMode="LOOP" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="FSC_NODAircraft_HoverFlamesB" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_R" FXParticleSystemTemplate="FSC_NODAircraft_HoverFlamesB" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="MOVING TURN_RIGHT_HIGH_SPEED" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUM_AIRCRAFTD_TRNR" AnimationMode="LOOP" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="FSC_NODAircraft_HoverFlamesB" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_R" FXParticleSystemTemplate="FSC_NODAircraft_HoverFlamesB" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="MOVING TURN_LEFT" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUM_AIRCRAFTD_TRNL" AnimationMode="LOOP" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="FSC_NODAircraft_HoverFlamesB" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_R" FXParticleSystemTemplate="FSC_NODAircraft_HoverFlamesB" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="MOVING TURN_RIGHT" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUM_AIRCRAFTD_TRNR" AnimationMode="LOOP" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="FSC_NODAircraft_HoverFlamesB" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_R" FXParticleSystemTemplate="FSC_NODAircraft_HoverFlamesB" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="MOVING BACKING_UP" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUM_AIRCRAFTD_RVRS" AnimationMode="LOOP" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="ACCELERATE" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUM_AIRCRAFTD_ACLA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="FSC_NODAircraft_HoverFlamesB" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_R" FXParticleSystemTemplate="FSC_NODAircraft_HoverFlamesB" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DECELERATE" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUM_AIRCRAFTD_DCLA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="LANDING" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUM_AIRCRAFTD_LNDA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="COMING_OUT_OF_FACTORY" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUM_AIRCRAFTD_TKFA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="TAKING_OFF" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUM_AIRCRAFTD_TKFA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="MOVING REALLYDAMAGED" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUM_AIRCRAFTD_MOVD" AnimationMode="LOOP" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="FSC_NODAircraft_HoverFlamesB" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_R" FXParticleSystemTemplate="FSC_NODAircraft_HoverFlamesB" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="REALLYDAMAGED" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUM_AIRCRAFTD_AIDD" AnimationMode="LOOP" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="MOVING" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUM_AIRCRAFTD_MOVA" AnimationMode="LOOP" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <ParticleSysBone BoneName="NAD_Engine_L" FXParticleSystemTemplate="FSC_NODAircraft_HoverFlamesB" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NAD_Engine_R" FXParticleSystemTemplate="FSC_NODAircraft_HoverFlamesB" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+      </ScriptedModelDraw>
+      <SpotlightDraw id="F591F97E" InitialRecoilSpeed="2" MaxRecoilDistance="0.4" RecoilDamping="3" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" AttachToBoneInAnotherModule="BONE_CHASSIS" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="False" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False" SetAnimsToLastFrameOnConstructionComplete="True" RefreshTime="2s" SweepTime="1s" AlwaysOn="False">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DMesh:FXSPOTLIGHT" ExtraMesh="False" />
+        </ModelConditionState>
+      </SpotlightDraw>
+    </Draws>
+    <Behaviors>
+      <AttributeModifierPoolUpdate id="513BC476" />
+      <SquishCollide id="8CCB269A" CrushAnimTime="1s" CrushKillDelay="0.5s" UseDirectionCheck="True" />
+      <FireWeaponWhenDead id="DDED328F" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" DelayTime="0s" DeathWeapon="CatalystInfantryDeathWeapon" FocusFireKindOfFlag="" InitiallyActive="True" ActiveDuringConstruction="False" ContinueToBezierDestination="False">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="CATALYST" DeathTypesForbidden="" />
+      </FireWeaponWhenDead>
+      <AutoHealBehavior id="C07BF5C0" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" HealingAmount="100" HealingDelay="0.5s" StartHealingDelay="1s" Radius="0" KindOf="" HealFXList="" SpawnFXList="" RespawnMinimumDelay="0s" InitiallyActive="False" AffectsWholePlayer="False" AffectsContained="False" HealOnlyIfNotUnderAttack="False" HealOnlyIfNotInCombat="False" HealOnlyOthers="False" NonStackable="False" RespawnNearbyHordeMembers="False">
+        <TriggeredBy>Upgrade_Veterancy_HEROIC</TriggeredBy>
+      </AutoHealBehavior>
+      <AttributeModifierUpgrade id="AA36A1AA" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AttributeModifier="Modifier_MultifunctionUpgradeCenterSpeed">
+        <TriggeredBy>Upgrade_MultifunctionUpgradeCenterSpeed</TriggeredBy>
+      </AttributeModifierUpgrade>
+      <AttributeModifierUpgrade id="81C6F752" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AttributeModifier="Modifier_MultifunctionUpgradeCenterDamage">
+        <TriggeredBy>Upgrade_MultifunctionUpgradeCenterDamage</TriggeredBy>
+      </AttributeModifierUpgrade>
+      <AttributeModifierUpgrade id="E35F7EC4" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AttributeModifier="Modifier_MultifunctionUpgradeCenterArmor">
+        <TriggeredBy>Upgrade_MultifunctionUpgradeCenterArmor</TriggeredBy>
+      </AttributeModifierUpgrade>
+      <StancesBehavior id="54CA416E" StanceTemplate="Generic" />
+      <LevelUpUpgrade id="A92BDFEA" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" LevelsToGain="1" LevelCap="4" DoFlash="True">
+        <TriggeredBy>Upgrade_ProductionVeterancy_VETERAN</TriggeredBy>
+      </LevelUpUpgrade>
+      <LevelUpUpgrade id="5C3F216A" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" LevelsToGain="2" LevelCap="4" DoFlash="True">
+        <TriggeredBy>Upgrade_ProductionVeterancy_ELITE</TriggeredBy>
+      </LevelUpUpgrade>
+      <LevelUpUpgrade id="379F3CE2" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" LevelsToGain="3" LevelCap="4" DoFlash="True">
+        <TriggeredBy>Upgrade_ProductionVeterancy_HEROIC</TriggeredBy>
+      </LevelUpUpgrade>
+      <InvisibilityUpdate id="3BD7F2F5" Options="" UpdatePeriod="0.5s" BroadcastRange="0" OpacityMin="40%" OpacityMax="100%">
+        <InvisibilityNugget ForbiddenConditions="PREATTACK_A FIRING_A FIRING_OR_PREATTACK_A RELOADING_A PREATTACK_B FIRING_B FIRING_OR_PREATTACK_B RELOADING_B PREATTACK_C FIRING_C FIRING_OR_PREATTACK_C RELOADING_C USING_WEAPON_A USING_WEAPON_B USING_WEAPON_C" ForbiddenConditionExceptions="" ForbiddenWeaponSets="" ForbiddenStatus="IS_FIRING_WEAPON USING_ABILITY IS_AIMING_WEAPON SPECIAL_ABILITY_PACKING_UNPACKING_OR_USING" CamouflageLevel="0" InvisibilityType="STEALTH" Options="" EnteringStealthFX="" LeavingStealthFX="" HintDetectableStates="IS_ATTACKING" NoStealthForAttackWindow="0s" />
+        <RequiresUpgrade>Upgrade_CloakingFieldInvisibility</RequiresUpgrade>
+      </InvisibilityUpdate>
+      <StealthUpgrade id="F2B9DFBE" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True">
+        <TriggeredBy>Upgrade_CloakingFieldInvisibility</TriggeredBy>
+      </StealthUpgrade>
+      <TemporarilyDefectUpdate id="3473AFD2" DefectionFrameCount="300" />
+      <WeaponSetUpdate id="73AD6BEC">
+        <WeaponSlotTurret ID="1" InterleavedStyle="INTERLEAVE_RANDOM" WeaponChoiceCriteria="PREFER_MOST_DAMAGE" AllowInterleavedFiring="False">
+          <Weapon Ordering="PRIMARY_WEAPON" Template="FSC_NODCobraCannon" Upgrade="" ObjectStatus="" IsPlayerUpgradePermanent="False" />
+          <Weapon Ordering="PRIMARY_WEAPON" Template="FSC_NODCobraCannon_IgnitorRounds" Upgrade="" ObjectStatus="WEAPON_UPGRADED_01" IsPlayerUpgradePermanent="False" />
+          <TurretSettings TurretTurnRate="200" TurretPitchRate="40" MinimumPitch="-90d" PitchHeight="50%" ControlledWeaponSlots="" MinIdleScanTime="1s" MaxIdleScanTime="5s" MinIdleScanAngle="0" MaxIdleScanAngle="90" MaxDeflectionClockwise="90d" MaxDeflectionAntiClockwise="90d" NaturalTurretAngle="0d" AllowsPitch="True" RecenterWhenOutOfTurnRange="True">
+            <TurretAITargetChooserData IdleScanDelay="0.8s" ReacquireDelay="5s" StartupDelay="0s" SympathyRange="25" CheckVisionRange="False" CanPickDynamicTargets="True" RotateToTargetWhenAiming="True" CanAutoAcquireNonAutoAcquirable="False" TargetingCompareList="DefaultTurretTargetingCompareList" ActiveWhenPerformingSpecialAbility="False" CanAcquireDynamicIfAssignedOutOfRange="False" CanPickTargetsOutOfTurretAngle="False" />
+          </TurretSettings>
+        </WeaponSlotTurret>
+      </WeaponSetUpdate>
+      <LaserState id="14BDCE42" LaserId="1" />
+      <Physics id="C2B69CF1" MaxXRotationVelocity="360" MaxYRotationVelocity="360" MaxZRotationVelocity="360" GravityMultiplier="1" ShockStunnedTimeLow="5" ShockStunnedTimeHigh="10" ShockStandingTime="5" FirstHeight="1.3" SecondHeight="1.3" FirstPercentIndent="33%" SecondPercentIndent="66%" BounceCount="2" BounceDistance="5" BounceFirstHeight="1.3" BounceSecondHeight="1.3" BounceFirstPercentIndent="33%" BounceSecondPercentIndent="66%" GroundHitFX="" GroundBounceFX="" FirstPercentHeight="33%" SecondPercentHeight="66%" CurveFlattenMinDist="0" TumbleRandomly="False" AllowBouncing="False" KillWhenRestingOnGround="False" OrientToFlightPath="False" IgnoreTerrainHeight="False" />
+      <ProductionUpdate id="ED4A53AD" MaxQueueEntries="1" NumDoorAnimations="0" DoorOpeningTime="0s" DoorOpeningTimeMetaUnit="0s" DoorWaitOpenTime="0s" DoorCloseTime="0s" ConstructionCompleteDuration="0" DisabledTypesToProcess="" UnitInvulnerableTime="0" SpecialPrepModelconditionTime="0" BonusForType="" SpeedBonusAudioLoop="" Type="INVALID" ProductionTimeDelayScalar="0s" GiveNoXP="False" VeteranUnitsFromVeteranFactory="False" SetBonusModelConditionOnSpeedBonus="False" SecondaryQueue="False" IgnorePreReqs="False" />
+      <SlowDeath id="73542D4A" SinkRate="0.5" ProbabilityModifier="10" ModifierBonusPerOverkillPercent="0%" SinkDelay="0s" SinkDelayVariance="0s" DestructionDelay="0.01s" DestructionDelayVariance="0s" DecayBeginTime="0s" FlingForce="0" FlingForceVariance="0" FlingPitch="0d" FlingPitchVariance="0d" DeathFlags="" FadeTime="0s" FadeDelay="0s" DeathTypes="" DeathObjectStatusBits="" ShadowWhenDead="False" Fade="False">
+        <OCL Type="INITIAL">
+          <OCL>FSC_OCL_NODCobraDebris</OCL>
+        </OCL>
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="TOPPLED" />
+      </SlowDeath>
+      <FXListBehavior id="C74C39D8">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="" />
+        <Event Index="onDeath" FX="FX_GDIAirVehicleExplode" MinThreshold="0" MaxThreshold="0" Direction="Default" OrientToObject="True" ForceUseDoFXObj="False" />
+      </FXListBehavior>
+      <StatusBitsUpgrade id="9DBD30A9" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" StatusToSet="WEAPON_UPGRADED_01" StatusToClear="" ApplyToContained="False">
+        <TriggeredBy>Upgrade_FirestormIgnition</TriggeredBy>
+      </StatusBitsUpgrade>
+      <AudioLoopUpgrade id="D7691FC8" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" SoundToPlay="AudioEvent:FSC_NOD_IgnitorRounds_Upgrade" KillAfterMS="0">
+        <TriggeredBy>Upgrade_FirestormIgnition</TriggeredBy>
+      </AudioLoopUpgrade>
+      <StatusBitsUpgrade id="FAC37B32" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" StatusToSet="WEAPON_UPGRADED_03" StatusToClear="" ApplyToContained="False">
+        <TriggeredBy>Upgrade_Veterancy_HEROIC</TriggeredBy>
+      </StatusBitsUpgrade>
+      <AttributeModifierUpgrade id="1B0A642F" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AttributeModifier="FSC_AttributeModifier_NODAircraftEPPlatingArmorEffect">
+        <TriggeredBy>Upgrade_FSC_NODElectromagneticPlating</TriggeredBy>
+      </AttributeModifierUpgrade>
+      <AudioLoopUpgrade id="6F0870D0" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" SoundToPlay="AudioEvent:FSC_NOD_ElectromagneticPlating_Upgrade" KillAfterMS="0">
+        <TriggeredBy>Upgrade_FSC_NODElectromagneticPlating</TriggeredBy>
+      </AudioLoopUpgrade>
+      <ModelConditionUpgrade id="4407672D" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AddConditionFlags="USER_14" RemoveConditionFlags="" AddTempConditionFlag="TOPPLED" TempConditionTime="0s">
+        <TriggeredBy>Upgrade_FSC_NODElectromagneticPlating</TriggeredBy>
+      </ModelConditionUpgrade>
+      <GrantUpgradeCreate id="ModuleTag_FSC_Ready" UpgradeToGrant="Upgrade_FSC_Ready" />
+      <OCLUpdate id="ModuleTag_FR_AIControllerSeed" OCL="OCL_FR_InitControllerNOD" MinDelay="1000" MaxDelay="3000" Amount="1" />
+    </Behaviors>
+    <AI>
+      <JetAIUpdate id="B27BFE0A" AutoAcquireEnemiesWhenIdle="YES" StopChaseDistance="500" HoldGroundCloseRangeDistance="0" MinCowerTime="0s" MaxCowerTime="0s" RampageTime="0s" BurningDeathTime="0s" TimeToEjectPassengersOnRampage="0" ComboLocomotorSet="NORMAL" ComboLocoAttackDistance="80" IdleTargetTime="0s" MaxCombineChildren="1" SpawnOffsetRadius="0" StandGround="False" CanAttackWhileContained="False" RampageRequiresAflame="False" FadeOnPortals="False" OutOfAmmoDamagePerSecond="0%" OutOfAmmoDamageDelay="0s" TakeoffSpeedForMaxLift="100%" TakeoffPause="0" MinHeight="0" ParkingOffset="0" SneakyOffsetWhenAttacking="0" AttackLocomotorType="NORMAL" AttackLocomotorPersistTime="0" AttackersMissPersistTime="0" ReturnForAmmoLocomotorType="NORMAL" ReturnToBaseIdleTime="0" UseForOutOfAmmoCheck="" NeedsRunway="False" ReturnToBaseWhenVictimDead="False" KeepsParkingSpaceWhenAirborne="False" CirclesForAttack="False">
+        <UnitAITargetChooserData IdleScanDelay="0.8s" ReacquireDelay="5s" StartupDelay="0s" SympathyRange="200" CheckVisionRange="False" CanPickDynamicTargets="True" RotateToTargetWhenAiming="True" CanAutoAcquireNonAutoAcquirable="False" TargetingCompareList="DefaultTargetingCompareList" />
+        <LockonInfo LockonTime="0" LockonInitialDist="100" LockonFreq="0.5" LockonAngleSpin="720d" LockonBlinky="False" />
+      </JetAIUpdate>
+    </AI>
+    <Body>
+      <ActiveBody id="A5C3EB8A" MaxHealth="3400" MaxHealthDamaged="0" MaxHealthReallyDamaged="0" InitialHealth="-1" RecoveryTime="0" DodgePercent="0" EnteringDamagedTransitionTime="0s" EnteringReallyDamagedTransitionTime="0s" GrabFX="" GrabDamage="200" HealingBuffFX="" DamagedAttributeModifier="" ReallyDamagedAttributeModifier="" CheerRadius="200" BurningDeathFX="" SecondChanceUpgrade="" SecondChanceHeal="0" UseDefaultDamageSettings="True" RemoveUpgradesOnDeath="False" BurningDeathBehavior="False" />
+    </Body>
+    <ClientBehaviors>
+      <ModelConditionAudioLoopClientBehavior id="53658098">
+        <ModelConditionSound Sound="AudioEvent:FSC_Generic_AircraftMoveLoop" RequiredFlags="MOVING" ExcludedFlags="DYING DECELERATE" />
+        <ModelConditionSound Sound="AudioEvent:FSC_Generic_AircraftIdleLoop" RequiredFlags="FLYING" ExcludedFlags="MOVING DYING" />
+      </ModelConditionAudioLoopClientBehavior>
+      <ModelConditionAudioLoopClientBehavior id="25CD74CF">
+        <ModelConditionSound Sound="AudioEvent:FSC_NOD_Cobra_MoveStart" RequiredFlags="LANDING" ExcludedFlags="DYING" />
+        <ModelConditionSound Sound="AudioEvent:FSC_NOD_Cobra_MoveStart" RequiredFlags="TAKING_OFF" ExcludedFlags="DYING" />
+      </ModelConditionAudioLoopClientBehavior>
+    </ClientBehaviors>
+    <Geometry IsSmall="False">
+      <Shape Type="BOX" ContactPointGeneration="VEHICLE" MajorRadius="4.14265" MinorRadius="21.99888" Height="9" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="-2.44385" y="-0.229326" z="0" />
+      </Shape>
+      <Shape Type="BOX" ContactPointGeneration="VEHICLE" MajorRadius="13.5" MinorRadius="5.25" Height="9.6" FrontAngle="0d" Active="True" UsedForHealthBox="True" />
+    </Geometry>
+    <AudioArrayVoice>
+      <AudioEntry Sound="AudioEvent:FSC_NOD_Cobra_VoiceAttack" AudioType="voiceAttack" />
+      <AudioEntry Sound="AudioEvent:FSC_NOD_Cobra_VoiceCreate" AudioType="voiceCreated" />
+      <AudioEntry Sound="AudioEvent:FSC_NOD_Cobra_VoiceMove" AudioType="voiceMove" />
+      <AudioEntry Sound="AudioEvent:FSC_NOD_Cobra_VoiceMove" AudioType="voiceGuard" />
+      <AudioEntry Sound="AudioEvent:FSC_NOD_Cobra_VoiceMoveAttack" AudioType="voiceAttackAfterMoving" />
+      <AudioEntry Sound="AudioEvent:FSC_NOD_Cobra_VoiceRetreat" AudioType="voiceRetreatToCastle" />
+      <AudioEntry Sound="Multisound:FSC_NOD_Cobra_VoiceSelectBattleMS" AudioType="voiceSelectBattle" />
+      <AudioEntry Sound="Multisound:FSC_NOD_Cobra_VoiceSelectMS" AudioType="voiceSelect" />
+    </AudioArrayVoice>
+    <AudioArraySound>
+      <AudioEntry Sound="AudioEvent:FSC_NOD_Cobra_MoveStart" AudioType="soundMoveStart" />
+    </AudioArraySound>
+    <EvaEvents EvaEventDieOwner="UnitLost" EvaEventDamagedOwner="UnitUnderAttack" EvaEventDamagedFromShroudedSourceOwner="UnitUnderAttackFromShroudedUnit" EvaEventDamagedByFireOwner="GenericUnitBeingBurned" EvaEventSecondDamageFarFromFirstScanRange="600" EvaEventSecondDamageFarFromFirstTimeoutMS="155" EvaEventAmbushed="UnitAmbushed" EvaEnemyObjectSightedEvent="GenericEnemyUnitSighted" EvaEventDetectedEnemy="EnemyStealthUnitDiscovered" EvaEventAvailableForProduction="NewConstructionOptions" EvaEventProductionStarted="UnitConstructionStarted" EvaEventBuildOnHold="BuildOnHold" EvaEventBuildCancelled="BuildCancelled" EvaEventPromotedOwner="UnitPromoted" />
+    <ShadowInfo Type="VOLUME" Texture="" AdditionalTexture="" SizeX="0" SizeY="0" OffsetX="0" OffsetY="0" OpacityStart="0" OpacityFadeInTime="0s" OpacityPeak="1" OpacityFadeOutTime="0s" OpacityEnd="0" MaxHeight="20" SunAngle="0" OverrideLODVisibility="False" UseHouseColor="False" IsRotatingWithObject="True" LocalPlayerOnly="False" />
+    <VisionInfo VisionRange="375" ShroudClearingRange="425" VisionSide="100%" VisionRear="100%" VisionBonusTestRadius="100" VisionBonusTestSegments="8" VisionBonusPercentPerFoot="0%" MaxVisionBonusPercent="50%" MinVisionBonusPercent="-50%" />
+    <CrusherInfo CrushKnockback="0" CrushZFactor="1" MinCrushVelocityPercent="1%" CrushDecelerationPercent="0%" CrushWeapon="" CrushRevengeWeapon="" CrusherLevel="1" CrushableLevel="2" MountedCrusherLevel="255" MountedCrushableLevel="255" CrushEqualLevelProps="False" UseCrushAttack="True" CrushOnlyWhileCharging="False" CrushAllies="False" />
+    <DisplayUpgrade>Upgrade_FirestormIgnition</DisplayUpgrade>
+    <GameDependency>
+      <NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft</NeededUpgrade>
+    </GameDependency>
+  </GameObject>
+</AssetDeclaration>

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\Vinicius Facure\Desktop\Projects\Tiberium_Noon\TW\_Build\tools\verify_wolf_preview_112.py", line 14, in <module>
+    assert unit in changed and changed<={unit}|role_changes,sorted(changed-({unit}|role_changes))[:12]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ['GameObject:FSC_EmergencyRequisitionsProviderAlien', 'GameObject:FSC_EmergencyRequisitionsProviderGDI', 'GameObject:FSC_EmergencyRequisitionsProviderNOD', 'GameObject:FSC_FreeCrawlerProviderAlien', 'GameObject:FSC_FreeCrawlerProviderGDI', 'GameObject:FSC_FreeCrawlerProviderNOD', 'GameObject:FSC_GDIDefensiveCrawler', 'GameObject:FSC_GDIDefensiveCrawler_Deployed', 'GameObject:FSC_GDIOffensiveCrawler', 'GameObject:FSC_GDIOffensiveCrawler_Deployed', 'GameObject:FSC_GDISupportCrawler', 'GameObject:FSC_GDISupportCrawler_StructureAircraft']

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="N_5_5_GDIUnitCap_HardRampage_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="80">
+		<Heuristic>
+			<TimerHeuristic
+				StartTime="1500s"
+				EndTime="-1s" />
+		</Heuristic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

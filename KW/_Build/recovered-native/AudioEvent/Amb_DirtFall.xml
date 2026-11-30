@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="Amb_DirtFall"
+		Volume="25%"
+		VolumeShift="0%"
+		PerFileVolumeShift="-9.999999%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="LOWEST"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="LOOP"
+		MinRange="400"
+		MaxRange="900"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="AMBIENT">
+		<PerFilePitchShift
+			Low="-5"
+			High="5" />
+		<Delay
+			Low="3000"
+			High="10000" />
+		<Sound
+			Weight="1000">WADirt_fall_1a</Sound>
+		<Sound
+			Weight="1000">WADirt_fall_1b</Sound>
+		<Sound
+			Weight="1000">WADirt_fall_1c</Sound>
+		<Sound
+			Weight="1000">WADirt_fall_1d</Sound>
+		<Sound
+			Weight="1000">WADirt_fall_1e</Sound>
+		<Sound
+			Weight="1000">WADirt_fall_1f</Sound>
+		<Sound
+			Weight="1000">WADirt_fall_1g</Sound>
+		<Sound
+			Weight="1000">WADirt_fall_1h</Sound>
+	</AudioEvent>
+</AssetDeclaration>

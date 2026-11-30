@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="G_5_1_AlienResourceSqueeze_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<PathToTargetHeuristic
+				PathExists="True" />
+			<ResourceSqueezeHeuristic
+				PenetrabilityWeight="0.25"
+				OpponentFundsWeight="0.75">
+				<PenetrabilityHeuristic
+					AttackerKindOf=""
+					DefenderKindOf="" />
+				<OpponentFundsHeuristic />
+			</ResourceSqueezeHeuristic>
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="EconomyKillHeuristic"
+			WeightMultiplier="1"
+			TargetType="PrimaryTarget" />
+		<Tactic
+			Tactic="DefenseAvoidanceAttack"
+			TargetType="PrimaryTarget"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="3"
+				MaxUnits="5"
+				IncludeKindOf="CAN_ATTACK"
+				ExcludeKindOf=""
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="125%"
+			UnitPreferenceDefensiveModifier="100%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="AlienHiveStalkerSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="125%"
+			UnitPreferenceDefensiveModifier="100%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="AlienWraith" />
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

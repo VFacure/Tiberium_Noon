@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXList
+		id="FX_AlienZeusTiberiumBombHitBlue"
+		CullTracking="0s"
+		CullTrackingMin="0"
+		CullTrackingMax="0"
+		PlayEvenIfShrouded="False"
+		Tailorable="False">
+		<NuggetList>
+			<TerrainScorch
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Type="RANDOM"
+				Radius="25">
+				<RandomRange
+					Low="SCORCH_9"
+					High="SCORCH_16" />
+			</TerrainScorch>
+			<ViewShake
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Type="SUBTLE" />
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="XPMediumXP_Dirts"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="False"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="XPMediumXP_Dirts02"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="False"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="XPMediumXP_Smoke"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="False"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="XPMediumXP_AddBlue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="False"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="XPMediumXP_Distort"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="False"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="XPMediumXP_FlamesBlue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="False"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="XPMediumXP_FlashBlue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="False"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="XPMediumXP_Flash02Blue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="False"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<ParticleSystem
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Particle="XPMediumXP_SWBlue"
+				Count="1"
+				TargetCoeff="1"
+				SystemLife="-1s"
+				OrientToObject="False"
+				Ricochet="False"
+				AttachToObject="False"
+				CreateAtGroundHeight="False"
+				UseTarget="False"
+				SetTargetMatrix="False"
+				OnlyIfOnWater="False">
+				<Rotate
+					X="0d"
+					Y="0d"
+					Z="0d" />
+				<Offset
+					x="0"
+					y="0"
+					z="0" />
+				<Radius
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<Height
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<InitialDelay
+					Type="CONSTANT"
+					Low="-1"
+					High="-1" />
+			</ParticleSystem>
+			<Sound
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Value="VehicleExplosionCarMS" />
+			<Sound
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Value="TiberiumShellExplosionMS" />
+		</NuggetList>
+	</FXList>
+</AssetDeclaration>

@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXParticleSystemTemplate
+		id="JetpackTrooperJetWash"
+		Priority="MEDIUM_OR_ABOVE"
+		Shader="ALPHA_NO_DEPTH_TEST"
+		Type="PARTICLE"
+		ParticleTexture="FXJetWash01"
+		Drawable=""
+		SlaveSystem=""
+		PerParticleAttachedSystem=""
+		SystemLifetime="0"
+		SortLevel="1"
+		EmitterSound=""
+		IsOneShot="False"
+		IsGroundAligned="True"
+		IsEmitAboveGroundOnly="False"
+		IsParticleUpTowardsEmitter="False"
+		UseMaximumHeight="False">
+		<SlavePosOffset
+			x="0"
+			y="0"
+			z="0" />
+		<Lifetime
+			Type="UNIFORM"
+			Low="37.5"
+			High="37.5" />
+		<Size
+			Type="UNIFORM"
+			Low="2.5"
+			High="30" />
+		<StartSizeRate
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<BurstDelay
+			Type="UNIFORM"
+			Low="4"
+			High="4" />
+		<BurstCount
+			Type="UNIFORM"
+			Low="1"
+			High="1" />
+		<InitialDelay
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<Alphas>
+			<Alpha
+				Type="UNIFORM"
+				Low="0"
+				High="0.15"
+				RelativeAge="0%"
+				Frame="1" />
+			<Alpha
+				Type="UNIFORM"
+				Low="0.15"
+				High="0.25"
+				RelativeAge="6%"
+				Frame="2" />
+			<Alpha
+				Type="UNIFORM"
+				Low="0.05"
+				High="0.15"
+				RelativeAge="58%"
+				Frame="3" />
+			<Alpha
+				Type="UNIFORM"
+				Low="0"
+				High="0"
+				RelativeAge="100%"
+				Frame="4" />
+		</Alphas>
+		<Colors
+			HouseColorSaturation="1"
+			UseHouseColor="False">
+			<Color
+				RelativeAge="0%"
+				Frame="1">
+				<Color
+					r="0.552941"
+					g="0.552941"
+					b="0.552941" />
+			</Color>
+			<Color
+				RelativeAge="100%"
+				Frame="2">
+				<Color
+					r="0.45098"
+					g="0.45098"
+					b="0.45098" />
+			</Color>
+			<ColorScale
+				Type="CONSTANT"
+				Low="0"
+				High="0" />
+		</Colors>
+		<Physics>
+			<Default
+				Gravity="0"
+				Swirly="False"
+				ParticlesAttachToBone="False">
+				<VelocityDamping
+					Type="UNIFORM"
+					Low="0.7"
+					High="0.8" />
+				<DriftVelocity
+					x="0"
+					y="0"
+					z="0" />
+			</Default>
+		</Physics>
+		<Draw>
+			<Default />
+		</Draw>
+		<Volume>
+			<Line
+				IsHollow="False">
+				<StartPoint
+					x="-4"
+					y="-4"
+					z="-99" />
+				<EndPoint
+					x="4"
+					y="4"
+					z="-99" />
+			</Line>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x
+						Type="UNIFORM"
+						Low="0"
+						High="3" />
+					<y
+						Type="UNIFORM"
+						Low="0"
+						High="1" />
+					<z
+						Type="UNIFORM"
+						Low="0"
+						High="1" />
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event />
+		<Update>
+			<Default
+				Rotation="ROTATION_OFF">
+				<SizeRate
+					Type="UNIFORM"
+					Low="5"
+					High="6" />
+				<SizeRateDamping
+					Type="UNIFORM"
+					Low="0.9"
+					High="0.95" />
+				<AngleZ
+					Type="UNIFORM"
+					Low="-1"
+					High="1" />
+				<AngularRateZ
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDamping
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngleXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularRateXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDampingXY
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

@@ -1,0 +1,86 @@
+FR_OpeningCrawlerDispatchGDI | disp ['Sonic Repulsion Field'] | stockdisp None
+    TEXT? text names no researchable tech: Advanced Turbines
+FR_OpeningCrawlerDispatchNOD | disp ['Laser Fencing', 'Blue Tiberium Core'] | stockdisp None
+    DISP display shows a tech with no effect: Blue Tiberium Core (sound/visual only)
+GDIAdvancedLab | disp ['Sonic Repulsion Field'] | stockdisp None
+    RES-TEXT text lists research not offered here: Sonic Repulsion Field
+    RES-MISS researched here but not in text: Adaptive Armor, Rail Accelerators, Overkill
+GDIAirTower | disp ['Battle Drones', 'Sonic Repulsion Field'] | stockdisp []
+    RES-TEXT text lists research not offered here: Battle Drones, Sonic Repulsion Field
+    RES-MISS researched here but not in text: Stratofighter Booster
+GDIArmory | disp ['Sonic Repulsion Field'] | stockdisp []
+    RES-MISS researched here but not in text: Ceramic Plating, Rail Guns, Thermobaric Missiles
+GDICommandPost | disp ['Sonic Repulsion Field'] | stockdisp []
+    RES-TEXT text lists research not offered here: Sonic Repulsion Field
+    RES-MISS researched here but not in text: Battle Drones
+GDIFireHawk | disp ['Stratofighter Booster', 'Thermobaric Missiles'] | stockdisp ['Stratofighter Booster']
+    DISP display shows a tech with no effect: Stratofighter Booster (sound/visual only)
+GDIGrenadeSoldierSquad | disp ['Tiberium Field Suits', 'EMP Grenades'] | stockdisp ['Composite Armor']
+    DISP display shows a tech with no effect: EMP Grenades (sound/visual only)
+    TEXT text claims a tech with no effect: EMP Grenades
+GDIMedicalBay | disp ['Battle Drones', 'Sonic Repulsion Field'] | stockdisp []
+    RES-TEXT text lists research not offered here: Battle Drones, Sonic Repulsion Field
+    RES-MISS researched here but not in text: HE Ammo, Laser Range-Finder, Nano-Repair Systems
+GDIMissileBattery | disp ['Thermobaric Missiles', 'Sonic Weaponry'] | stockdisp None
+    DISP display shows a tech with no effect: Sonic Weaponry
+GDIOrcaBattleFortress | disp ['Ceramic Plating'] | stockdisp None
+    MISS tech with a real effect missing from text: HE Ammo, Battle Drones
+GDIPowerPlant | disp ['Sonic Repulsion Field'] | stockdisp []
+    TEXT? text names no researchable tech: Advanced Turbines
+GDIPowerPlantPVEGameMode | disp ['Sonic Repulsion Field'] | stockdisp None
+    TEXT? text names no researchable tech: Advanced Turbines
+GDIReclamatorHub | disp ['Battle Drones', 'Sonic Repulsion Field'] | stockdisp None
+    MISS tech with a real effect missing from text: HE Ammo
+GDIReclamatorHubPVEGameMode | disp ['Battle Drones', 'Sonic Repulsion Field'] | stockdisp None
+    MISS tech with a real effect missing from text: HE Ammo
+GDIRippleRocketBattery | disp ['Thermobaric Missiles', 'Sonic Weaponry'] | stockdisp None
+    DISP display shows a tech with no effect: Sonic Weaponry
+GDISpaceCommandUplink | disp ['Sonic Repulsion Field'] | stockdisp []
+    RES-TEXT text lists research not offered here: Sonic Repulsion Field
+    RES-MISS researched here but not in text: Sonic Weaponry, Resonance Amplifiers
+GDIWarFactory | disp ['Battle Drones', 'Sonic Repulsion Field'] | stockdisp []
+    MISS tech with a real effect missing from text: HE Ammo
+GDIWarFactoryPVEGameMode | disp ['Battle Drones', 'Sonic Repulsion Field'] | stockdisp None
+    MISS tech with a real effect missing from text: HE Ammo
+MutantHumvee | disp ['Charged Particle Beams', 'Blue Ichor Agglutination'] | stockdisp None
+    MISS tech with a real effect missing from text: HE Ammo, Battle Drones
+NODAvatar | disp ['Purifying Flame', 'Purifying Laser'] | stockdisp []
+    TEXT? text names no researchable tech: Secondary Laser Module, Web Launcher Module, Stealth Generator Module, Energy Shield Module
+NODCyborgCommando | disp ['EMP Retrofitting', 'Blue Tiberium Core'] | stockdisp None
+    DISP display shows a tech with no effect: EMP Retrofitting (sound/visual only)
+NODHandOfNOD | disp ['Laser Fencing'] | stockdisp []
+    RES-TEXT text lists research not offered here: Laser Fencing
+    RES-MISS researched here but not in text: Cybernetic Augmentation
+NODHandOfNODPVEGameMode | disp ['Laser Fencing'] | stockdisp None
+    RES-TEXT text lists research not offered here: Laser Fencing
+    RES-MISS researched here but not in text: Cybernetic Augmentation
+NODHangar | disp ['Laser Fencing'] | stockdisp []
+    RES-TEXT text lists research not offered here: Laser Fencing
+NODObelisk | disp ['Purifying Laser'] | stockdisp []
+    TEXT? text names no researchable tech: Crystal of Darkness
+NODOperationsCenter | disp ['Laser Fencing'] | stockdisp []
+    RES-TEXT text lists research not offered here: Laser Fencing
+    RES-MISS researched here but not in text: Dozer Blade, EMP Retrofitting
+NODPowerPlant | disp ['Laser Fencing', 'Blue Tiberium Core'] | stockdisp []
+    DISP display shows a tech with no effect: Blue Tiberium Core (sound/visual only)
+NODPowerPlantPVEGameMode | disp ['Laser Fencing', 'Blue Tiberium Core'] | stockdisp None
+    DISP display shows a tech with no effect: Blue Tiberium Core (sound/visual only)
+NODPummelerSquad | disp ['EMP Retrofitting', 'Firestorm Ignition'] | stockdisp None
+    DISP display shows a tech with no effect: EMP Retrofitting (sound/visual only)
+NODScorpionBuggy | disp ['EMP Retrofitting', 'Charged Particle Beams'] | stockdisp ['Laser Capacitor', 'EMP Retrofitting']
+    DISP display shows a tech with no effect: EMP Retrofitting (sound/visual only)
+NODSecretShrine | disp ['Laser Fencing'] | stockdisp []
+    RES-TEXT text lists research not offered here: Blue Tiberium Core, Laser Fencing
+    RES-MISS researched here but not in text: Tiberium Infusion
+NODTechAssemblyPlant | disp ['Laser Fencing'] | stockdisp []
+    RES-TEXT text lists research not offered here: Purifying Laser, Blue Tiberium Catalyst
+NODTemple | disp ['Laser Fencing'] | stockdisp None
+    RES-TEXT text lists research not offered here: Laser Fencing
+    RES-MISS researched here but not in text: Commandeer Technology, Disruption Modules, Purifying Laser
+NODTiberiumLiquidationFacility | disp ['Laser Fencing'] | stockdisp []
+    RES-TEXT text lists research not offered here: Laser Fencing
+    RES-MISS researched here but not in text: Blue Tiberium Catalyst, Liquefied Contamination Mix
+NODVenom | disp ['Stealth Generators', 'Charged Particle Beams'] | stockdisp ['Laser Capacitor']
+    DISP display shows a tech with no effect: Stealth Generators
+    TEXT? text names no researchable tech: Activate Stealth Generator
+36 units with findings of 201

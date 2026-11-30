@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_AlienLeechBeam" TargetType="OBJECT" Flags="NEEDS_OBJECT_FILTER NO_FORBIDDEN_MODEL_STATES TARGET_NEEDS_OBJECT_STATUS" ReloadTime="45s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="0" PreventConditions="AIRBORNE_TARGET IGNORE_AI_COMMAND" RequiredConditions="" DisallowedTargetModelStates="INVISIBLE_STEALTH" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="AIRBORNE_TARGET RIDER4 IN_STASIS OUT_OF_PHASE" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="0" NameOfVoiceNameToUseAsInitiateIntendToDoVoice="47E8C374" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="False">
+    <ObjectFilter Rule="ANY" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="HARVESTER FS_MONEY_STORAGE" Exclude="UNATTACKABLE HUSK">
+      <IncludeThing>AlienContaminator</IncludeThing>
+      <IncludeThing>AlienDevourerTank</IncludeThing>
+      <IncludeThing>AlienGuardianTank</IncludeThing>
+      <IncludeThing>AlienAnnihilatorTripod</IncludeThing>
+      <IncludeThing>AlienCorrupter</IncludeThing>
+      <IncludeThing>AlienIrradiator</IncludeThing>
+      <IncludeThing>MutantFiend</IncludeThing>
+      <IncludeThing>MutantFiendBlue</IncludeThing>
+      <IncludeThing>MutantFiendRed</IncludeThing>
+      <IncludeThing>MutantGhostStalker</IncludeThing>
+      <IncludeThing>MutantMarauder</IncludeThing>
+      <IncludeThing>MutantViceroid</IncludeThing>
+      <IncludeThing>Viceroid</IncludeThing>
+      <IncludeThing>NODPowerPlant</IncludeThing>
+      <IncludeThing>NODPummeler</IncludeThing>
+      <IncludeThing>NODCyborgCommando</IncludeThing>
+      <IncludeThing>NODCyborgInfantry</IncludeThing>
+      <IncludeThing>NODDecimator</IncludeThing>
+      <IncludeThing>NODObliterator</IncludeThing>
+      <IncludeThing>NODReaper</IncludeThing>
+      <IncludeThing>NODTiberiumTrooper</IncludeThing>
+      <IncludeThing>NODToxinTank</IncludeThing>
+      <ExcludeThing>AlienDronePlatform</ExcludeThing>
+    </ObjectFilter>
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+  </SpecialPowerTemplate>
+</AssetDeclaration>

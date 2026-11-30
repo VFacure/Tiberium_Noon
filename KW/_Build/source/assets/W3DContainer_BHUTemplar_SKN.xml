@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_BHUTemplar_SKN" Hierarchy="FSC_BHUTemplar_SKL">
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_BHUTemplar_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="BHUTemplar">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_BHUTemplar_SKN.BHUTemplar</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="21" SubObjectID="UG_UPGRADE">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_BHUTemplar_SKN.UG_UPGRADE</Mesh>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

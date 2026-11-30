@@ -1,0 +1,193 @@
+{
+  "build": "compile-112-058",
+  "archive_sha256": "d93e79463d0e93baa2d1ae978db722cf49541830b589200033186cace4e0832a",
+  "passed": true,
+  "failed": [],
+  "checks": [
+    {
+      "check": "candidate archive hash equals the package record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "only the intended assets differ from 057 (24 + 4 units)",
+      "passed": true,
+      "detail": "28 differ; extra [] missing []"
+    },
+    {
+      "check": "added exactly the four Command_FSC_Construct_* commands",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "removed exactly the 11 retired Support Crawler Vehicle-mode assets",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no WeaponTemplate, ArmorTemplate, AttributeModifier or AI plan asset changed",
+      "passed": true,
+      "detail": "['ExperienceLevelTemplate', 'GameObject', 'LogicCommand', 'LogicCommandSet', 'ObjectCreationList', 'SpecialPowerTemplate', 'UnitAbilityButtonTemplateStore', 'UpgradeTemplate']"
+    },
+    {
+      "check": "GameObject:GDICommando_EA: exactly one byte changed (offset 324, VEHICLE 3 to INFANTRY 2)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GameObject:GDIZoneDefenderSquad: exactly one byte changed (offset 324, VEHICLE 3 to INFANTRY 2)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GameObject:NODDecimatorSquad: exactly one byte changed (offset 324, VEHICLE 3 to INFANTRY 2)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GameObject:NODObliterator: exactly one byte changed (offset 324, VEHICLE 3 to INFANTRY 2)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Zone Enforcer and Templar (INFANTRY queue units) carry the same byte value 2 at offset 324",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "every other asset is byte-identical to 057",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GDIBarracksCommandSet lists Zone Defender and Falcon Commando",
+      "passed": true,
+      "detail": "['LogicCommand:Command_StanceDrillDown', 'LogicCommand:Command_ConstructGDIRifleSoldierSquad', 'LogicCommand:Command_ConstructGDIMissileSoldierSquad', 'LogicCommand:Command_ConstructGDIEngineer', 'LogicCommand:Command_ConstructGDIGrenadeSoldierSquad', 'LogicCommand:Command_ConstructGDISniperSquad', 'LogicCommand:Command_ConstructGDIMedicSquad', 'LogicCommand:Command_ConstructGDIZoneTrooperSquad', 'LogicCommand:Command_ConstructGDIZoneRaiderSquad', 'LogicCommand:Command_ConstructGDICommando', 'LogicCommand:Command_TogglePower', 'LogicCommand:Command_SelfRepair', 'LogicCommand:Command_Sell', 'LogicCommand:Command_SetDefaultBuilding', 'LogicCommand:Command_SetRallyPoint_GDIInfantry', 'LogicCommand:Command_FSC_Construct_GDIZoneEnforcerSquad', 'LogicCommand:Command_FSC_Construct_GDIZoneLancerSquad', 'LogicCommand:Command_FSC_Construct_GDIZoneDefenderSquad', 'LogicCommand:Command_FSC_Construct_GDICommando_EA']"
+    },
+    {
+      "check": "GDIBarracksPVEGameModeCommandSet lists Zone Defender and Falcon Commando",
+      "passed": true,
+      "detail": "['LogicCommand:Command_StanceDrillDown', 'LogicCommand:Command_ConstructGDIRifleSoldierSquad', 'LogicCommand:Command_ConstructGDIMissileSoldierSquad', 'LogicCommand:Command_ConstructGDIEngineerPVEGameMode', 'LogicCommand:Command_ConstructGDIGrenadeSoldierSquad', 'LogicCommand:Command_ConstructGDISniperSquad', 'LogicCommand:Command_ConstructGDIMedicSquad', 'LogicCommand:Command_ConstructGDIZoneTrooperSquad', 'LogicCommand:Command_ConstructGDIZoneRaiderSquad', 'LogicCommand:Command_ConstructGDICommando', 'LogicCommand:Command_TogglePower', 'LogicCommand:Command_SelfRepair', 'LogicCommand:Command_Sell', 'LogicCommand:Command_SetDefaultBuilding', 'LogicCommand:Command_SetRallyPoint_GDIInfantry', 'LogicCommand:Command_FSC_Construct_GDIZoneEnforcerSquad', 'LogicCommand:Command_FSC_Construct_GDIZoneLancerSquad', 'LogicCommand:Command_FSC_Construct_GDIZoneDefenderSquad', 'LogicCommand:Command_FSC_Construct_GDICommando_EA']"
+    },
+    {
+      "check": "NODHandOfNODCommandSet lists Cyborg Decimator and Cyborg Obliterator",
+      "passed": true,
+      "detail": "['LogicCommand:Command_StanceDrillDown', 'LogicCommand:Command_ConstructNODMilitantSquad', 'LogicCommand:Command_ConstructNODMilitantRocketSquad', 'LogicCommand:Command_ConstructNODSaboteur', 'LogicCommand:Command_ConstructNODFanaticSquad', 'LogicCommand:Command_ConstructNODBlackHandSquad', 'LogicCommand:Command_ConstructNODShadowSquad', 'LogicCommand:Command_ConstructNODCommando', 'LogicCommand:Command_TogglePower', 'LogicCommand:Command_SelfRepair', 'LogicCommand:Command_Sell', 'LogicCommand:Command_SetDefaultBuilding', 'LogicCommand:Command_SetRallyPoint_NODInfantry', 'LogicCommand:Command_FSC_Construct_NODTemplarSquad', 'LogicCommand:Command_PurchaseCyberneticAugmentation', 'LogicCommand:Command_FSC_Construct_NODDecimatorSquad', 'LogicCommand:Command_FSC_Construct_NODObliterator']"
+    },
+    {
+      "check": "NODHandOfNODPVEGameModeCommandSet lists Cyborg Decimator and Cyborg Obliterator",
+      "passed": true,
+      "detail": "['LogicCommand:Command_StanceDrillDown', 'LogicCommand:Command_ConstructNODMilitantSquad', 'LogicCommand:Command_ConstructNODMilitantRocketSquad', 'LogicCommand:Command_ConstructNODSaboteurPVEGameMode', 'LogicCommand:Command_ConstructNODFanaticSquad', 'LogicCommand:Command_ConstructNODBlackHandSquad', 'LogicCommand:Command_ConstructNODShadowSquad', 'LogicCommand:Command_ConstructNODCommando', 'LogicCommand:Command_TogglePower', 'LogicCommand:Command_SelfRepair', 'LogicCommand:Command_Sell', 'LogicCommand:Command_SetDefaultBuilding', 'LogicCommand:Command_SetRallyPoint_NODInfantry', 'LogicCommand:Command_FSC_Construct_NODTemplarSquad', 'LogicCommand:Command_PurchaseCyberneticAugmentation', 'LogicCommand:Command_FSC_Construct_NODDecimatorSquad', 'LogicCommand:Command_FSC_Construct_NODObliterator']"
+    },
+    {
+      "check": "GDI Dropship Bay no longer lists the four units",
+      "passed": true,
+      "detail": "['LogicCommand:Command_StanceDrillDown', 'LogicCommand:Command_FSC_Regular_GDIRhino', 'LogicCommand:Command_FSC_Regular_GDIThunderhead', 'LogicCommand:Command_ConstructGDIJetpackTrooper', 'LogicCommand:Command_ConstructGDITitan', 'LogicCommand:Command_ConstructGDIArmadillo', 'LogicCommand:Command_SelfRepair', 'LogicCommand:Command_Sell', 'LogicCommand:Command_SetDefaultBuilding', 'LogicCommand:Command_SetRallyPoint_GDIDropship', 'LogicCommand:Command_ConstructGDIDisruptor', 'LogicCommand:Command_ConstructGDIOrcaBattleFortress', 'LogicCommand:Command_FSC_Construct_GDIZoneEnforcerSquad', 'LogicCommand:Command_FSC_Construct_GDIZoneLancerSquad']"
+    },
+    {
+      "check": "FSC_GDI Defensive Crawler still lists the units",
+      "passed": true,
+      "detail": "['LogicCommand:Command_ConstructGDICommando', 'LogicCommand:Command_ConstructGDIZoneDefenderSquad', 'LogicCommand:Command_ConstructGDICommando_EA']"
+    },
+    {
+      "check": "FR_AI_FSC_GDI Defensive Crawler still lists the units",
+      "passed": true,
+      "detail": "['LogicCommand:Command_ConstructGDICommando', 'LogicCommand:Command_ConstructGDIZoneDefenderSquad', 'LogicCommand:Command_ConstructGDICommando_EA']"
+    },
+    {
+      "check": "GDI Defensive Crawler objects untouched (exit-module patch of 051/052 kept)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "NOD Dropship Bay no longer lists the four units",
+      "passed": true,
+      "detail": "['LogicCommand:Command_StanceDrillDown', 'LogicCommand:Command_FSC_Regular_NODIndra', 'LogicCommand:Command_FSC_Regular_NODUnderminer', 'LogicCommand:Command_ConstructNODTerrorDrone', 'LogicCommand:Command_ConstructNODAvengerTank', 'LogicCommand:Command_ConstructNODToxinTank', 'LogicCommand:Command_SelfRepair', 'LogicCommand:Command_Sell', 'LogicCommand:Command_SetDefaultBuilding', 'LogicCommand:Command_SetRallyPoint_NODDropship', 'LogicCommand:Command_ConstructNODSpiderDrone', 'LogicCommand:Command_ConstructNODMantis', 'LogicCommand:Command_FSC_Construct_NODTemplarSquad']"
+    },
+    {
+      "check": "FSC_NOD Defensive Crawler still lists the units",
+      "passed": true,
+      "detail": "['LogicCommand:Command_ConstructNODCommando', 'LogicCommand:Command_ConstructNODDecimatorSquad', 'LogicCommand:Command_ConstructNODObliterator']"
+    },
+    {
+      "check": "FR_AI_FSC_NOD Defensive Crawler still lists the units",
+      "passed": true,
+      "detail": "['LogicCommand:Command_ConstructNODCommando', 'LogicCommand:Command_ConstructNODDecimatorSquad', 'LogicCommand:Command_ConstructNODObliterator']"
+    },
+    {
+      "check": "NOD Defensive Crawler objects untouched (exit-module patch of 051/052 kept)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "FSC_GDI Support Crawler (Deployed) set holds the five vehicle commands",
+      "passed": true,
+      "detail": "['LogicCommand:Command_ConstructGDIOrca', 'LogicCommand:Command_ConstructGDIHammerhead', 'LogicCommand:Command_ConstructGDIFireHawk', 'LogicCommand:Command_FSC_Construct_GDIArcus', 'LogicCommand:Command_FSC_Construct_GDIHammerhead_EP1', 'LogicCommand:Command_FSC_Construct_GDIHurricane', 'LogicCommand:Command_FSC_Construct_GDIOrca_EP1', 'LogicCommand:Command_FSC_Construct_GDIPaladin', 'LogicCommand:Command_ConstructGDIFalcon', 'LogicCommand:Command_ConstructGDIMRT', 'LogicCommand:Command_ConstructGDIPredator', 'LogicCommand:Command_ConstructGDIHarvester', 'LogicCommand:Command_ConstructGDIMCV', 'LogicCommand:FSC_Command_PackUniCrawler', 'LogicCommand:Command_FSC_GDIWeaponizedSupportCrawlers', 'LogicCommand:Command_FSC_GDIOrbitalCommandUplink_Aircraft', 'LogicCommand:Command_ConstructGDITiberiumSilo']"
+    },
+    {
+      "check": "FSC_Nod Support Crawler (Deployed) set holds the five vehicle commands",
+      "passed": true,
+      "detail": "['LogicCommand:Command_ConstructNODVenom', 'LogicCommand:Command_ConstructNODVertigo', 'LogicCommand:Command_ConstructNODBanshee', 'LogicCommand:Command_FSC_Construct_NODBasilisk', 'LogicCommand:Command_FSC_Construct_NODCobra', 'LogicCommand:Command_FSC_Construct_NODHarpy', 'LogicCommand:Command_FSC_Construct_NODSalamander', 'LogicCommand:Command_FSC_Construct_NODSiren', 'LogicCommand:Command_FSC_Construct_NODViper', 'LogicCommand:Command_ConstructNODAttackBike', 'LogicCommand:Command_ConstructNODScorpionBuggy', 'LogicCommand:Command_ConstructNODRaiderTank', 'LogicCommand:Command_ConstructNODHarvester', 'LogicCommand:Command_ConstructNODMCV', 'LogicCommand:FSC_Command_PackUniCrawler', 'LogicCommand:Command_FSC_NODWeaponizedSupportCrawlers', 'LogicCommand:Command_FSC_NODSubterraneanOperationsUplink_Aircraft', 'LogicCommand:Command_NOD_BuildTiberiumSilo']"
+    },
+    {
+      "check": "FR_AI_FSC_GDI Support Crawler (Deployed) set holds the five vehicle commands",
+      "passed": true,
+      "detail": "['LogicCommand:Command_ConstructGDIOrca', 'LogicCommand:Command_ConstructGDIHammerhead', 'LogicCommand:Command_ConstructGDIFireHawk', 'LogicCommand:Command_FSC_Construct_GDIArcus', 'LogicCommand:Command_FSC_Construct_GDIHammerhead_EP1', 'LogicCommand:Command_FSC_Construct_GDIHurricane', 'LogicCommand:Command_FSC_Construct_GDIOrca_EP1', 'LogicCommand:Command_FSC_Construct_GDIPaladin', 'LogicCommand:Command_ConstructGDIFalcon', 'LogicCommand:Command_ConstructGDIMRT', 'LogicCommand:Command_ConstructGDIPredator', 'LogicCommand:Command_ConstructGDIHarvester', 'LogicCommand:Command_ConstructGDIMCV', 'LogicCommand:FSC_Command_PackUniCrawler', 'LogicCommand:Command_FSC_GDIOrbitalCommandUplink_Aircraft', 'LogicCommand:Command_FSC_GDIWeaponizedSupportCrawlers', 'LogicCommand:Command_ConstructGDITiberiumSilo']"
+    },
+    {
+      "check": "FR_AI_FSC_Nod Support Crawler (Deployed) set holds the five vehicle commands",
+      "passed": true,
+      "detail": "['LogicCommand:Command_ConstructNODVenom', 'LogicCommand:Command_ConstructNODVertigo', 'LogicCommand:Command_ConstructNODBanshee', 'LogicCommand:Command_FSC_Construct_NODBasilisk', 'LogicCommand:Command_FSC_Construct_NODCobra', 'LogicCommand:Command_FSC_Construct_NODHarpy', 'LogicCommand:Command_FSC_Construct_NODSalamander', 'LogicCommand:Command_FSC_Construct_NODSiren', 'LogicCommand:Command_FSC_Construct_NODViper', 'LogicCommand:Command_ConstructNODAttackBike', 'LogicCommand:Command_ConstructNODScorpionBuggy', 'LogicCommand:Command_ConstructNODRaiderTank', 'LogicCommand:Command_ConstructNODHarvester', 'LogicCommand:Command_ConstructNODMCV', 'LogicCommand:FSC_Command_PackUniCrawler', 'LogicCommand:Command_FSC_NODSubterraneanOperationsUplink_Aircraft', 'LogicCommand:Command_FSC_NODWeaponizedSupportCrawlers', 'LogicCommand:Command_NOD_BuildTiberiumSilo']"
+    },
+    {
+      "check": "packed GDI Support Crawler has the Air unpack and no Vehicle unpack",
+      "passed": true,
+      "detail": "['LogicCommand:Command_Stop', 'LogicCommand:Command_AttackMove', 'LogicCommand:FSC_Command_UnPackUniCrawler_Aircraft']"
+    },
+    {
+      "check": "packed NOD Support Crawler has the Air unpack and no Vehicle unpack",
+      "passed": true,
+      "detail": "['LogicCommand:Command_Stop', 'LogicCommand:Command_AttackMove', 'LogicCommand:FSC_Command_UnPackUniCrawler_Aircraft']"
+    },
+    {
+      "check": "no stream asset references a retired Support Crawler Vehicle-mode asset",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "AI opening plans: 32 plans carry the FR_OpeningCrawler orders, none orders NODDropZone",
+      "passed": true,
+      "detail": "48 plans, 32 with crawler dispatch"
+    },
+    {
+      "check": "AI opening plans identical to 057",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GameObject:FR_AI_FSC_GDISupportCrawler_StructureAircraft changed vs 057 (second queue, exit module); its command set (5 vehicles) is checked above",
+      "passed": true,
+      "detail": "object-to-set link is by name inside the object; not decoded here"
+    },
+    {
+      "check": "GameObject:FR_AI_FSC_NODSupportCrawler_StructureAircraft changed vs 057 (second queue, exit module); its command set (5 vehicles) is checked above",
+      "passed": true,
+      "detail": "object-to-set link is by name inside the object; not decoded here"
+    },
+    {
+      "check": "mod.str names the Support Crawler Air structures (Deployed)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "archive entry list identical to 057, 43 campaign maps, all other entries byte-identical (checked at packaging)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "verify_gameplay.py passes",
+      "passed": true,
+      "detail": "Gameplay source checks passed: 6 crawlers, 34 buildables, 0 defenses\n"
+    }
+  ]
+}

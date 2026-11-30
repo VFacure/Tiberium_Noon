@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialAbilityStratoFighter" TargetType="LOCATION" Flags="WATER_OK FOGGED_SHROUDED_CELLS_OK" ReloadTime="20s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="0" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="0" NameOfVoiceNameToUseAsInitiateIntendToDoVoice="18993064" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="False">
+    <ObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <GameDependency RequiredModelConditionsAny="" ForbiddenModelConditions="TAKING_OFF LANDING" RequiredObjectStatusAny="AIRBORNE_TARGET">
+      <NeededUpgrade>Upgrade_FirehawkStratofighterBooster</NeededUpgrade>
+    </GameDependency>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

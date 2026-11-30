@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPowerAlienIchorPod" TargetType="LOCATION" Flags="NO_FORBIDDEN_OBJECTS SHARED_SYNC IS_PLAYER_POWER IGNORE_MAP_EXTENTS" ReloadTime="90s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="35" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="35" EvaEventToPlayWhenSelectingTarget="SelectLocation" RestrictionType="UNRESTRICTED" Money="-1500" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="True">
+    <ObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <ForbiddenObjectFilter Rule="NONE" Relationship="" Alignment="NONE" Include="STRUCTURE" Exclude="">
+      <IncludeThing>GDIArmadilloDeployed</IncludeThing>
+      <IncludeThing>GDIOrcaBattleFortressUnpacking</IncludeThing>
+      <IncludeThing>GDIOrcaBattleFortressDeployed</IncludeThing>
+      <IncludeThing>NODPhantomDeployed</IncludeThing>
+      <IncludeThing>NODReckonerDeployed</IncludeThing>
+      <IncludeThing>AlienMCVUnpacking</IncludeThing>
+      <ExcludeThing>TiberiumFona01</ExcludeThing>
+      <ExcludeThing>TiberiumFona02</ExcludeThing>
+      <ExcludeThing>TiberiumFona03</ExcludeThing>
+      <ExcludeThing>TiberiumFona05</ExcludeThing>
+      <ExcludeThing>TiberiumFona06</ExcludeThing>
+      <ExcludeThing>TiberiumFona07</ExcludeThing>
+      <ExcludeThing>TiberiumFonaBlue01</ExcludeThing>
+      <ExcludeThing>TiberiumFonaBlue02</ExcludeThing>
+      <ExcludeThing>TiberiumFonaBlue03</ExcludeThing>
+      <ExcludeThing>TiberiumFonaBlue03B</ExcludeThing>
+      <ExcludeThing>TiberiumFonaBlue04</ExcludeThing>
+      <ExcludeThing>TiberiumFonaBlue05</ExcludeThing>
+      <ExcludeThing>TiberiumFonaBlue06</ExcludeThing>
+    </ForbiddenObjectFilter>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

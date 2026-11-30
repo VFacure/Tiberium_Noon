@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <GameObject id="GenericCrateSpawner" KindOf="NO_COLLIDE UNATTACKABLE NOT_AUTOACQUIRABLE" RadarPriority="INVALID" BuildCompletion="INVALID" FenceWidth="0" FenceXOffset="0" RemoveTerrainRadius="0" EmotionRange="0" PlacementViewAngle="0d" BuildFadeInOnCreateTimeSeconds="0s" FactoryExitWidth="0" FactoryExtraBibWidth="0" Side="Neutral" EditorName="GenericCrateSpawner" EditorSorting="UNIT" BountyValue="0" BuildTime="0" BuildFadeInOnCreateTime="0" EnergyProduction="0" EnergyBonus="0" CommandSet="" SelectPortrait="" ButtonImage="" VoicePriority="0" MinZIncreaseForVoiceMoveToHigherGround="-1" CrowdResponse="" CampnessValue="0" CampnessValueRadius="600" Scale="1" HealthBoxScale="1.5" HealthBoxHeightOffset="10" OcclusionDelay="0" LiveCameraPitch="0" FormationWidth="1" FormationDepth="1" InstanceScaleFuzziness="0" ThreatRadius="-1" RamPower="0" RamZMult="1" ShockwaveResistance="0" CommandPoints="0" CommandPointBonus="0" VoiceAttackChargeTimeout="0" MaxDistanceForEngaged="0" EngagedStateTimeout="0" ThreatLevel="1" SlopeLimitIndex="0" PathfindDiameter="-1" SupplyOverride="0" DisplayMeleeDamage="-1" DisplayRangedDamage="-1" HeroSortOrder="2147483647" FiringArc="360" CamouflageDetectionMultiplier="1" SelectionPriority="2147483647" ProductionQueueType="INVALID" BuildPlacementTypeFlag="INVALID" BuildOnRequiredObjectKindOf="" UnitCategory="NONE" WeaponCategory="NONE" HasFiredRecentlyTime="2s" UnitTypeIcon="" ReinvisibilityDelay="4s" BuildCost="0" RefundValue="0" ThreatValue="0" MaxSimultaneousOfType="0" TransportSlotCount="0" IsTrainable="True" IsForbidden="False" IsPrerequisite="False" IsGrabbable="False" IsHarvestable="False" StructureRubbleHeight="0" ForceLuaRegistration="False" ShowHealthInSelectionDecal="False" KeepSelectableWhenDead="False" IsAutoBuilt="False" CanPathThroughGates="True" ShouldClearShotsOnIdle="False" BuildInProximityToSamePlayerStucture="True">
+    <DisplayName>GenericCrateSpawner</DisplayName>
+    <ArmorSet Armor="NoArmor" DamageFX="" Conditions="" />
+    <Draws>
+      <ScriptedModelDraw id="50DF2C46" InitialRecoilSpeed="2" MaxRecoilDistance="3" RecoilDamping="0.4" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="False" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="" ExtraMesh="False" />
+        </ModelConditionState>
+      </ScriptedModelDraw>
+    </Draws>
+    <Behaviors>
+      <SpawnCrateUpdate id="069C3140" MaxCrates="20" CreateFrequency="30s" CrateLifetime="120s" MapExclusionMargin="50" BlockingUnitRange="30" BlockingStartPositionRange="300" Flags="DELETE_EXPIRED_CRATES">
+        <CrateList>ROFCrate</CrateList>
+        <CrateList>ShroudCrate</CrateList>
+        <CrateList>SpeedCrate</CrateList>
+        <CrateList>TibFieldCrate</CrateList>
+        <CrateList>UnitCrate</CrateList>
+        <CrateList>VeterancyCrate</CrateList>
+        <BlockingUnits Rule="ANY" Relationship="" Alignment="NONE" Include="STRUCTURE INFANTRY CRATE TIBERIUM_FIELD VEHICLE" Exclude="" />
+      </SpawnCrateUpdate>
+      <SpawnCrateUpdate id="8B42FF5D" MaxCrates="20" CreateFrequency="30s" CrateLifetime="120s" MapExclusionMargin="50" BlockingUnitRange="30" BlockingStartPositionRange="300" Flags="DELETE_EXPIRED_CRATES">
+        <CrateList>ArmorCrate</CrateList>
+        <CrateList>AttackRangeCrate</CrateList>
+        <CrateList>CloakingCrate</CrateList>
+        <CrateList>FirepowerCrate</CrateList>
+        <CrateList>HealCrate</CrateList>
+        <CrateList>MoneyCrate</CrateList>
+        <BlockingUnits Rule="ANY" Relationship="" Alignment="NONE" Include="STRUCTURE INFANTRY CRATE TIBERIUM_FIELD VEHICLE" Exclude="" />
+      </SpawnCrateUpdate>
+      <SpawnCrateUpdate id="1F4ADC07" MaxCrates="1" CreateFrequency="1s" CrateLifetime="999999s" MapExclusionMargin="50" BlockingUnitRange="30" BlockingStartPositionRange="300" Flags="DELETE_EXPIRED_CRATES">
+        <CrateList>GenericPVEUpgradeInitializer</CrateList>
+      </SpawnCrateUpdate>
+    </Behaviors>
+    <AI>
+      <AIUpdate id="12FA48BA" AutoAcquireEnemiesWhenIdle="NO" StopChaseDistance="500" HoldGroundCloseRangeDistance="0" AILuaEventsList="GenericCrateSpawnerFunctions" MinCowerTime="0s" MaxCowerTime="0s" RampageTime="0s" BurningDeathTime="0s" TimeToEjectPassengersOnRampage="0" ComboLocomotorSet="NORMAL" ComboLocoAttackDistance="80" IdleTargetTime="0s" MaxCombineChildren="1" SpawnOffsetRadius="0" StandGround="False" CanAttackWhileContained="False" RampageRequiresAflame="False" FadeOnPortals="False" />
+    </AI>
+    <Body>
+      <ActiveBody id="B313F576" MaxHealth="100" MaxHealthDamaged="0" MaxHealthReallyDamaged="0" InitialHealth="-1" RecoveryTime="0" DodgePercent="0" EnteringDamagedTransitionTime="0s" EnteringReallyDamagedTransitionTime="0s" GrabFX="" GrabDamage="200" HealingBuffFX="" DamagedAttributeModifier="" ReallyDamagedAttributeModifier="" CheerRadius="200" BurningDeathFX="" UseDefaultDamageSettings="True" RemoveUpgradesOnDeath="False" BurningDeathBehavior="False" />
+    </Body>
+  </GameObject>
+</AssetDeclaration>

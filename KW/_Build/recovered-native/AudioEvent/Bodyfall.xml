@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="Bodyfall"
+		Volume="25%"
+		VolumeShift="-9.999999%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="LOW"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-5"
+			High="5" />
+		<Delay
+			Low="0"
+			High="50" />
+		<Sound
+			Weight="1000">WImpac_bodyfalla</Sound>
+		<Sound
+			Weight="1000">WImpac_bodyfallb</Sound>
+		<Sound
+			Weight="1000">WImpac_bodyfallc</Sound>
+		<Sound
+			Weight="1000">WImpac_bodyfalld</Sound>
+		<Sound
+			Weight="1000">WImpac_bodyfalle</Sound>
+		<Sound
+			Weight="1000">WImpac_bodyfallf</Sound>
+		<Sound
+			Weight="1000">WImpac_bodyfallg</Sound>
+		<Sound
+			Weight="1000">WImpac_bodyfallh</Sound>
+		<Sound
+			Weight="1000">WImpac_bodyfalli</Sound>
+		<Sound
+			Weight="1000">WImpac_bodyfallj</Sound>
+		<Sound
+			Weight="1000">WImpac_bodyfallk</Sound>
+		<Sound
+			Weight="1000">WImpac_bodyfalll</Sound>
+		<Sound
+			Weight="1000">WImpac_bodyfallm</Sound>
+		<Sound
+			Weight="1000">WImpac_bodyfalln</Sound>
+		<Sound
+			Weight="1000">WImpac_bodyfallo</Sound>
+	</AudioEvent>
+</AssetDeclaration>

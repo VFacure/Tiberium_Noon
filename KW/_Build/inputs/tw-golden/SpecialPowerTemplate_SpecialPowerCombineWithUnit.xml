@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPowerCombineWithUnit" TargetType="OBJECT" Flags="NEEDS_OBJECT_FILTER TARGET_NEEDS_OBJECT_STATUS" ReloadTime="0s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="0" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="CLONED" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="0" NameOfVoiceNameToUseAsInitiateIntendToDoVoice="AAF613C7" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="True">
+    <ObjectFilter Rule="NONE" Relationship="SAME_PLAYER" Alignment="NONE" Include="" Exclude="">
+      <IncludeThing>AlienGunWalker</IncludeThing>
+      <IncludeThing>AlienContaminator</IncludeThing>
+      <IncludeThing>AlienSeekerTank</IncludeThing>
+      <IncludeThing>AlienHarvester</IncludeThing>
+      <IncludeThing>AlienDevourerTank</IncludeThing>
+      <IncludeThing>AlienCorrupter</IncludeThing>
+      <IncludeThing>AlienStingray</IncludeThing>
+      <IncludeThing>AlienMechapede</IncludeThing>
+      <IncludeThing>AlienAnnihilatorTripod</IncludeThing>
+      <IncludeThing>AlienEradicatorHexapod</IncludeThing>
+      <IncludeThing>AlienPlanetaryAnnihilator</IncludeThing>
+      <IncludeThing>AlienGuardianTank</IncludeThing>
+      <IncludeThing>AlienIrradiator</IncludeThing>
+      <IncludeThing>AlienReaver</IncludeThing>
+    </ObjectFilter>
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+  </SpecialPowerTemplate>
+</AssetDeclaration>

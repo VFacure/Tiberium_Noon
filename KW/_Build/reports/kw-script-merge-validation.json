@@ -1,0 +1,238 @@
+{
+  "native_functions": 83,
+  "firestorm_functions": 131,
+  "firestorm_function_overrides": [
+    "BecomeAfraidOfGateDamaged",
+    "BecomeAfraidOfRampage",
+    "BecomeTerrified",
+    "BecomeUncontrollablyAfraid",
+    "ChantForUnit",
+    "GoIntoRampage",
+    "MakeMeAlert",
+    "NoOp",
+    "OnAlienMotherShipCreated",
+    "OnGDIAPCCreated",
+    "OnGDIAirfieldCreated",
+    "OnGDICommandPostCreated",
+    "OnGDIGrenadeSoldierCreated",
+    "OnGDITechCenterCreated",
+    "OnGDIWatchTowerCreated",
+    "OnGDIZoneTrooperCreated",
+    "OnGarrisonableCreated",
+    "OnNODAvatarCreated",
+    "OnNODHangarCreated",
+    "OnNODOperationsCenterCreated",
+    "OnNODRaiderTankCreated",
+    "OnNODRocketBunkerSpawnCreated",
+    "OnNODScorpionBuggyCreated",
+    "OnNODSecretShrineCreated",
+    "OnNODSecretShrinePowerOutage",
+    "OnNODSecretShrinePowerRestored",
+    "OnNODVenomCreated",
+    "OnNeutralGarrisonableBuildingCreated",
+    "RadiateGateDamageFear",
+    "RadiateTerror",
+    "RadiateTerrorEx",
+    "RadiateUncontrollableFear",
+    "SpyMoving",
+    "StopChantForUnit",
+    "kill"
+  ],
+  "kw_only_bindings_preserved_via_aliases": [
+    {
+      "event_list": "InfantryFunctions",
+      "event": "BeAfraidOfRampage",
+      "native_function": "BecomeAfraidOfRampage",
+      "preserved_function": "FR_KW_Original_BecomeAfraidOfRampage"
+    },
+    {
+      "event_list": "InfantryFunctions",
+      "event": "BeTerrified",
+      "native_function": "BecomeTerrified",
+      "preserved_function": "FR_KW_Original_BecomeTerrified"
+    },
+    {
+      "event_list": "InfantryFunctions",
+      "event": "BeUncontrollablyAfraid",
+      "native_function": "BecomeUncontrollablyAfraid",
+      "preserved_function": "FR_KW_Original_BecomeUncontrollablyAfraid"
+    },
+    {
+      "event_list": "CavalryFunctions",
+      "event": "BeAfraidOfRampage",
+      "native_function": "BecomeAfraidOfRampage",
+      "preserved_function": "FR_KW_Original_BecomeAfraidOfRampage"
+    },
+    {
+      "event_list": "CavalryFunctions",
+      "event": "BeTerrified",
+      "native_function": "BecomeTerrified",
+      "preserved_function": "FR_KW_Original_BecomeTerrified"
+    },
+    {
+      "event_list": "CavalryFunctions",
+      "event": "BeUncontrollablyAfraid",
+      "native_function": "BecomeUncontrollablyAfraid",
+      "preserved_function": "FR_KW_Original_BecomeUncontrollablyAfraid"
+    }
+  ],
+  "tactical_event_overrides": [
+    {
+      "event_list": "GarrisonableFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnGarrisonableCreated"
+    },
+    {
+      "event_list": "NeutralGarrisonableBuildingFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnNeutralGarrisonableBuildingCreated"
+    },
+    {
+      "event_list": "BuildingPowerFunctions",
+      "event": "OnPowerOutage",
+      "firestorm_function": "OnBuildingPowerOutage"
+    },
+    {
+      "event_list": "BuildingPowerFunctions",
+      "event": "OnPowerRestore",
+      "firestorm_function": "OnBuildingPowerRestored"
+    },
+    {
+      "event_list": "ControlPointFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnCreatedControlPointFunctions"
+    },
+    {
+      "event_list": "GDICommandPostFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnGDICommandPostCreated"
+    },
+    {
+      "event_list": "GDIAirfieldFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnGDIAirfieldCreated"
+    },
+    {
+      "event_list": "GDITechCenterFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnGDITechCenterCreated"
+    },
+    {
+      "event_list": "GDITechCenterFunctions",
+      "event": "OnPowerOutage",
+      "firestorm_function": "OnGDITechCenterPowerOutage"
+    },
+    {
+      "event_list": "GDITechCenterFunctions",
+      "event": "OnPowerRestore",
+      "firestorm_function": "OnGDITechCenterPowerRestored"
+    },
+    {
+      "event_list": "GDIWatchTowerFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnGDIWatchTowerCreated"
+    },
+    {
+      "event_list": "GDIGrenadeSoldierFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnGDIGrenadeSoldierCreated"
+    },
+    {
+      "event_list": "GDIZoneTrooperFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnGDIZoneTrooperCreated"
+    },
+    {
+      "event_list": "GDIAPCFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnGDIAPCCreated"
+    },
+    {
+      "event_list": "GDIWolverineFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnGDIWolverineCreated"
+    },
+    {
+      "event_list": "GDIMARVFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnGDIPredatorTankCreated"
+    },
+    {
+      "event_list": "NODOperationsCenterFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnNODOperationsCenterCreated"
+    },
+    {
+      "event_list": "NODHangarFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnNODHangarCreated"
+    },
+    {
+      "event_list": "NODSecretShrineFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnNODSecretShrineCreated"
+    },
+    {
+      "event_list": "NODSecretShrineFunctions",
+      "event": "OnPowerOutage",
+      "firestorm_function": "OnNODSecretShrinePowerOutage"
+    },
+    {
+      "event_list": "NODSecretShrineFunctions",
+      "event": "OnPowerRestore",
+      "firestorm_function": "OnNODSecretShrinePowerRestored"
+    },
+    {
+      "event_list": "NODRocketBunkerSpawnFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnNODRocketBunkerSpawnCreated"
+    },
+    {
+      "event_list": "NODScorpionBuggyFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnNODScorpionBuggyCreated"
+    },
+    {
+      "event_list": "NODRaiderTankFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnNODRaiderTankCreated"
+    },
+    {
+      "event_list": "NODAvatarFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnNODAvatarCreated"
+    },
+    {
+      "event_list": "NODAvatarHuskFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnNODAvatarCreated"
+    },
+    {
+      "event_list": "NODVenomFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnNODVenomCreated"
+    },
+    {
+      "event_list": "AlienEradicatorHexapodFunctions",
+      "event": "OnCreated",
+      "firestorm_function": "OnAlienEradicatorHexapodCreated"
+    },
+    {
+      "event_list": "AlienMothershipEventsList",
+      "event": "OnCreated",
+      "firestorm_function": "OnAlienMotherShipCreated"
+    }
+  ],
+  "event_lists": 145,
+  "events": 76,
+  "undefined_added_functions": [],
+  "native_external_functions": [],
+  "preexisting_native_external_event_parents": [
+    [
+      "GDIOrcaAirstrikeEventsList",
+      "GDIAirstrikeOrcaWeapon"
+    ]
+  ],
+  "lua_syntax_checked": "luaparser 4.2.0; native, Firestorm and merged files parsed",
+  "scripts_executed_in_game": false
+}

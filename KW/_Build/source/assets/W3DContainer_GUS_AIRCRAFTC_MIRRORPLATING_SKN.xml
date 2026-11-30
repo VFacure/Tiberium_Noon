@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_GUS_AIRCRAFTC_MIRRORPLATING_SKN" Hierarchy="FSC_GUS_AIRCRAFTC_SKL">
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_GUS_AIRCRAFTC_MIRRORPLATING_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="GUS_AIRCRAFTC">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUS_AIRCRAFTC_MIRRORPLATING_SKN.GUS_AIRCRAFTC</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="18" SubObjectID="FXSTROBE">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUS_AIRCRAFTC_MIRRORPLATING_SKN.FXSTROBE</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="8" SubObjectID="GUS_AIRCRAFTC_UPG">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUS_AIRCRAFTC_MIRRORPLATING_SKN.GUS_AIRCRAFTC_UPG</Mesh>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

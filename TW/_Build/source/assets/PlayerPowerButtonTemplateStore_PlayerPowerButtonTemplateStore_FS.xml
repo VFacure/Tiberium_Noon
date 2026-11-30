@@ -1,0 +1,227 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <PlayerPowerButtonTemplateStore id="PlayerPowerButtonTemplateStore_FS">
+    <Templates>
+      <TargetedPowerButton id="SpecialPowerAlienIchorPod" RadiusCursor="TargetingDecalInfestation">
+        <State Image="Button_AlienInfestationSpore" Title="Name:TargetingDecalInfestation" Description="Desc:TargetingDecalInfestation" TypeDescription="Type:UtilityPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerCallSpyPlane" RadiusCursor="TargetingDecalRecon">
+        <State Image="Button_PlayerPowerNODSpyPlane" Title="Name:PlayerPowerSpyPlane" Description="Desc:PlayerPowerSpyPlane" TypeDescription="Type:IntelligencePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_IonSuperstorm" RadiusCursor="TargetingDecalIonSuperstorm">
+        <State Image="Button_AbilityIonStorm" Title="Name:PlayerPowerIonSuperstorm" Description="Desc:PlayerPowerIonSuperstorm" TypeDescription="Type:OffensivePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_TemporalWormhole" RadiusCursor="TargetingDecalTemporalWormHole">
+        <State Image="Button_PlayerPower_TempWormhole" Title="Name:PlayerPowerTempWormhole" Description="Desc:PlayerPowerTempWormhole" TypeDescription="Type:OffensivePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_AlienBlinkPods" RadiusCursor="TargetingDecalBlinkPods">
+        <State Image="Button_PlayerPower_BlinkPods" Title="Name:PlayerPowerBlinkPods" Description="Desc:PlayerPowerBlinkPods" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_AlienRavagerPods" RadiusCursor="TargetingDecalBlinkPods">
+        <State Image="Button_PlayerPower_RavagerPods" Title="Name:PlayerPowerRavagerPods" Description="Desc:PlayerPowerRavagerPods" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_AlienSeedTiberium" RadiusCursor="TargetingDecalIchorSeed">
+        <State Image="Button_PlayerPower_IchorSeed" Title="Name:PlayerPowerIchorSeed" Description="Desc:PlayerPowerIchorSeed" TypeDescription="Type:ResourcePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_OverlordsWrathWeapon" RadiusCursor="TargetingDecalPlanetaryBombardment">
+        <State Image="Button_PlayerPowerOverlordsWrath" Title="Name:PlayerPowerOverlordsWrath" Description="Desc:PlayerPowerOverlordsWrath" TypeDescription="Type:SuperweaponPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerTibVeinDetonation" RadiusCursor="TargetingDecalTiberiumVeinDetonation">
+        <State Image="Button_PlayerPower_TibVeinDet" Title="Name:PlayerPowerTibVeinDetonation" Description="Desc:PlayerPowerTibVeinDetonation" TypeDescription="Type:OffensivePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerCallSupportTemplarDrop" RadiusCursor="TargetingDecalBloodhound">
+        <State Image="Button_PlayerPowerTemplarDrop" Title="Name:PlayerPowerTemplarDrop" Description="Desc:PlayerPowerTemplarDrop" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerCallSupportPhantomArmy" RadiusCursor="TargetingDecalPhantomArmy">
+        <State Image="Button_PlayerPowerNODPhantomArmy" Title="Name:PlayerPowerNODPhantomArmy" Description="Desc:PlayerPowerNODPhantomArmy" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_Redemption" RadiusCursor="TargetingDecalRedemption">
+        <State Image="Button_PlayerPowerRedemption" Title="Name:PlayerPowerRedemption" Description="Desc:PlayerPowerRedemption" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerIonCannonControlIonCannon" RadiusCursor="TargetingDecalIonCannon">
+        <State Image="Button_PlayerPowerIonCannon" Title="Name:PlayerPowerIonCannon" Description="Desc:PlayerPowerIonCannon" TypeDescription="Type:SuperweaponPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_MjolnirStrike" RadiusCursor="TargetingDecalOrbitalStrike">
+        <State Image="Button_PlayerPowerMjolnirStrike" Title="Name:PlayerPowerOrbitalStrike" Description="Desc:PlayerPowerOrbitalStrike" TypeDescription="Type:OffensivePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_SupersonicAirAttack" RadiusCursor="TargetingDecalSupersonicAirAttack">
+        <State Image="Button_PlayerPower_SuperAirAttack" Title="Name:PlayerPowerSuperSonicAirAttack" Description="Desc:PlayerPowerSuperSonicAirAttack" TypeDescription="Type:OffensivePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_CallSupportColossusStrike" RadiusCursor="TargetingDecalCommandoStrike">
+        <State Image="FSC_Button_PlayerPower_GDIColossusRetribution" Title="Name:FSC_Callin_SpecialPowerGDIColossusRetribution" Description="Desc:FSC_Callin_SpecialPowerGDIColossusRetribution" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_RiftGeneratorWeapon" RadiusCursor="TargetingDecalRiftGenerator">
+        <State Image="Button_PlayerPowerRiftGenerator" Title="Name:PlayerPowerRiftGenerator" Description="Desc:PlayerPowerRiftGenerator" TypeDescription="Type:SuperweaponPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_CrystalShield" RadiusCursor="TargetingDecalCrystalShield">
+        <State Image="Button_PlayerPowerCrystalShield" Title="Name:PlayerPowerCrystalShield" Description="Desc:PlayerPowerCrystalShield" TypeDescription="Type:DefensivePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_PhaseField" RadiusCursor="TargetingDecalPhaseField">
+        <State Image="Button_PlayerPowerPhaseField" Title="Name:PlayerPowerPhaseField" Description="Desc:PlayerPowerPhaseField" TypeDescription="Type:DefensivePlayerPower" />
+      </TargetedPowerButton>
+      <MultipleTargetsTargetedPowerButton id="SpecialPower_WormHole" RadiusCursor="TargetingDecalWormhole" TargetMarkerTemplate="AlienWormHoleMarker" TargetCount="2" MinTargetDistance="100">
+        <State Image="Button_PlayerPowerWormHole" Title="Name:PlayerPowerWormHole" Description="Desc:PlayerPowerWormHole" TypeDescription="Type:UtilityPlayerPower" />
+      </MultipleTargetsTargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_LightningSpike" RadiusCursor="TargetingDecalLightningSpike">
+        <State Image="Button_PlayerPowerLightningSpike" Title="Name:PlayerPowerLightningSpike" Description="Desc:PlayerPowerLightningSpike" TypeDescription="Type:DefensivePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerRadarScan" RadiusCursor="TargetingDecalRecon">
+        <State Image="Button_PlayerPowerSkySentry" Title="Name:PlayerPowerRadarScan" Description="Desc:PlayerPowerRadarScan" TypeDescription="Type:IntelligencePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerBombingRun" RadiusCursor="TargetingDecalOrcaStrike">
+        <State Image="Button_PlayerPowerBombingRun" Title="Name:PlayerPowerBombingRun" Description="Desc:PlayerPowerBombingRun" TypeDescription="Type:OffensivePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerGDI_SpaceCommandDropPods" RadiusCursor="TargetingDecalTrooperPods">
+        <State Image="Button_PlayerPowerDropPods" Title="Name:PlayerPowerDropPods" Description="Desc:PlayerPowerDropPods" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerCallSupportGDIAirborne" RadiusCursor="TargetingDecalGDIAirborne">
+        <State Image="Button_PlayerPowerGDIAirborne" Title="Name:PlayerPowerGDIAirborne" Description="Desc:PlayerPowerGDIAirborne" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerCallSupportBloodhound" RadiusCursor="TargetingDecalCommandoStrike">
+        <State Image="FSC_Button_PlayerPower_GDIPaladinOnslaught" Title="Name:FSC_Callin_SpecialPowerGDIPaladinOnslaught" Description="Desc:FSC_Callin_SpecialPowerGDIPaladinOnslaught" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerCallSupportHunterKillerTeam" RadiusCursor="TargetingDecalHunterKillerTeam">
+        <State Image="Button_PlayerPowerHunterKillerTeam" Title="Name:PlayerPowerHunterKillerTeam" Description="Desc:PlayerPowerHunterKillerTeam" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerCallSupportMedicSupportTeam" RadiusCursor="TargetingDecalMedicSupportTeam">
+        <State Image="Button_PlayerPowerMedicSupport" Title="Name:PlayerPowerMedicSupportTeam" Description="Desc:PlayerPowerMedicSupportTeam" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerGDI_SpaceCommandShockwaveArtillery" RadiusCursor="TargetingDecalShockwaveArtillery">
+        <State Image="Button_PlayerPowerShockwaveArtillery" Title="Name:PlayerPowerShockwaveArtillery" Description="Desc:PlayerPowerShockwaveArtillery" TypeDescription="Type:OffensivePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_BurrowMines" RadiusCursor="TargetingDecalBurrowMines">
+        <State Image="Button_PlayerPowerBurrowMines" Title="Name:PlayerPowerBurrowMines" Description="Desc:PlayerPowerBurrowMines" TypeDescription="Type:OffensivePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerNuclearMissile" RadiusCursor="TargetingDecalNuclearMissile">
+        <State Image="Button_PlayerPowerNuclearMissile" Title="Name:PlayerPowerNuclearMissile" Description="Desc:PlayerPowerNuclearMissile" TypeDescription="Type:SuperweaponPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerLaunchCatalystMissile" RadiusCursor="TargetingDecalCatalystMissile">
+        <State Image="Button_PlayerPowerCatalystMissile" Title="Name:PlayerPowerCatalystMissile" Description="Desc:PlayerPowerCatalystMissile" TypeDescription="Type:OffensivePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerSeedTiberium" RadiusCursor="TargetingDecalSeedTiberium">
+        <State Image="Button_PlayerPowerSeedTiberium" Title="Name:PlayerPowerSeedTiberium" Description="Desc:PlayerPowerSeedTiberium" TypeDescription="Type:ResourcePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerAirDispersion" RadiusCursor="TargetingDecalAirDispersionBomb">
+        <State Image="Button_PlayerPowerAirDispersionBomb" Title="Name:PlayerPowerAirDispersionBomb" Description="Desc:PlayerPowerAirDispersionBomb" TypeDescription="Type:OffensivePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_CloakingField" RadiusCursor="TargetingDecalCloakingField">
+        <State Image="Button_PlayerPowerCloakingField" Title="Name:PlayerPowerCloakingField" Description="Desc:PlayerPowerCloakingField" TypeDescription="Type:UtilityPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_Swarm" RadiusCursor="TargetingDecalTheSwarm">
+        <State Image="Button_PlayerPowerSwarm" Title="Name:PlayerPowerSwarm" Description="Desc:PlayerPowerSwarm" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerRedShadowStrikeTeam" RadiusCursor="TargetingDecalShadowStrikeTeam">
+        <State Image="Button_PlayerPowerShadowStrikeTeam" Title="Name:PlayerPowerShadowStrikeTeam" Description="Desc:PlayerPowerShadowStrikeTeam" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <MultiplePowersTargetedPowerButton id="SpecialPowerCloneObjectSpawn" RadiusCursor="TargetingDecalDecoyArmy">
+        <State Image="Button_PlayerPowerDecoyArmy" Title="Name:PlayerPowerDecoyArmy" Description="Desc:PlayerPowerDecoyArmy" TypeDescription="Type:UtilityPlayerPower" />
+        <AdditionalSpecialPowerTemplate>SpecialPowerCloneObjectSelect</AdditionalSpecialPowerTemplate>
+        <AdditionalSpecialPowerTemplate>SpecialPowerCloneObjectSpawn</AdditionalSpecialPowerTemplate>
+        <AdditionalRadiusCursor>TargetingDecalDecoyArmy</AdditionalRadiusCursor>
+        <AdditionalRadiusCursor>TargetingDecalDecoyArmy2</AdditionalRadiusCursor>
+      </MultiplePowersTargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerEMPControlCenter" RadiusCursor="TargetingDecal03">
+        <State Image="Button_AbilityEMPBurst" Title="Name:PlayerPowerEMP" Description="Desc:PlayerPowerEMP" TypeDescription="Type:OffensivePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_BattleshipSpotTargetBombard" RadiusCursor="TargetingDecalBombardSpottedTarget">
+        <State Image="Button_AbilitySpotTargetBombard" Title="Name:AbilitySpotTargetBombard" Description="Desc:AbilitySpotTargetBombard" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerCallAirstrikeSPWashington" RadiusCursor="TargetingDecalOrcaStrike">
+        <State Image="Button_PlayerPowerFirehawkBombingRun" Title="Name:AbilityGDICallAirstrike" Description="Desc:PlayerPowerCallAirstrike" TypeDescription="Type:OffensivePlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPowerGDINuclearMissile" RadiusCursor="TargetingDecalNuclearMissile">
+        <State Image="Button_PlayerPowerLiquidTiberiumBomb" Title="Name:PlayerPowerLiquidTiberiumBomb" Description="Desc:PlayerPowerLiquidTiberiumBomb" TypeDescription="Type:SuperweaponPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_FSC_SpawnGDIOffensiveCrawler" ValidTargetCursor="Bombard" InvalidTargetCursor="GenericInvalid">
+        <State Image="FSC_Portrait_GDIOffensiveCrawler" Title="Name:FSC_GDIOffensiveCrawler" Description="Desc:FSC_SpawnGDIOffensiveCrawler" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_FSC_SpawnGDIDefensiveCrawler" ValidTargetCursor="Bombard" InvalidTargetCursor="GenericInvalid">
+        <State Image="FSC_Portrait_GDIDefensiveCrawler" Title="Name:FSC_GDIDefensiveCrawler" Description="Desc:FSC_SpawnGDIDefensiveCrawler" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_FSC_SpawnGDISupportCrawler" ValidTargetCursor="Bombard" InvalidTargetCursor="GenericInvalid">
+        <State Image="FSC_Portrait_GDISupportCrawler" Title="Name:FSC_GDISupportCrawler" Description="Desc:FSC_SpawnGDISupportCrawler" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_FSC_SpawnNODOffensiveCrawler" ValidTargetCursor="Bombard" InvalidTargetCursor="GenericInvalid">
+        <State Image="FSC_Portrait_NODOffensiveCrawler" Title="Name:FSC_NODOffensiveCrawler" Description="Desc:FSC_SpawnNODOffensiveCrawler" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_FSC_SpawnNODDefensiveCrawler" ValidTargetCursor="Bombard" InvalidTargetCursor="GenericInvalid">
+        <State Image="FSC_Portrait_NODDefensiveCrawler" Title="Name:FSC_NODDefensiveCrawler" Description="Desc:FSC_SpawnNODDefensiveCrawler" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_FSC_SpawnNODSupportCrawler" ValidTargetCursor="Bombard" InvalidTargetCursor="GenericInvalid">
+        <State Image="FSC_Portrait_NODSupportCrawler" Title="Name:FSC_NODSupportCrawler" Description="Desc:FSC_SpawnNODSupportCrawler" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_FSC_FreeGDIOffensiveCrawler" ValidTargetCursor="Bombard" InvalidTargetCursor="GenericInvalid">
+        <State Image="FSC_Portrait_GDIOffensiveCrawler" Title="Name:FSC_FreeGDIOffensiveCrawler" Description="Desc:FSC_FreeGDIOffensiveCrawler" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_FSC_FreeGDIDefensiveCrawler" ValidTargetCursor="Bombard" InvalidTargetCursor="GenericInvalid">
+        <State Image="FSC_Portrait_GDIDefensiveCrawler" Title="Name:FSC_FreeGDIDefensiveCrawler" Description="Desc:FSC_FreeGDIDefensiveCrawler" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_FSC_FreeGDISupportCrawler" ValidTargetCursor="Bombard" InvalidTargetCursor="GenericInvalid">
+        <State Image="FSC_Portrait_GDISupportCrawler" Title="Name:FSC_FreeGDISupportCrawler" Description="Desc:FSC_FreeGDISupportCrawler" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_FSC_FreeNODOffensiveCrawler" ValidTargetCursor="Bombard" InvalidTargetCursor="GenericInvalid">
+        <State Image="FSC_Portrait_NODOffensiveCrawler" Title="Name:FSC_FreeNODOffensiveCrawler" Description="Desc:FSC_FreeNODOffensiveCrawler" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_FSC_FreeNODDefensiveCrawler" ValidTargetCursor="Bombard" InvalidTargetCursor="GenericInvalid">
+        <State Image="FSC_Portrait_NODDefensiveCrawler" Title="Name:FSC_FreeNODDefensiveCrawler" Description="Desc:FSC_FreeNODDefensiveCrawler" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="SpecialPower_FSC_FreeNODSupportCrawler" ValidTargetCursor="Bombard" InvalidTargetCursor="GenericInvalid">
+        <State Image="FSC_Portrait_NODSupportCrawler" Title="Name:FSC_FreeNODSupportCrawler" Description="Desc:FSC_FreeNODSupportCrawler" />
+      </TargetedPowerButton>
+      <PowerButton id="SpecialPower_FSC_EmergencyRequisitionsGDI">
+        <State Image="Button_PlayerPowerBloodhounds" Title="Name:FSC_StartingFundsGDI" Description="Desc:FSC_EmergencyRequisitionsGDI" TypeDescription="Type:ResourcePlayerPower" />
+      </PowerButton>
+      <PowerButton id="SpecialPower_FSC_EmergencyRequisitionsNOD">
+        <State Image="Button_PlayerPowerTemplarDrop" Title="Name:FSC_StartingFundsNOD" Description="Desc:FSC_EmergencyRequisitionsNOD" TypeDescription="Type:ResourcePlayerPower" />
+      </PowerButton>
+      <PowerButton id="SpecialPower_FSC_EmergencyRequisitionsAlien">
+        <State Image="Button_PlayerPower_IchorSeed" Title="Name:FSC_StartingFundsAlien" Description="Desc:FSC_EmergencyRequisitionsAlien" TypeDescription="Type:ResourcePlayerPower" />
+      </PowerButton>
+      <TargetedPowerButton id="SpecialPower_FSC_FreeAlienMobilePortals" ValidTargetCursor="Bombard" InvalidTargetCursor="GenericInvalid">
+        <State Image="Portrait_AlienMobileWarpBeacon" Title="Name:FSC_FreeAlienPortals" Description="Desc:FSC_FreeAlienPortals" TypeDescription="Type:ReinforcementsPlayerPower" />
+      </TargetedPowerButton>
+      <PowerButton id="SpecialPower_SummonGDIKodiak">
+        <State Image="Button_PlayerPowerKodiak" Title="Name:FSC_Restored_SummonGDIKodiak" Description="Desc:FSC_Restored_SummonGDIKodiak" TypeDescription="Type:UtilityPlayerPower" />
+      </PowerButton>
+      <PowerButton id="SpecialPower_SummonNODLeviathan">
+        <State Image="Button_PlayerPowerLeviathan" Title="Name:FSC_Restored_SummonNODLeviathan" Description="Desc:FSC_Restored_SummonNODLeviathan" TypeDescription="Type:UtilityPlayerPower" />
+      </PowerButton>
+      <PowerButton id="SpecialPowerComputerCounterMeasures">
+        <State Image="Button_PlayerPowerComputerCountermeasures" Title="Name:FSC_Restored_ComputerCounterMeasures" Description="Desc:FSC_Restored_ComputerCounterMeasures" TypeDescription="Type:UtilityPlayerPower" />
+      </PowerButton>
+      <PowerButton id="SpecialPower_SpectralScan">
+        <State Image="Button_PlayerPower_SpectralScan" Title="Name:FSC_Restored_SpectralScan" Description="Desc:FSC_Restored_SpectralScan" TypeDescription="Type:UtilityPlayerPower" />
+      </PowerButton>
+      <TargetedPowerButton id="FSC_SpecialPowerGDI_SpaceCommandRaiderPods" RadiusCursor="TargetingDecalCommandoStrike">
+        <State Image="Button_PlayerPowerDropPods" Title="Name:FSC_Callin_SpecialPowerGDI_SpaceCommandRaiderPods" Description="Desc:FSC_Callin_SpecialPowerGDI_SpaceCommandRaiderPods" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="FSC_SpecialPowerGDIRainingMammoths" RadiusCursor="TargetingDecalCommandoStrike">
+        <State Image="FSC_Button_PlayerPower_GDIRainingMammoths" Title="Name:FSC_Callin_SpecialPowerGDIRainingMammoths" Description="Desc:FSC_Callin_SpecialPowerGDIRainingMammoths" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="FSC_SpecialPowerGDIDropPodSM_GDIZoneShatterer" RadiusCursor="TargetingDecalCommandoStrike">
+        <State Image="FSC_Button_PlayerPower_GDIZoneShattererDropPod" Title="Name:FSC_Callin_SpecialPowerGDIDropPodSM_GDIZoneShatterer" Description="Desc:FSC_Callin_SpecialPowerGDIDropPodSM_GDIZoneShatterer" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="FSC_SpecialPowerGDIJuggernautDelivery" RadiusCursor="TargetingDecalCommandoStrike">
+        <State Image="FSC_Button_PlayerPower_GDIJuggernautDelivery" Title="Name:FSC_Callin_SpecialPowerGDIJuggernautDelivery" Description="Desc:FSC_Callin_SpecialPowerGDIJuggernautDelivery" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="FSC_SpecialPowerNODDrillerPodSummonEiffel" RadiusCursor="TargetingDecalCommandoStrike">
+        <State Image="FSC_Button_Summon_Eiffel" Title="Name:FSC_Callin_SpecialPowerNODDrillerPodSummonEiffel" Description="Desc:FSC_Callin_SpecialPowerNODDrillerPodSummonEiffel" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="FSC_SpecialPowerNODDrillerPodSMFaithfulLiberators" RadiusCursor="TargetingDecalCommandoStrike">
+        <State Image="FSC_Button_PlayerPower_FaithfulLiberators" Title="Name:FSC_Callin_SpecialPowerNODDrillerPodSMFaithfulLiberators" Description="Desc:FSC_Callin_SpecialPowerNODDrillerPodSMFaithfulLiberators" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="FSC_SpecialPowerNODDrillerPodSummonFlameTank" RadiusCursor="TargetingDecalCommandoStrike">
+        <State Image="FSC_Button_Summon_FlameTank" Title="Name:FSC_Callin_SpecialPowerNODDrillerPodSummonFlameTank" Description="Desc:FSC_Callin_SpecialPowerNODDrillerPodSummonFlameTank" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="FSC_SpecialPowerNODDrillerPodSummonMantis" RadiusCursor="TargetingDecalCommandoStrike">
+        <State Image="FSC_Button_Summon_Mantis" Title="Name:FSC_Callin_SpecialPowerNODDrillerPodSummonMantis" Description="Desc:FSC_Callin_SpecialPowerNODDrillerPodSummonMantis" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="FSC_SpecialPowerNODDrillerPodSummonStealthTank_EP1" RadiusCursor="TargetingDecalCommandoStrike">
+        <State Image="FSC_Button_Summon_StealthTank_EP1" Title="Name:FSC_Callin_SpecialPowerNODDrillerPodSummonStealthTank_EP1" Description="Desc:FSC_Callin_SpecialPowerNODDrillerPodSummonStealthTank_EP1" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+      <TargetedPowerButton id="FSC_SpecialPowerNODDrillerPodSummonPurifier" RadiusCursor="TargetingDecalCommandoStrike">
+        <State Image="FSC_Button_Summon_Purifier" Title="Name:FSC_Callin_SpecialPowerNODDrillerPodSummonPurifier" Description="Desc:FSC_Callin_SpecialPowerNODDrillerPodSummonPurifier" TypeDescription="Type:ReinforcementPlayerPower" />
+      </TargetedPowerButton>
+    </Templates>
+  </PlayerPowerButtonTemplateStore>
+</AssetDeclaration>

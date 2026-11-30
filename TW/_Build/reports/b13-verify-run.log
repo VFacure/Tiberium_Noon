@@ -1,0 +1,40 @@
+PASS 072 assets first, same order 
+PASS only the four Support Crawler command sets changed 
+PASS the appended assets are exactly the port 
+PASS every KW-only asset of the closure is in the stream (the Nod KW select audio substituted) 
+PASS the three KW portrait atlases are in under their KWAF_ names 
+PASS every ported asset has the TW schema type hash of its type 
+PASS the binary KW assets are byte copies 
+PASS every reference of every ported asset resolves 
+PASS FSC_GDISupportCrawler_StructureAircraftCommandSet: only Command_ConstructGDIAirSupport added 
+PASS FSC_GDISupportCrawler_StructureAircraftCommandSet: silo, wall hub, airfield together 
+PASS FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet: only Command_ConstructGDIAirSupport added 
+PASS FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet: silo, wall hub, airfield together 
+PASS FSC_NODSupportCrawler_StructureAircraftCommandSet: only Command_ConstructNODAirSupport added 
+PASS FSC_NODSupportCrawler_StructureAircraftCommandSet: silo, wall hub, airfield together 
+PASS FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet: only Command_ConstructNODAirSupport added 
+PASS FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet: silo, wall hub, airfield together 
+PASS GDIAirSupport decompiles from the TW stream with the TW schema 
+PASS GDIAirSupport: parking / repair / rearm pads (2 x 2) 
+PASS GDIAirSupport: the vanilla prerequisite GDIAirTower 
+PASS GDIAirSupport: cost 500, command set GDIAirSupportCommandSet 
+PASS GDIAirSupport: recall command 
+PASS Command_ConstructGDIAirSupport builds GDIAirSupport 
+PASS NODAirSupport decompiles from the TW stream with the TW schema 
+PASS NODAirSupport: parking / repair / rearm pads (2 x 2) 
+PASS NODAirSupport: the vanilla prerequisite NODHangar 
+PASS NODAirSupport: cost 500, command set NODAirSupportCommandSet 
+PASS NODAirSupport: recall command 
+PASS Command_ConstructNODAirSupport builds NODAirSupport 
+PASS portraits use the ported atlases 
+PASS the Air Support Tower selects with the TW Hangar sound 
+PASS string Name:GDIAirSupport 
+PASS string Type:GDIAirSupport 
+PASS string Desc:GDIAirSupport 
+PASS string Name:NODAirSupport 
+PASS string Type:NODAirSupport 
+PASS string Desc:NODAirSupport 
+PASS validate_queue_order on the decompile of the new stream 
+PASS archive: same entries 
+PASS archive: only data/mod.* and data/mod_l.* differ 
+39/39 checks pass

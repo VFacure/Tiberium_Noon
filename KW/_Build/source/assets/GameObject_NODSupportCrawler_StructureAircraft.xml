@@ -1,0 +1,443 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <GameObject id="FSC_NODSupportCrawler_StructureAircraft" KindOf="SELECTABLE IMMOBILE CAN_CAST_REFLECTIONS STRUCTURE PRELOAD AIRFIELD SCORE ATTACK_NEEDS_LINE_OF_SIGHT FS_FACTORY FS_BASE_DEFENSE AUTO_RALLYPOINT NOT_AUTOACQUIRABLE CONSTRUCTION_YARD COVER FS_AIR_FIELD AUTO_ACQUIRABLE_BY_AI LINE_OF_SIGHT_IGNORES_BUILDINGS PROJECT_BUILDABILITY_FOR_ALLIES CAN_ATTACK FS_WAR_FACTORY" Description="Desc:FSC_NODSupportCrawler_StructureAircraft" TypeDescription="Type:NODSupportCrawler_Structure" RadarPriority="STRUCTURE" BuildCompletion="INVALID" FenceWidth="0" FenceXOffset="0" RemoveTerrainRadius="0" EmotionRange="0" PlacementViewAngle="315d" BuildFadeInOnCreateTimeSeconds="0s" FactoryExitWidth="0" FactoryExtraBibWidth="0" Side="NOD" EditorName="NODSupportCrawler_StructureAircraft" EditorSorting="STRUCTURE" BountyValue="0" BuildTime="45" BuildFadeInOnCreateTime="0" EnergyProduction="15" EnergyBonus="0" CommandSet="FSC_NODSupportCrawler_StructureAircraftCommandSet" SelectPortrait="FSC_Portrait_NODSupportCrawler_Deployed" ButtonImage="FSC_Portrait_NODSupportCrawler_Deployed" VoicePriority="90" MinZIncreaseForVoiceMoveToHigherGround="-1" CrowdResponse="" CampnessValue="2000" CampnessValueRadius="300" Scale="1" HealthBoxScale="1.5" HealthBoxHeightOffset="10" OcclusionDelay="0" LiveCameraPitch="0" FormationWidth="1" FormationDepth="1" InstanceScaleFuzziness="0" ThreatRadius="-1" RamPower="0" RamZMult="1" ShockwaveResistance="0" CommandPoints="0" CommandPointBonus="0" VoiceAttackChargeTimeout="0" MaxDistanceForEngaged="0" EngagedStateTimeout="0" ThreatLevel="1" SlopeLimitIndex="0" PathfindDiameter="-1" SupplyOverride="0" DisplayMeleeDamage="-1" DisplayRangedDamage="-1" HeroSortOrder="2147483647" FiringArc="360" CamouflageDetectionMultiplier="1" SelectionPriority="2147483647" ProductionQueueType="MAIN_STRUCTURE" BuildPlacementTypeFlag="MAIN_STRUCTURE" BuildOnRequiredObjectKindOf="" UnitCategory="STRUCTURE" WeaponCategory="NONE" HasFiredRecentlyTime="2s" UnitTypeIcon="" ReinvisibilityDelay="4s" CaptureTime="0s" BuildCost="4500" RefundValue="0" ThreatValue="0" MaxSimultaneousOfType="0" TransportSlotCount="1" IsTrainable="True" IsForbidden="False" IsPrerequisite="False" IsGrabbable="False" IsHarvestable="False" StructureRubbleHeight="0" ForceLuaRegistration="False" ShowHealthInSelectionDecal="False" KeepSelectableWhenDead="False" IsAutoBuilt="False" CanPathThroughGates="True" ShouldClearShotsOnIdle="False" BuildInProximityToSamePlayerStucture="True">
+    <DisplayName>Name:FSC_NODSupportCrawler_StructureAircraft</DisplayName>
+    <ArmorSet Armor="FSC_GenericStructureArmor" DamageFX="FactionStructureDamageFX" Conditions="" />
+    <SkirmishAIInformation BaseBuildingLocation="SIDE" ConquerMetricsOverrideDamageType="UNDEFINED" ConquerMetricsOverrideAntiMask="ANTI_GROUND" UnitBuilderStandardCombatUnit="False" />
+    <Draws>
+      <ScriptedModelDraw id="50DF2C46" InitialRecoilSpeed="2" MaxRecoilDistance="0.4" RecoilDamping="3" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" ExtraPublicBone="HeliPark01 FXWeaponA01 FXWeaponA02 FXWeaponA03 Turret Pitch Bone_Contact_Point_23 Bone_Contact_Point_24 B_Fan01 B_Fan02 B_Fan03 B_Fan04 BONE_CONTACT_POINT_01 BONE_CONTACT_POINT_02 BONE_CONTACT_POINT_03 BONE_CONTACT_POINT_04 BONE_CONTACT_POINT_05 BONE_CONTACT_POINT_06 BONE_CONTACT_POINT_07 BONE_CONTACT_POINT_08 BONE_CONTACT_POINT_09 BONE_CONTACT_POINT_10 BONE_CONTACT_POINT_11 BONE_CONTACT_POINT_12 BONE_CONTACT_POINT_13 BONE_CONTACT_POINT_14 BONE_CONTACT_POINT_15 BONE_CONTACT_POINT_16 BONE_CONTACT_POINT_17 BONE_CONTACT_POINT_18 BONE_CONTACT_POINT_19 BONE_CONTACT_POINT_20 BONE_CONTACT_POINT_21 BONE_CONTACT_POINT_22 BONE_CONTACT_POINT_23 BONE_CONTACT_POINT_24 BONE_CONTACT_POINT_25 RUNWAY0PARK0HAN RUNWAY0PARK1HAN RUNWAY1PARK0HAN RUNWAY1PARK1HAN" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="True" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False" SetAnimsToLastFrameOnConstructionComplete="True">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FSC_NSX_CRAWLERC_SKN" ExtraMesh="False" />
+          <WeaponFireFXBone WeaponSlotID="1" WeaponSlotType="PRIMARY_WEAPON" BoneName="FXWeaponA" />
+          <WeaponLaunchBone WeaponSlotID="1" WeaponSlotType="PRIMARY_WEAPON" BoneName="FXWeaponA" />
+          <Turret TurretNameKey="Turret" TurretArtAngle="0d" TurretPitch="Pitch" TurretArtPitch="0d" TurretID="1" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="STRUCTURE_UNPACKING" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FSC_NUX_CRAWLERC_SKN" ExtraMesh="False" />
+        </ModelConditionState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="BUILD_PLACEMENT_CURSOR" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_UT1_IDLA" AnimationMode="LOOP" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Script>
+						CurDrawableHideSubObjectPermanently( "TECH3" )
+						CurDrawableHideSubObjectPermanently( "TECH2" )
+					</Script>
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_7 PREPARING" StateName="STATE_StartPack" Flags="START_FRAME_LAST" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_UT3_CLSD" AnimationMode="ONCE_BACKWARDS" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_6 PREPARING" StateName="STATE_StartPack" Flags="START_FRAME_LAST" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_UT2_CLSD" AnimationMode="ONCE_BACKWARDS" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="PREPARING" StateName="STATE_StartPack" Flags="START_FRAME_LAST" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_UT1_CLSD" AnimationMode="ONCE_BACKWARDS" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="STRUCTURE_UNPACKING USER_7" StateName="STATE_StartUnpak" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUX_CRAWLERC_DPLY" AnimationMode="ONCE" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="1.33" AnimationSpeedFactorMax="1.33" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <FXEvent Frame="15" FrameStep="0" FrameStop="0" Effect="FSC_FX_NOD_Burrow_Large" Bone="" FireWhenSkipped="True" />
+          <ParticleSysBone BoneName="B_Fan01" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan01" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan02" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan02" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan03" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan03" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan04" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan04" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="STRUCTURE_UNPACKING" StateName="STATE_StartUnpak" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NUX_CRAWLERC_DPLY" AnimationMode="ONCE" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="1.33" AnimationSpeedFactorMax="1.33" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <FXEvent Frame="15" FrameStep="0" FrameStop="0" Effect="FSC_FX_NOD_Burrow_Large" Bone="" FireWhenSkipped="True" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_7 DOOR_1_WAITING_OPEN" Flags="START_FRAME_LAST" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_T3_BLDA" AnimationMode="MANUAL" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <ParticleSysBone BoneName="Bone_Contact_Point_23" FXParticleSystemTemplate="FSC_Smokestack_NOD_Crawler_C" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="Bone_Contact_Point_24" FXParticleSystemTemplate="FSC_Smokestack_NOD_Crawler_C" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_7 DOOR_1_OPENING" StateName="STATE_Open" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_T3_BLDA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="3" AnimationSpeedFactorMin="2" AnimationSpeedFactorMax="2" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <ParticleSysBone BoneName="Bone_Contact_Point_23" FXParticleSystemTemplate="FSC_Smokestack_NOD_Crawler_C" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="Bone_Contact_Point_24" FXParticleSystemTemplate="FSC_Smokestack_NOD_Crawler_C" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_7 DOOR_1_CLOSING" StateName="STATE_Closed" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_T3_BLDA" AnimationMode="ONCE_BACKWARDS" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <ParticleSysBone BoneName="Bone_Contact_Point_23" FXParticleSystemTemplate="FSC_Smokestack_NOD_Crawler_C" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="Bone_Contact_Point_24" FXParticleSystemTemplate="FSC_Smokestack_NOD_Crawler_C" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_6 DOOR_1_WAITING_OPEN" Flags="START_FRAME_LAST" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_T2_BLDA" AnimationMode="MANUAL" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_6 DOOR_1_OPENING" StateName="STATE_Open" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_T2_BLDA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="3" AnimationSpeedFactorMin="2" AnimationSpeedFactorMax="2" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_6 DOOR_1_CLOSING" StateName="STATE_Closed" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_T2_BLDA" AnimationMode="ONCE_BACKWARDS" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DOOR_1_WAITING_OPEN" Flags="START_FRAME_LAST" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_T1_BLDA" AnimationMode="MANUAL" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DOOR_1_OPENING" StateName="STATE_Open" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_T1_BLDA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="3" AnimationSpeedFactorMin="2" AnimationSpeedFactorMax="2" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DOOR_1_CLOSING" StateName="STATE_Closed" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_T1_BLDA" AnimationMode="ONCE_BACKWARDS" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_7" StateName="STATE_bored_Tech3" Flags="RESTART_ANIM_WHEN_COMPLETE DO_NOT_PLAY_WHEN_UNPOWERED" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_UT3_IDLA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="12" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Animation AnimationName="FSC_NSX_CRAWLERC_UT3_IDLB" AnimationMode="ONCE" Distance="0" AnimationBlendTime="12" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Script>
+						Prev = CurDrawablePrevAnimationState();
+						if Prev == "STATE_StartUnpak" then
+						CurDrawableSetTransitionAnimState("TRANS_UPakToIdle3")
+						end
+						if Prev == "TRANS_UPakToIdle3" then
+						CurDrawableSetTransitionAnimState("TRANS_VehicleTech3ToDoorClosed")
+						end
+						if Prev == "STATE_bored_Tech2" then
+						CurDrawableSetTransitionAnimState("TRANS_UT2-UT3")
+						end
+					</Script>
+          <ParticleSysBone BoneName="Bone_Contact_Point_23" FXParticleSystemTemplate="FSC_Smokestack_NOD_Crawler_C" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="Bone_Contact_Point_24" FXParticleSystemTemplate="FSC_Smokestack_NOD_Crawler_C" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_6" StateName="STATE_bored_Tech2" Flags="RESTART_ANIM_WHEN_COMPLETE DO_NOT_PLAY_WHEN_UNPOWERED" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_UT2_IDLA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="12" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Animation AnimationName="FSC_NSX_CRAWLERC_UT2_IDLB" AnimationMode="ONCE" Distance="0" AnimationBlendTime="12" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Script>
+						Prev = CurDrawablePrevAnimationState();
+						if Prev == "STATE_StartUnpak" then
+						CurDrawableSetTransitionAnimState("TRANS_UPakToIdle2")
+						end
+						Prev = CurDrawablePrevAnimationState();
+						if Prev == "TRANS_UPakToIdle2" then
+						CurDrawableSetTransitionAnimState("TRANS_VehicleTech2ToDoorClosed")
+						end
+						if Prev == "STATE_bored" then
+						CurDrawableSetTransitionAnimState("TRANS_UT1-UT2")
+						end
+					</Script>
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_DEFAULT" StateName="STATE_bored" Flags="DO_NOT_PLAY_WHEN_UNPOWERED" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_UT1_IDLA" AnimationMode="LOOP" Distance="0" AnimationBlendTime="12" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Script>
+						Prev = CurDrawablePrevAnimationState();
+						if Prev == "STATE_StartUnpak" then
+						CurDrawableSetTransitionAnimState("TRANS_UPakToIdle")
+						end
+						Prev = CurDrawablePrevAnimationState();
+						if Prev == "TRANS_UPakToIdle" then
+						CurDrawableSetTransitionAnimState("TRANS_VehicleTech1ToDoorClosed")
+						end
+					</Script>
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_TRANSITION" StateName="TRANS_UPakToIdle3" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_UT3" AnimationMode="ONCE" Distance="0" AnimationBlendTime="12" AnimationSpeedFactorMin="1.33" AnimationSpeedFactorMax="1.33" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <FXEvent Frame="15" FrameStep="0" FrameStop="0" Effect="FSC_FX_NOD_BurrowB_Large" Bone="" FireWhenSkipped="True" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_TRANSITION" StateName="TRANS_UPakToIdle2" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_UT2" AnimationMode="ONCE" Distance="0" AnimationBlendTime="12" AnimationSpeedFactorMin="1.33" AnimationSpeedFactorMax="1.33" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <FXEvent Frame="25" FrameStep="0" FrameStop="0" Effect="FSC_FX_NOD_BurrowB_Large" Bone="" FireWhenSkipped="True" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_TRANSITION" StateName="TRANS_UPakToIdle" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_UT1" AnimationMode="ONCE" Distance="0" AnimationBlendTime="12" AnimationSpeedFactorMin="1.33" AnimationSpeedFactorMax="1.33" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <FXEvent Frame="15" FrameStep="0" FrameStop="0" Effect="FSC_FX_NOD_BurrowB_Large" Bone="" FireWhenSkipped="True" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_TRANSITION" StateName="TRANS_UT2-UT3" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_UT2-UT3" AnimationMode="ONCE" Distance="0" AnimationBlendTime="12" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <ParticleSysBone BoneName="Bone_Contact_Point_23" FXParticleSystemTemplate="FSC_Smokestack_NOD_Crawler_C" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="Bone_Contact_Point_24" FXParticleSystemTemplate="FSC_Smokestack_NOD_Crawler_C" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan01" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan01" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan02" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan02" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan03" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan03" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan04" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan04" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_TRANSITION" StateName="TRANS_UT1-UT2" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_UT1-UT2" AnimationMode="ONCE" Distance="0" AnimationBlendTime="12" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_TRANSITION" StateName="TRANS_VehicleTech3ToDoorClosed" Flags="START_FRAME_LAST" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_T3_BLDA" AnimationMode="ONCE_BACKWARDS" Distance="0" AnimationBlendTime="0" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Script>
+						CurDrawablePlaySound("FSC_NOD_CrawlerAOffense_DeployIrisForBackwardDeployAnimationMS")
+					</Script>
+          <ParticleSysBone BoneName="B_Fan01" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan01" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan02" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan02" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan03" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan03" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan04" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan04" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_TRANSITION" StateName="TRANS_VehicleTech2ToDoorClosed" Flags="START_FRAME_LAST" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_T2_BLDA" AnimationMode="ONCE_BACKWARDS" Distance="0" AnimationBlendTime="0" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Script>
+						CurDrawablePlaySound("FSC_NOD_CrawlerAOffense_DeployIrisForBackwardDeployAnimationMS")
+					</Script>
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_TRANSITION" StateName="TRANS_VehicleTech1ToDoorClosed" Flags="START_FRAME_LAST" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FSC_NSX_CRAWLERC_T1_BLDA" AnimationMode="ONCE_BACKWARDS" Distance="0" AnimationBlendTime="0" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Script>
+						CurDrawablePlaySound("FSC_NOD_CrawlerAOffense_DeployIrisForBackwardDeployAnimationMS")
+					</Script>
+        </AnimationState>
+      </ScriptedModelDraw>
+      <ScriptedModelDraw id="FAEFFC57" InitialRecoilSpeed="2" MaxRecoilDistance="0.4" RecoilDamping="3" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="True" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False" SetAnimsToLastFrameOnConstructionComplete="True">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="" ExtraMesh="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="SELECTED" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FXINVISBONE" ExtraMesh="False" />
+          <ShadowInfo Type="ADDITIVE_DECAL" Texture="Decal_Rig_CO" AdditionalTexture="" SizeX="905" SizeY="905" OffsetX="0" OffsetY="0" OpacityStart="0" OpacityFadeInTime="0s" OpacityPeak="0.8" OpacityFadeOutTime="0s" OpacityEnd="0" MaxHeight="200" SunAngle="0" OverrideLODVisibility="True" UseHouseColor="True" IsRotatingWithObject="False" LocalPlayerOnly="True" />
+        </ModelConditionState>
+      </ScriptedModelDraw>
+      <ScriptedModelDraw id="93A38238" InitialRecoilSpeed="2" MaxRecoilDistance="0.4" RecoilDamping="3" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="False" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="True" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False" SetAnimsToLastFrameOnConstructionComplete="True">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False" />
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_7" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="FXINVISBONE" ExtraMesh="False" />
+          <ParticleSysBone BoneName="B_Fan01" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan01" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan02" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan02" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan03" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan03" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan04" FXParticleSystemTemplate="FSC_NODCrawlerExhaustDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_Fan04" FXParticleSystemTemplate="FSC_NODCrawlerExhaustFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+      </ScriptedModelDraw>
+    </Draws>
+    <Behaviors>
+      <AttributeModifierPoolUpdate id="513BC476" />
+      <FireWeaponWhenDead id="DDED328F" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" DelayTime="0s" DeathWeapon="CatalystInfantryDeathWeapon" FocusFireKindOfFlag="" InitiallyActive="True" ActiveDuringConstruction="False" ContinueToBezierDestination="False">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="CATALYST" DeathTypesForbidden="" />
+      </FireWeaponWhenDead>
+      <TemporarilyDefectUpdate id="3473AFD2" DefectionFrameCount="300" />
+      <RadarBehavior id="A504956C" />
+      <WeaponSetUpdate id="720F4A50">
+        <WeaponSlotTurret ID="1" InterleavedStyle="INTERLEAVE_RANDOM" WeaponChoiceCriteria="PREFER_MOST_DAMAGE" AllowInterleavedFiring="False">
+          <Weapon Ordering="PRIMARY_WEAPON" Template="FSC_NODSupportCrawlerRocketWeapon_AntiAll" Upgrade="" ObjectStatus="WEAPON_UPGRADED_01" IsPlayerUpgradePermanent="False" />
+          <Weapon Ordering="PRIMARY_WEAPON" Template="FSC_NODSupportCrawlerRocketWeapon_AntiAll_Tibcore" Upgrade="" ObjectStatus="RIDERLESS WEAPON_UPGRADED_01" IsPlayerUpgradePermanent="False" />
+          <Weapon Ordering="PRIMARY_WEAPON" Template="FSC_NODSupportCrawlerRocketWeapon_AntiAll_BlueTibcore" Upgrade="" ObjectStatus="RIDERLESS RIDER3 WEAPON_UPGRADED_01" IsPlayerUpgradePermanent="False" />
+          <Weapon Ordering="PRIMARY_WEAPON" Template="FSC_NODSupportCrawlerRocketWeapon_AntiAll_RedTibcore" Upgrade="" ObjectStatus="RIDERLESS RIDER3 RIDER4 WEAPON_UPGRADED_01" IsPlayerUpgradePermanent="False" />
+          <TurretSettings TurretTurnRate="300" TurretPitchRate="100" MinimumPitch="30d" PitchHeight="90%" ControlledWeaponSlots="" MinIdleScanTime="1s" MaxIdleScanTime="5s" MinIdleScanAngle="0" MaxIdleScanAngle="180" MaxDeflectionClockwise="180d" MaxDeflectionAntiClockwise="180d" NaturalTurretAngle="0d" AllowsPitch="True" RecenterWhenOutOfTurnRange="True">
+            <TurretAITargetChooserData IdleScanDelay="0.8s" ReacquireDelay="5s" StartupDelay="0s" SympathyRange="25" CheckVisionRange="False" CanPickDynamicTargets="True" RotateToTargetWhenAiming="True" CanAutoAcquireNonAutoAcquirable="False" TargetingCompareList="DefaultTurretTargetingCompareList" ActiveWhenPerformingSpecialAbility="False" CanAcquireDynamicIfAssignedOutOfRange="False" CanPickTargetsOutOfTurretAngle="False" />
+          </TurretSettings>
+        </WeaponSlotTurret>
+      </WeaponSetUpdate>
+      <EngineerContain id="E2BE8599" ReplaceWith="" NameOfVoiceToUseForFriendlyEnter="9D165EA1" NameOfVoiceToUseForHostileEnter="124DB476" FXForRepair="FX_Building_Repaired" FXForCapture="FX_Building_Captured" FXForCaptureAndReplace="FX_Building_Captured" EvaEventForRepair="BuildingRepaired" EvaEventForCapture="EnemyBuildingCaptured">
+        <CanEnterFilter Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="">
+          <IncludeThing>GDIEngineer</IncludeThing>
+          <IncludeThing>NODSaboteur</IncludeThing>
+          <IncludeThing>AlienAssimilator</IncludeThing>
+          <IncludeThing>SteelTalonsCombatEngineer</IncludeThing>
+          <IncludeThing>ZOCOMEngineer</IncludeThing>
+          <IncludeThing>BlackHandSaboteur</IncludeThing>
+          <IncludeThing>MarkedOfKaneSaboteur</IncludeThing>
+          <IncludeThing>Traveler59Assimilator</IncludeThing>
+        </CanEnterFilter>
+      </EngineerContain>
+      <ProductionUpdate id="34FE0D85" MaxQueueEntries="99" NumDoorAnimations="0" DoorOpeningTime="0s" DoorOpeningTimeMetaUnit="0s" DoorWaitOpenTime="0s" DoorCloseTime="0s" ConstructionCompleteDuration="0" DisabledTypesToProcess="" UnitInvulnerableTime="0" SpecialPrepModelconditionTime="0" BonusForType="" SpeedBonusAudioLoop="" Type="AIRCRAFT" ProductionTimeDelayScalar="0s" GiveNoXP="True" VeteranUnitsFromVeteranFactory="False" SetBonusModelConditionOnSpeedBonus="False" SecondaryQueue="False" IgnorePreReqs="False" />
+      <ProductionUpdate id="749674DE" MaxQueueEntries="99" NumDoorAnimations="1" DoorOpeningTime="0.5s" DoorOpeningTimeMetaUnit="0s" DoorWaitOpenTime="3s" DoorCloseTime="1s" ConstructionCompleteDuration="0" DisabledTypesToProcess="" UnitInvulnerableTime="0" SpecialPrepModelconditionTime="0" BonusForType="" SpeedBonusAudioLoop="" Type="VEHICLE" ProductionTimeDelayScalar="0s" GiveNoXP="True" VeteranUnitsFromVeteranFactory="False" SetBonusModelConditionOnSpeedBonus="False" SecondaryQueue="False" IgnorePreReqs="False" />
+      <QueueProductionExitUpdate id="09A084CF" PlacementViewAngle="0d" ExitDelay="0" InitialBurst="0" AllowAirborneCreation="False" NoExitPath="False" CanRallyToSlaughter="False" ClearAlliesFromDestination="True">
+        <UnitCreatePoint x="45" y="0" z="0" />
+        <NaturalRallyPoint x="140" y="0" z="0" />
+      </QueueProductionExitUpdate>
+      <ProductionUpdateInfo id="EF2F9805" />
+      <ParkingPlaceBehavior id="B3283851" HealAmount="0" NumRows="2" NumCols="2" ApproachHeight="130" DoorOpenTime="0s" DoorCloseTime="0s" ParkInHangars="True" LowersOntoParkingPlaceOnProduction="False" CanSetRallyPoint="True">
+        <CanParkHereFilter Rule="ALL" Relationship="SAME_PLAYER" Alignment="NONE" Include="" Exclude="TRANSPORT SUMMONED" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+      </ParkingPlaceBehavior>
+      <SubObjectsUpgrade id="10117D86" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" ShowSubObjects="TECH2" FadeTimeInSeconds="0.5" WaitBeforeFadeInSeconds="0" RecolorHouse="False" SkipFadeOnCreate="False" HideSubObjectsOnRemove="False" UnHideSubObjectsOnRemove="False">
+        <CustomAnimAndDuration AnimState="USER_6" Frames="0" Trigger="0" />
+        <TriggeredBy>Upgrade_FSC_NODWeaponizedSupportCrawlers</TriggeredBy>
+      </SubObjectsUpgrade>
+      <ModelConditionUpgrade id="37DF918D" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AddConditionFlags="USER_6" RemoveConditionFlags="" AddTempConditionFlag="TOPPLED" TempConditionTime="0s">
+        <TriggeredBy>Upgrade_FSC_NODWeaponizedSupportCrawlers</TriggeredBy>
+      </ModelConditionUpgrade>
+      <StatusBitsUpgrade id="79DC9027" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" StatusToSet="WEAPON_UPGRADED_01" StatusToClear="" ApplyToContained="False">
+        <TriggeredBy>Upgrade_FSC_NODWeaponizedSupportCrawlers</TriggeredBy>
+      </StatusBitsUpgrade>
+      <SubObjectsUpgrade id="D42B96F0" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" ShowSubObjects="TECH3" FadeTimeInSeconds="0.5" WaitBeforeFadeInSeconds="0" RecolorHouse="False" SkipFadeOnCreate="False" HideSubObjectsOnRemove="False" UnHideSubObjectsOnRemove="False">
+        <CustomAnimAndDuration AnimState="USER_7" Frames="0" Trigger="0" />
+        <TriggeredBy>Upgrade_FSC_NODWeaponizedSupportCrawlers</TriggeredBy>
+      </SubObjectsUpgrade>
+      <ModelConditionUpgrade id="F0AC4131" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AddConditionFlags="USER_7" RemoveConditionFlags="" AddTempConditionFlag="TOPPLED" TempConditionTime="0s">
+        <TriggeredBy>Upgrade_FSC_NODWeaponizedSupportCrawlers</TriggeredBy>
+      </ModelConditionUpgrade>
+      <StatusBitsUpgrade id="C728E5D3" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" StatusToSet="WEAPON_UPGRADED_02" StatusToClear="" ApplyToContained="False">
+        <TriggeredBy>Upgrade_FSC_NODWeaponizedSupportCrawlers</TriggeredBy>
+      </StatusBitsUpgrade>
+      <PassiveAreaEffectBehavior id="BB34B7C7" EffectRadius="400" MaxBeneficiaries="0" HealingPercentPerSecond="0%" HealingPointsPerSecond="150" SurveyDelayFrames="20" UpgradeRequired="" AntiCategoryMask="" AntiFX="" HealFX="FX_Repair" NonStackable="False" AffectAttached="True" AffectWoundedOnly="False" AffectUnderAttack="True">
+        <AllowFilter Rule="ANY" Relationship="ALLIES" Alignment="NONE" Include="AIRCRAFT HUGE_VEHICLE VEHICLE" Exclude="INFANTRY HORDE" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+      </PassiveAreaEffectBehavior>
+      <StatusBitsUpgrade id="D43FDF19" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" StatusToSet="RIDERLESS" StatusToClear="" ApplyToContained="False">
+        <TriggeredBy>Upgrade_NODTechCenterTibCoreMissiles</TriggeredBy>
+      </StatusBitsUpgrade>
+      <ModelConditionUpgrade id="8C3E39EE" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AddConditionFlags="USER_5" RemoveConditionFlags="" AddTempConditionFlag="TOPPLED" TempConditionTime="0s">
+        <TriggeredBy>Upgrade_NODTechCenterTibCoreMissiles</TriggeredBy>
+      </ModelConditionUpgrade>
+      <StatusBitsUpgrade id="F67764D4" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" StatusToSet="RIDER3" StatusToClear="" ApplyToContained="False">
+        <TriggeredBy>Upgrade_NODChemicalPlantBlueTibCore</TriggeredBy>
+      </StatusBitsUpgrade>
+      <ModelConditionUpgrade id="B74B0D1F" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AddConditionFlags="USER_6" RemoveConditionFlags="" AddTempConditionFlag="TOPPLED" TempConditionTime="0s">
+        <TriggeredBy>Upgrade_NODChemicalPlantBlueTibCore</TriggeredBy>
+      </ModelConditionUpgrade>
+      <StatusBitsUpgrade id="8B5AA077" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" StatusToSet="RIDER4" StatusToClear="" ApplyToContained="False">
+        <TriggeredBy>Upgrade_FSC_NODRedTiberiumCore</TriggeredBy>
+      </StatusBitsUpgrade>
+      <ModelConditionUpgrade id="2526DB02" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AddConditionFlags="USER_7" RemoveConditionFlags="" AddTempConditionFlag="TOPPLED" TempConditionTime="0s">
+        <TriggeredBy>Upgrade_FSC_NODRedTiberiumCore</TriggeredBy>
+      </ModelConditionUpgrade>
+      <SpecialPower id="02847855" SpecialPowerTemplate="SpecialPower_GrantPackUpgrade" AntiCategory="" AntiFX="" AttributeModifier="" AttributeModifierRange="0" AttributeModifierFX="" WeatherDuration="0" InitiateFX="" TriggerFX="" SetModelCondition="TOPPLED" SetModelConditionTime="0s" GiveLevels="0" ChangeWeather="NORMAL" OnTriggerRechargeSpecialPower="" BurnDecayModifier="0" MaxDistanceFromCommandCenter="0" UpdateModuleStartsAttack="True" StartsPaused="False" ReEnableAntiCategory="False" AttributeModifierAffectsSelf="False" AttributeModifierWeatherBased="False" TargetEnemy="False" TargetAllSides="False" DisableDuringAnimDuration="False" IdleWhenStartingPower="False" AffectGood="False" AffectEvil="False" AffectAllies="True" AvailableAtStart="True" AdjustVictim="False" UseDistanceFromCommandCenter="False" ChildModuleHandlesFX="False">
+        <AttributeModifierAffects id="02847855" Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+        <RequirementsFilterMP id="02847855" Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+        <RequirementsFilterStrategic id="02847855" Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+      </SpecialPower>
+      <GiveOrRestoreUpgradeSpecialPower id="E35B0503" GrabPassengerHealGain="0%" SpecialPowerTemplate="SpecialPower_GrantPackUpgrade" StartAbilityRange="1E+07" AbilityAbortRange="1E+07" PreparationTime="0s" PersistentPrepTime="0s" PersistentCount="-1" PackTime="0s" UnpackTime="0s" PreTriggerUnstealthTime="0s" Options="" PackUnpackVariationFactor="0" ParalyzeDurationWhenCompleted="0s" ParalyzeDurationWhenAborted="0s" SpecialObject="" MaxSpecialObjects="1" EffectDuration="0s" EffectValue="1" EffectRange="0" FleeRangeAfterCompletion="0" DisableFXParticleSystem="" PackSound="" UnpackSound="" PrepSoundLoop="" TriggerSound="" ActiveLoopSound="" AwardXPForTriggering="0" SkillPointsForTriggering="-1" UnpackingVariation="0" FreezeAfterTriggerDuration="0s" RequiredConditions="" RejectedConditions="" SetObjectStatusOnTrigger="" ClearObjectStatusOnExit="" TriggerAttributeModifier="" AttributeModifierDuration="0s" ChainedButton="" RequireAndSpendTiberiumOnCaster="0" DisabledTypesToProcess="HELD" DisabledTypesToContinueSoundsFor="HELD" StartRechargeOnExit="False" GoIdleInStartPreparation="True" FaceTarget="False" UpgradeToGive="Upgrade_Pack" WeaponFlags="" />
+      <ReplaceSelfUpgrade id="FC1FA9EE" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" NewObjectUnpackTime="0s" DisabledDuringUnpack="True" CheckBuildAssistant="False">
+        <TriggeredBy>Upgrade_Pack</TriggeredBy>
+        <ReplacementTemplate>FSC_NODSupportCrawler_TransformingToVehicle</ReplacementTemplate>
+      </ReplaceSelfUpgrade>
+      <AISpecialPowerUpdate id="47E4FB28" CommandButtonName="FSC_Command_PackUniCrawler" SecondaryCommandButtonName="" SpecialPowerAIType="SPECIAL_POWER_RANGED_AOE_ATTACK" SpecialPowerRadius="300" ReinforceDistance="0" SpellMakesAStructure="" SpecificUnit="" UnitKindOf="" AllyUnitInclude="" AllyUnitExclude="" EnemyUnitInclude="AIRCRAFT" EnemyUnitExclude="" MinimumCutoff="0" UpdateTime="1s" MaxFrequency="0" RandomizeTargetLocation="True" />
+      <AISpecialPowerUpdate id="6179E4EE" CommandButtonName="FSC_Command_PackUniCrawler" SecondaryCommandButtonName="" SpecialPowerAIType="SPECIAL_POWER_RANGED_AOE_ATTACK" SpecialPowerRadius="325" ReinforceDistance="0" SpellMakesAStructure="" SpecificUnit="" UnitKindOf="" AllyUnitInclude="" AllyUnitExclude="" EnemyUnitInclude="INFANTRY VEHICLE" EnemyUnitExclude="" MinimumCutoff="0" UpdateTime="1s" MaxFrequency="0" RandomizeTargetLocation="True" />
+      <SlowDeath id="73542D4A" SinkRate="6" ProbabilityModifier="10" ModifierBonusPerOverkillPercent="0%" SinkDelay="3s" SinkDelayVariance="0s" DestructionDelay="12s" DestructionDelayVariance="0s" DecayBeginTime="0s" FlingForce="0" FlingForceVariance="0" FlingPitch="0d" FlingPitchVariance="0d" DeathFlags="" FadeTime="0s" FadeDelay="0s" DeathTypes="" DeathObjectStatusBits="" ShadowWhenDead="False" Fade="False">
+        <Sound Type="INITIAL" List="HumanFaction_LargeBuilding_DieMS" />
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="" />
+      </SlowDeath>
+      <FXListBehavior id="C74C39D8">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="" />
+        <Event Index="onTransitionToDamaged" FX="FX_BuildDamaged_Large" MinThreshold="0" MaxThreshold="0" Direction="Default" OrientToObject="True" ForceUseDoFXObj="False" />
+        <Event Index="onTransitionToReallyDamaged" FX="FX_BuildDamaged_Large" MinThreshold="0" MaxThreshold="0" Direction="Default" OrientToObject="True" ForceUseDoFXObj="False" />
+        <Event Index="onTransitionToRubble" FX="FX_AwesomeXplosion" MinThreshold="0" MaxThreshold="0" Direction="Default" OrientToObject="True" ForceUseDoFXObj="False" />
+      </FXListBehavior>
+      <StructureUnpackUpdate id="C65142A8" UnpackTime="1s" />
+      <RepairUpdate id="41FDEB2A" RepopThreshold="0.2" HealAmountPerSecond="90" Toggleable="True" RepairableWhenDead="False">
+        <PercentOfBuildCostToRebuildInfo Pristine="50%" Damaged="50%" ReallyDamaged="50%" Rubble="50%" />
+        <SelfAudio SelfRepairFromDamageLoop="" SelfRepairFromRubbleLoop="" />
+      </RepairUpdate>
+      <CreateObjectDie id="4B8AD338" CreationList="OCL_GenericNODBuildingDestruction">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="SUICIDED DETONATED" />
+      </CreateObjectDie>
+      <CreateObjectDie id="4BF392A4" CreationList="OCL_ConyardNODBuildingSuicide">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="SUICIDED" DeathTypesForbidden="" />
+      </CreateObjectDie>
+      <StancesBehavior id="54CA416E" StanceTemplate="AggressiveOnly" />
+      <BuildingBehavior id="2118A085" NightWindowObject="LIGHT_01" />
+      <InvisibilityUpdate id="5A1186BC" Options="STARTS_ACTIVE" UpdatePeriod="0.1s" BroadcastRange="0" OpacityMin="30%" OpacityMax="100%">
+        <InvisibilityNugget ForbiddenConditions="" ForbiddenConditionExceptions="" ForbiddenWeaponSets="" ForbiddenStatus="IS_FIRING_WEAPON USING_ABILITY SPECIAL_ABILITY_PACKING_UNPACKING_OR_USING" CamouflageLevel="0" InvisibilityType="STEALTH" Options="" EnteringStealthFX="FX_NODStealthTransitionOn" LeavingStealthFX="FX_NODStealthTransitionOff" HintDetectableStates="IS_ATTACKING" NoStealthForAttackWindow="0s" />
+        <RequiresUpgrade>Upgrade_FSC_NODWeaponizedSupportCrawlers</RequiresUpgrade>
+      </InvisibilityUpdate>
+      <StealthUpgrade id="A69DA978" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True">
+        <TriggeredBy>Upgrade_FSC_NODWeaponizedSupportCrawlers</TriggeredBy>
+      </StealthUpgrade>
+      <ModelConditionUpgrade id="2EAFB9B5" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AddConditionFlags="USER_1" RemoveConditionFlags="" AddTempConditionFlag="TOPPLED" TempConditionTime="0s">
+        <TriggeredBy>Upgrade_FSC_NODWeaponizedSupportCrawlers</TriggeredBy>
+      </ModelConditionUpgrade>
+      <GrantUpgradeCreate id="ModuleTag_FSC_Ready" UpgradeToGrant="Upgrade_FSC_Ready" />
+      <ProductionUpdate id="ModuleTag_FSC_ResearchQueue" Type="UPGRADE" MaxQueueEntries="99" NumDoorAnimations="0" IgnorePreReqs="False" />
+      <ProductionUpdate id="ModuleTag_FSC_SiloProduction" Type="OTHER_STRUCTURE" MaxQueueEntries="1" NumDoorAnimations="0" IgnorePreReqs="False" />
+    </Behaviors>
+    <AI>
+      <AIUpdate id="12FA48BA" AutoAcquireEnemiesWhenIdle="YES" StopChaseDistance="500" HoldGroundCloseRangeDistance="0" AILuaEventsList="NODSupportCrawlerFunctions" MinCowerTime="0s" MaxCowerTime="0s" RampageTime="0s" BurningDeathTime="0s" TimeToEjectPassengersOnRampage="0" ComboLocomotorSet="NORMAL" ComboLocoAttackDistance="80" IdleTargetTime="0s" MaxCombineChildren="1" SpawnOffsetRadius="0" StandGround="False" CanAttackWhileContained="False" RampageRequiresAflame="False" FadeOnPortals="False">
+        <UnitAITargetChooserData IdleScanDelay="0.8s" ReacquireDelay="5s" StartupDelay="0s" SympathyRange="100" CheckVisionRange="False" CanPickDynamicTargets="False" RotateToTargetWhenAiming="True" CanAutoAcquireNonAutoAcquirable="False" TargetingCompareList="DefaultTargetingCompareList" />
+      </AIUpdate>
+    </AI>
+    <Body>
+      <ActiveBody id="B313F576" MaxHealth="20000" MaxHealthDamaged="0" MaxHealthReallyDamaged="0" InitialHealth="-1" RecoveryTime="0" DodgePercent="0" EnteringDamagedTransitionTime="0s" EnteringReallyDamagedTransitionTime="0s" GrabFX="" GrabDamage="200" HealingBuffFX="" DamagedAttributeModifier="" ReallyDamagedAttributeModifier="" CheerRadius="200" BurningDeathFX="" SecondChanceUpgrade="" SecondChanceHeal="0" UseDefaultDamageSettings="True" RemoveUpgradesOnDeath="False" BurningDeathBehavior="False" />
+    </Body>
+    <ClientBehaviors>
+      <ModelConditionAudioLoopClientBehavior id="F4720F1D">
+        <ModelConditionSound Sound="Multisound:FSC_NOD_CrawlerCSupport_DeployMS" RequiredFlags="UNPACKING" ExcludedFlags="DYING" />
+      </ModelConditionAudioLoopClientBehavior>
+      <ModelConditionAudioLoopClientBehavior id="A3F92818">
+        <ModelConditionSound Sound="AudioEvent:FSC_GDI_CrawlerBStructure_UpgradeTier2" RequiredFlags="USER_6" ExcludedFlags="DYING" />
+      </ModelConditionAudioLoopClientBehavior>
+      <ModelConditionAudioLoopClientBehavior id="37D35EF9">
+        <ModelConditionSound Sound="AudioEvent:FSC_GDI_CrawlerCStructure_UpgradeTier3" RequiredFlags="USER_7" ExcludedFlags="DYING" />
+      </ModelConditionAudioLoopClientBehavior>
+      <ModelConditionAudioLoopClientBehavior id="11FE5DF9">
+        <ModelConditionSound Sound="Multisound:FSC_NOD_CrawlerCSupport_DeployMS" RequiredFlags="STRUCTURE_UNPACKING" ExcludedFlags="DYING" />
+      </ModelConditionAudioLoopClientBehavior>
+      <AnimationSoundClientBehavior id="71EFD0C4" MaxUpdateRangeCap="0">
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_DeployDomeSpin" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_UT1" Frame="13" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_ElevatorAscend" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_UT1" Frame="22" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_DeployIrisLock" RequiredMC="DOOR_1_OPENING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T1_BLDA" Frame="0" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_ElevatorAscend" RequiredMC="DOOR_1_OPENING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T1_BLDA" Frame="9" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerADefense_DoorClosed" RequiredMC="DOOR_1_CLOSING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T1_BLDA" Frame="23" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_ElevatorDescend" RequiredMC="DOOR_1_CLOSING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T1_BLDA" Frame="26" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_DeployIris" RequiredMC="DOOR_1_CLOSING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T1_BLDA" Frame="25" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_DeployIrisLock_Delayed" RequiredMC="DOOR_1_CLOSING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T1_BLDA" Frame="6" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_DeployDomeSpin" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_UT2" Frame="13" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_ElevatorAscend" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_UT2" Frame="21" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_DeployIrisLock" RequiredMC="DOOR_1_OPENING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T2_BLDA" Frame="0" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_ElevatorAscend" RequiredMC="DOOR_1_OPENING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T2_BLDA" Frame="9" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerADefense_DoorClosed" RequiredMC="DOOR_1_CLOSING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T2_BLDA" Frame="23" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_ElevatorDescend" RequiredMC="DOOR_1_CLOSING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T2_BLDA" Frame="26" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_DeployIris" RequiredMC="DOOR_1_CLOSING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T2_BLDA" Frame="25" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_DeployIrisLock_Delayed" RequiredMC="DOOR_1_CLOSING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T2_BLDA" Frame="6" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_DeployDomeSpin" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_UT3" Frame="13" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_ElevatorAscend" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_UT3" Frame="21" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_DeployIrisLock" RequiredMC="DOOR_1_OPENING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T3_BLDA" Frame="0" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_ElevatorAscend" RequiredMC="DOOR_1_OPENING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T3_BLDA" Frame="9" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerADefense_DoorClosed" RequiredMC="DOOR_1_CLOSING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T3_BLDA" Frame="23" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_ElevatorDescend" RequiredMC="DOOR_1_CLOSING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T3_BLDA" Frame="26" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_DeployIris" RequiredMC="DOOR_1_CLOSING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T3_BLDA" Frame="25" />
+        <Sound Sound="AudioEvent:FSC_NOD_CrawlerBOffense_DeployIrisLock_Delayed" RequiredMC="DOOR_1_CLOSING" ExcludedMC="" Animation="FSC_NSX_CRAWLERC_T3_BLDA" Frame="6" />
+      </AnimationSoundClientBehavior>
+      <ModelConditionSoundSelectorClientBehavior id="A4735CC7">
+        <Override RequiredFlags="REALLYDAMAGED" ExcludedFlags="DYING" VoicePriorityOverride="0">
+          <AudioArrayVoice>
+            <AudioEntry Sound="Multisound:FSC_NOD_Crawler_VoiceSelect_CriticalMS" AudioType="voiceSelect" />
+          </AudioArrayVoice>
+        </Override>
+      </ModelConditionSoundSelectorClientBehavior>
+    </ClientBehaviors>
+    <Geometry IsSmall="False">
+      <Shape Type="BOX" ContactPointGeneration="STRUCTURE" MajorRadius="28.8029" MinorRadius="30.72" Height="51.0824" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="-27.1174" y="-0.294891" z="24.5548" />
+      </Shape>
+      <Shape Type="BOX" ContactPointGeneration="STRUCTURE" MajorRadius="79.7469" MinorRadius="51.1745" Height="23.5403" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="2.08107" y="-0.294891" z="0" />
+      </Shape>
+      <ContactPoint>
+        <Pos x="-30" y="34" z="30" />
+      </ContactPoint>
+      <ContactPoint>
+        <Pos x="55" y="35" z="0" />
+      </ContactPoint>
+      <ContactPoint>
+        <Pos x="55" y="-35" z="30" />
+      </ContactPoint>
+      <ContactPoint>
+        <Pos x="55" y="35" z="0" />
+      </ContactPoint>
+      <ContactPoint>
+        <Pos x="-30" y="-35" z="30" />
+      </ContactPoint>
+      <ContactPoint>
+        <Pos x="55" y="35" z="0" />
+      </ContactPoint>
+      <ContactPoint>
+        <Pos x="-30" y="-35" z="30" />
+      </ContactPoint>
+      <ContactPoint>
+        <Pos x="-30" y="34" z="0" />
+      </ContactPoint>
+    </Geometry>
+    <AudioArrayVoice>
+      <AudioEntry Sound="AudioEvent:FSC_NOD_Crawler_VoiceAttack" AudioType="voiceAttack" />
+      <AudioEntry Sound="Multisound:FSC_NOD_CrawlerC_VoiceSelectMS" AudioType="voiceSelect" />
+      <AudioEntry Sound="Multisound:FSC_NOD_CrawlerC_VoiceSelectBattleMS" AudioType="voiceSelectBattle" />
+    </AudioArrayVoice>
+    <AudioArraySound>
+      <AudioEntry Sound="Multisound:HumanFaction_LargeBuilding_LightDamage_MS" AudioType="soundOnDamaged" />
+      <AudioEntry Sound="Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS" AudioType="soundOnReallyDamaged" />
+    </AudioArraySound>
+    <EvaEvents EvaEventSoldOwner="StructureSold" EvaEventDamagedOwner="StructureUnderAttack" EvaEventSecondDamageFarFromFirstScanRange="200" EvaEventSecondDamageFarFromFirstTimeoutMS="31000" EvaEventRepairingOwner="StructureRepairing" EvaEnemyObjectSightedEvent="EnemyCampSighted" EvaEventAvailableForProduction="NewConstructionOptions" EvaEventProductionStarted="BuildingConstructionStarted" EvaEventProductionComplete="BuildingConstructionComplete" EvaEventPlacementFailed="StructurePlacementFailed" EvaEventCannotBuildDueToFullBuildQueue="StructureCannotBuildDueToFullBuildQueue" EvaEventBuildOnHold="BuildOnHold" EvaEventBuildCancelled="BuildCancelled" EvaEventManuallyPoweredOff="BuildingManuallyPoweredDown" EvaEventManuallyPoweredOn="BuildingManuallyPoweredUp" />
+    <ShadowInfo Type="VOLUME" Texture="" AdditionalTexture="" SizeX="0" SizeY="0" OffsetX="0" OffsetY="0" OpacityStart="0" OpacityFadeInTime="0s" OpacityPeak="1" OpacityFadeOutTime="0s" OpacityEnd="0" MaxHeight="20" SunAngle="0" OverrideLODVisibility="False" UseHouseColor="False" IsRotatingWithObject="True" LocalPlayerOnly="False" />
+    <VisionInfo VisionRange="375" ShroudClearingRange="500" VisionSide="100%" VisionRear="100%" VisionBonusTestRadius="100" VisionBonusTestSegments="8" VisionBonusPercentPerFoot="0%" MaxVisionBonusPercent="50%" MinVisionBonusPercent="-50%" />
+    <ProjectedBuildabilityInfo Radius="500" BuildPlacementTypes="MAIN_STRUCTURE OTHER_STRUCTURE" StatusToReject="" ModelConditionsToReject="" />
+    <DisplayUpgrade>Upgrade_NODTechCenterTibCoreMissiles</DisplayUpgrade>
+    <DisplayUpgrade>Upgrade_FSC_NODWeaponizedSupportCrawlers</DisplayUpgrade>
+  </GameObject>
+</AssetDeclaration>

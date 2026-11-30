@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPowerTibVeinDetonation_Blue" DisplayName="Name:SpecialPowerTibVeinDetonation" Description="Desc:SpecialPowerTibVeinDetonation" TargetType="LOCATION" Flags="NEEDS_OBJECT_FILTER SHARED_SYNC IS_PLAYER_POWER IGNORE_MAP_EXTENTS" ReloadTime="240s" InitiateSound="" InitiateAtLocationSound="NOD_TiberiumVeinDetonationMS" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="300" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="0" EvaEventToPlayWhenSelectingTarget="SelectSpecialPowerTarget" RestrictionType="UNRESTRICTED" Money="-3000" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="True">
+    <ObjectFilter Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="">
+      <IncludeThing>TiberiumField</IncludeThing>
+      <IncludeThing>TiberiumFieldBlue</IncludeThing>
+      <IncludeThing>TiberiumFieldRedZone</IncludeThing>
+      <IncludeThing>TiberiumFieldBlueRedZone</IncludeThing>
+      <IncludeThing>TiberiumFieldRed</IncludeThing>
+    </ObjectFilter>
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <GameDependency RequiredModelConditionsAny="" ForbiddenModelConditions="" RequiredObjectStatusAny="">
+      <NeededUpgrade>Upgrade_NODChemicalPlantBlueTibCore</NeededUpgrade>
+    </GameDependency>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

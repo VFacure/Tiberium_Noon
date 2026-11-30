@@ -1,0 +1,285 @@
+{
+ "executables": {
+  "kw": {
+   "path": "D:/SteamLibrary/steamapps/common/Command and Conquer 3 - Kane's Wrath/RetailExe/1.2/cnc3ep1.dat",
+   "sha256": "14ce459e52366a176cc4b9f1e659089d19da22404060481b61a1cb35c00286ad"
+  },
+  "tw": {
+   "path": "D:/SteamLibrary/steamapps/common/Command and Conquer 3 Tiberium Wars/RetailExe/1.9/cnc3game.dat",
+   "sha256": "8864cf6fd29562643f24bb27addee2ea102feec8cf753c47358740d8d52489f7"
+  }
+ },
+ "unit_choice_tree": {
+  "passed": true,
+  "identical": 135,
+  "different": 22,
+  "differences": [
+   {
+    "tw": "0x7db7da",
+    "kw": "0x806c74",
+    "path": [],
+    "ratio": 0.991,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x7d3c24",
+    "kw": "0x806af0",
+    "path": [
+     "0x7db7da"
+    ],
+    "ratio": 0.978,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x5693de",
+    "kw": "0x570102",
+    "path": [
+     "0x7db7da",
+     "0x7d3c24"
+    ],
+    "ratio": 0.857,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x568c55",
+    "kw": "0x56f9b6",
+    "path": [
+     "0x7db7da",
+     "0x7d3c24"
+    ],
+    "ratio": 0.933,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x7d390d",
+    "kw": "0x806871",
+    "path": [
+     "0x7db7da",
+     "0x7d3c24"
+    ],
+    "ratio": 0.986,
+    "extra_kw_calls": 1
+   },
+   {
+    "tw": "0x7d3a4d",
+    "kw": "0x8069bc",
+    "path": [
+     "0x7db7da",
+     "0x7d3c24"
+    ],
+    "ratio": 0.985,
+    "extra_kw_calls": 1
+   },
+   {
+    "tw": "0x7c8f18",
+    "kw": "0x7f3037",
+    "path": [
+     "0x7db7da"
+    ],
+    "ratio": 0.919,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x5699a1",
+    "kw": "0x57067f",
+    "path": [
+     "0x7db7da",
+     "0x7c8f18",
+     "0x7bab10"
+    ],
+    "ratio": 0.857,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x7f26d7",
+    "kw": "0x81dd38",
+    "path": [
+     "0x7db7da",
+     "0x7c8f18",
+     "0x7f3f05",
+     "0x7f3d61"
+    ],
+    "ratio": 0.974,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x7f2559",
+    "kw": "0x81db9b",
+    "path": [
+     "0x7db7da",
+     "0x7c8f18",
+     "0x7f3f05",
+     "0x7f3d61",
+     "0x7f26d7"
+    ],
+    "ratio": 0.657,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x7f2828",
+    "kw": "0x81de89",
+    "path": [
+     "0x7db7da",
+     "0x7c8f18",
+     "0x7f3f05",
+     "0x7f3d61",
+     "0x7f369a"
+    ],
+    "ratio": 0.986,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x7ce3ae",
+    "kw": "0x7f8efd",
+    "path": [
+     "0x7db7da",
+     "0x7ced10",
+     "0x7ce5e1"
+    ],
+    "ratio": 0.994,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x7ce09b",
+    "kw": "0x7f8bea",
+    "path": [
+     "0x7db7da",
+     "0x7ced10",
+     "0x7ce5e1",
+     "0x7ce3ae"
+    ],
+    "ratio": 0.973,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x7c4531",
+    "kw": "0x7f4a97",
+    "path": [
+     "0x7db7da",
+     "0x7ced10",
+     "0x7ce5e1",
+     "0x7ce3ae"
+    ],
+    "ratio": 0.906,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x7baec8",
+    "kw": "0x7e55f3",
+    "path": [
+     "0x7db7da",
+     "0x7ced10",
+     "0x7ce5e1",
+     "0x7ce3ae",
+     "0x7c4531"
+    ],
+    "ratio": 0.967,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x58774e",
+    "kw": "0x58df85",
+    "path": [
+     "0x7db7da",
+     "0x7ced10",
+     "0x7ce5e1",
+     "0x7ce3ae"
+    ],
+    "ratio": 0.9,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x58776a",
+    "kw": "0x58dfa1",
+    "path": [
+     "0x7db7da",
+     "0x7ced10",
+     "0x7ce5e1",
+     "0x7ce3ae"
+    ],
+    "ratio": 0.917,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x7ce6b9",
+    "kw": "0x7f9208",
+    "path": [
+     "0x7db7da",
+     "0x7ced10",
+     "0x7cebf6"
+    ],
+    "ratio": 0.995,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x7d8d4e",
+    "kw": "0x803d39",
+    "path": [
+     "0x7db7da"
+    ],
+    "ratio": 0.974,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x7d6e77",
+    "kw": "0x803dd0",
+    "path": [
+     "0x7db7da"
+    ],
+    "ratio": 0.965,
+    "extra_kw_calls": 1
+   },
+   {
+    "tw": "0x7c9165",
+    "kw": "0x7f328b",
+    "path": [
+     "0x7db7da"
+    ],
+    "ratio": 0.987,
+    "extra_kw_calls": 0
+   },
+   {
+    "tw": "0x5701f7",
+    "kw": "0x576bfb",
+    "path": [
+     "0x7db7da",
+     "0x7c9165",
+     "0x57271f"
+    ],
+    "ratio": 0.917,
+    "extra_kw_calls": 0
+   }
+  ]
+ },
+ "sort_added": {
+  "passed": true,
+  "kw_builders_last_call": {
+   "0x806871": "0x80684e",
+   "0x8069bc": "0x80684e"
+  },
+  "kw_sort_wrapper_calls": [
+   "0x8051ff"
+  ]
+ },
+ "sort_key": {
+  "passed": true,
+  "insertion_compares_first_dword_unsigned_greater_first": true,
+  "first_dword_is_template_data_plus_4": true,
+  "note": "template data dword +4 = low 32 KindOf bits (compiled GameObject payload offset 4: Mammoth 0xa2, MARV 0x80a2, Orca 0x40a2, Arcus 0x100040a2)"
+ },
+ "best_anchor": {
+  "passed": true,
+  "kw_vs_tw_differing_runs": 1,
+  "best_case_first_instructions": [
+   "007f9645 mov ecx, dword ptr [ebp - 0x28]",
+   "007f9648 xorps xmm1, xmm1",
+   "007f964b movss dword ptr [ecx], xmm0",
+   "007f964f movss xmm2, dword ptr [eax + 4]"
+  ]
+ },
+ "scorer_identical": {
+  "passed": true,
+  "instructions": 235
+ },
+ "passed": true
+}

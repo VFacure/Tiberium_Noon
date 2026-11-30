@@ -1,0 +1,49 @@
+{
+ "purpose": "C-43: whole-label text edits (tools/author_c43.py). build_kw_localization.py asserts each label's before text and sets the after text.",
+ "set": {
+  "Desc:GDIWarFactory": {
+   "before": "Built at: Construction Yard, Crane\nPower: -8\nRequires: Power Plant, Tiberium Refinery\nProduces:\n     » Behemoth Walker\n     » Bulldog\n     » Falcon\n     » Guardian MRT\n     » Heavy Harvester\n     » Hunter Tank\n     » MCV\n     » Mammoth Tank\n     » and 11 more\nResearches:\n     » None\nUnlocks:\n     » Tank Armory\nAbilities:\n     » Repairs nearby Vehicles\nUpgrades:\n     » Battle Drones (Command Post)\n     » Sonic Repulsion Field (Tech Center)",
+   "after": "Built at: Construction Yard, Crane\nPower: -8\nRequires: Power Plant, Tiberium Refinery\nProduces:\n     » Behemoth Walker\n     » Bulldog\n     » Falcon\n     » Guardian MRT\n     » Heavy Harvester\n     » Hunter Tank\n     » MCV\n     » Mammoth Tank\n     » and 10 more\nResearches:\n     » None\nUnlocks:\n     » Tank Armory\nAbilities:\n     » Repairs nearby Vehicles\nUpgrades:\n     » Battle Drones (Command Post)\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDIReclamatorHub": {
+   "before": "Built at: Construction Yard, Crane\nPower: -10\nRequires: Tech Center\nProduces:\n     » Behemoth Walker\n     » Bulldog\n     » Falcon\n     » Guardian MRT\n     » Heavy Harvester\n     » Hunter Tank\n     » MARV\n     » MCV\n     » and 13 more\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Repairs nearby Vehicles\n     » Only one may be built at a time\nUpgrades:\n     » Battle Drones (Command Post)\n     » Sonic Repulsion Field (Tech Center)",
+   "after": "Built at: Construction Yard, Crane\nPower: -10\nRequires: Tech Center\nProduces:\n     » Behemoth Walker\n     » Bulldog\n     » Falcon\n     » Guardian MRT\n     » Heavy Harvester\n     » Hunter Tank\n     » MARV\n     » MCV\n     » and 14 more\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Repairs nearby Vehicles\n     » Only one may be built at a time\nUpgrades:\n     » Battle Drones (Command Post)\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:NODDropZone": {
+   "before": "Built at: None\nPower: -8\nRequires: Power Plant, Tiberium Refinery\nProduces:\n     » Centurion\n     » Eiffel\n     » Flame Tank MK.II\n     » Montauk\n     » Phantom\n     » Reckoner\n     » Scorpion Tank MK.II\n     » Specter Artillery\n     » and 2 more\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Repairs nearby Vehicles\nUpgrades:\n     » Laser Fencing (Tech Lab)",
+   "after": "Built at: None\nPower: -8\nRequires: Power Plant, Tiberium Refinery\nProduces:\n     » Attack Bike\n     » Beam Cannon\n     » Centurion\n     » Flame Tank\n     » Flame Tank MK.II\n     » MCV\n     » Montauk\n     » Phantom\n     » and 10 more\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Repairs nearby Vehicles\nUpgrades:\n     » Laser Fencing (Tech Lab)"
+  },
+  "Desc:NODWarmechFacility": {
+   "before": "Built at: Construction Yard, Crane\nPower: -10\nRequires: Tech Lab\nProduces:\n     » Centurion\n     » Dark Twilight\n     » Eiffel\n     » Flame Tank MK.II\n     » Montauk\n     » Phantom\n     » Reckoner\n     » Redeemer Warmech\n     » and 4 more\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Repairs nearby Vehicles\nUpgrades:\n     » Laser Fencing (Tech Lab)",
+   "after": "Built at: Construction Yard, Crane\nPower: -10\nRequires: Tech Lab\nProduces:\n     » Attack Bike\n     » Beam Cannon\n     » Centurion\n     » Dark Twilight\n     » Flame Tank\n     » Flame Tank MK.II\n     » MCV\n     » Montauk\n     » and 12 more\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Repairs nearby Vehicles\nUpgrades:\n     » Laser Fencing (Tech Lab)"
+  },
+  "Desc:FSC_GDIDefensiveCrawler_Deployed": {
+   "before": "Built at: None\nPower: +15\nRequires: None\nProduces:\n     » Armadillo APC\n     » Combat Engineer\n     » Combat Medic Team\n     » Disruptor\n     » Falcon Commando\n     » Grenadier Squad\n     » Jetpack Trooper\n     » MCV\n     » and 13 more\nResearches:\n     » Orbital Command Uplink (Defensive)\n     » Weaponized Crawlers (Defensive)\nUnlocks:\n     » None\nAbilities:\n     » Can pack up into a Crawler\nUpgrades:\n     » Weaponized Crawlers (Defensive) (Deployed crawler)",
+   "after": "Built at: None\nPower: +15\nRequires: None\nProduces:\n     » Armadillo APC\n     » Combat Engineer\n     » Combat Medic Team\n     » Disruptor\n     » Falcon\n     » Falcon Commando\n     » Grenadier Squad\n     » Guardian MRT\n     » and 15 more\nResearches:\n     » Orbital Command Uplink (Defensive)\n     » Weaponized Crawlers (Defensive)\nUnlocks:\n     » None\nAbilities:\n     » Can pack up into a Crawler\nUpgrades:\n     » Weaponized Crawlers (Defensive) (Deployed crawler)"
+  },
+  "Desc:FSC_GDIOffensiveCrawler_Deployed": {
+   "before": "Built at: None\nPower: +15\nRequires: None\nProduces:\n     » Behemoth Walker\n     » Bulldog\n     » Falcon\n     » Guardian MRT\n     » Heavy Harvester\n     » Hunter Tank\n     » MARV\n     » MCV\n     » and 13 more\nResearches:\n     » Orbital Command Uplink (Offensive)\n     » Weaponized Crawlers (Offensive)\nUnlocks:\n     » None\nAbilities:\n     » Can pack up into a Crawler\nUpgrades:\n     » Sonic Weaponry (Space Command Uplink)\n     » Weaponized Crawlers (Offensive) (Deployed crawler)",
+   "after": "Built at: None\nPower: +15\nRequires: None\nProduces:\n     » Behemoth Walker\n     » Bulldog\n     » Falcon\n     » Guardian MRT\n     » Heavy Harvester\n     » Hunter Tank\n     » MCV\n     » Mammoth Tank\n     » and 10 more\nResearches:\n     » Orbital Command Uplink (Offensive)\n     » Weaponized Crawlers (Offensive)\nUnlocks:\n     » None\nAbilities:\n     » Can pack up into a Crawler\nUpgrades:\n     » Sonic Weaponry (Space Command Uplink)\n     » Weaponized Crawlers (Offensive) (Deployed crawler)"
+  },
+  "Desc:FSC_NODDefensiveCrawler_Deployed": {
+   "before": "Built at: None\nPower: +15\nRequires: None\nProduces:\n     » Avenger Tank\n     » Cyborg Decimator\n     » Cyborg Obliterator\n     » Indra\n     » Liquefier Tank\n     » Mantis\n     » Spider Drone\n     » Templar\n     » and 2 more\nResearches:\n     » Subterranean Operations Uplink (Defensive)\n     » Weaponized Crawlers (Defensive)\nUnlocks:\n     » None\nAbilities:\n     » Deploys to train Infantry and produce Vehicles\nUpgrades:\n     » Weaponized Crawlers (Defensive) (Deployed crawler)\n     » Electromagnetic Plating (Temple of Redemption)",
+   "after": "Built at: None\nPower: +15\nRequires: None\nProduces:\n     » Attack Bike\n     » Avenger Tank\n     » Black Hand Squad\n     » Cobra Commando\n     » Cyborg Decimator\n     » Cyborg Obliterator\n     » Fanatics\n     » Indra\n     » and 14 more\nResearches:\n     » Subterranean Operations Uplink (Defensive)\n     » Weaponized Crawlers (Defensive)\nUnlocks:\n     » None\nAbilities:\n     » Deploys to train Infantry and produce Vehicles\nUpgrades:\n     » Weaponized Crawlers (Defensive) (Deployed crawler)\n     » Electromagnetic Plating (Temple of Redemption)"
+  },
+  "Desc:FSC_NODOffensiveCrawler_Deployed": {
+   "before": "Built at: None\nPower: +15\nRequires: None\nProduces:\n     » Centurion\n     » Dark Twilight\n     » Eiffel\n     » Flame Tank MK.II\n     » Montauk\n     » Phantom\n     » Reckoner\n     » Redeemer Warmech\n     » and 4 more\nResearches:\n     » Subterranean Operations Uplink (Offensive)\n     » Weaponized Crawlers (Offensive)\nUnlocks:\n     » None\nAbilities:\n     » Deploys to produce units and Tiberium Silos\nUpgrades:\n     » Weaponized Crawlers (Offensive) (Deployed crawler)\n     » Firestorm Ignition (Tech Lab)",
+   "after": "Built at: None\nPower: +15\nRequires: None\nProduces:\n     » Attack Bike\n     » Beam Cannon\n     » Centurion\n     » Flame Tank\n     » Flame Tank MK.II\n     » MCV\n     » Montauk\n     » Phantom\n     » and 10 more\nResearches:\n     » Subterranean Operations Uplink (Offensive)\n     » Weaponized Crawlers (Offensive)\nUnlocks:\n     » None\nAbilities:\n     » Deploys to produce units and Tiberium Silos\nUpgrades:\n     » Weaponized Crawlers (Offensive) (Deployed crawler)\n     » Firestorm Ignition (Tech Lab)"
+  },
+  "Desc:FSC_EmergencyRequisitionsAlien": {
+   "before": "Provides $5,000 in starting funds.",
+   "after": "Provides $10,000 in starting funds."
+  },
+  "Desc:FSC_Unit_GDIMammothTank_EP1": {
+   "before": "Abilities:\n     » None\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Overkill (Advanced Battle Lab)\n     » Rail Guns (Tech Center)\n     » Rail Accelerators (Advanced Battle Lab)",
+   "after": "Abilities:\n     » None\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Overkill (Advanced Battle Lab)\n     » Rail Guns (Tech Center)\n     » Rail Accelerators (Advanced Battle Lab)\nAvailable only through the Raining Mammoths support power (Advanced Battle Lab)."
+  },
+  "Desc:FSC_Unit_NODEiffel": {
+   "before": "Abilities:\n     » None\nUpgrades:\n     » Purifying Laser (Temple of Redemption)\n     » Blue Tiberium Catalyst (Chemical Plant)\n     » Electromagnetic Plating (Temple of Redemption)",
+   "after": "Abilities:\n     » None\nUpgrades:\n     » Purifying Laser (Temple of Redemption)\n     » Blue Tiberium Catalyst (Chemical Plant)\n     » Electromagnetic Plating (Temple of Redemption)\nAvailable only through the Eiffel Tower support power (Temple of Nod)."
+  }
+ }
+}

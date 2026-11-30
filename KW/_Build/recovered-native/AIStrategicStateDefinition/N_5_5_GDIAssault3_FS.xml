@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="N_5_5_GDIAssault3_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<TimerHeuristic
+				StartTime="360s"
+				EndTime="540s" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="ClosestPhaseGeneratorHeuristic"
+			WeightMultiplier="1"
+			TargetType="FocusedTarget" />
+		<Tactic
+			Tactic="SimpleAttack"
+			TargetType="FocusedTarget"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="11"
+				MaxUnits="11"
+				IncludeKindOf="CAN_ATTACK"
+				ExcludeKindOf="AIRCRAFT"
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

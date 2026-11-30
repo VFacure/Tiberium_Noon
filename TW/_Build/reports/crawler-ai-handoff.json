@@ -1,0 +1,27 @@
+{
+  "status": "work_in_progress_not_deployed",
+  "updated_at": "2026-10-25T03:32:53.136128-03:00",
+  "human_live_smoke_passed": true,
+  "ai_live_behavior_verified": false,
+  "latest_kw_packaged_candidate": "compile-ai-010-core / compile-ai-010-modes",
+  "latest_kw_candidate_sha256": "09caefb9d04ce8e96ff940e8ea75a2fccd922a506b6fbcb11b56be86fc534cd0",
+  "latest_source_builds_in_progress": [
+    "compile-ai-011-core",
+    "compile-112-009"
+  ],
+  "known_fixes": [
+    "Idle BASIC_SELF_BUFF is unsuitable: use native idle-capable controller dispatch",
+    "Anchor one controller to the first real unit/base, never spellbook origin",
+    "Normalize Windows conversion-map paths before editing actual KW compiler inputs",
+    "Normalize ALIEN side spelling for Scrin hosts",
+    "Keep campaign human powers; forbid all AI free choices using owned campaign blockers"
+  ],
+  "remaining": [
+    "Finish latest builds and compiled-hook audit",
+    "Live verify GDI/Nod/Scrin AI uses free choice and supply, deploys, researches and produces units",
+    "Package and deploy only after runtime acceptance",
+    "Publish final AI releases and update documentation"
+  ],
+  "interruption": "Windows announced shutdown at 2026-10-25 03:35:02 -03:00; cancellation requested from owner, no answer yet",
+  "stable_documents_release_unchanged": true
+}

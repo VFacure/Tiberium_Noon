@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <GameObject id="NODPurifierHusk" KindOf="SELECTABLE IMMOBILE CAN_CAST_REFLECTIONS HARVESTER NOT_AUTOACQUIRABLE VALID_TARGET_FOR_C4 HUSK" Description="Desc:AvatarWarmechHusk" RadarPriority="UNIT" BuildCompletion="APPEARS_AT_RALLY_POINT" FenceWidth="0" FenceXOffset="0" RemoveTerrainRadius="0" EmotionRange="0" PlacementViewAngle="0d" BuildFadeInOnCreateTimeSeconds="0s" FactoryExitWidth="0" FactoryExtraBibWidth="0" Side="NOD" EditorName="NODPurifierHuskUpgraded" EditorSorting="MISC_MAN_MADE" BountyValue="0" BuildTime="0" BuildFadeInOnCreateTime="0" EnergyProduction="0" EnergyBonus="0" CommandSet="EmptyCommandSet" SelectPortrait="Portrait_NodAvatarHusk" ButtonImage="Portrait_NodAvatarHusk" VoicePriority="0" MinZIncreaseForVoiceMoveToHigherGround="-1" CrowdResponse="" CampnessValue="0" CampnessValueRadius="600" Scale="1" HealthBoxScale="1.5" HealthBoxHeightOffset="10" OcclusionDelay="0" LiveCameraPitch="0" FormationWidth="1" FormationDepth="1" InstanceScaleFuzziness="0" ThreatRadius="-1" RamPower="0" RamZMult="1" ShockwaveResistance="100" CommandPoints="100" CommandPointBonus="0" VoiceAttackChargeTimeout="0" MaxDistanceForEngaged="0" EngagedStateTimeout="0" ThreatLevel="1" SlopeLimitIndex="0" PathfindDiameter="-1" SupplyOverride="0" DisplayMeleeDamage="-1" DisplayRangedDamage="-1" HeroSortOrder="2147483647" FiringArc="360" CamouflageDetectionMultiplier="1" SelectionPriority="2147483647" ProductionQueueType="VEHICLE" BuildPlacementTypeFlag="INVALID" BuildOnRequiredObjectKindOf="" UnitCategory="VEHICLE" WeaponCategory="NONE" HasFiredRecentlyTime="2s" UnitTypeIcon="" ReinvisibilityDelay="3s" BuildCost="0" RefundValue="0" ThreatValue="0" MaxSimultaneousOfType="0" TransportSlotCount="1" IsTrainable="True" IsForbidden="False" IsPrerequisite="False" IsGrabbable="False" IsHarvestable="False" StructureRubbleHeight="0" ForceLuaRegistration="False" ShowHealthInSelectionDecal="False" KeepSelectableWhenDead="False" IsAutoBuilt="False" CanPathThroughGates="True" ShouldClearShotsOnIdle="False" BuildInProximityToSamePlayerStucture="True">
+    <DisplayName>Name:AvatarWarmechHusk</DisplayName>
+    <ArmorSet Armor="NoArmor" DamageFX="VehicleDamageFX" Conditions="" />
+    <Draws>
+      <ScriptedModelDraw id="50DF2C46" InitialRecoilSpeed="2" MaxRecoilDistance="3" RecoilDamping="0.4" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="True" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="NUMECHH_SKN_FS" ExtraMesh="False" />
+          <Texture Original="NUFlameTankD" New="NUFlameTank_UGD" />
+          <ParticleSysBone BoneName="B_UArmL" FXParticleSystemTemplate="GDIDebrisSmallFire_Blue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_UArmL" FXParticleSystemTemplate="GDIDebrisSmallFireDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_UArmL" FXParticleSystemTemplate="GDIDebrisSmallSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_FArmR" FXParticleSystemTemplate="GDIDebrisSmallFire_Blue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_FArmR" FXParticleSystemTemplate="GDIDebrisSmallFireDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_FArmR" FXParticleSystemTemplate="GDIDebrisSmallSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_FlameTank" FXParticleSystemTemplate="GDIDebrisSmallFire_Blue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_FlameTank" FXParticleSystemTemplate="GDIDebrisSmallFireDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_FlameTank" FXParticleSystemTemplate="GDIDebrisSmallSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DYING" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="NUMECHH_SKN_FS" ExtraMesh="False" />
+          <Texture Original="NUFlameTankD" New="NUFlameTank_UGD" />
+          <ParticleSysBone BoneName="B_UArmL" FXParticleSystemTemplate="GDIDebrisSmallFire_Blue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_UArmL" FXParticleSystemTemplate="GDIDebrisSmallFireDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_UArmL" FXParticleSystemTemplate="GDIDebrisSmallSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_FArmR" FXParticleSystemTemplate="GDIDebrisSmallFire_Blue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_FArmR" FXParticleSystemTemplate="GDIDebrisSmallFireDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_FArmR" FXParticleSystemTemplate="GDIDebrisSmallSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_FlameTank" FXParticleSystemTemplate="GDIDebrisSmallFire_Blue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_FlameTank" FXParticleSystemTemplate="GDIDebrisSmallFireDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_FlameTank" FXParticleSystemTemplate="GDIDebrisSmallSmoke" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <AnimationState ParseCondStateType="PARSE_DEFAULT" Flags="START_FRAME_LAST" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="NUMECH_DIEB_FS" AnimationMode="MANUAL" Distance="0" AnimationBlendTime="0" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_2" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="NUMECH_DIEB_FS" AnimationMode="ONCE" Distance="0" AnimationBlendTime="0" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <FXEvent Frame="6" FrameStep="0" FrameStop="0" Effect="FX_NODAvatarFootprint" Bone="B_FOOTL" FireWhenSkipped="True" />
+          <FXEvent Frame="63" FrameStep="0" FrameStop="0" Effect="FX_NODAvatarFootprint" Bone="B_FOOTL" FireWhenSkipped="True" />
+          <FXEvent Frame="44" FrameStep="0" FrameStop="0" Effect="FX_NODAvatarFootprint" Bone="B_FOOTR" FireWhenSkipped="True" />
+        </AnimationState>
+      </ScriptedModelDraw>
+    </Draws>
+    <Behaviors>
+      <AttributeModifierPoolUpdate id="513BC476" />
+      <FireWeaponWhenDead id="DDED328F" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" DelayTime="0s" DeathWeapon="CatalystVehicleDeathWeapon" FocusFireKindOfFlag="" InitiallyActive="True" ActiveDuringConstruction="False" ContinueToBezierDestination="False">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="CATALYST" DeathTypesForbidden="" />
+      </FireWeaponWhenDead>
+      <Physics id="6D41764B" MaxXRotationVelocity="360" MaxYRotationVelocity="360" MaxZRotationVelocity="360" GravityMultiplier="1" ShockStunnedTimeLow="5" ShockStunnedTimeHigh="10" ShockStandingTime="5" FirstHeight="1.3" SecondHeight="1.3" FirstPercentIndent="33%" SecondPercentIndent="66%" BounceCount="2" BounceDistance="5" BounceFirstHeight="1.3" BounceSecondHeight="1.3" BounceFirstPercentIndent="33%" BounceSecondPercentIndent="66%" GroundHitFX="" GroundBounceFX="" FirstPercentHeight="33%" SecondPercentHeight="66%" CurveFlattenMinDist="0" TumbleRandomly="False" AllowBouncing="False" KillWhenRestingOnGround="False" OrientToFlightPath="False" IgnoreTerrainHeight="False" />
+      <LifetimeUpdate id="6D14780C" MinLifetime="300s" MaxLifetime="300s" DeathType="NONE" WaitForWakeUp="False" ScoreKill="False" IgnoreProjectileState="False" />
+      <SlowDeath id="73542D4A" SinkRate="1" ProbabilityModifier="10" ModifierBonusPerOverkillPercent="0%" SinkDelay="3s" SinkDelayVariance="0s" DestructionDelay="10s" DestructionDelayVariance="0s" DecayBeginTime="0s" FlingForce="0" FlingForceVariance="0" FlingPitch="0d" FlingPitchVariance="0d" DeathFlags="" FadeTime="0s" FadeDelay="0s" DeathTypes="" DeathObjectStatusBits="" ShadowWhenDead="False" Fade="False">
+        <OCL Type="INITIAL">
+          <OCL>OCL_NODAvatarHuskDebris</OCL>
+        </OCL>
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="" />
+      </SlowDeath>
+      <EngineerContain id="E2BE8599" ReplaceWith="NODAvatarHuskReplace" NameOfVoiceToUseForFriendlyEnter="9A3D3D56" NameOfVoiceToUseForHostileEnter="9A3D3D56" FXForCapture="FX_Husk_Captured" FXForReplace="FX_Husk_Repaired" FXForCaptureAndReplace="FX_Husk_Captured" EvaEventForReplace="HuskRepaired" EvaEventForCaptureAndReplace="HuskRepaired" ImmediatelyEnabled="True">
+        <CanEnterFilter Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="">
+          <IncludeThing>GDIEngineer</IncludeThing>
+          <IncludeThing>NODSaboteur</IncludeThing>
+          <IncludeThing>AlienAssimilator</IncludeThing>
+          <IncludeThing>MutantSalvager</IncludeThing>
+        </CanEnterFilter>
+      </EngineerContain>
+      <FXListBehavior id="C74C39D8">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="" />
+        <Event Index="onDeath" FX="FX_GDIVehicleExplodeNoScorch_BlueFlame" MinThreshold="0" MaxThreshold="0" Direction="Default" OrientToObject="True" ForceUseDoFXObj="False" />
+      </FXListBehavior>
+    </Behaviors>
+    <AI>
+      <SupplyTruckAIUpdate id="12FA48BA" AutoAcquireEnemiesWhenIdle="NO" StopChaseDistance="500" HoldGroundCloseRangeDistance="0" AILuaEventsList="NODAvatarHuskFunctions" MinCowerTime="0s" MaxCowerTime="0s" RampageTime="0s" BurningDeathTime="0s" TimeToEjectPassengersOnRampage="0" ComboLocomotorSet="NORMAL" ComboLocoAttackDistance="80" IdleTargetTime="0s" MaxCombineChildren="1" SpawnOffsetRadius="0" StandGround="False" CanAttackWhileContained="False" RampageRequiresAflame="False" FadeOnPortals="False" MaxBoxes="0" SupplyCenterActionDelay="0s" SupplyWarehouseActionDelay="0s" SupplyWarehouseScanDistance="0" DepletedAnnounceDistance="2000" HarvestActivationRange="0" HarvestPreparationTime="0s" HarvestActionTime="0s" HarvestTrees="False" HarvestTiberium="False" HarvestsFromRearEnd="False" CanPathThroughUnitsWhileDocking="True" CanPathThroughUnitsWhileHarvesting="True" />
+    </AI>
+    <Body>
+      <ActiveBody id="B313F576" MaxHealth="2000" MaxHealthDamaged="0" MaxHealthReallyDamaged="0" InitialHealth="-1" RecoveryTime="0" DodgePercent="0" EnteringDamagedTransitionTime="0s" EnteringReallyDamagedTransitionTime="0s" GrabFX="" GrabDamage="200" HealingBuffFX="" DamagedAttributeModifier="" ReallyDamagedAttributeModifier="" CheerRadius="200" BurningDeathFX="" UseDefaultDamageSettings="True" RemoveUpgradesOnDeath="False" BurningDeathBehavior="False" />
+    </Body>
+    <ClientBehaviors>
+      <AnimationSoundClientBehavior id="7A2074AA" MaxUpdateRangeCap="0">
+        <Sound Sound="NOD_Avatar_Bodyfall" Animation="NUMECH_DIEB_FS" Frame="79" />
+      </AnimationSoundClientBehavior>
+    </ClientBehaviors>
+    <Geometry IsSmall="False">
+      <Shape Type="BOX" ContactPointGeneration="VEHICLE" MajorRadius="30" MinorRadius="14" Height="13" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="30" y="0" z="0" />
+      </Shape>
+    </Geometry>
+    <EvaEvents EvaEventDieOwner="" EvaEventDamagedOwner="UnitUnderAttack" EvaEventDamagedFromShroudedSourceOwner="UnitUnderAttackFromShroudedUnit" EvaEventDamagedByFireOwner="GenericUnitBeingBurned" EvaEventSecondDamageFarFromFirstScanRange="600" EvaEventSecondDamageFarFromFirstTimeoutMS="155" EvaEventAmbushed="UnitAmbushed" EvaEnemyObjectSightedEvent="" EvaEventDetectedEnemy="" EvaEventAvailableForProduction="NewConstructionOptions" EvaEventProductionStarted="UnitConstructionStarted" EvaEventBuildOnHold="BuildOnHold" EvaEventBuildCancelled="BuildCancelled" EvaEventPromotedOwner="" />
+    <ShadowInfo Type="VOLUME" Texture="" AdditionalTexture="" SizeX="0" SizeY="0" OffsetX="0" OffsetY="0" OpacityStart="0" OpacityFadeInTime="0s" OpacityPeak="1" OpacityFadeOutTime="0s" OpacityEnd="0" MaxHeight="20" SunAngle="0" OverrideLODVisibility="False" UseHouseColor="False" IsRotatingWithObject="True" LocalPlayerOnly="False" />
+    <VisionInfo VisionRange="25" ShroudClearingRange="25" VisionSide="100%" VisionRear="100%" VisionBonusTestRadius="100" VisionBonusTestSegments="8" VisionBonusPercentPerFoot="0%" MaxVisionBonusPercent="50%" MinVisionBonusPercent="-50%" />
+    <CrusherInfo CrushKnockback="0" CrushZFactor="1" MinCrushVelocityPercent="1%" CrushDecelerationPercent="0%" CrushWeapon="" CrushRevengeWeapon="" CrusherLevel="0" CrushableLevel="0" MountedCrusherLevel="255" MountedCrushableLevel="255" CrushEqualLevelProps="True" UseCrushAttack="True" CrushOnlyWhileCharging="False" CrushAllies="False" />
+  </GameObject>
+</AssetDeclaration>

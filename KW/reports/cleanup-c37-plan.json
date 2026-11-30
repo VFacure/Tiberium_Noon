@@ -1,0 +1,32 @@
+{
+ "why": "keep current (noon-006), one rollback (noon-005) and the stage A baseline (noon-000); delete superseded outputs",
+ "plan": [
+  {
+   "path": "_Build\\ai-candidates\\compile-noon-004.big",
+   "bytes": 1415807432
+  },
+  {
+   "path": "_Build\\compile-noon-005-core",
+   "bytes": 1127361211
+  },
+  {
+   "path": "_Build\\compile-noon-005-modes",
+   "bytes": 11992348
+  }
+ ],
+ "deleted": [
+  {
+   "path": "_Build\\ai-candidates\\compile-noon-004.big",
+   "bytes": 1415807432
+  },
+  {
+   "path": "_Build\\compile-noon-005-core",
+   "bytes": 1127361211
+  },
+  {
+   "path": "_Build\\compile-noon-005-modes",
+   "bytes": 11992348
+  }
+ ],
+ "freed_bytes": 2555160991
+}

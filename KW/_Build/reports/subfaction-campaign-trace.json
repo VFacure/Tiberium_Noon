@@ -1,0 +1,1079 @@
+{
+ "stream": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\KW\\_Build\\candidate\\data\\static_mod.manifest",
+ "maps": [
+  {
+   "map": "data/maps/official/cm_1_1_rio_insurrection/cm_1_1_rio_insurrection.map",
+   "subfaction_players": {
+    "PlyrBlackHand": "FactionBlackHand"
+   },
+   "players": {
+    "PlyrBlackHand": {
+     "teams": [
+      "teamPlyrBlackHand",
+      "Startup Forces",
+      "Fanatics_Reward 1",
+      "Fanatics_Reward 2",
+      "Fanatics_Reward 3",
+      "Fanatics_Reward 4"
+     ],
+     "placed": {
+      "NODMilitantSquad": 1,
+      "NODMilitantRocketSquad": 1,
+      "NODScorpionBuggy": 1,
+      "NODAttackBike": 2
+     },
+     "team_units": {
+      "NodFanaticSquad": 4
+     },
+     "unresolved": [
+      "NodFanaticSquad"
+     ],
+     "overridden_by_us": [
+      "NODAttackBike",
+      "NODMilitantRocketSquad",
+      "NODMilitantSquad",
+      "NODScorpionBuggy"
+     ]
+    }
+   },
+   "script_object_refs_unresolved": [
+    "NodFanaticSquad",
+    "NodMCV"
+   ],
+   "build_lists": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": []
+   }
+  },
+  {
+   "map": "data/maps/official/cm_1_2_steel_talons/cm_1_2_steel_talons.map",
+   "subfaction_players": {
+    "Plyr_GDI_STL_A": "FactionSteelTalons",
+    "PlyrGDI_STL_B": "FactionSteelTalons"
+   },
+   "players": {
+    "Plyr_GDI_STL_A": {
+     "teams": [
+      "teamPlyr_GDI_STL_A",
+      "BehemothSpawn"
+     ],
+     "placed": {
+      "SteelTalonsAABattery": 4,
+      "SteelTalonsWarFactory": 2,
+      "SteelTalonsGolumCannon": 4,
+      "TiberiumSpike": 2,
+      "SteelTalonsWatchTower": 8
+     },
+     "team_units": {
+      "SteelTalonsBehemoth": 1
+     },
+     "unresolved": [],
+     "overridden_by_us": [
+      "SteelTalonsAABattery",
+      "SteelTalonsGolumCannon",
+      "SteelTalonsWarFactory",
+      "SteelTalonsWatchTower",
+      "TiberiumSpike"
+     ]
+    },
+    "PlyrGDI_STL_B": {
+     "teams": [
+      "teamPlyrGDI_STL_B",
+      "SteelTalonsAttackWave",
+      "SteelTalonsNorthPatrol",
+      "StealthFacilityAttackTeam1",
+      "StealthFacilityAttackTeam2",
+      "TechLabTitan1",
+      "TechLabTitanAttackAfterCapture",
+      "SteelTalonsAttackWaveHard",
+      "CombatEngineers",
+      "StealthFacilityAttackTeam1 - HARD",
+      "StealthFacilityAttackTeam2 - HARD",
+      "TechLabTitanAttackAfterCapture - Hard"
+     ],
+     "placed": {
+      "SteelTalonsAAScout": 5,
+      "SteelTalonsBehemoth": 1,
+      "SteelTalonsWolverine": 2,
+      "SteelTalonsWatchTower": 2,
+      "GDIWatchTower": 1,
+      "GDIGolumCannon": 2
+     },
+     "team_units": {
+      "SteelTalonsHammerhead": 6,
+      "<none>": 3,
+      "SteelTalonsWolverine": 4,
+      "SteelTalonsTitan": 3,
+      "SteelTalonsMissileSoldierSquad": 1,
+      "SteelTalonsCombatEngineer": 1,
+      "SteelTalonsFireHawk": 1
+     },
+     "unresolved": [
+      "<none>"
+     ],
+     "overridden_by_us": [
+      "GDIGolumCannon",
+      "GDIWatchTower",
+      "SteelTalonsWatchTower"
+     ]
+    }
+   },
+   "script_object_refs_unresolved": [],
+   "build_lists": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": []
+   }
+  },
+  {
+   "map": "data/maps/official/cm_1_3_brother_marcion/cm_1_3_brother_marcion.map",
+   "subfaction_players": {
+    "Plyr_NOD_BKH_a": "FactionBlackHand",
+    "Plyr_GDI_STL_a": "FactionSteelTalons",
+    "PlyrNOD_BKH_Marcions_Transport": "FactionBlackHand",
+    "PlyrNOD_BKH_ScriptedAI": "FactionBlackHand",
+    "Plyr_GDI_STL_2": "FactionSteelTalons"
+   },
+   "players": {
+    "Plyr_NOD_BKH_a": {
+     "teams": [
+      "teamPlyr_NOD_BKH_a"
+     ],
+     "placed": {
+      "NODRefinery": 1,
+      "NOD_CommandCenter": 1,
+      "BlackHandRaiderTank": 1,
+      "BlackHandFlameTank": 4,
+      "BlackHandPowerPlant": 7,
+      "BlackHandObelisk": 2,
+      "BlackHandDropZone": 3,
+      "NODRocketBunkerSpawn": 12,
+      "NODRocketBunker": 4,
+      "NODShredderTurret": 6,
+      "NODShredderTurretHub": 2,
+      "NODLaserCannonSpawn": 8,
+      "NODLaserCannon": 3,
+      "BlackHandHandOfNOD": 1,
+      "BlackHandRefinery": 2,
+      "BlackHandConstructionYard": 1
+     },
+     "team_units": {},
+     "unresolved": [
+      "NOD_CommandCenter"
+     ],
+     "overridden_by_us": [
+      "BlackHandConstructionYard",
+      "BlackHandDropZone",
+      "BlackHandHandOfNOD",
+      "BlackHandObelisk",
+      "BlackHandPowerPlant",
+      "BlackHandRefinery",
+      "NODLaserCannon",
+      "NODLaserCannonSpawn",
+      "NODRefinery",
+      "NODRocketBunker",
+      "NODRocketBunkerSpawn",
+      "NODShredderTurret",
+      "NODShredderTurretHub"
+     ]
+    },
+    "Plyr_GDI_STL_a": {
+     "teams": [
+      "teamPlyr_GDI_STL_a",
+      "GDI-STL-TEAM- Scanner 1 Response",
+      "GDI-STL-TEAM- Scanner 2 Response",
+      "GDI-STL-TEAM- Scanner 3 Response",
+      "GDI-STL-TEAM- Scanner 4 Response",
+      "GDI-STL-TEAM- Scanner 5 Response",
+      "GDI-STL-TEAM- Transport Hunters RIGHT"
+     ],
+     "placed": {
+      "NODLaserCannonSpawn": 1
+     },
+     "team_units": {
+      "SteelTalonsWolverine": 3,
+      "SteelTalonsHammerhead": 3,
+      "SteelTalonsFireHawk": 1,
+      "SteelTalonsTitan": 3,
+      "<none>": 4,
+      "SteelTalonsMammoth": 1
+     },
+     "unresolved": [
+      "<none>"
+     ],
+     "overridden_by_us": [
+      "NODLaserCannonSpawn"
+     ]
+    },
+    "PlyrNOD_BKH_Marcions_Transport": {
+     "teams": [
+      "teamPlyrNOD_BKH_Marcions_Transport",
+      "NOD-BKH-TEAM-Marcions Transport",
+      "NB2-TEAM-Evacuatorz"
+     ],
+     "placed": {
+      "NODVenom": 4,
+      "NODCarryallInfantry_SP_Militants": 1
+     },
+     "team_units": {},
+     "unresolved": [
+      "NODCarryallInfantry_SP_Militants"
+     ],
+     "overridden_by_us": [
+      "NODVenom"
+     ]
+    },
+    "PlyrNOD_BKH_ScriptedAI": {
+     "teams": [
+      "teamPlyrNOD_BKH_ScriptedAI",
+      "NOD-BKH-TEAM-Flame tank Patrol",
+      "NOD-BKH-TEAM-Western Pillbox Garrison",
+      "NOD-BKH-TEAM-Central Western Pillbox Garrison",
+      "NOD-BKH-TEAM-Central Eastern Pillbox Garrison",
+      "NOD-BKH-TEAM-Eastern Pillbox Garrison",
+      "NOD-BKH-TEAM-Black Hand Patrol 1",
+      "NOD-BKH-TEAM-Base Guard",
+      "NB3-TEAM-Frontal Base Patrol ",
+      "NB3-TEAM-Frontal Base infantry patrol",
+      "NB3-TEAM-Right Canyon Patrol",
+      "NB3-TEAM-Mecha Canyon Patrol",
+      "NB3-TEAM-Scorpion Canyon Patrol",
+      "NB3-TEAM-RampBunkerGarrion1",
+      "NB3-TEAM-RampBunkerGarrion2",
+      "NB3 -TEAM - Escort Team",
+      "NB3-TEAM-Early Base Attack",
+      "NB3-Team-Cave"
+     ],
+     "placed": {
+      "BlackHandStealthTank": 5,
+      "BlackHandMilitantRocketSquad": 16,
+      "BlackHandBunkerTruck": 5,
+      "BlackHandConfessorSquad": 5,
+      "BlackHandRaiderTank": 5,
+      "BlackHandCustomWarmech": 5,
+      "BlackHandBlackHandSquad": 8,
+      "BlackHandFanaticSquad": 2,
+      "BlackHandFlameTank": 5,
+      "NOD_NBBHStatue": 3
+     },
+     "team_units": {
+      "BlackHandScorpionBuggy": 1,
+      "<none>": 1,
+      "BlackHandRaiderTank": 1,
+      "BlackHandStealthTank": 1,
+      "BlackHandCustomWarmech": 1
+     },
+     "unresolved": [
+      "<none>",
+      "NOD_NBBHStatue"
+     ],
+     "overridden_by_us": []
+    },
+    "Plyr_GDI_STL_2": {
+     "teams": [
+      "teamPlyr_GDI_STL_2",
+      "GS2-TEAM-Scanners"
+     ],
+     "placed": {
+      "GDI_StDetect": 5
+     },
+     "team_units": {},
+     "unresolved": [
+      "GDI_StDetect"
+     ],
+     "overridden_by_us": []
+    }
+   },
+   "script_object_refs_unresolved": [],
+   "build_lists": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+   }
+  },
+  {
+   "map": "data/maps/official/cm_1_4_tib_research/cm_1_4_tib_research.map",
+   "subfaction_players": {
+    "Plyr_BKH_1": "FactionBlackHand",
+    "Plyr_GDI_STL_1": "FactionSteelTalons",
+    "Plyr_GDI_STL_2": "FactionSteelTalons",
+    "Plyr_GDI_STL_3": "FactionSteelTalons",
+    "Plyr_NOD_BLK_2": "FactionBlackHand",
+    "Plyr_GDI_STL_4": "FactionSteelTalons"
+   },
+   "players": {
+    "Plyr_BKH_1": {
+     "teams": [
+      "teamPlyr_BKH_1"
+     ],
+     "placed": {
+      "BlackHandMCV": 1
+     },
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": [
+      "BlackHandMCV"
+     ]
+    },
+    "Plyr_GDI_STL_1": {
+     "teams": [
+      "teamPlyr_GDI_STL_1",
+      "GS1_TEAM - AI Activate"
+     ],
+     "placed": {
+      "SteelTalonsWolverine": 2,
+      "SteelTalonsTitan": 2,
+      "GDI_LabRadarBuilding": 1,
+      "SteelTalonsPowerPlant": 4,
+      "SteelTalonsBarracks": 2,
+      "SteelTalonsRefinery": 2,
+      "SteelTalonsWarFactory": 3,
+      "GDI_TibLab": 1,
+      "GDIFuelDepot": 1,
+      "SteelTalonsAABattery": 3,
+      "SteelTalonsCommandPost": 1
+     },
+     "team_units": {},
+     "unresolved": [
+      "GDI_LabRadarBuilding",
+      "GDI_TibLab"
+     ],
+     "overridden_by_us": [
+      "SteelTalonsAABattery",
+      "SteelTalonsBarracks",
+      "SteelTalonsCommandPost",
+      "SteelTalonsPowerPlant",
+      "SteelTalonsRefinery",
+      "SteelTalonsWarFactory"
+     ]
+    },
+    "Plyr_GDI_STL_2": {
+     "teams": [
+      "teamPlyr_GDI_STL_2",
+      "GS2_TEAM - AI Activate"
+     ],
+     "placed": {
+      "SteelTalonsPowerPlant": 2,
+      "SteelTalonsRefinery": 1,
+      "SteelTalonsTechCenter": 1,
+      "SteelTalonsBarracks": 3,
+      "TiberiumSpike": 2
+     },
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": [
+      "SteelTalonsBarracks",
+      "SteelTalonsPowerPlant",
+      "SteelTalonsRefinery",
+      "SteelTalonsTechCenter",
+      "TiberiumSpike"
+     ]
+    },
+    "Plyr_GDI_STL_3": {
+     "teams": [
+      "teamPlyr_GDI_STL_3",
+      "GS3- TEAM - Power Plants"
+     ],
+     "placed": {
+      "SteelTalonsGolumCannon": 11,
+      "SteelTalonsPowerPlant": 8,
+      "SteelTalonsWatchTower": 3
+     },
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": [
+      "SteelTalonsGolumCannon",
+      "SteelTalonsPowerPlant",
+      "SteelTalonsWatchTower"
+     ]
+    },
+    "Plyr_NOD_BLK_2": {
+     "teams": [
+      "teamPlyr_NOD_BLK_2",
+      "NB2 - TEAM - Purifiers"
+     ],
+     "placed": {
+      "BlackHandCustomWarmechHusk": 12
+     },
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": []
+    },
+    "Plyr_GDI_STL_4": {
+     "teams": [
+      "teamPlyr_GDI_STL_4",
+      "GS4 - TEAM - AI Activate"
+     ],
+     "placed": {
+      "SteelTalonsRefinery": 1,
+      "SteelTalonsPowerPlant": 2,
+      "SteelTalonsAirTower": 4
+     },
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": [
+      "SteelTalonsAirTower",
+      "SteelTalonsPowerPlant",
+      "SteelTalonsRefinery"
+     ]
+    }
+   },
+   "script_object_refs_unresolved": [],
+   "build_lists": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+   }
+  },
+  {
+   "map": "data/maps/official/cm_2_3_capture_giraud/cm_2_3_capture_giraud.map",
+   "subfaction_players": {
+    "PlyrNOD_BKH_A": "FactionBlackHand",
+    "PlyrNOD_BKH_B": "FactionBlackHand"
+   },
+   "players": {
+    "PlyrNOD_BKH_A": {
+     "teams": [
+      "teamPlyrNOD_BKH_A"
+     ],
+     "placed": {
+      "GenericRadarSupplier": 1
+     },
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": []
+    },
+    "PlyrNOD_BKH_B": {
+     "teams": [
+      "teamPlyrNOD_BKH_B",
+      "NBB1 - Team - MCV",
+      "NBB1 - Team - Starting Units",
+      "NBB1 - Team - CarryAll A Units",
+      "NBB1 - Team - CarryAll B Units",
+      "NBB1 - Team - CarryAll C Units",
+      "NBB1 - Team - CarryAll D Units",
+      "NBB2 - Team - Escort Units",
+      "NBB2 - Team - Civilian Units"
+     ],
+     "placed": {
+      "NODCarryall_SP": 4,
+      "BlackHandMCV": 1,
+      "NOD_Battleship": 1
+     },
+     "team_units": {
+      "BlackHandFlameTank": 4
+     },
+     "unresolved": [
+      "NODCarryall_SP",
+      "NOD_Battleship"
+     ],
+     "overridden_by_us": [
+      "BlackHandMCV"
+     ]
+    }
+   },
+   "script_object_refs_unresolved": [],
+   "build_lists": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+   }
+  },
+  {
+   "map": "data/maps/official/cm_2_4_marv/cm_2_4_marv.map",
+   "subfaction_players": {
+    "GDI_ZCM": "FactionZOCOM",
+    "GDI_ZCM_A": "FactionZOCOM",
+    "GDI_ZCM_B": "FactionZOCOM",
+    "GDI_ZCM_Hub": "FactionZOCOM"
+   },
+   "players": {
+    "GDI_ZCM": {
+     "teams": [
+      "teamGDI_ZCM",
+      "GDI_ZCM_IntoMARV",
+      "GDI_ZCM_AirPatrol",
+      "GDI_ZCM_MARV",
+      "GDI_ZCM_MARV_BObj",
+      "GDI_ZCM_Obj3_Team_Wave 1",
+      "GDI_ZCM_Obj3_Team_Wave 2",
+      "GDI_ZCM_Obj3_Team_Wave 3",
+      "GDI_ZCM_Obj3_Team_Wave 4",
+      "GDI_ZCM_Obj3_Team_Wave 5_Hub",
+      "GDI_ZCM_Obj3_Team_Wave 6",
+      "GDI_ZCM_Obj3_Team_Wave 5_Base",
+      "GDI_ZCM_Obj3_Team_InitWave_NE_1",
+      "GDI_ZCM_Obj3_Team_InitWave_NE_2",
+      "GDI_ZCM_Obj3_Team_InitWave_NW_2",
+      "GDI_ZCM_Obj3_Team_InitWave_NW_1"
+     ],
+     "placed": {
+      "ZOCOMMARV": 3,
+      "ZOCOMMiniMCVOutpost": 1,
+      "ZOCOMPowerPlant": 8,
+      "GDIAirSupport": 2,
+      "ZOCOMBarracks": 1,
+      "ZOCOMAirTower": 3,
+      "ZOCOMBattleBase": 4,
+      "ZOCOMAABattery": 4,
+      "ZOCOMWarFactory": 2,
+      "GDIFireHawk": 2,
+      "ZOCOMWatchTower": 2,
+      "ZOCOMTiberiumSilo": 2,
+      "ZOCOMRefinery": 3,
+      "ZOCOMConstructionYard": 1,
+      "ZOCOMCommandPost": 1,
+      "ZOCOMZoneRaiderSquad": 3,
+      "ZOCOMHammerhead": 2,
+      "TiberiumSpike": 2
+     },
+     "team_units": {
+      "ZOCOMPitbull": 2,
+      "<none>": 3,
+      "ZOCOMPredator": 2,
+      "ZOCOMOrca": 2,
+      "ZOCOMSonicTank": 1,
+      "ZOCOMMammoth": 1,
+      "ZOCOMZoneRaiderSquad": 2,
+      "ZOCOMJuggernaught": 1,
+      "ZOCOMHammerhead": 4
+     },
+     "unresolved": [
+      "<none>"
+     ],
+     "overridden_by_us": [
+      "GDIFireHawk",
+      "TiberiumSpike",
+      "ZOCOMAABattery",
+      "ZOCOMAirTower",
+      "ZOCOMBarracks",
+      "ZOCOMBattleBase",
+      "ZOCOMCommandPost",
+      "ZOCOMConstructionYard",
+      "ZOCOMMiniMCVOutpost",
+      "ZOCOMPowerPlant",
+      "ZOCOMRefinery",
+      "ZOCOMTiberiumSilo",
+      "ZOCOMWarFactory",
+      "ZOCOMWatchTower"
+     ]
+    },
+    "GDI_ZCM_A": {
+     "teams": [
+      "teamGDI_ZCM_A"
+     ],
+     "placed": {
+      "ZOCOMPowerPlant": 8,
+      "ZOCOMGolumCannon": 3,
+      "ZOCOMMedicalBay": 1,
+      "ZOCOMWarFactory": 2,
+      "ZOCOMBarracks": 2,
+      "ZOCOMRefinery": 3,
+      "ZOCOMConstructionYard": 1,
+      "ZOCOMSpaceCommandUplink": 1,
+      "ZOCOMArmory": 1
+     },
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": [
+      "ZOCOMArmory",
+      "ZOCOMBarracks",
+      "ZOCOMConstructionYard",
+      "ZOCOMGolumCannon",
+      "ZOCOMMedicalBay",
+      "ZOCOMPowerPlant",
+      "ZOCOMRefinery",
+      "ZOCOMSpaceCommandUplink",
+      "ZOCOMWarFactory"
+     ]
+    },
+    "GDI_ZCM_B": {
+     "teams": [
+      "teamGDI_ZCM_B"
+     ],
+     "placed": {
+      "ZOCOMPowerPlant": 9,
+      "ZOCOMCrane": 1,
+      "ZOCOMArmory": 1,
+      "ZOCOMMiniMCVOutpost": 4,
+      "ZOCOMRefinery": 3,
+      "ZOCOMTerraformingStation": 5,
+      "ZOCOMWatchTower": 2,
+      "ZOCOMAABattery": 2,
+      "ZOCOMConstructionYard": 1,
+      "Italian_Ruin_19": 1,
+      "Italian_Ruin_23": 1
+     },
+     "team_units": {},
+     "unresolved": [
+      "Italian_Ruin_19",
+      "Italian_Ruin_23"
+     ],
+     "overridden_by_us": [
+      "ZOCOMAABattery",
+      "ZOCOMArmory",
+      "ZOCOMConstructionYard",
+      "ZOCOMCrane",
+      "ZOCOMMiniMCVOutpost",
+      "ZOCOMPowerPlant",
+      "ZOCOMRefinery",
+      "ZOCOMTerraformingStation",
+      "ZOCOMWatchTower"
+     ]
+    },
+    "GDI_ZCM_Hub": {
+     "teams": [
+      "teamGDI_ZCM_Hub"
+     ],
+     "placed": {
+      "MG_GDI_ReclamatorHub": 1
+     },
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": []
+    }
+   },
+   "script_object_refs_unresolved": [
+    "NodFanaticSquad"
+   ],
+   "build_lists": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": []
+   }
+  },
+  {
+   "map": "data/maps/official/cm_2_6_traveler59/cm_2_6_traveler59.map",
+   "subfaction_players": {
+    "PlyrSCRIN_TVL": "FactionTraveler59",
+    "PlyrSCRIN_TVL_Skirmish": "FactionTraveler59",
+    "PlyrNOD_BKH": "FactionBlackHand"
+   },
+   "players": {
+    "PlyrSCRIN_TVL": {
+     "teams": [
+      "teamPlyrSCRIN_TVL",
+      "PlyrSCRIN_TVL_Droneship1",
+      "PlyrSCRIN_TVL_Droneship2",
+      "PlyrSCRIN_TVL_Droneship3",
+      "Mechapede 1",
+      "Eddie The Eradicator",
+      "TEAM_Prodigy"
+     ],
+     "placed": {
+      "Traveler59StormColumn": 2,
+      "Traveler59PhotonCannon": 4,
+      "Traveler59BlinkMastermind": 1,
+      "Traveler59PlasmaMissileBattery": 2,
+      "Traveler59CultistSquad": 5,
+      "Traveler59ShockTrooperSquad": 1,
+      "Traveler59Assimilator": 1,
+      "Traveler59EradicatorHexapod": 1,
+      "Traveler59DronePlatform": 3
+     },
+     "team_units": {
+      "AlienMillipedeHead": 1
+     },
+     "unresolved": [],
+     "overridden_by_us": [
+      "Traveler59DronePlatform",
+      "Traveler59PhotonCannon",
+      "Traveler59PlasmaMissileBattery",
+      "Traveler59StormColumn"
+     ]
+    },
+    "PlyrSCRIN_TVL_Skirmish": {
+     "teams": [
+      "teamPlyrSCRIN_TVL_Skirmish"
+     ],
+     "placed": {
+      "TiberiumSpike": 2,
+      "Traveler59WarpBeacon": 1,
+      "Traveler59PowerProjector": 21,
+      "Traveler59BuzzerHive": 8,
+      "Traveler59PhotonCannon": 8,
+      "Traveler59PlasmaMissileBattery": 4,
+      "Traveler59Foundry": 2,
+      "Traveler59TiberiumTower": 4,
+      "Traveler59Portal": 1,
+      "Traveler59Gateway": 2,
+      "Traveler59ControlCenter": 1
+     },
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": [
+      "TiberiumSpike",
+      "Traveler59BuzzerHive",
+      "Traveler59ControlCenter",
+      "Traveler59Foundry",
+      "Traveler59Gateway",
+      "Traveler59PhotonCannon",
+      "Traveler59PlasmaMissileBattery",
+      "Traveler59Portal",
+      "Traveler59PowerProjector",
+      "Traveler59TiberiumTower",
+      "Traveler59WarpBeacon"
+     ]
+    },
+    "PlyrNOD_BKH": {
+     "teams": [
+      "teamPlyrNOD_BKH"
+     ],
+     "placed": {
+      "BlackHandFlameTank": 1,
+      "BlackHandBlackHandSquad": 2,
+      "BlackHandConfessorSquad": 1
+     },
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": []
+    }
+   },
+   "script_object_refs_unresolved": [],
+   "build_lists": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": []
+   }
+  },
+  {
+   "map": "data/maps/official/cm_2_7_tacitus_a/cm_2_7_tacitus_a.map",
+   "subfaction_players": {
+    "PlyrZOCOM": "FactionZOCOM",
+    "PlyrZOCOMWest": "FactionSteelTalons",
+    "PlyrZOCOMEast": "FactionZOCOM",
+    "PlyrZOCOMConvoy": "FactionZOCOM",
+    "PlyrReaper17": "FactionReaper17"
+   },
+   "players": {
+    "PlyrZOCOM": {
+     "teams": [
+      "teamPlyrZOCOM",
+      "Convoy",
+      "Convoy Support 1",
+      "Convoy Support 2",
+      "Convoy Support 3"
+     ],
+     "placed": {
+      "ZOCOMConstructionYard": 1,
+      "ZOCOMWarFactory": 1,
+      "ZOCOMBarracks": 1,
+      "ZOCOMGolumCannon": 5,
+      "ZOCOMRefinery": 1,
+      "ZOCOMPowerPlant": 6
+     },
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": [
+      "ZOCOMBarracks",
+      "ZOCOMConstructionYard",
+      "ZOCOMGolumCannon",
+      "ZOCOMPowerPlant",
+      "ZOCOMRefinery",
+      "ZOCOMWarFactory"
+     ]
+    },
+    "PlyrZOCOMWest": {
+     "teams": [
+      "teamPlyrZOCOMWest"
+     ],
+     "placed": {
+      "ZOCOMWarFactory": 1,
+      "GDIArmory": 1,
+      "ZOCOMAirTower": 1,
+      "ZOCOMSpaceCommandUplink": 1,
+      "ZOCOMRefinery": 1,
+      "ZOCOMPowerPlant": 4,
+      "GDIAABattery": 3,
+      "GDITerraformingStation": 3
+     },
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": [
+      "GDIAABattery",
+      "GDIArmory",
+      "GDITerraformingStation",
+      "ZOCOMAirTower",
+      "ZOCOMPowerPlant",
+      "ZOCOMRefinery",
+      "ZOCOMSpaceCommandUplink",
+      "ZOCOMWarFactory"
+     ]
+    },
+    "PlyrZOCOMEast": {
+     "teams": [
+      "teamPlyrZOCOMEast"
+     ],
+     "placed": {
+      "ZOCOMCommandPost": 1,
+      "ZOCOMWarFactory": 1,
+      "ZOCOMRefinery": 1,
+      "ZOCOMPowerPlant": 4,
+      "GDIAABattery": 4,
+      "GDITerraformingStation": 2
+     },
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": [
+      "GDIAABattery",
+      "GDITerraformingStation",
+      "ZOCOMCommandPost",
+      "ZOCOMPowerPlant",
+      "ZOCOMRefinery",
+      "ZOCOMWarFactory"
+     ]
+    },
+    "PlyrZOCOMConvoy": {
+     "teams": [
+      "teamPlyrZOCOMConvoy",
+      "New Team",
+      "MacGuffin Convoy",
+      "ConvoySupportA",
+      "ConvoySupportB",
+      "ConvoySupportC"
+     ],
+     "placed": {
+      "GDIMCV": 1,
+      "ZOCOMImprovedSonicTank": 9,
+      "ZOCOMZoneRaiderSquad": 8
+     },
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": [
+      "GDIMCV"
+     ]
+    },
+    "PlyrReaper17": {
+     "teams": [
+      "teamPlyrReaper17",
+      "Scrin Force 1",
+      "Scrin Force 2",
+      "Wave 1 - Stormriders ",
+      "Wave 2 - Stalkers",
+      "Wave 3 - Shardwalkers",
+      "Wave 4 - Tripods",
+      "Wave 5 - Mixed Team",
+      "Stormrider Force A",
+      "Stormrider Force B",
+      "Mothership"
+     ],
+     "placed": {
+      "Reaper17Stormrider": 8,
+      "AlienMothership": 1,
+      "Reaper17PowerProjector": 8,
+      "Reaper17DronePlatform": 1,
+      "Reaper17ControlCenter": 1,
+      "Reaper17Reactor": 1,
+      "Reaper17WarpBeacon": 1,
+      "Reaper17SignalTransmitter": 1
+     },
+     "team_units": {
+      "Reaper17Stormrider": 3,
+      "Reaper17StalkerSquad": 1,
+      "Reaper17ShardWalker": 2,
+      "Reaper17AnnihilatorTripod": 2
+     },
+     "unresolved": [],
+     "overridden_by_us": [
+      "AlienMothership",
+      "Reaper17ControlCenter",
+      "Reaper17DronePlatform",
+      "Reaper17PowerProjector",
+      "Reaper17Reactor",
+      "Reaper17SignalTransmitter",
+      "Reaper17WarpBeacon"
+     ]
+    }
+   },
+   "script_object_refs_unresolved": [],
+   "build_lists": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": []
+   }
+  },
+  {
+   "map": "data/maps/official/cm_3_1_marked_of_kane/cm_3_1_marked_of_kane.map",
+   "subfaction_players": {
+    "PlyrNOD_MOK_1": "FactionMarkedOfKane"
+   },
+   "players": {
+    "PlyrNOD_MOK_1": {
+     "teams": [
+      "teamPlyrNOD_MOK_1",
+      "Awakened01_1",
+      "Enlightened01_1",
+      "Awakened02_1",
+      "Enlightened02_1",
+      "Awakened03_1",
+      "Enlightened03_1",
+      "Awakened04_1",
+      "Enlightened04_1",
+      "Awakened01_2",
+      "Enlightened01_2",
+      "Awakened02_2",
+      "Enlightened02_2",
+      "Awakened03_2",
+      "Enlightened03_2",
+      "Awakened04_2",
+      "Enlightened04_2",
+      "Awakened01_3",
+      "Enlightened01_3",
+      "Awakened02_3",
+      "Enlightened02_3",
+      "Awakened03_3",
+      "Enlightened03_3",
+      "Awakened04_3",
+      "Enlightened04_3",
+      "AwakenedInBase01",
+      "AwakenedInBase02",
+      "AwakenedInBase03",
+      "EnlightenedInBase01",
+      "EnlightenedInBase02",
+      "EnlightenedInBase03",
+      "AwakenedNearBase01",
+      "EnlightenedNearBase01",
+      "AwakenedNearBase02",
+      "EnlightenedNearBase02",
+      "EnlightenedMoreInBase01",
+      "EnlightenedMoreInBase02",
+      "EnlightenedMoreInBase03",
+      "EnlightenedMoreInBase04",
+      "EnlightenedMoreInBase05",
+      "EnlightenedMoreInBase06",
+      "EnlightenedMoreInBase07",
+      "EnlightenedMoreInBase08"
+     ],
+     "placed": {
+      "NODMCV": 1
+     },
+     "team_units": {
+      "MOKCyborgInfantrySquad": 17,
+      "MarkedOfKaneImprovedCyborgInfantrySquad": 25
+     },
+     "unresolved": [],
+     "overridden_by_us": [
+      "NODMCV"
+     ]
+    }
+   },
+   "script_object_refs_unresolved": [
+    "NodFanaticSquad"
+   ],
+   "build_lists": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": []
+   }
+  },
+  {
+   "map": "data/maps/official/cm_3_2_tacitus_b/cm_3_2_tacitus_b.map",
+   "subfaction_players": {
+    "PlyrNOD_MOK": "FactionMarkedOfKane",
+    "PlyrZOCOM": "FactionZOCOM"
+   },
+   "players": {
+    "PlyrNOD_MOK": {
+     "teams": [
+      "teamPlyrNOD_MOK",
+      "N_MoK_TEAM_IntroUnits"
+     ],
+     "placed": {
+      "MarkedOfKaneBunkerTruck": 2,
+      "MarkedOfKaneVenom": 4,
+      "MOKCyborgInfantrySquad": 4,
+      "MarkedOfKaneImprovedCyborgInfantrySquad": 2,
+      "MarkedOfKaneMCV": 1
+     },
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": [
+      "MarkedOfKaneMCV"
+     ]
+    },
+    "PlyrZOCOM": {
+     "teams": [
+      "teamPlyrZOCOM"
+     ],
+     "placed": {},
+     "team_units": {},
+     "unresolved": [],
+     "overridden_by_us": []
+    }
+   },
+   "script_object_refs_unresolved": [
+    "NodFanaticSquad"
+   ],
+   "build_lists": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": []
+   }
+  }
+ ]
+}

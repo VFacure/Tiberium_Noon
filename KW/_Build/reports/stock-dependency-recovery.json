@@ -1,0 +1,93 @@
+{
+  "origins": [
+    {
+      "asset": "Texture:HC_WallHub",
+      "manifest": "inputs\\tw-runtime\\1.0\\StaticStream\\data\\static_common.manifest",
+      "route": "preserved verified layout"
+    },
+    {
+      "asset": "W3DHierarchy:AUWALL",
+      "manifest": "inputs\\tw-runtime\\1.0\\StaticStream\\data\\static_common.manifest",
+      "route": "preserved verified layout"
+    },
+    {
+      "asset": "W3DHierarchy:AUWALLHUB",
+      "manifest": "inputs\\tw-runtime\\1.0\\StaticStream\\data\\static_common.manifest",
+      "route": "preserved verified layout"
+    },
+    {
+      "asset": "W3DMesh:AUWALL.ALIENWALL",
+      "manifest": "inputs\\tw-runtime\\1.0\\StaticStream\\data\\static_common.manifest",
+      "route": "recover and compile KW"
+    },
+    {
+      "asset": "W3DMesh:AUWALL.PLANE04",
+      "manifest": "inputs\\tw-runtime\\1.0\\StaticStream\\data\\static_common.manifest",
+      "route": "recover and compile KW"
+    },
+    {
+      "asset": "W3DMesh:AUWALLHUB.PLANE04",
+      "manifest": "inputs\\tw-runtime\\1.0\\StaticStream\\data\\static_common.manifest",
+      "route": "recover and compile KW"
+    },
+    {
+      "asset": "W3DMesh:AUWALLHUB.ALIENWALLHUB",
+      "manifest": "inputs\\tw-runtime\\1.0\\StaticStream\\data\\static_common.manifest",
+      "route": "recover and compile KW"
+    },
+    {
+      "asset": "W3DCollisionBox:AUWALLHUB.OBBOX01",
+      "manifest": "inputs\\tw-runtime\\1.0\\StaticStream\\data\\static_common.manifest",
+      "route": "preserved verified layout"
+    },
+    {
+      "asset": "W3DContainer:AUWALL",
+      "manifest": "inputs\\tw-runtime\\1.0\\StaticStream\\data\\static_common.manifest",
+      "route": "preserved verified layout"
+    },
+    {
+      "asset": "W3DContainer:AUWALLHUB",
+      "manifest": "inputs\\tw-runtime\\1.0\\StaticStream\\data\\static_common.manifest",
+      "route": "preserved verified layout"
+    }
+  ],
+  "portable_assets": 392,
+  "recovery_runs": [
+    {
+      "source": "inputs\\tw-runtime\\1.0\\StaticStream\\data\\static_common.manifest",
+      "assets": [
+        "W3DMesh:AUWALL.ALIENWALL",
+        "W3DMesh:AUWALL.PLANE04",
+        "W3DMesh:AUWALLHUB.PLANE04",
+        "W3DMesh:AUWALLHUB.ALIENWALLHUB"
+      ],
+      "exit": 0
+    },
+    {
+      "source": "inputs\\firestorm-native-data\\mod.manifest",
+      "assets": [
+        "AIBudgetStateDefinition:A_1_5_FullProductionRampage_FS",
+        "AIBudgetStateDefinition:A_1_5_FullProductionBudget_Easy_FS",
+        "AIBudgetStateDefinition:G_4_4_MediumProductionBudget_Start_FS",
+        "AIBudgetStateDefinition:OpeningMoveBudget_FS",
+        "AIBudgetStateDefinition:G_4_4_EasyProductionBudget_FS",
+        "AIBudgetStateDefinition:N_5_5_ProductionBudgetRampage_FS",
+        "AIBudgetStateDefinition:N_5_5_ProductionBudget_FS",
+        "AIBudgetStateDefinition:N_5_5_AlienFullProductionBudget_FS",
+        "AIBudgetStateDefinition:A_1_5_FullProductionBudget_FS",
+        "AIBudgetStateDefinition:A_1_5_ProductionBudget_Rampup_FS",
+        "AIBudgetStateDefinition:N_5_2_HardBudget_FS",
+        "AIBudgetStateDefinition:N_5_2_MediumBudget_Rampup_FS",
+        "AIBudgetStateDefinition:G_4_4_MediumProductionBudget_Rampup_FS",
+        "AIBudgetStateDefinition:G_4_4_HardProductionBudget_FS",
+        "AIBudgetStateDefinition:N_5_2_MediumBudget_Start_FS",
+        "AIBudgetStateDefinition:N_5_2_EasyBudget_FS"
+      ],
+      "exit": 0
+    }
+  ],
+  "unresolved_original_references": [],
+  "recovered_files": 539,
+  "native_budget_structs_recovered": 16,
+  "not_yet_integrated": true
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <ExperienceLevelTemplate id="NODLeviathanAirshipExperienceLevel_3" Rank="3" RequiredExperience="24000" ExperienceAward="6400" ExperienceAwardOwnGuysDie="0" Prerequisite="" ModelConditionState="SPECIAL_CHEERING" LevelUpTintPreColorTime="0s" LevelUpTintPostColorTime="0s" LevelUpTintSustainColorTime="0s" LevelUpTintFrequency="0" LevelUpTintAmplitude="0" InformUpdateModule="False" SinglePlayerOnly="False" MultiPlayerOnly="False" ShowLevelUpTint="False">
+    <LevelUpTintColor r="1" g="1" b="1" a="0" />
+    <Upgrade>Upgrade_Veterancy_ELITE</Upgrade>
+    <LevelUpFxList FxList="FX_NODLevelUp_02" />
+    <Target>NODLeviathan</Target>
+    <AttributeModifier>Unit_Elite</AttributeModifier>
+    <Decal Texture="decal_N_Level1" Texture2="decal_Nod_S_CO" Style="MERGE_DECAL" OpacityMin="79.99999%" OpacityMax="100%" OpacityThrobTime="1000" RotationsPerMinute="0" MaxRadius="400" MinRadius="200" MaxSelectedUnits="40" SpiralAcceleration="0" OnlyVisibleToOwningPlayer="False">
+      <Color R="0" G="0" B="0" A="0" />
+    </Decal>
+  </ExperienceLevelTemplate>
+</AssetDeclaration>

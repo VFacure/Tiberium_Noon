@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="GDI_ZoneRaider_MissileExplosion"
+		Volume="55%"
+		VolumeShift="-9.999999%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-2"
+			High="8" />
+		<Sound
+			Weight="1000">GUZoneT_missExploa</Sound>
+		<Sound
+			Weight="1000">GUZoneT_missExplob</Sound>
+		<Sound
+			Weight="1000">GUZoneT_missExploc</Sound>
+		<Sound
+			Weight="1000">GUZoneT_missExplod</Sound>
+		<Sound
+			Weight="1000">GUZoneT_missExploe</Sound>
+		<Sound
+			Weight="1000">GUZoneT_missExplof</Sound>
+		<Sound
+			Weight="1000">GUZoneT_missExplog</Sound>
+		<Sound
+			Weight="1000">GUZoneT_missExploh</Sound>
+	</AudioEvent>
+</AssetDeclaration>

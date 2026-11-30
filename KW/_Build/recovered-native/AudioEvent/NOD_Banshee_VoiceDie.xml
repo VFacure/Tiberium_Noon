@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="NOD_Banshee_VoiceDie"
+		Volume="170%"
+		VolumeShift="0%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="HIGH"
+		Type="WORLD SHROUDED VOICE EVERYONE"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-1"
+			High="1" />
+		<Sound
+			Weight="1000">NUBasil_voiDiea</Sound>
+	</AudioEvent>
+</AssetDeclaration>

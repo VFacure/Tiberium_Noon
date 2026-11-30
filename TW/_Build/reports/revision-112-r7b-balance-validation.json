@@ -1,0 +1,48 @@
+{
+  "build": "compile-112-053",
+  "checks": [
+    {
+      "check": "only intended assets differ from 052",
+      "passed": true,
+      "detail": "119 differ; 119 intended"
+    },
+    {
+      "check": "no asset removed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "weapon header block (incl. AttackRange) unchanged vs 052",
+      "passed": true,
+      "detail": "76 comparisons; []"
+    },
+    {
+      "check": "native weapon overrides keep every range attribute",
+      "passed": true,
+      "detail": "23 overrides checked; []"
+    },
+    {
+      "check": "every changed armor reference resolves",
+      "passed": true,
+      "detail": "set()"
+    },
+    {
+      "check": "armor templates present in stream (five dormant ones belong to units that mod.xml does not include: Dominator Ravager, Mammoth MKIV, Armadillo, Bunker Truck, Meta Unit)",
+      "passed": true,
+      "detail": "['FSC_AlienDominatorRavagerArmor', 'FSC_GDIMammothMKIVArmor', 'FSC_GenericVehicleArmor_GDIMirrorPlating_FL', 'FSC_GenericVehicleArmor_NODBunkerTruckDozerBlades', 'FSC_NODRedeemerArmor']"
+    },
+    {
+      "check": "BLAST rows under 30 (reported, expected: ShieldBody 15, BunkerTruck dozer 25)",
+      "passed": true,
+      "detail": "[('FSC_GenericAlienUnit_ShieldBody', '15%'), ('FSC_GenericVehicleArmor_NODBunkerTruckDozerBlades', '25%'), ('FSC_GenericVehicleArmor_Superheavy', '25%'), ('FSC_GenericVehicleArmor_Superheavy_GDIMirrorPlating_GDIMammothTank_EP1', '25%'), ('FSC_GenericWalkerArmor_NODCenturion', '25%'), ('FSC_GenericWalkerArmor_Superheavy', '25%'), ('FSC_NODMontaukArmor', '7%')]"
+    },
+    {
+      "check": "archive entries other than the mod stream identical to 052 (incl. 43 maps)",
+      "passed": true,
+      "detail": "['data/mod.bin', 'data/mod.imp', 'data/mod.manifest', 'data/mod.relo']"
+    }
+  ],
+  "passed": true,
+  "failed": [],
+  "runtime_tested": false
+}

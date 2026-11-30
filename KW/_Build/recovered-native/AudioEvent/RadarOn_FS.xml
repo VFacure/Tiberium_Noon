@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="RadarOn_FS"
+		Volume="50%"
+		VolumeShift="0%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="1"
+		Priority="NORMAL"
+		Type="UI PLAYER"
+		Control=""
+		MinRange="200"
+		MaxRange="950"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<Sound
+			Weight="1000">RadarOn</Sound>
+	</AudioEvent>
+</AssetDeclaration>

@@ -1,0 +1,198 @@
+{
+  "build": "compile-112-067",
+  "task": "B-07",
+  "method": "incremental merge into the shipped 066 stream (new vs control compile, control equal to shipped), strings in data/mod.str, alias regenerated",
+  "taken_assets": [
+    "GameObject:FSC_NODCenturion",
+    "LogicCommandSet:FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "LogicCommandSet:FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "LogicCommandSet:FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "ObjectCreationList:FR_OCL_SelectInitialCrawlerGDI",
+    "ObjectCreationList:FR_OCL_SelectInitialCrawlerNOD"
+  ],
+  "assets_total": 26293,
+  "untouched_assets_byte_identical": 26284,
+  "alias_assets": 26293,
+  "text_edits": [
+    {
+      "key": "Desc:FSC_Unit_GDIMammothTank_EP1",
+      "kind": "up",
+      "added": "Rail Guns (Tech Center)"
+    },
+    {
+      "key": "Desc:FSC_Unit_GDISheppardTank",
+      "kind": "up",
+      "added": "Rail Guns (Tech Center)"
+    },
+    {
+      "key": "Desc:GDIColossus",
+      "kind": "up",
+      "added": "Rail Guns (Tech Center)"
+    },
+    {
+      "key": "Desc:GDIGolumCannon",
+      "kind": "up",
+      "added": "Rail Guns (Tech Center)"
+    },
+    {
+      "key": "Desc:GDIMammothTank",
+      "kind": "up",
+      "added": "Rail Guns (Tech Center)"
+    },
+    {
+      "key": "Desc:GDIPaladinTank",
+      "kind": "up",
+      "added": "Rail Guns (Tech Center)"
+    },
+    {
+      "key": "Desc:GDIPredatorTank",
+      "kind": "up",
+      "added": "Rail Guns (Tech Center)"
+    },
+    {
+      "key": "Desc:GDITitan",
+      "kind": "up",
+      "added": "Rail Guns (Tech Center)"
+    },
+    {
+      "key": "Desc:GDITitan",
+      "kind": "up",
+      "added": "Rail Guns (Tech Center)"
+    },
+    {
+      "key": "Desc:NODBlackHand",
+      "kind": "up",
+      "added": "Tiberium Infusion (Secret Shrine)"
+    },
+    {
+      "key": "Desc:NODCommando",
+      "kind": "up",
+      "added": "Tiberium Infusion (Secret Shrine)"
+    },
+    {
+      "key": "Desc:NODConfessorSquad",
+      "kind": "up",
+      "added": "Tiberium Infusion (Secret Shrine)"
+    },
+    {
+      "key": "Desc:NODFanatic",
+      "kind": "up",
+      "added": "Tiberium Infusion (Secret Shrine)"
+    },
+    {
+      "key": "Desc:NODMilitantRocket",
+      "kind": "up",
+      "added": "Tiberium Infusion (Secret Shrine)"
+    },
+    {
+      "key": "Desc:NODMilitantRifle",
+      "kind": "up",
+      "added": "Tiberium Infusion (Secret Shrine)"
+    },
+    {
+      "key": "Desc:NODSaboteur",
+      "kind": "up",
+      "added": "Tiberium Infusion (Secret Shrine)"
+    },
+    {
+      "key": "Desc:NODShadow",
+      "kind": "up",
+      "added": "Tiberium Infusion (Secret Shrine)"
+    },
+    {
+      "key": "Desc:NODTiberiumTrooper",
+      "kind": "up",
+      "added": "Tiberium Infusion (Secret Shrine)"
+    },
+    {
+      "key": "Desc:NODConfessorSquad",
+      "kind": "up",
+      "added": "Black Templars (Secret Shrine)"
+    },
+    {
+      "key": "Desc:NODMilitantRifle",
+      "kind": "up",
+      "added": "Black Templars (Secret Shrine)"
+    },
+    {
+      "key": "Desc:NODMilitantRocket",
+      "kind": "up",
+      "added": "Black Templars (Secret Shrine)"
+    },
+    {
+      "key": "Desc:NODScorpionTank",
+      "kind": "up",
+      "added": "Dozer Blade (Operations Center)"
+    },
+    {
+      "key": "Desc:NODReckoner",
+      "kind": "up",
+      "added": "Dozer Blade (Operations Center)"
+    },
+    {
+      "key": "Desc:GDIMRT",
+      "kind": "up",
+      "added": "HE Ammo (Tank Armory)"
+    },
+    {
+      "key": "Desc:GDIOrcaRig",
+      "kind": "up",
+      "added": "Thermobaric Missiles (Tech Center)"
+    },
+    {
+      "key": "Desc:GDITechCenter",
+      "kind": "res",
+      "added": "Rail Guns"
+    },
+    {
+      "key": "Desc:GDIAirfield",
+      "kind": "res",
+      "added": "Stratofighter Booster"
+    },
+    {
+      "key": "Desc:NODOperationsCenter",
+      "kind": "res",
+      "added": "Dozer Blade"
+    },
+    {
+      "key": "Desc:NODOperationsCenter",
+      "kind": "res",
+      "added": "EMP Retrofitting"
+    },
+    {
+      "key": "Desc:NODSecretShrine",
+      "kind": "res",
+      "added": "Tiberium Infusion"
+    }
+  ],
+  "tank_armory_to_tech_center": {
+    "Thermobaric Missiles (Tank Armory)": 20,
+    "Ceramic Plating (Tank Armory)": 5,
+    "Sonic Repulsion Field (Tank Armory)": 17
+  },
+  "archive": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\ai-candidates\\compile-112-067.big",
+  "bytes": 2044613639,
+  "sha256": "d655b680e965b2e285d6cae9b23eee4190b3f7d25d20799e9a83ecd779a5c824",
+  "entries": 2566,
+  "entries_changed": [
+    "data/mod.bin",
+    "data/mod.imp",
+    "data/mod.manifest",
+    "data/mod.relo",
+    "data/mod.str",
+    "data/mod.version",
+    "data/mod_l.bin",
+    "data/mod_l.imp",
+    "data/mod_l.manifest",
+    "data/mod_l.relo",
+    "data/mod_l.version"
+  ],
+  "other_entries_byte_identical": 2555,
+  "previous_build": "compile-112-066",
+  "previous_sha256": "0f1b4481a1e98c342335c06859dbce1efde5a0b03b5595c9690b3eb4ed46f375",
+  "created_at": "2026-11-19T14:42:01.022008-03:00",
+  "passed": true
+}

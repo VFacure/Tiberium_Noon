@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPowerSensorPod_UnTargeted" TargetType="LOCATION" Flags="NO_FORBIDDEN_OBJECTS FOGGED_SHROUDED_CELLS_OK" ReloadTime="60s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="0" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="5" NameOfVoiceNameToUseAsInitiateIntendToDoVoice="5BED4CE3" RestrictionType="UNRESTRICTED" Money="-500" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="False">
+    <ObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <ForbiddenObjectFilter Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="">
+      <IncludeThing>AlienCrystalShield</IncludeThing>
+    </ForbiddenObjectFilter>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

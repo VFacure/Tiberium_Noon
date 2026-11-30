@@ -1,0 +1,23 @@
+{
+ "purpose": "C-39: research queue Type INVALID on buildings that also train units (docs/RESEARCH_OVERLAY.md)",
+ "fields": [
+  {
+   "asset": "GameObject:NODHandOfNOD",
+   "path": "/Behaviors[0]/ProductionUpdate[1]@Type",
+   "before": "UPGRADE",
+   "after": "INVALID"
+  },
+  {
+   "asset": "GameObject:NODHandOfNODPVEGameMode",
+   "path": "/Behaviors[0]/ProductionUpdate[1]@Type",
+   "before": "UPGRADE",
+   "after": "INVALID"
+  },
+  {
+   "asset": "GameObject:NODSecretShrine",
+   "path": "/Behaviors[0]/ProductionUpdate[0]@Type",
+   "before": "UPGRADE",
+   "after": "INVALID"
+  }
+ ]
+}

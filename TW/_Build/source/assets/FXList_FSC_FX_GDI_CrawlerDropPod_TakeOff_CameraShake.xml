@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <FXList id="FSC_FX_GDI_CrawlerDropPod_TakeOff_CameraShake" CullTracking="0s" CullTrackingMin="0" CullTrackingMax="0" PlayEvenIfShrouded="False" Tailorable="False">
+    <NuggetList>
+      <CameraShakerVolume RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Radius="1500" Duration="2.5s" Amplitude="10d" />
+      <TerrainScorch RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="NORMAL" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Type="RANDOM" Radius="150">
+        <RandomRange Low="SCORCH_9" High="SCORCH_16" />
+      </TerrainScorch>
+    </NuggetList>
+  </FXList>
+</AssetDeclaration>

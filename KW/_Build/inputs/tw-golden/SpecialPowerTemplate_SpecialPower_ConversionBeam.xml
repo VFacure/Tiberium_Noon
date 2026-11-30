@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_ConversionBeam" TargetType="OBJECT" Flags="NEEDS_OBJECT_FILTER TARGET_NEEDS_OBJECT_STATUS" ReloadTime="5s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="0" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="DOES_CONTAIN_TIBERIUM" DisallowedTargetObjectStatus="IS_BEING_HARVESTED" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="0" NameOfVoiceNameToUseAsInitiateIntendToDoVoice="FCC76FD1" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="False">
+    <ObjectFilter Rule="ANY" Relationship="" Alignment="NONE" Include="SUPPLY_GATHERING_CENTER FS_MONEY_STORAGE TIBERIUM" Exclude="HUSK">
+      <ExcludeThing>VeinsCluster</ExcludeThing>
+    </ObjectFilter>
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+  </SpecialPowerTemplate>
+</AssetDeclaration>

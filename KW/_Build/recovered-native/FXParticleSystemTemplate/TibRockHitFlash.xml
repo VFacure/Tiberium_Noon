@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXParticleSystemTemplate
+		id="TibRockHitFlash"
+		Priority="ALWAYS_RENDER"
+		Shader="ADDITIVE"
+		Type="PARTICLE"
+		ParticleTexture="FXFireBlast04"
+		Drawable=""
+		SlaveSystem=""
+		PerParticleAttachedSystem=""
+		SystemLifetime="1"
+		SortLevel="5"
+		EmitterSound=""
+		IsOneShot="False"
+		IsGroundAligned="True"
+		IsEmitAboveGroundOnly="True"
+		IsParticleUpTowardsEmitter="False"
+		UseMaximumHeight="False">
+		<SlavePosOffset
+			x="0"
+			y="0"
+			z="0" />
+		<Lifetime
+			Type="UNIFORM"
+			Low="40"
+			High="40" />
+		<Size
+			Type="UNIFORM"
+			Low="250"
+			High="300" />
+		<StartSizeRate
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<BurstDelay
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<BurstCount
+			Type="UNIFORM"
+			Low="5"
+			High="5" />
+		<InitialDelay
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<Colors
+			HouseColorSaturation="1"
+			UseHouseColor="False">
+			<Color
+				RelativeAge="0%"
+				Frame="1">
+				<Color
+					r="0.376471"
+					g="0.694118"
+					b="0.337255" />
+			</Color>
+			<Color
+				RelativeAge="40%"
+				Frame="2">
+				<Color
+					r="0.0588235"
+					g="0.368627"
+					b="0.129412" />
+			</Color>
+			<Color
+				RelativeAge="100%"
+				Frame="3">
+				<Color
+					r="0"
+					g="0"
+					b="0" />
+			</Color>
+			<ColorScale
+				Type="UNIFORM"
+				Low="0"
+				High="100" />
+		</Colors>
+		<Physics>
+			<Default
+				Gravity="0"
+				Swirly="False"
+				ParticlesAttachToBone="False">
+				<VelocityDamping
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+				<DriftVelocity
+					x="0"
+					y="0"
+					z="0" />
+			</Default>
+		</Physics>
+		<Draw>
+			<Default />
+		</Draw>
+		<Volume>
+			<Line
+				IsHollow="False">
+				<StartPoint
+					x="0"
+					y="0"
+					z="5" />
+				<EndPoint
+					x="0"
+					y="0"
+					z="5" />
+			</Line>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x
+						Type="UNIFORM"
+						Low="0"
+						High="0" />
+					<y
+						Type="UNIFORM"
+						Low="0"
+						High="0" />
+					<z
+						Type="UNIFORM"
+						Low="0"
+						High="0" />
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event />
+		<Update>
+			<Default
+				Rotation="ROTATION_OFF">
+				<SizeRate
+					Type="UNIFORM"
+					Low="2"
+					High="2.5" />
+				<SizeRateDamping
+					Type="UNIFORM"
+					Low="1"
+					High="1.25" />
+				<AngleZ
+					Type="UNIFORM"
+					Low="0"
+					High="7" />
+				<AngularRateZ
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDamping
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngleXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularRateXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDampingXY
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

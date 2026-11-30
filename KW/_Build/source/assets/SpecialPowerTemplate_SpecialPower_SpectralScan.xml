@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_SpectralScan" TargetType="NONE" Flags="SHARED_SYNC IS_PLAYER_POWER" ReloadTime="60s" InitiateSound="NOD_PowerSignatureScan" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="0" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="0" RestrictionType="UNRESTRICTED" Money="-250" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="True">
+    <ObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <GameDependency>
+      <RequiredObject>AlienControlCenter</RequiredObject>
+    </GameDependency>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

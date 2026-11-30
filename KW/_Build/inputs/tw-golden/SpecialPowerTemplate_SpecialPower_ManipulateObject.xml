@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_ManipulateObject" TargetType="OBJECT" Flags="NEEDS_OBJECT_FILTER TARGET_NEEDS_OBJECT_STATUS" ReloadTime="30s" InitiateSound="ALI_MasterMind_ManipulateStart" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="0" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="UNATTACKABLE" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="0" NameOfVoiceNameToUseAsInitiateIntendToDoVoice="1D616110" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="False">
+    <ObjectFilter Rule="ALL" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="" Exclude="HUGE_VEHICLE BRIDGE CRATE FS_BASE_DEFENSE OPTIMIZED_PROP TIBERIUM_FIELD WALL_HUB WALL_SEGMENT SIMPLE_OBJECT_PROP CAN_TOPPLE CIVILIAN_BUILDING BRIDGE_SEGMENT TIBERIUM SUPER_WEAPON HUSK BRIDGE_ENDCAP BRIDGE_GATEHOUSE">
+      <IncludeThing>GDIBattleBase</IncludeThing>
+      <ExcludeThing>Viceroid</ExcludeThing>
+      <ExcludeThing>MutantGhostStalker</ExcludeThing>
+      <ExcludeThing>SubwayNode</ExcludeThing>
+      <ExcludeThing>GDIDigInBuilding</ExcludeThing>
+      <ExcludeThing>GDICommando</ExcludeThing>
+      <ExcludeThing>GDICommando_EA</ExcludeThing>
+      <ExcludeThing>GDIOrcaBattleFortressUnpacking</ExcludeThing>
+      <ExcludeThing>NODCommando</ExcludeThing>
+      <ExcludeThing>NODCyborgCommando</ExcludeThing>
+      <ExcludeThing>NODTerrorDrone</ExcludeThing>
+      <ExcludeThing>AlienWormHole</ExcludeThing>
+      <ExcludeThing>AlienMothership</ExcludeThing>
+      <ExcludeThing>AlienBuzzers_Slaved</ExcludeThing>
+      <ExcludeThing>AlienMastermind</ExcludeThing>
+      <ExcludeThing>AlienCultist</ExcludeThing>
+      <ExcludeThing>AlienCultistSquad</ExcludeThing>
+      <ExcludeThing>AlienMechapede</ExcludeThing>
+      <ExcludeThing>AlienBattleshipFighter</ExcludeThing>
+      <ExcludeThing>AlienInvaderFighter</ExcludeThing>
+      <ExcludeThing>AlienMCVUnpacking</ExcludeThing>
+      <ExcludeThing>ABTower</ExcludeThing>
+    </ObjectFilter>
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+  </SpecialPowerTemplate>
+</AssetDeclaration>

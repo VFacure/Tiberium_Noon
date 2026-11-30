@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <AudioEvent id="FSC_ALI_VehicleG_IdleLoop" Volume="50%" VolumeShift="-10%" PerFileVolumeShift="0%" MinVolume="0%" PlayPercent="100%" Limit="3" Priority="LOWEST" Type="WORLD SHROUDED EVERYONE" Control="LOOP FADE_ON_KILL FADE_ON_START" MinRange="100" MaxRange="300" LowPassCutoff="0%" ZoomedInOffscreenVolumePercent="50%" ZoomedInOffscreenMinVolumePercent="100%" ZoomedInOffscreenOcclusionPercent="20%" ReverbEffectLevel="100%" DryLevel="100%" SubmixSlider="SOUNDFX">
+    <PitchShift Low="-5" High="-5" />
+    <Sound Weight="1000">AudioFile:AUVeh_L_idleLoopa</Sound>
+    <Sound Weight="1000">AudioFile:AUVeh_L_idleLoopb</Sound>
+    <Sound Weight="1000">AudioFile:AUVeh_L_idleLoopc</Sound>
+    <Sound Weight="1000">AudioFile:AUVeh_L_idleLoopd</Sound>
+    <Sound Weight="1000">AudioFile:AUVeh_L_idleLoope</Sound>
+    <Sound Weight="1000">AudioFile:AUVeh_L_idleLoopf</Sound>
+  </AudioEvent>
+</AssetDeclaration>

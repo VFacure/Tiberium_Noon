@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXParticleSystemTemplate
+		id="AUBuzzerDeath_Blue"
+		Priority="ALWAYS_RENDER"
+		Shader="ADDITIVE"
+		Type="SWARM"
+		ParticleTexture="FXBuzzer"
+		Drawable=""
+		SlaveSystem=""
+		PerParticleAttachedSystem=""
+		SystemLifetime="5"
+		SortLevel="0"
+		EmitterSound=""
+		IsOneShot="False"
+		IsGroundAligned="False"
+		IsEmitAboveGroundOnly="False"
+		IsParticleUpTowardsEmitter="False"
+		UseMaximumHeight="False">
+		<SlavePosOffset
+			x="0"
+			y="0"
+			z="0" />
+		<Lifetime
+			Type="UNIFORM"
+			Low="25"
+			High="50" />
+		<Size
+			Type="UNIFORM"
+			Low="1"
+			High="1" />
+		<StartSizeRate
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<BurstDelay
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<BurstCount
+			Type="UNIFORM"
+			Low="15"
+			High="25" />
+		<InitialDelay
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<Draw>
+			<Swarm
+				OpaqueSpeed="0"
+				TransparentSpeed="10"
+				SpeedStretchAmount="2"
+				AttractStrength="0"
+				EnvironmentTexture="FXBuzzerRef_B" />
+		</Draw>
+		<Volume>
+			<Sphere
+				IsHollow="True"
+				Radius="8" />
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x
+						Type="UNIFORM"
+						Low="-1"
+						High="1" />
+					<y
+						Type="UNIFORM"
+						Low="-1"
+						High="1" />
+					<z
+						Type="UNIFORM"
+						Low="-1"
+						High="1" />
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event />
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

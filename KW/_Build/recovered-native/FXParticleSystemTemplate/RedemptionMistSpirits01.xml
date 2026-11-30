@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXParticleSystemTemplate
+		id="RedemptionMistSpirits01"
+		Priority="ULTRA_HIGH_ONLY"
+		Shader="MULTIPLY"
+		Type="TRAIL"
+		ParticleTexture="FXNODRedemptionDecal"
+		Drawable=""
+		SlaveSystem=""
+		PerParticleAttachedSystem=""
+		SystemLifetime="968"
+		SortLevel="1"
+		EmitterSound=""
+		IsOneShot="False"
+		IsGroundAligned="False"
+		IsEmitAboveGroundOnly="False"
+		IsParticleUpTowardsEmitter="False"
+		UseMaximumHeight="False">
+		<SlavePosOffset
+			x="0"
+			y="0"
+			z="0" />
+		<Lifetime
+			Type="UNIFORM"
+			Low="25"
+			High="25" />
+		<Size
+			Type="UNIFORM"
+			Low="4"
+			High="7" />
+		<StartSizeRate
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<BurstDelay
+			Type="UNIFORM"
+			Low="15"
+			High="50" />
+		<BurstCount
+			Type="UNIFORM"
+			Low="1"
+			High="3" />
+		<InitialDelay
+			Type="UNIFORM"
+			Low="15"
+			High="15" />
+		<Colors
+			HouseColorSaturation="0"
+			UseHouseColor="False">
+			<Color
+				RelativeAge="25%"
+				Frame="2">
+				<Color
+					r="0.815686"
+					g="0.780392"
+					b="0.847059" />
+			</Color>
+			<Color
+				RelativeAge="75%"
+				Frame="3">
+				<Color
+					r="0.647059"
+					g="0.517647"
+					b="0.72549" />
+			</Color>
+			<Color
+				RelativeAge="100%"
+				Frame="4">
+				<Color
+					r="0"
+					g="0"
+					b="0" />
+			</Color>
+			<ColorScale
+				Type="CONSTANT"
+				Low="0"
+				High="0" />
+		</Colors>
+		<Physics>
+			<Swarm
+				AttractStrength="0.02" />
+		</Physics>
+		<Draw>
+			<Trail
+				TrailLife="6"
+				UTile="1"
+				VTile="1"
+				UScrollRate="0"
+				VScrollRate="0" />
+		</Draw>
+		<Volume>
+			<Line
+				IsHollow="False">
+				<StartPoint
+					x="90"
+					y="0"
+					z="-50" />
+				<EndPoint
+					x="80"
+					y="0"
+					z="50" />
+			</Line>
+		</Volume>
+		<Velocity>
+			<Ortho>
+				<Position>
+					<x
+						Type="UNIFORM"
+						Low="-18"
+						High="18" />
+					<y
+						Type="UNIFORM"
+						Low="-18"
+						High="18" />
+					<z
+						Type="UNIFORM"
+						Low="0"
+						High="0" />
+				</Position>
+			</Ortho>
+		</Velocity>
+		<Event />
+		<Update>
+			<Default
+				Rotation="ROTATION_OFF">
+				<SizeRate
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<SizeRateDamping
+					Type="UNIFORM"
+					Low="0.95"
+					High="0.95" />
+				<AngleZ
+					Type="UNIFORM"
+					Low="0"
+					High="7" />
+				<AngularRateZ
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDamping
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngleXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularRateXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDampingXY
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

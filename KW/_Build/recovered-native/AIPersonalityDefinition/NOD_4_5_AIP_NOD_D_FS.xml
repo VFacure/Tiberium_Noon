@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIPersonalityDefinition
+		id="NOD_4_5_AIP_NOD_D_FS"
+		PersonalityType="NOD_4_5_AIP_NOD_D_FS"
+		PersonalityUIName="Personality:Offensive"
+		SecondsTillTargetsCanExpire="15"
+		ChanceForTargetToExpire="50%"
+		ChanceForUnitsToUpgrade="45%"
+		MaxBuildingsToBeDefensiveTarget_Small="20"
+		MaxBuildingsToBeDefensiveTarget_Med="20"
+		ChanceToUseAllUnitsForDefenseTarget_Small="50%"
+		ChanceToUseAllUnitsForDefenseTarget_Med="75%"
+		ChanceToUseAllUnitsForDefenseTarget_Large="100%"
+		DesiredExcessPowerBuffer="10"
+		BaseCompactness="0.8"
+		DefaultThreatFindRadius="0"
+		UnitBuilderCostEffectivenessWeight="1"
+		UnitBuilderMoneyVersusTimePreference="0.5"
+		UnitBuilderOverallOffensivePreference="110%"
+		UnitBuilderOverallDefensivePreference="100%"
+		UnitBuilderEnemyTowerWeight="100%"
+		Expansion_TiberiumSearchRadius="500"
+		Expansion_MaxTiberiumRemaining="3000"
+		ReactiveDefenseRadius="500"
+		RepairBuildingsAtDifficulty="EASY MEDIUM HARD"
+		EmergencyManagerHandleNoPowerAtDifficulty=""
+		EmergencyManagerHandleNoIncomeAtDifficulty=""
+		EmergencyManagerHandleNoConyardAtDifficulty=""
+		StructureSaveChanceEasy="0"
+		StructureSaveChanceMedium="0"
+		StructureSaveChanceHard="0"
+		MinHarvesters="0"
+		TimeToBeConsideredIdle="1"
+		SkirmishPersonality="False">
+		<Side>NOD</Side>
+		<BuildDelayRange
+			MinDelay="40s"
+			MaxDelay="60s"
+			MinTTKRatio="0.5"
+			MaxTTKRatio="1.5"
+			Difficulty="EASY" />
+		<BuildDelayRange
+			MinDelay="20s"
+			MaxDelay="40s"
+			MinTTKRatio="0.5"
+			MaxTTKRatio="1.5"
+			Difficulty="MEDIUM" />
+		<BuildDelayRange
+			MinDelay="10s"
+			MaxDelay="20s"
+			MinTTKRatio="0.5"
+			MaxTTKRatio="1.5"
+			Difficulty="HARD" />
+		<UnitBuilderUnitChoiceStrategy
+			Shape="WORST"
+			StandardDeviation="0.25"
+			Difficulty="EASY" />
+		<UnitBuilderUnitChoiceStrategy
+			Shape="MIDDLE"
+			StandardDeviation="3"
+			Difficulty="MEDIUM" />
+		<UnitBuilderUnitChoiceStrategy
+			Shape="BEST"
+			StandardDeviation="1"
+			Difficulty="HARD" />
+		<ResourceMultiplierCheat
+			Percentage="150%"
+			Difficulty="MEDIUM" />
+		<ResourceMultiplierCheat
+			Percentage="175%"
+			Difficulty="HARD" />
+		<TacticalTarget
+			TacticalAITarget="Unit"
+			MaxTeamsPerTarget="1"
+			UpdateTime="1s" />
+		<TacticalTarget
+			TacticalAITarget="Unit"
+			MaxTeamsPerTarget="1"
+			UpdateTime="1s" />
+		<TacticalTarget
+			TacticalAITarget="Unit"
+			MaxTeamsPerTarget="1"
+			UpdateTime="1s" />
+		<States
+			State="N_4_5_NODUnitKill"
+			Difficulty="EASY MEDIUM HARD" />
+		<States
+			State="N_4_5_NODReactiveDefend2"
+			Difficulty="EASY MEDIUM HARD" />
+		<BudgetStates
+			State="N_4_5_FullProductionBudget"
+			Difficulty="EASY MEDIUM HARD" />
+		<UnitOverride
+			UnitName="NODAttackBike"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODScorpionBuggy"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODRaiderTank"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODFlameTank"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODReckoner"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODBeamCannon"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODPhantom"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODStealthTank"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODSpecterArtillery"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODAvatar"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODMilitantSquad"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODMilitantRocketSquad"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODBlackHandSquad"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODShadowSquad"
+			Percentage="-1%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODCommando"
+			Percentage="-1%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODTiberiumTrooperSquad"
+			Percentage="-1%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODPummelerSquad"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODReaper"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODCyborgCommando"
+			Percentage="-1%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODVenom"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODVertigo"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="NODBanshee"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+	</AIPersonalityDefinition>
+</AssetDeclaration>

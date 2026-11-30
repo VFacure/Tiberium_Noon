@@ -1,0 +1,31 @@
+# Round 5 completion notes (per-faction proposals)
+
+## The coordinator
+
+None.
+
+## The KW maintainer
+
+### Proposal, one line per unit: GDI roster - DONE
+
+Wrote the three GDI proposal files in `Tiberium_Noon/TW\_Balance\` (project is not a git repository, so no commit there; survey and suggestions only, no mod file, no range, no installed game touched): `r5-proposal-gdi.md` (one line per unit: 33 imported GDI entries with Elite/Heroic/Deployed variants folded under the base unit, 8 same-id Firestorm 1.12 natives carried in the addon, 8 native units the overhaul or decisions name; unchanged units read exactly "No modifications necessary"), `r5-notes-gdi.md` (spirit-versus-letter reasoning, effective health before and after, sonic verdict with a DPS table, upgrade checks, gaps) and `r5-armor-rows-gdi.md` (LASER and BLAST percent for every armor template the roster uses, native and imported, aligned with the TW maintainer's `r5-armor-rows-nod.md` on the shared templates). Weapon and armor facts were re-read from the source XML because `Unit_Stats.xlsx` leaves squads, sweeps and lasers unresolved.
+Main suggestions: Bulldog to the existing HoverTech light-vehicle class (GUN 50 to 30); Mammoth EP1 to GenericVehicleArmor with price kept at 3,000 (BuildCost verified in the data, the 4,200 plan was never applied); Mastodon CANNON 80 to 60 with HP 15,000 to 11,250; Hammerhead EP1 to 100% armor and Arcus to the epic-aircraft 50% without stacking an HP trim; Hurricane 2,800 to 2,500 and Orca EP1 2,400 to 2,200; Arbalest, Arbiter and Avalanche with the owner's Q9 rows (no range change) and the Arbalest aura 50% to 75%; Zone Enforcer and Lancer to the heavy-trooper class; Thunderhead, crawlers, walkers BLAST rows raised toward the catch-all; native Juggernaut GRENADE to BLAST (D2); Sheppard +10% damage; Rhino Deployed BLAST 2,400 to 3,600. Sonic verdict: native Sonic Tank, Disruptor and Zone Shatterer refuted, Rhino Deployed confirmed, Shockwave undeterminable (tick rate not in the data).
+Risk left: Shockwave, Arcus and Arbalest laser tick rates are unresolved data gaps (live test); the native Juggernaut's damage against tanks doubles under BLAST (148 to 296 per second); the Mastodon edit of `FSC_GenericWalkerArmor_Superheavy` in place assumes the Nod lane moves the Eiffel off it; epic-vehicle BLAST differs between the GDI (40) and Nod (7 to 40) lanes for the reviewer's merge. Origin: the coordinator earlier work; no origin entry in another file to close. The reviewer's merge reads `r5-proposal-gdi.md`.
+
+
+## The TW maintainer
+
+### Proposal, one line per unit: Nod roster - DONE
+
+Wrote the three Nod proposal files in `Tiberium_Noon/TW\_Balance\` (project is not a git repository, so no commit there; survey and suggestions only, no mod file, no range, no installed game touched): `r5-proposal-nod.md` (one line per unit, 46 lines: 35 imported Nod entries (variants folded under the base unit), 3 native units the overhaul names, 8 same-id natives re-declared in the imported content; unchanged units read exactly "No modifications necessary"), `r5-notes-nod.md` (evidence, EHP before and after, BLAST audit, upgrade checks, flame inventory, five places where letter and spirit disagree) and `r5-armor-rows-nod.md` (LASER and BLAST percent for every armor template the roster uses, native and imported). Weapon facts were re-read from the source XML (Templar ten 30-LASER nuggets at 50%, CANNON+BLAST warheads of Centurion, Eiffel, Ignitor, Flame Column) because `Unit_Stats.xlsx` lacks infantry weapons.
+Main suggestions: Basilisk LASER to BLAST with damage 900 to 1,200 and HP 8,000 to 7,000; imported air HP trimmed 8 to 13% (Cobra 3,400, Harpy 1,800, Salamander 6,500, Siren 2,400, Viper 2,000); Templar LASER to GUN and armored-soldier armor; flame weapons to GRENADE (Flame Tank MK.II, Devil's Tongue, Flame Column, Viper thermal projector, offensive crawler flamer); native Flame Tank 75% vs-vehicle scalar; Specter CANNON to BLAST (damage kept); Centurion, Eiffel, Purifier and Underminer armors to the native tank class (Underminer LASER 85); Montauk and Meta Unit to the native Nod epic class (BLAST 7 to 40); crawler BLAST 15 to 50 and GRENADE 10 to 25; Ignitor, Obelisk, Flame Column, Trebuchet resistance fix with the owner's Q9 numbers; Stealth Tank MK.II price 2,200 (Q10). Cyborg Commando, Enlightened, High Confessor and Reaper are retired (Q14) and read "No modifications necessary".
+Risk left: the Montauk LASER row follows D1 (30) against Q8's LASER 100, stated in the notes; Siren and Viper tick rates, Siren laser type and several scalar filters are unresolved data gaps; Basilisk, Specter against infantry, Templar against tanks and the flame units need the owner's live test. Origin: the coordinator earlier work; no origin entry in another file to close. The reviewer's merge reads `r5-proposal-nod.md`.
+
+## The reviewer
+
+### Proposal, one line per unit: Scrin roster, then merge all three - DONE
+
+Delivered in `Tiberium_Noon/TW\_Balance\`: `r5-proposal-scrin.md` (10 lines: Shard Walker, Phantasm, Dominator Ravager, Demeter Tank, plus six natives), `r5-armor-rows-scrin.md`, `r5-notes-scrin.md`. Merged `r5-proposal-{gdi,nod,scrin}.md` and the three armor-row files into `C:\Users\Vinicius Facure\Desktop\Unit Overhaul Proposal.md` (copy in `_Balance\`): 105 unit lines (GDI 50, Nod 45, Scrin 10; 54 read "No modifications necessary"), ten-line summary, reconciled armor rows, retyped weapons, flame-to-GRENADE list, one new armor class (Mastodon).
+Key Scrin findings: Scrin has no light-vehicle armor (native 4-wheelers use GenericVehicleArmor), so the three vehicles move there; Shard Walker lacks the native Scrin gun scalars (AIRCRAFT 150%, STRUCTURE VEHICLE 30%), proposed AIRCRAFT 125% (N4) plus the 30%; Dominator BLAST 10 to 50 (D1); no Scrin flame weapon exists; Descent ability summons Demeter Tanks.
+Reconciled in the merge: shared native rows (GenericVehicleArmor BLAST 55 against Nod 50, epic BLAST 50 against 40/55, GenericAircraftArmor BLAST 75, GenericHeavyTrooperArmor 15/55), listed for the owner to overrule.
+Risk left: the KW maintainer's `r5-notes-gdi.md` was not yet present at merge time; Phantasm sweep tick and Descent meteor damage untested; nothing implemented, no game files touched. The addon folder is not a git repository, so there is no commit.

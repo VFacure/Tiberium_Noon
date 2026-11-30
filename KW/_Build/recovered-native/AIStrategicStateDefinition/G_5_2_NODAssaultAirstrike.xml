@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="G_5_2_NODAssaultAirstrike"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<TimerHeuristic
+				StartTime="240s"
+				EndTime="-1s" />
+			<IntervalHeuristic
+				IntervalTime="180s"
+				ActiveTime="15s" />
+			<LateGameHeuristic />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="SafestToAirUnitHeuristic"
+			WeightMultiplier="1"
+			TargetType="AssaultAirstrike" />
+		<Tactic
+			Tactic="SimpleAttack"
+			TargetType="AssaultAirstrike"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="2"
+				MaxUnits="4"
+				IncludeKindOf="CAN_ATTACK AIRCRAFT ASSAULT_AIRCRAFT"
+				ExcludeKindOf=""
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

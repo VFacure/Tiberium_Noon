@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <ObjectCreationList id="OCL_FSC_FreeAlienMobilePortals">
+    <CreateObject Count="1" Disposition="LIKE_EXISTING" Options="IGNORE_COMMANDPOINT_LIMIT">
+      <CreateObject>FSC_FreeCrawlerChoiceToken</CreateObject>
+    </CreateObject>
+    <CreateObject Count="1" Disposition="ON_GROUND_ALIGNED" Options="IGNORE_COMMANDPOINT_LIMIT" CreateFX="FX_AlienBlinkUnPack">
+      <Offset x="0" y="90" z="0" />
+      <CreateObject>AlienMobileWarpBeacon</CreateObject>
+    </CreateObject>
+    <CreateObject Count="1" Disposition="ON_GROUND_ALIGNED" Options="IGNORE_COMMANDPOINT_LIMIT" CreateFX="FX_AlienBlinkUnPack">
+      <Offset x="-80" y="-45" z="0" />
+      <CreateObject>AlienMobileWarpBeacon</CreateObject>
+    </CreateObject>
+    <CreateObject Count="1" Disposition="ON_GROUND_ALIGNED" Options="IGNORE_COMMANDPOINT_LIMIT" CreateFX="FX_AlienBlinkUnPack">
+      <Offset x="80" y="-45" z="0" />
+      <CreateObject>AlienMobileWarpBeacon</CreateObject>
+    </CreateObject>
+  </ObjectCreationList>
+</AssetDeclaration>

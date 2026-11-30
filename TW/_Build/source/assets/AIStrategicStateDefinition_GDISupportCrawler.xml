@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <AIStrategicStateDefinition id="FSC_GDISupportCrawler" UnitUpgradeMultiplier="0">
+    <Heuristic>
+      <ConstantHeuristic Weight="1" />
+      <LateGameHeuristic />
+    </Heuristic>
+    <TargetHeuristic TargetHeuristic="ClosestStructureHeuristic" WeightMultiplier="1" TargetType="SpreadTarget" />
+    <Tactic Tactic="SimpleAttack" TargetType="SpreadTarget" Difficulty="EASY MEDIUM HARD BRUTAL">
+      <TeamTemplate MinUnits="1" MaxUnits="1" IncludeKindOf="CAN_ATTACK" ExcludeKindOf="AIRCRAFT" AlwaysRecruit="False" AlwaysRelease="False" AutoReinforce="False">
+        <CreateUnits MinUnits="1" MaxUnits="1" UnitName="FSC_GDISupportCrawler" ExperienceLevel="1" />
+      </TeamTemplate>
+    </Tactic>
+  </AIStrategicStateDefinition>
+</AssetDeclaration>

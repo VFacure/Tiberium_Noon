@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <ObjectCreationList id="NODAvatarDieOCL">
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="PRESERVE_LAYER IGNORE_ALL_OBJECTS" Disposition="LIKE_EXISTING" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="USER_2" TempModelConditionTime="3s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="0.5" MaxHealth="0.5" InvulnerableTime="3s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>NODAvatarHusk</CreateObject>
+    </CreateObject>
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="RANDOM_FORCE RELATIVE_ANGLE" VelocityScale="1" MinForceMagnitude="2" MaxForceMagnitude="7" MinLifetime="1s" MaxLifetime="3s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="5" DispositionAngle="0d" MinForcePitch="90d" MaxForcePitch="75d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <Offset x="0" y="-12.43" z="19.43" />
+      <CreateObject>NODAvatarDebris_01</CreateObject>
+    </CreateObject>
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="RANDOM_FORCE RELATIVE_ANGLE" VelocityScale="1" MinForceMagnitude="2" MaxForceMagnitude="7" MinLifetime="1s" MaxLifetime="3s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="5" DispositionAngle="0d" MinForcePitch="90d" MaxForcePitch="75d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <Offset x="-0.49" y="13.92" z="45.1" />
+      <CreateObject>NODAvatarDebris_02</CreateObject>
+    </CreateObject>
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="RANDOM_FORCE RELATIVE_ANGLE" VelocityScale="1" MinForceMagnitude="2" MaxForceMagnitude="7" MinLifetime="1s" MaxLifetime="3s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="5" DispositionAngle="0d" MinForcePitch="90d" MaxForcePitch="75d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <Offset x="-1.36" y="3.74" z="1.47" />
+      <CreateObject>NODAvatarDebris_03</CreateObject>
+    </CreateObject>
+  </ObjectCreationList>
+</AssetDeclaration>

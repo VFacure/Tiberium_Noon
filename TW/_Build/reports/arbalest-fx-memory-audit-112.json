@@ -1,0 +1,480 @@
+{
+  "weapons": [
+    "FSC_GDIArbalestGravityLaserA",
+    "FSC_GDIArbalestGravityLaserB",
+    "FSC_GDIArbalestHeatRayA",
+    "FSC_GDIArbalestHeatRayB"
+  ],
+  "direct_fx_lists": [
+    "FSC_FX_GDILaser_Medium_Fire_GDIArbalest",
+    "FSC_FX_GDILaser_Medium_Hit_Vet",
+    "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+    "FSC_FX_GDI_Thunderhead_LaserSonata_GravityLaserFire"
+  ],
+  "direct_particle_emitters": [
+    {
+      "effect": "FSC_FX_GDILaser_Medium_Fire_GDIArbalest",
+      "particle": "FSC_GDILaser_MedFire_Fire_Vet",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "20",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "2",
+        "High": "5"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDILaser_Medium_Fire_GDIArbalest",
+      "particle": "FSC_GDILaser_MedFire_Flare_Vet",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "10",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "5",
+        "High": "10"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDILaser_Medium_Fire_GDIArbalest",
+      "particle": "FSC_GDILaser_MedFire_Light_Vet",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "60",
+        "High": "60"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDILaser_Medium_Fire_GDIArbalest",
+      "particle": "FSC_GDILaser_MedFire_Sparks_Vet",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "15",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "15",
+        "High": "25"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDILaser_Medium_Hit_Vet",
+      "particle": "FSC_GDILaser_MedHit_Blast_Vet",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "5",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "5",
+        "High": "10"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDILaser_Medium_Hit_Vet",
+      "particle": "FSC_GDILaser_MedHit_Distortion",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "15",
+        "High": "25"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDILaser_Medium_Hit_Vet",
+      "particle": "FSC_GDILaser_MedHit_Fire",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "20",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "3",
+        "High": "5"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDILaser_Medium_Hit_Vet",
+      "particle": "FSC_GDILaser_MedHit_Flash",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "5",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "15",
+        "High": "25"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDILaser_Medium_Hit_Vet",
+      "particle": "FSC_GDILaser_MedHit_Light",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "15",
+        "High": "15"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDILaser_Medium_Hit_Vet",
+      "particle": "FSC_GDILaser_MedHit_Sparks",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "20",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "5",
+        "High": "20"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GDILaser_MedHit_Blast",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "5",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "5",
+        "High": "10"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GDILaser_MedHit_Distortion",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "15",
+        "High": "25"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GDILaser_MedHit_Fire",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "20",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "3",
+        "High": "5"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GDILaser_MedHit_Flash",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "5",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "15",
+        "High": "25"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GDILaser_MedHit_Light",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "15",
+        "High": "15"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GDILaser_MedHit_Sparks",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "20",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "5",
+        "High": "20"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GravityLaser_StasisInterior",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "75",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "5",
+        "High": "5"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GravityLaser_StasisRing_L",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "150",
+        "High": "150"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GravityLaser_HitBlueGlow",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "25",
+        "High": "25"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GravityLaser_HitCenterGlow",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "12",
+        "High": "12"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GravityLaser_HitDistort",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "7",
+        "High": "10"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GravityLaser_HitFire",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "15",
+        "High": "36"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GravityLaser_HitFlash",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "5",
+        "High": "7"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GravityLaser_HitRing_L",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "100",
+        "High": "100"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GravityLaser_HitSparks",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "50",
+        "High": "75"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Arbalest_Laser_GravityLaserImpact",
+      "particle": "FSC_GravityLaser_StasisDistort",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "200",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "5",
+        "High": "5"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Thunderhead_LaserSonata_GravityLaserFire",
+      "particle": "FSC_GravityLaser_Fire_Fire",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "20",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "2",
+        "High": "5"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Thunderhead_LaserSonata_GravityLaserFire",
+      "particle": "FSC_GravityLaser_Fire_Light",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "60",
+        "High": "60"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Thunderhead_LaserSonata_GravityLaserFire",
+      "particle": "FSC_GravityLaser_Fire_Sparks",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "15",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "15",
+        "High": "25"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Thunderhead_LaserSonata_GravityLaserFire",
+      "particle": "FSC_GravityLaser_Fire_Core",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "20",
+        "High": "25"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Thunderhead_LaserSonata_GravityLaserFire",
+      "particle": "FSC_GravityLaser_Fire_Threads",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "25",
+        "High": "25"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Thunderhead_LaserSonata_GravityLaserFire",
+      "particle": "FSC_GravityLaser_Fire_Threads",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "25",
+        "High": "25"
+      }
+    },
+    {
+      "effect": "FSC_FX_GDI_Thunderhead_LaserSonata_GravityLaserFire",
+      "particle": "FSC_GravityLaser_Fire_Threads",
+      "fx_override_lifetime": "-1s",
+      "emitter_lifetime_frames": "1",
+      "one_shot": "False",
+      "attached_system": "",
+      "slave_system": "",
+      "particle_lifetime": {
+        "Type": "UNIFORM",
+        "Low": "25",
+        "High": "25"
+      }
+    }
+  ],
+  "non_finite_or_unavailable_system_lifetimes": [],
+  "note": "Particle frame units are preserved. This static audit does not measure allocation or prove the reported fault."
+}

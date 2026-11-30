@@ -1,0 +1,73 @@
+{
+  "build": "compile-112-059",
+  "archive_sha256": "24d19ce6bfff2fd6fa0b2f8d428849a1964e9b92fbdc944c0186bf474dcfae3d",
+  "passed": true,
+  "failed": [],
+  "checks": [
+    {
+      "check": "candidate archive hash equals the package record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "same asset list as 058 (nothing added or removed)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exactly the 4 units and the 2 armor objects differ from 058",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "GameObject:GDICommando_EA: two images, queue type INFANTRY (2) in both, and that is the only byte changed vs 058",
+      "passed": true,
+      "detail": "images at [0, 31884]; changed offsets [32208]"
+    },
+    {
+      "check": "GameObject:GDIZoneDefenderSquad: two images, queue type INFANTRY (2) in both, and that is the only byte changed vs 058",
+      "passed": true,
+      "detail": "images at [0, 14156]; changed offsets [14480]"
+    },
+    {
+      "check": "GameObject:NODDecimatorSquad: two images, queue type INFANTRY (2) in both, and that is the only byte changed vs 058",
+      "passed": true,
+      "detail": "images at [0, 12364]; changed offsets [12688]"
+    },
+    {
+      "check": "GameObject:NODObliterator: two images, queue type INFANTRY (2) in both, and that is the only byte changed vs 058",
+      "passed": true,
+      "detail": "images at [0, 18560]; changed offsets [18884]"
+    },
+    {
+      "check": "GameObject:FSC_GDIZoneEnforcer: base armor is now GenericHeavyTrooperArmor_TiberiumInfused; plain template gone; other armor refs unchanged",
+      "passed": true,
+      "detail": "(['ArmorTemplate:GenericHeavyTrooperArmor'], ['ArmorTemplate:GenericHeavyTrooperArmor_TiberiumInfused'])"
+    },
+    {
+      "check": "GameObject:FSC_GDIZoneLancer: base armor is now GenericHeavyTrooperArmor_TiberiumInfused; plain template gone; other armor refs unchanged",
+      "passed": true,
+      "detail": "(['ArmorTemplate:GenericHeavyTrooperArmor', 'ArmorTemplate:FSC_GenericHeavyInfantryArmor_GDIZoneLancerDeployed'], ['ArmorTemplate:GenericHeavyTrooperArmor_TiberiumInfused', 'ArmorTemplate:FSC_GenericHeavyInfantryArmor_GDIZoneLancerDeployed'])"
+    },
+    {
+      "check": "every other asset is byte-identical to 058",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mod.str: only description labels changed, each now lists Immune to Tiberium Radiation (and did not before); the Zone Enforcer and Lancer are among them; label count equal to 058",
+      "passed": true,
+      "detail": "['Desc:FSC_NODEnlightened', 'Desc:FSC_NODTemplar', 'Desc:FSC_Unit_GDIZoneEnforcerSquad', 'Desc:FSC_Unit_GDIZoneLancerSquad', 'Desc:FSC_Unit_NODCyborgCommando_EP1', 'Desc:FSC_Unit_NODEnlightenedSquad', 'Desc:FSC_Unit_NODReaperSquad', 'Desc:FSC_Unit_NODTemplarSquad']"
+    },
+    {
+      "check": "archive entry list identical to 058, 43 campaign maps; other entries byte-identical (checked at packaging)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "verify_gameplay.py passes",
+      "passed": true,
+      "detail": "Gameplay source checks passed: 6 crawlers, 34 buildables, 0 defenses\n"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <UpgradeTemplate id="Upgrade_CyberneticAugmentation" DisplayName="UpgradeName:CyberneticAugmentation" Description="UpgradeDesc:FSC_CyberneticAugmentation" TypeDescription="UpgradeType:CyberneticAugmentation" AcquireHint="UpgradePrereq:CyberneticAugmentation" Type="PLAYER" BuildTime="90s" BuildCost="3000" ResearchSound="NOD_CyberAugment_Upgrade" ResearchCompleteEvaEvent="UpgradeComplete" UnitSpecificSound="" UpgradeFX="" LocalPlayerProductionStartedEvaEvent="None" LocalPlayerBuildOnHoldEvaEvent="BuildOnHold" LocalPlayerBuildCancelledEvaEvent="BuildCancelled" UseObjectTemplateForCostDiscount="" GroupOrder="0" SkirmishAIHeuristic="IMPORTANT" Options="DO_NOT_TRANSFER" IconImage="Button_Upgrade_CyberneticAugmentation" WaypointQueueable="False">
+    <GameDependency>
+      <RequiredObject>NODTemple</RequiredObject>
+    </GameDependency>
+  </UpgradeTemplate>
+</AssetDeclaration>

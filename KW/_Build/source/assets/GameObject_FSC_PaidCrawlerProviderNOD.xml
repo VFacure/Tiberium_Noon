@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <GameObject id="FSC_PaidCrawlerProviderNOD" KindOf="IMMOBILE UNATTACKABLE NO_COLLIDE NOT_AUTOACQUIRABLE IGNORE_FOR_VICTORY" Side="Neutral" EditorSorting="SYSTEM" CommandPoints="0">
+    <Behaviors>
+      </Behaviors>
+    <Body>
+      <HighlanderBody id="ModuleTag_Body" MaxHealth="1" />
+    </Body>
+    <AI>
+      <AIUpdate id="ModuleTag_AI" AutoAcquireEnemiesWhenIdle="NO" />
+    </AI>
+    <VisionInfo VisionRange="0" ShroudClearingRange="0" />
+  </GameObject>
+</AssetDeclaration>

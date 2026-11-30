@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="G_5_2_AlienHarassment_Medium_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="80">
+		<Heuristic>
+			<TimerHeuristic
+				StartTime="200s"
+				EndTime="-1s" />
+			<ScriptedFlagHeuristic
+				FlagName="A_B_ActivateAlienHarassmentHeuristic" />
+			<IntervalHeuristic
+				IntervalTime="120s"
+				ActiveTime="30s" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="ClosestStructureHeuristic"
+			WeightMultiplier="1"
+			TargetType="Structure" />
+		<Tactic
+			Tactic="SimpleAttack"
+			TargetType="Structure"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="4"
+				MaxUnits="4"
+				IncludeKindOf="CAN_ATTACK"
+				ExcludeKindOf=""
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

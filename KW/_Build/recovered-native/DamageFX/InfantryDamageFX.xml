@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<DamageFX
+		id="InfantryDamageFX">
+		<FXGroup
+			Type="DEFAULT"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_NONE"
+			MinorFX="FX_NONE"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="GDI_RIFLE"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_NONE"
+			MinorFX="FX_NONE"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="GDI_CANNON"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_TankHitInfantry"
+			MinorFX="FX_TankHitInfantry"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="GDI_MISSILE"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_GDIMissleHitInfantry"
+			MinorFX="FX_GDIMissleHitInfantry"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="GDI_MINE"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_GDIMineXPInfantry"
+			MinorFX="FX_GDIMineXPInfantry"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="GDI_RAILGUN"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_RailGunHitGround"
+			MinorFX="FX_RailGunHitGround"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="NOD_CANNON"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_TankHitInfantry"
+			MinorFX="FX_TankHitInfantry"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="NOD_MISSILE"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_NOD_StealthTank_TibCoreMissileHitInfantry"
+			MinorFX="FX_NOD_StealthTank_TibCoreMissileHitInfantry"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="NOD_SEED"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_TibHitFX"
+			MinorFX="FX_TibHitFX"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="NOD_LASER"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_NodLaserHitInfantry"
+			MinorFX="FX_NodLaserHitInfantry"
+			MajorVeteranFX="FX_NodLaserHitInfantryHeroic"
+			MinorVeteranFX="FX_NodLaserHitInfantryHeroic" />
+		<FXGroup
+			Type="NOD_FLAMETHROWER"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_NodLaserHitInfantryHeroic"
+			MinorFX="FX_NodLaserHitInfantryHeroic"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="NOD_ION"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_NODMobArtyBombHitInfantry"
+			MinorFX="FX_NODMobArtyBombHitInfantry"
+			MajorVeteranFX="FX_NODMobArtyBombHitInfantryHeroic"
+			MinorVeteranFX="FX_NODMobArtyBombHitInfantryHeroic" />
+		<FXGroup
+			Type="NOD_RAILGUN"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_NODMobArtyFirestormBombHitInfantry"
+			MinorFX="FX_NODMobArtyFirestormBombHitInfantry"
+			MajorVeteranFX="FX_NODMobArtyFirestormBombHitInfantryHeroic"
+			MinorVeteranFX="FX_NODMobArtyFirestormBombHitInfantryHeroic" />
+		<FXGroup
+			Type="NOD_MINE"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_NODFirestormIgnitionHitInfantry"
+			MinorFX="FX_NODFirestormIgnitionHitInfantry"
+			MajorVeteranFX="FX_NODFirestormIgnitionHitInfantryHeroic"
+			MinorVeteranFX="FX_NODFirestormIgnitionHitInfantryHeroic" />
+		<FXGroup
+			Type="GDI_GRENADE"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_NODFirestormIgnitionHitInfantry"
+			MinorFX="FX_NODFirestormIgnitionHitInfantry"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="NOD_BOMB"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_NODBombHitInfantry"
+			MinorFX="FX_NODBombHitInfantry"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="ALIEN_SONIC"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_NODBombHitInfantry"
+			MinorFX="FX_NODBombHitInfantry"
+			MajorVeteranFX="FX_NODFirestormBombHitInfantry"
+			MinorVeteranFX="FX_NODFirestormBombHitInfantry" />
+		<FXGroup
+			Type="ALIEN_ION"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_AlienLightningInfantry"
+			MinorFX="FX_AlienLightningInfantry"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="ALIEN_PLASMADISK"
+			Amount="10"
+			ThrottleTime="0.005s"
+			MajorFX="FX_AlienPlasmaDiskInfantry"
+			MinorFX="FX_AlienPlasmaDiskInfantry"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="ALIEN_BUZZER"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_AlienBuzzerHit"
+			MinorFX="FX_AlienBuzzerHit"
+			MajorVeteranFX="FX_AlienBuzzerHitHeroic"
+			MinorVeteranFX="FX_AlienBuzzerHitHeroic" />
+		<FXGroup
+			Type="CLUBBING"
+			Amount="10"
+			ThrottleTime="0.045s"
+			MajorFX="FX_MutantSplash"
+			MinorFX="FX_MutantSplash"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="ALIEN_BOMB"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_NOD_StealthTank_TibCoreMissileHitBlueInfantry"
+			MinorFX="FX_NOD_StealthTank_TibCoreMissileHitBlueInfantry"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="ALIEN_MACHINEGUN"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_AlienTibLaserHitGround"
+			MinorFX="FX_AlienTibLaserHitGround"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="ALIEN_MINE"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_AlienBlueTibLaserHitGround"
+			MinorFX="FX_AlienBlueTibLaserHitGround"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+		<FXGroup
+			Type="GENERIC_FIRE"
+			Amount="10"
+			ThrottleTime="0s"
+			MajorFX="FX_NONE"
+			MinorFX="FX_NONE"
+			MajorVeteranFX=""
+			MinorVeteranFX="" />
+	</DamageFX>
+</AssetDeclaration>

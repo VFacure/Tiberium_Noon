@@ -1,0 +1,465 @@
+{
+ "build": "compile-112-069",
+ "task": "B-09",
+ "passed": true,
+ "checks": [
+  {
+   "check": "same assets, same order",
+   "passed": true,
+   "detail": "(26292, 26292)"
+  },
+  {
+   "check": "exactly the two units differ",
+   "passed": true,
+   "detail": "['GameObject:FSC_GDIZoneEnforcer', 'GameObject:FSC_GDIZoneLancer']"
+  },
+  {
+   "check": "Disruption Tower untouched",
+   "passed": true,
+   "detail": "['GameObject:FSC_GDIZoneEnforcer', 'GameObject:FSC_GDIZoneLancer']"
+  },
+  {
+   "check": "FSC_GDIZoneLancer State_JumpJetInitiate: no FX before",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "FSC_GDIZoneLancer State_JumpJetInitiate: the specified FX after",
+   "passed": true,
+   "detail": "[('T_BACKPACK', 'GDIZTJumpStartDist', (('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0'))), ('T_BACKPACK', 'GDIZTJumpStartFire', (('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0')))]"
+  },
+  {
+   "check": "FSC_GDIZoneLancer State_JumpJetInitiate: Zone Trooper attributes",
+   "passed": true,
+   "detail": "{(('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0'))}"
+  },
+  {
+   "check": "FSC_GDIZoneLancer State_JumpJetInitiate: every FX is the Zone Trooper's in this state",
+   "passed": true,
+   "detail": "({'GDIZTJumpStartDist', 'GDIZTJumpStartFire'}, {'GDIZTJumpStartDist', 'GDIZTJumpStartFire'})"
+  },
+  {
+   "check": "FSC_GDIZoneLancer State_JumpJetJumping: no FX before",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "FSC_GDIZoneLancer State_JumpJetJumping: the specified FX after",
+   "passed": true,
+   "detail": "[('T_BACKPACK', 'GDIZTFireDust', (('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0'))), ('T_BACKPACK', 'GDIZTFireDist', (('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0'))), ('T_BACKPACK', 'GDIZTFireFire', (('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0'))), ('B_SPINE2', 'GDIZTJumpTrailFire', (('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0'))), ('B_SPINE2', 'GDIZTJumpTrailSmoke', (('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0')))]"
+  },
+  {
+   "check": "FSC_GDIZoneLancer State_JumpJetJumping: Zone Trooper attributes",
+   "passed": true,
+   "detail": "{(('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0'))}"
+  },
+  {
+   "check": "FSC_GDIZoneLancer State_JumpJetJumping: every FX is the Zone Trooper's in this state",
+   "passed": true,
+   "detail": "({'GDIZTFireFire', 'GDIZTJumpTrailFire', 'GDIZTFireDust', 'GDIZTFireDist', 'GDIZTJumpTrailSmoke'}, {'GDIZTFireFire', 'GDIZTJumpTrailFire', 'GDIZTFireDust', 'GDIZTFireDist', 'GDIZTJumpTrailSmoke'})"
+  },
+  {
+   "check": "FSC_GDIZoneLancer: other states' FX unchanged",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "FSC_GDIZoneLancer: everything else identical (the diff is only the inserted ParticleSysBones)",
+   "passed": true,
+   "detail": "7"
+  },
+  {
+   "check": "FSC_GDIZoneLancer: bones T_BACKPACK, B_SPINE2 in W3DHierarchy_GUS_INFANTRYT_SKL.xml",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "FSC_GDIZoneEnforcer State_JumpJetInitiate: no FX before",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "FSC_GDIZoneEnforcer State_JumpJetInitiate: the specified FX after",
+   "passed": true,
+   "detail": "[('FXJUMPJET01', 'GDIZTJumpStartDist', (('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0'))), ('FXJUMPJET01', 'GDIZTJumpStartFire', (('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0')))]"
+  },
+  {
+   "check": "FSC_GDIZoneEnforcer State_JumpJetInitiate: Zone Trooper attributes",
+   "passed": true,
+   "detail": "{(('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0'))}"
+  },
+  {
+   "check": "FSC_GDIZoneEnforcer State_JumpJetInitiate: every FX is the Zone Trooper's in this state",
+   "passed": true,
+   "detail": "({'GDIZTJumpStartDist', 'GDIZTJumpStartFire'}, {'GDIZTJumpStartDist', 'GDIZTJumpStartFire'})"
+  },
+  {
+   "check": "FSC_GDIZoneEnforcer State_JumpJetJumping: no FX before",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "FSC_GDIZoneEnforcer State_JumpJetJumping: the specified FX after",
+   "passed": true,
+   "detail": "[('FXJUMPJET01', 'GDIZTFireDust', (('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0'))), ('FXJUMPJET01', 'GDIZTFireDist', (('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0'))), ('FXJUMPJET01', 'GDIZTFireFire', (('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0'))), ('B_SPINE2', 'GDIZTJumpTrailFire', (('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0'))), ('B_SPINE2', 'GDIZTJumpTrailSmoke', (('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0')))]"
+  },
+  {
+   "check": "FSC_GDIZoneEnforcer State_JumpJetJumping: Zone Trooper attributes",
+   "passed": true,
+   "detail": "{(('FollowBone', 'True'), ('OnlyIfOnLand', 'False'), ('OnlyIfOnWater', 'False'), ('PersistID', '0'))}"
+  },
+  {
+   "check": "FSC_GDIZoneEnforcer State_JumpJetJumping: every FX is the Zone Trooper's in this state",
+   "passed": true,
+   "detail": "({'GDIZTFireFire', 'GDIZTJumpTrailFire', 'GDIZTFireDust', 'GDIZTFireDist', 'GDIZTJumpTrailSmoke'}, {'GDIZTFireFire', 'GDIZTJumpTrailFire', 'GDIZTFireDust', 'GDIZTFireDist', 'GDIZTJumpTrailSmoke'})"
+  },
+  {
+   "check": "FSC_GDIZoneEnforcer: other states' FX unchanged",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "FSC_GDIZoneEnforcer: everything else identical (the diff is only the inserted ParticleSysBones)",
+   "passed": true,
+   "detail": "7"
+  },
+  {
+   "check": "FSC_GDIZoneEnforcer: bones FXJUMPJET01, B_SPINE2 in W3DHierarchy_GUS_INFANTRYS_SKL.xml",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Zone Trooper reference draw available",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "archive: only the stream and alias entries changed",
+   "passed": true,
+   "detail": "['data/mod.bin', 'data/mod.imp', 'data/mod.manifest', 'data/mod.relo', 'data/mod_l.manifest']"
+  }
+ ],
+ "failed": [],
+ "fx": {
+  "FSC_GDIZoneLancer": {
+   "State_JumpJetInitiate": [
+    [
+     "T_BACKPACK",
+     "GDIZTJumpStartDist",
+     [
+      [
+       "FollowBone",
+       "True"
+      ],
+      [
+       "OnlyIfOnLand",
+       "False"
+      ],
+      [
+       "OnlyIfOnWater",
+       "False"
+      ],
+      [
+       "PersistID",
+       "0"
+      ]
+     ]
+    ],
+    [
+     "T_BACKPACK",
+     "GDIZTJumpStartFire",
+     [
+      [
+       "FollowBone",
+       "True"
+      ],
+      [
+       "OnlyIfOnLand",
+       "False"
+      ],
+      [
+       "OnlyIfOnWater",
+       "False"
+      ],
+      [
+       "PersistID",
+       "0"
+      ]
+     ]
+    ]
+   ],
+   "State_JumpJetJumping": [
+    [
+     "T_BACKPACK",
+     "GDIZTFireDust",
+     [
+      [
+       "FollowBone",
+       "True"
+      ],
+      [
+       "OnlyIfOnLand",
+       "False"
+      ],
+      [
+       "OnlyIfOnWater",
+       "False"
+      ],
+      [
+       "PersistID",
+       "0"
+      ]
+     ]
+    ],
+    [
+     "T_BACKPACK",
+     "GDIZTFireDist",
+     [
+      [
+       "FollowBone",
+       "True"
+      ],
+      [
+       "OnlyIfOnLand",
+       "False"
+      ],
+      [
+       "OnlyIfOnWater",
+       "False"
+      ],
+      [
+       "PersistID",
+       "0"
+      ]
+     ]
+    ],
+    [
+     "T_BACKPACK",
+     "GDIZTFireFire",
+     [
+      [
+       "FollowBone",
+       "True"
+      ],
+      [
+       "OnlyIfOnLand",
+       "False"
+      ],
+      [
+       "OnlyIfOnWater",
+       "False"
+      ],
+      [
+       "PersistID",
+       "0"
+      ]
+     ]
+    ],
+    [
+     "B_SPINE2",
+     "GDIZTJumpTrailFire",
+     [
+      [
+       "FollowBone",
+       "True"
+      ],
+      [
+       "OnlyIfOnLand",
+       "False"
+      ],
+      [
+       "OnlyIfOnWater",
+       "False"
+      ],
+      [
+       "PersistID",
+       "0"
+      ]
+     ]
+    ],
+    [
+     "B_SPINE2",
+     "GDIZTJumpTrailSmoke",
+     [
+      [
+       "FollowBone",
+       "True"
+      ],
+      [
+       "OnlyIfOnLand",
+       "False"
+      ],
+      [
+       "OnlyIfOnWater",
+       "False"
+      ],
+      [
+       "PersistID",
+       "0"
+      ]
+     ]
+    ]
+   ]
+  },
+  "FSC_GDIZoneEnforcer": {
+   "State_JumpJetInitiate": [
+    [
+     "FXJUMPJET01",
+     "GDIZTJumpStartDist",
+     [
+      [
+       "FollowBone",
+       "True"
+      ],
+      [
+       "OnlyIfOnLand",
+       "False"
+      ],
+      [
+       "OnlyIfOnWater",
+       "False"
+      ],
+      [
+       "PersistID",
+       "0"
+      ]
+     ]
+    ],
+    [
+     "FXJUMPJET01",
+     "GDIZTJumpStartFire",
+     [
+      [
+       "FollowBone",
+       "True"
+      ],
+      [
+       "OnlyIfOnLand",
+       "False"
+      ],
+      [
+       "OnlyIfOnWater",
+       "False"
+      ],
+      [
+       "PersistID",
+       "0"
+      ]
+     ]
+    ]
+   ],
+   "State_JumpJetJumping": [
+    [
+     "FXJUMPJET01",
+     "GDIZTFireDust",
+     [
+      [
+       "FollowBone",
+       "True"
+      ],
+      [
+       "OnlyIfOnLand",
+       "False"
+      ],
+      [
+       "OnlyIfOnWater",
+       "False"
+      ],
+      [
+       "PersistID",
+       "0"
+      ]
+     ]
+    ],
+    [
+     "FXJUMPJET01",
+     "GDIZTFireDist",
+     [
+      [
+       "FollowBone",
+       "True"
+      ],
+      [
+       "OnlyIfOnLand",
+       "False"
+      ],
+      [
+       "OnlyIfOnWater",
+       "False"
+      ],
+      [
+       "PersistID",
+       "0"
+      ]
+     ]
+    ],
+    [
+     "FXJUMPJET01",
+     "GDIZTFireFire",
+     [
+      [
+       "FollowBone",
+       "True"
+      ],
+      [
+       "OnlyIfOnLand",
+       "False"
+      ],
+      [
+       "OnlyIfOnWater",
+       "False"
+      ],
+      [
+       "PersistID",
+       "0"
+      ]
+     ]
+    ],
+    [
+     "B_SPINE2",
+     "GDIZTJumpTrailFire",
+     [
+      [
+       "FollowBone",
+       "True"
+      ],
+      [
+       "OnlyIfOnLand",
+       "False"
+      ],
+      [
+       "OnlyIfOnWater",
+       "False"
+      ],
+      [
+       "PersistID",
+       "0"
+      ]
+     ]
+    ],
+    [
+     "B_SPINE2",
+     "GDIZTJumpTrailSmoke",
+     [
+      [
+       "FollowBone",
+       "True"
+      ],
+      [
+       "OnlyIfOnLand",
+       "False"
+      ],
+      [
+       "OnlyIfOnWater",
+       "False"
+      ],
+      [
+       "PersistID",
+       "0"
+      ]
+     ]
+    ]
+   ]
+  }
+ }
+}

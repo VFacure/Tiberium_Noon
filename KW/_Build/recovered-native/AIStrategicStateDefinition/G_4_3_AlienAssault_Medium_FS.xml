@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="G_4_3_AlienAssault_Medium_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<IntervalHeuristic
+				IntervalTime="90s"
+				ActiveTime="30s" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="ClosestStructureHeuristic"
+			WeightMultiplier="1"
+			TargetType="PrimaryTarget" />
+		<Tactic
+			Tactic="SimpleAttack"
+			TargetType="PrimaryTarget"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="7"
+				MaxUnits="7"
+				IncludeKindOf="CAN_ATTACK"
+				ExcludeKindOf="AIRCRAFT"
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

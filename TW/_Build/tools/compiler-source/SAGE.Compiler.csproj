@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>SAGE.Compiler</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net40</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="SAGE">
+      <HintPath>..\sage-built\SAGE.dll</HintPath>
+    </Reference>
+    <Reference Include="SAGE.Stream">
+      <HintPath>..\runner\SAGE.Stream.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml" />
+    <Reference Include="Dds">
+      <HintPath>..\runner\Dds.dll</HintPath>
+    </Reference>
+    <Reference Include="Files">
+      <HintPath>..\runner\Files.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

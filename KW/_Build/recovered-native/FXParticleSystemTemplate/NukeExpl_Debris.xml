@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXParticleSystemTemplate
+		id="NukeExpl_Debris"
+		Priority="ULTRA_HIGH_ONLY"
+		Shader="ALPHA_TEST"
+		Type="GPU_PARTICLE"
+		ParticleTexture="FXDebris02"
+		Drawable=""
+		SlaveSystem=""
+		PerParticleAttachedSystem=""
+		SystemLifetime="1"
+		SortLevel="1"
+		EmitterSound=""
+		IsOneShot="False"
+		IsGroundAligned="True"
+		IsEmitAboveGroundOnly="False"
+		IsParticleUpTowardsEmitter="False"
+		UseMaximumHeight="False">
+		<SlavePosOffset
+			x="0"
+			y="0"
+			z="0" />
+		<Lifetime
+			Type="UNIFORM"
+			Low="100"
+			High="120" />
+		<Size
+			Type="UNIFORM"
+			Low="2"
+			High="7" />
+		<StartSizeRate
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<BurstDelay
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<BurstCount
+			Type="UNIFORM"
+			Low="500"
+			High="500" />
+		<InitialDelay
+			Type="UNIFORM"
+			Low="15"
+			High="15" />
+		<Alphas>
+			<Alpha
+				Type="UNIFORM"
+				Low="1"
+				High="1"
+				RelativeAge="14%"
+				Frame="2" />
+			<Alpha
+				Type="UNIFORM"
+				Low="0"
+				High="0"
+				RelativeAge="100%"
+				Frame="3" />
+		</Alphas>
+		<Colors
+			HouseColorSaturation="1"
+			UseHouseColor="False">
+			<Color
+				RelativeAge="0%"
+				Frame="1">
+				<Color
+					r="0.752941"
+					g="0.752941"
+					b="0.752941" />
+			</Color>
+			<Color
+				RelativeAge="15%"
+				Frame="2">
+				<Color
+					r="0.752941"
+					g="0.752941"
+					b="0.752941" />
+			</Color>
+			<Color
+				RelativeAge="100%"
+				Frame="3">
+				<Color
+					r="0.752941"
+					g="0.752941"
+					b="0.752941" />
+			</Color>
+			<ColorScale
+				Type="CONSTANT"
+				Low="0"
+				High="0" />
+		</Colors>
+		<Physics>
+			<Default
+				Gravity="-0.01"
+				Swirly="False"
+				ParticlesAttachToBone="False">
+				<VelocityDamping
+					Type="UNIFORM"
+					Low="0.9"
+					High="0.93" />
+				<DriftVelocity
+					x="0"
+					y="0"
+					z="0" />
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu
+				Shader="gpuparticlelit.fx"
+				FramesPerRow="5"
+				TotalFrames="25"
+				DetailTexture=""
+				SpeedMultiplier="0.001"
+				GeometryType="CENTERED_QUAD"
+				SortParticles="False" />
+		</Draw>
+		<Volume>
+			<Cylinder
+				IsHollow="False"
+				Radius="10"
+				RadiusRate="0"
+				Length="0">
+				<Offset
+					x="0"
+					y="0"
+					z="25" />
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Spherical>
+				<Speed
+					Type="UNIFORM"
+					Low="10"
+					High="25" />
+			</Spherical>
+		</Velocity>
+		<Event />
+		<Update>
+			<Default
+				Rotation="ROTATION_OFF">
+				<SizeRate
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<SizeRateDamping
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+				<AngleZ
+					Type="UNIFORM"
+					Low="-3"
+					High="3" />
+				<AngularRateZ
+					Type="UNIFORM"
+					Low="0.05"
+					High="0.2" />
+				<AngularDamping
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+				<AngleXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularRateXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDampingXY
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

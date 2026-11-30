@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="NOD_ShredderTurret_ParticleBeamWeaponFire2"
+		Volume="40%"
+		VolumeShift="-9.999999%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-25"
+			High="-15" />
+		<Sound
+			Weight="1000">NUShred_weapFirea</Sound>
+		<Sound
+			Weight="1000">NUShred_weapFireb</Sound>
+		<Sound
+			Weight="1000">NUShred_weapFirec</Sound>
+		<Sound
+			Weight="1000">NUShred_weapFired</Sound>
+		<Sound
+			Weight="1000">NUShred_weapFiree</Sound>
+		<Sound
+			Weight="1000">NUShred_weapFiref</Sound>
+		<Sound
+			Weight="1000">NUShred_weapFireg</Sound>
+		<Sound
+			Weight="1000">NUShred_weapFireh</Sound>
+		<Sound
+			Weight="1000">NUShred_weapFirei</Sound>
+		<Sound
+			Weight="1000">NUShred_weapFirej</Sound>
+		<Sound
+			Weight="1000">NUShred_weapFirek</Sound>
+		<Sound
+			Weight="1000">NUShred_weapFirel</Sound>
+	</AudioEvent>
+</AssetDeclaration>

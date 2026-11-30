@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="G_5_2_AlienUnitKill"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<ScriptedFlagHeuristic
+				FlagName="A_B_ActivateUnitKillHeuristic" />
+			<IntervalHeuristic
+				IntervalTime="90s"
+				ActiveTime="30s" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="ClosestOffensiveUnitHeuristic"
+			WeightMultiplier="1"
+			TargetType="Unit" />
+		<Tactic
+			Tactic="SimpleAttack"
+			TargetType="Unit"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="4"
+				MaxUnits="6"
+				IncludeKindOf="CAN_ATTACK"
+				ExcludeKindOf="AIRCRAFT"
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <AudioEvent id="FSC_GDI_Kodiak_MoveLoop" Volume="59.9999962%" VolumeShift="-9%" PerFileVolumeShift="0%" MinVolume="0%" PlayPercent="100%" Limit="3" Priority="NORMAL" Type="WORLD SHROUDED EVERYONE" Control="LOOP FADE_ON_KILL FADE_ON_START" MinRange="200" MaxRange="500" LowPassCutoff="0%" ZoomedInOffscreenVolumePercent="50%" ZoomedInOffscreenMinVolumePercent="100%" ZoomedInOffscreenOcclusionPercent="20%" ReverbEffectLevel="100%" DryLevel="100%" SubmixSlider="SOUNDFX">
+    <PitchShift Low="-5" High="5" />
+    <Sound Weight="1000">AudioFile:GUAir_F_moveLoopa</Sound>
+    <Sound Weight="1000">AudioFile:GUAir_F_moveLoopb</Sound>
+    <Sound Weight="1000">AudioFile:GUAir_F_moveLoopc</Sound>
+    <Sound Weight="1000">AudioFile:GUAir_F_moveLoopd</Sound>
+  </AudioEvent>
+</AssetDeclaration>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <PhaseEffect id="PhaseEffect" PhaseMaskModel="W3DMesh:FXPHASEMASK">
+    <PhaseStateShader ShaderName="PhaseMask.fx" TechniqueName="_RenderObjectPhase" TechniqueIndex="0">
+      <Constants />
+    </PhaseStateShader>
+    <CameraShift>
+      <Randomness Type="UNIFORM" Low="0" High="0.003" />
+      <SineWave WaveLength="0.2s" Amplitude="0.003" />
+      <SineWave WaveLength="0.3s" Amplitude="0.002" />
+      <SineWave WaveLength="0.2s" Amplitude="0.003" />
+      <SineWave WaveLength="0.3s" Amplitude="0.002" />
+      <SineWave WaveLength="0.15s" Amplitude="0.005" />
+    </CameraShift>
+  </PhaseEffect>
+</AssetDeclaration>

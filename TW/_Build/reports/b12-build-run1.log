@@ -1,0 +1,46 @@
+Traceback (most recent call last):
+  File "C:\Users\Vinicius Facure\Desktop\Projects\Tiberium_Noon\TW\_Build\tools\build_b12_072.py", line 222, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Vinicius Facure\Desktop\Projects\Tiberium_Noon\TW\_Build\tools\build_b12_072.py", line 103, in main
+    compile_source()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\Vinicius Facure\Desktop\Projects\Tiberium_Noon\TW\_Build\tools\build_b12_072.py", line 62, in compile_source
+    assert r.returncode == 0, r.stdout[-1500:] + r.stderr[-1500:]
+           ^^^^^^^^^^^^^^^^^
+AssertionError: enceLevel_4 (1.8s)
+ASSET 2600 FXParticleSystemTemplate:FSC_DSCHeroicParticleLaserFireFlashCherry (2.1s)
+ASSET 2800 FXParticleSystemTemplate:FSC_NODAircraft_HoverFlamesB (2.5s)
+ASSET 3000 GameObject:FSC_GDIPaladinLaserRefractionObjectTwo (3.1s)
+ASSET 3200 LogicCommandSet:FSC_NODMontaukCommandSet (3.8s)
+ASSET 3400 PackedTextureImage:FSC_Portrait_NODCobra (3.8s)
+ASSET 3600 Texture:FSC_NODHarpy (4.1s)
+ASSET 3800 W3DAnimation:FSC_GUM_AIRCRAFTQ_TRNL (4.9s)
+ASSET 4000 W3DAnimation:FSC_NUMONTAUK_DIEA (6.4s)
+ASSET 4200 W3DCollisionBox:FSC_NUX_CRAWLERB_SKN.OBBOX (7.0s)
+ASSET 4400 W3DHierarchy:FSC_NUX_CRAWLERB_SKL (7.6s)
+ASSET 4600 W3DMesh:FSC_NSM_STRUCTUREG_SKN.NSM_STRUCTUREG (16.8s)
+ASSET 4800 WeaponTemplate:FSC_GDIHunterTankPenetratorCannonWarhead_HEATFS (24.2s)
+ASSET 5000 WeaponTemplate:FSC_NODObeliskOfRevelation_MillenniumLasersRefractionWeaponThree (24.5s)
+ASSET 5200 AudioEvent:GDI_Wolverine_Footstep2 (24.8s)
+ASSET 5400 LogicCommandSet:AlienGatewayPVEGameModeCommandSet (25.6s)
+ASSET 5600 W3DContainer:FSC_NUL_VEHICLEY_SKN_EP (26.5s)
+ASSET 5800 AudioFile:FSC_GUInf_B_metaFlape (27.1s)
+ASSET 6000 AudioFile:FSC_NUWidow_VehAD_moveStarte (28.6s)
+ASSET 6200 FXParticleSystemTemplate:FSC_NODFirestormIgnitionTrail_Big (29.4s)
+ASSET 6400 GameObject:FSC_NODPurifier (30.6s)
+ASSET 6600 AudioFile:FSC_GDI_Paladin_Movea (31.1s)
+ASSET 6800 Texture:FSC_GUL_VehicleG_NRM (33.6s)
+ASSET 7000 AudioFile:NUManti_movByc (34.2s)
+ASSET 7200 ObjectCreationList:OCL_FR_AIResearchFinishGDIDefensiveWeapons (35.1s)
+ERROR FILE assets/GameObject_FR_AI_FSC_GDIDefensiveCrawler_Deployed.xml
+ASSET GameObject:FR_AI_FSC_GDIDefensiveCrawler_Deployed
+System.ArgumentException: An item with the same key has already been added.
+   at System.ThrowHelper.ThrowArgumentException(ExceptionResource resource)
+   at System.Collections.Generic.Dictionary`2.Insert(TKey key, TValue value, Boolean add)
+   at SAGE.Compiler.AssetCompiler.Compile(Uri baseUri, AssetDeclaration file, GameDefinition game, String& ErrorDescription, Func`2 setAsset, Boolean isTempAsset)
+   at SAGE.Compiler.StreamCompiler.CompileXml(List`1 processedFiles, Int32& fileCount, Int32& processedFileCount, Uri currentFile, String sourceMacro, String& ErrorDescription, Boolean isTempXml)
+   at SAGE.Compiler.StreamCompiler.CompileXml(List`1 processedFiles, Int32& fileCount, Int32& processedFileCount, Uri currentFile, String sourceMacro, String& ErrorDescription, Boolean isTempXml)
+   at SAGE.Compiler.StreamCompiler.CompileStream(GameDefinition game, Uri source, Uri baseUri, Uri outUri, String version, String basePatchStream, Boolean isMapCompile, String lLod, String mLod, Func`4 setTitle, Func`2 setFile, Func`2 setAsset, Func`3 setBar, Func`2 setError)
+   at TwBuild.Main(String[] args)
+

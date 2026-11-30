@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_GUL_VEHICLEG_SKN" Hierarchy="FSC_GUL_VEHICLEG_SKL">
+    <SubObject BoneIndex="0" SubObjectID="GUL_VEHICLEG">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUL_VEHICLEG_SKN.GUL_VEHICLEG</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="5" SubObjectID="UPGRADE">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUL_VEHICLEG_SKN.UPGRADE</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_GUL_VEHICLEG_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

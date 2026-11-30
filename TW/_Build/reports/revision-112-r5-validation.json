@@ -1,0 +1,48 @@
+{
+  "build": "compile-112-004",
+  "checks": [
+    {
+      "check": "verify_gameplay.py",
+      "exit_code": 0,
+      "log": "reports\\revision-112-r5-verify_gameplay.log"
+    },
+    {
+      "check": "verify_regular_053.py",
+      "exit_code": 0,
+      "log": "reports\\revision-112-r5-verify_regular_053.log"
+    },
+    {
+      "check": "verify_crawler_roles_112.py",
+      "exit_code": 0,
+      "log": "reports\\revision-112-r5-verify_crawler_roles_112.log"
+    },
+    {
+      "check": "verify_112.py",
+      "exit_code": 0,
+      "log": "reports\\revision-112-r5-verify_112.log"
+    },
+    {
+      "check": "verify_uplinks.py",
+      "exit_code": 0,
+      "log": "reports\\revision-112-r5-verify_uplinks.log"
+    },
+    {
+      "check": "verify_balance_054.py",
+      "exit_code": 0,
+      "log": "reports\\revision-112-r5-verify_balance_054.log"
+    },
+    {
+      "check": "verify_wolf_preview_112.py",
+      "exit_code": 0,
+      "log": "reports\\revision-112-r5-verify_wolf_preview_112.log"
+    },
+    {
+      "check": "verify_titan_purifier_112.py",
+      "exit_code": 0,
+      "log": "reports\\revision-112-r5-verify_titan_purifier_112.log"
+    }
+  ],
+  "passed": true,
+  "runtime_tested": false,
+  "checked_at": "2026-10-22T23:42:08.555009-03:00"
+}

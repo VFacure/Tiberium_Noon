@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_NSL_STRUCTUREF_SKN" Hierarchy="FSC_NSL_STRUCTUREF_SKL">
+    <SubObject BoneIndex="0" SubObjectID="NSL_STRUCTUREF">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NSL_STRUCTUREF_SKN.NSL_STRUCTUREF</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="NSL_STRUCTUREF_UPG">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NSL_STRUCTUREF_SKN.NSL_STRUCTUREF_UPG</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_NSL_STRUCTUREF_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

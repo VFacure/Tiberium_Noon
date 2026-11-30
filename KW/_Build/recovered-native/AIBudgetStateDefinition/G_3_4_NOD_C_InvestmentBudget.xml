@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIBudgetStateDefinition
+		id="G_3_4_NOD_C_InvestmentBudget">
+		<Heuristic>
+			<ScriptedFlagHeuristic
+				FlagName="NC1_Flag_ActivateNODInvestmentBudgetHeuristic" />
+			<ConstantHeuristic
+				Weight="2" />
+		</Heuristic>
+		<Budget>
+			<AccountShare
+				Account="INVESTMENT"
+				Percent="30%" />
+			<AccountShare
+				Account="SPECIAL_OPERATIONS"
+				Percent="0%" />
+			<AccountShare
+				Account="PRODUCTION"
+				Percent="70%" />
+			<AccountShare
+				Account="DEFENSE"
+				Percent="0%" />
+			<AccountShare
+				Account="TECHNOLOGY"
+				Percent="0%" />
+			<AccountShare
+				Account="SLUSH_FUND"
+				Percent="0%" />
+		</Budget>
+	</AIBudgetStateDefinition>
+</AssetDeclaration>

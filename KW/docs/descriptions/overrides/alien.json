@@ -1,0 +1,1801 @@
+{
+ "faction": "ALIEN",
+ "standard": "DESCRIPTION_STANDARD.md",
+ "entries": [
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienAnnihilatorTripod",
+   "ids": [
+    "AlienAnnihilatorTripod"
+   ],
+   "kw_ids": [
+    "AlienAnnihilatorTripod"
+   ],
+   "type_key": "Type:AlienAnnihilatorTripod",
+   "desc_key": "Desc:AlienAnnihilatorTripod",
+   "kind": "unit",
+   "type": "Heavy Walker. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Conversion Beam\\n     » Can EMP nearby Vehicles and Structures\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)",
+   "notes": [],
+   "unverified": [
+    "Can EMP nearby Vehicles and Structures",
+    "Conversion Beam"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienAssimilator",
+   "ids": [
+    "AlienAssimilator",
+    "AlienAssimilatorPVEGameMode"
+   ],
+   "kw_ids": [
+    "AlienAssimilator",
+    "AlienAssimilatorPVEGameMode"
+   ],
+   "type_key": "Type:AlienAssimilator",
+   "desc_key": "Desc:AlienAssimilator",
+   "kind": "unit",
+   "type": "Utility Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Toggle Phase Barrier\\n     » Repair Bridge\\n     » Capture Walker Husk\\n     » Capture or Repair Structure\\n     » Stealthed in Ichor Fields\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Ichor Plating (Stasis Chamber)\\n     » Advanced Articulators (Stasis Chamber)",
+   "notes": [
+    "type: object had no type text, chose \"Utility Vehicle\"",
+    "ability \"Stealthed in Ichor Fields\" is not backed by the object data (kept from the old text, check live)"
+   ],
+   "unverified": [
+    "Capture Walker Husk",
+    "Capture or Repair Structure",
+    "Repair Bridge",
+    "Toggle Phase Barrier"
+   ],
+   "contradicted": [
+    "Stealthed in Ichor Fields"
+   ]
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienBuzzerHive",
+   "ids": [
+    "AlienBuzzerHive"
+   ],
+   "kw_ids": [
+    "AlienBuzzerHive"
+   ],
+   "type_key": "Type:AlienBuzzerHive",
+   "desc_key": "Desc:ALIENBuzzerHive",
+   "kind": "structure",
+   "type": "Base Defense. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Built at: None\\nPower: -8\\nRequires: Ichor Reactor\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\n     » Upgrades also apply to Slaved Buzzers\\nUpgrades:\\n     » Ichor Plating (Stasis Chamber)\\n     » Blue Ichor Agglutination (Technology Assembler)",
+   "notes": [
+    "damage type and strong vs. read from the spawned units"
+   ],
+   "unverified": [
+    "Upgrades also apply to Slaved Buzzers"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienBuzzers",
+   "ids": [
+    "AlienBuzzers",
+    "AlienBuzzers_Slaved"
+   ],
+   "kw_ids": [
+    "AlienBuzzers",
+    "AlienBuzzers_Slaved"
+   ],
+   "type_key": "Type:AlienBuzzers",
+   "desc_key": "Desc:AlienBuzzers",
+   "kind": "unit",
+   "type": "Basic Infantry. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Combine with Vehicle\\n     » Can clear garrisoned Structures\\n     » Combine with Scrin Vehicles\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Ichor Plating (Stasis Chamber)",
+   "notes": [
+    "shared label: the text of AlienBuzzers is used for AlienBuzzers, AlienBuzzers_Slaved; their own drafts differ in: AlienBuzzers_Slaved"
+   ],
+   "unverified": [
+    "Can clear garrisoned Structures",
+    "Combine with Scrin Vehicles",
+    "Combine with Vehicle"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienConquerorBattleship",
+   "ids": [
+    "AlienConquerorBattleship"
+   ],
+   "kw_ids": [
+    "AlienConquerorBattleship"
+   ],
+   "type_key": "Type:AlienConqueror",
+   "desc_key": "Desc:AlienConqueror",
+   "kind": "unit",
+   "type": "Superheavy Capital Ship. Damage Type: CANNON, ROCKET\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » Teleport\\n     » Detects Stealth\\n     » Heals in Ion Storms\\n     » Create Ion Storm\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Traveler Engines (Gravity Stabilizer)\\n     » Ionizing Hulls (Storm Obelisk)",
+   "notes": [
+    "type: was \"Superheavy Capital Ship. Main Damage Type: CANNON\", set to \"Superheavy Capital Ship\"",
+    "damage type and strong vs. read from the spawned units"
+   ],
+   "unverified": [
+    "Create Ion Storm",
+    "Heals in Ion Storms",
+    "Teleport"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienContaminator",
+   "ids": [
+    "AlienContaminator"
+   ],
+   "kw_ids": [
+    "AlienContaminator"
+   ],
+   "type_key": "Type:AlienContaminator",
+   "desc_key": "Desc:AlienContaminator",
+   "kind": "unit",
+   "type": "Armored Walker. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Ichor Agitation\\n     » Weapon can spawn Visceroids\\n     » Weapon slows enemy Treaded Vehicles, Walkers\\n     » Weapon heals Tiberium-Based allies\\n     » Ichor Radiation: damages enemy Infantry nearby\\n     » Ichor Radiation: heals nearby Tiberium-Based allies\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Attenuated Forcefields (Nerve Center)\\n     » Corrosive Ichor Mix (Technology Assembler)",
+   "notes": [],
+   "unverified": [
+    "Ichor Agitation",
+    "Ichor Radiation: damages enemy Infantry nearby",
+    "Ichor Radiation: heals nearby Tiberium-Based allies",
+    "Weapon can spawn Visceroids",
+    "Weapon heals Tiberium-Based allies",
+    "Weapon slows enemy Treaded Vehicles, Walkers"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienControlCenter",
+   "ids": [
+    "AlienControlCenter"
+   ],
+   "kw_ids": [
+    "AlienControlCenter"
+   ],
+   "type_key": "Type:AlienControlCenter",
+   "desc_key": "Desc:ALIENControlCenter",
+   "kind": "structure",
+   "type": "Advanced Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: -10\\nRequires: Ichor Extractor, Ichor Reactor\\nProduces:\\n     » None\\nResearches:\\n     » Attenuated Forcefields\\n     » Ichor Channeling Network\\n     » Shock Pods\\nUnlocks:\\n     » Cultists\\n     » Devourer Tank\\n     » Gravity Stabilizer\\n     » Ichor Corrupter\\n     » Ichor Irradiator\\n     » Ravagers\\n     » Shard Missile Battery\\n     » Shock Troopers\\n     » and 2 more\\nAbilities:\\n     » Enables Radar\\nUpgrades:\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "type: object had no type text, chose \"Advanced Tech Structure\""
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienCorrupter",
+   "ids": [
+    "AlienCorrupter"
+   ],
+   "kw_ids": [
+    "AlienCorrupter"
+   ],
+   "type_key": "Type:AlienCorrupter",
+   "desc_key": "Desc:AlienCorrupter",
+   "kind": "unit",
+   "type": "Medium Walker. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Start Tunneling\\n     » Subterranean Move\\n     » Can clear garrisoned Structures\\n     » Weapon can spawn Visceroids\\n     » Weapon slows enemy Treaded Vehicles, Walkers\\n     » Weapon heals Tiberium-Based allies\\n     » Ichor Radiation: damages enemy Infantry nearby\\n     » Ichor Radiation: heals nearby Tiberium-Based allies\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Corrosive Ichor Mix (Technology Assembler)",
+   "notes": [],
+   "unverified": [
+    "Can clear garrisoned Structures",
+    "Ichor Radiation: damages enemy Infantry nearby",
+    "Ichor Radiation: heals nearby Tiberium-Based allies",
+    "Start Tunneling",
+    "Subterranean Move",
+    "Weapon can spawn Visceroids",
+    "Weapon heals Tiberium-Based allies",
+    "Weapon slows enemy Treaded Vehicles, Walkers"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienCultist",
+   "ids": [
+    "AlienCultist",
+    "AlienCultistSquad"
+   ],
+   "kw_ids": [
+    "AlienCultist",
+    "AlienCultistSquad"
+   ],
+   "type_key": "Type:AlienCultist",
+   "desc_key": "Desc:AlienCultist",
+   "kind": "unit",
+   "type": "Special Infantry. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Mind Control: takes control of an enemy unit\\nUpgrades:\\n     » Ichor Plating (Stasis Chamber)\\n     » Advanced Articulators (Stasis Chamber)",
+   "notes": [
+    "type: was \"Mind Control Horde\", set to \"Special Infantry\""
+   ],
+   "unverified": [
+    "Mind Control: takes control of an enemy unit"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienDevastatorWarship",
+   "ids": [
+    "AlienDevastatorWarship"
+   ],
+   "kw_ids": [
+    "AlienDevastatorWarship"
+   ],
+   "type_key": "Type:AlienDevastatorWarship",
+   "desc_key": "Desc:AlienDevastatorWarship",
+   "kind": "unit",
+   "type": "Heavy Artillery Cruiser. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Bombard Spotted Target\\n     » Heals in Ion Storms\\nUpgrades:\\n     » Planetary Devastation (Signal Transmitter)\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Traveler Engines (Gravity Stabilizer)\\n     » Ionizing Hulls (Storm Obelisk)",
+   "notes": [
+    "type: was \"Heavy Artillery Capital Ship\", set to \"Heavy Artillery Cruiser\""
+   ],
+   "unverified": [
+    "Bombard Spotted Target",
+    "Heals in Ion Storms"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienDevourerTank",
+   "ids": [
+    "AlienDevourerTank"
+   ],
+   "kw_ids": [
+    "AlienDevourerTank"
+   ],
+   "type_key": "Type:AlienDevourerTank",
+   "desc_key": "Desc:AlienDevourerTank",
+   "kind": "unit",
+   "type": "Medium Tank. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Toggle Amphibious Mode\\n     » Toggle Ground Mode\\n     » Conversion Beam\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)",
+   "notes": [],
+   "unverified": [
+    "Conversion Beam",
+    "Toggle Amphibious Mode",
+    "Toggle Ground Mode"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienDronePlatform",
+   "ids": [
+    "AlienDronePlatform",
+    "AlienDronePlatformPVEGameMode"
+   ],
+   "kw_ids": [
+    "AlienDronePlatform",
+    "AlienDronePlatformPVEGameMode"
+   ],
+   "type_key": "Type:AlienDronePlatform",
+   "desc_key": "Desc:ALIENDronePlatform",
+   "kind": "structure",
+   "type": "Production Structure. Damage Type: GUN, CANNON\\nStrong vs. Infantry, Vehicles, Aircraft.",
+   "desc": "Built at: None\\nPower: +15\\nRequires: None\\nProduces:\\n     » Control Node\\n     » Phase Generator\\n     » Storm Obelisk\\n     » Warp Chasm\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Enables Radar\\n     » Replenishes nearby Scrin Infantry\\n     » Provides structure production queues\\nUpgrades:\\n     » Ionizing Atmosphere (Storm Obelisk)\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "type: object had no type text, chose \"Production Structure\"",
+    "damage type and strong vs. read from the spawned units",
+    "shared label: the text of AlienDronePlatform is used for AlienDronePlatform, AlienDronePlatformPVEGameMode; their own drafts differ in: AlienDronePlatformPVEGameMode"
+   ],
+   "unverified": [
+    "Provides structure production queues",
+    "Replenishes nearby Scrin Infantry"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienEradicatorHexapod",
+   "ids": [
+    "AlienEradicatorHexapod"
+   ],
+   "kw_ids": [
+    "AlienEradicatorHexapod"
+   ],
+   "type_key": "Type:AlienEradicatorHexapod",
+   "desc_key": "Desc:AlienEradicatorHexapod",
+   "kind": "unit",
+   "type": "Superheavy Walker. Damage Type: ROCKET\\nStrong vs. Vehicles.",
+   "desc": "Abilities:\\n     » Teleport\\n     » Mind Control\\n     » Mind Control: takes control of an enemy unit\\n     » Ichor Radiation: damages enemy Infantry nearby\\n     » Ichor Radiation: heals nearby Tiberium-Based allies\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)",
+   "notes": [],
+   "unverified": [
+    "Ichor Radiation: damages enemy Infantry nearby",
+    "Ichor Radiation: heals nearby Tiberium-Based allies",
+    "Mind Control",
+    "Mind Control: takes control of an enemy unit",
+    "Teleport"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienExplorer",
+   "ids": [
+    "AlienExplorer",
+    "AlienExplorerPVEGameMode"
+   ],
+   "kw_ids": [
+    "AlienExplorer",
+    "AlienExplorerPVEGameMode"
+   ],
+   "type_key": "Type:AlienExplorer",
+   "desc_key": "Desc:AlienExplorer",
+   "kind": "unit",
+   "type": "Utility Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Teleport\\n     » Toggle Amphibious Mode\\n     » Toggle Ground Mode\\n     » Unpacks into an Outpost\\nUpgrades:\\n     » Retribution Storm (Storm Obelisk)",
+   "notes": [
+    "type: was \"Utility Vehicle. Weaponless\", set to \"Utility Vehicle\""
+   ],
+   "unverified": [
+    "Teleport",
+    "Toggle Amphibious Mode",
+    "Toggle Ground Mode",
+    "Unpacks into an Outpost"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienFoundry",
+   "ids": [
+    "AlienFoundry",
+    "AlienFoundryPVEGameMode"
+   ],
+   "kw_ids": [
+    "AlienFoundry",
+    "AlienFoundryPVEGameMode"
+   ],
+   "type_key": "Type:AlienFoundry",
+   "desc_key": "Desc:ALIENFoundry",
+   "kind": "structure",
+   "type": "Production Structure. Damage Type: GUN, CANNON\\nStrong vs. Infantry, Vehicles, Aircraft.",
+   "desc": "Built at: None\\nPower: -10\\nRequires: None\\nProduces:\\n     » Money Crate\\n     » Phase Generator\\n     » Storm Obelisk\\n     » Warp Chasm\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Provides an extra structure queue\\nUpgrades:\\n     » Ionizing Atmosphere (Storm Obelisk)\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "type: object had no type text, chose \"Production Structure\"",
+    "damage type and strong vs. read from the spawned units",
+    "shared label: the text of AlienFoundry is used for AlienFoundry, AlienFoundryPVEGameMode; their own drafts differ in: AlienFoundryPVEGameMode"
+   ],
+   "unverified": [
+    "Provides an extra structure queue"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienGateway",
+   "ids": [
+    "AlienGateway",
+    "AlienGatewayPVEGameMode"
+   ],
+   "kw_ids": [
+    "AlienGateway",
+    "AlienGatewayPVEGameMode"
+   ],
+   "type_key": "Type:AlienGateway",
+   "desc_key": "Desc:ALIENGateway",
+   "kind": "structure",
+   "type": "Production Structure. Damage Type: GUN, CANNON\\nStrong vs. Infantry, Vehicles, Aircraft.",
+   "desc": "Built at: None\\nPower: -8\\nRequires: Ichor Extractor, Ichor Reactor\\nProduces:\\n     » Ichor Contaminator\\n     » Mechapede\\n     » Mobile Warp Beacon\\n     » Phantasm\\n     » Razorback\\n     » Shard Walker\\n     » Stingray\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » None\\nUpgrades:\\n     » Ionizing Atmosphere (Storm Obelisk)\\n     » Advanced Wormhole Production (Signal Transmitter)\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "type: object had no type text, chose \"Production Structure\"",
+    "damage type and strong vs. read from the spawned units",
+    "shared label: the text of AlienGateway is used for AlienGateway, AlienGatewayPVEGameMode; their own drafts differ in: AlienGatewayPVEGameMode"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienGroundShaker",
+   "ids": [
+    "AlienGroundShaker",
+    "AlienGroundShakerSquad"
+   ],
+   "kw_ids": [
+    "AlienGroundShaker",
+    "AlienGroundShakerSquad"
+   ],
+   "type_key": "Type:AlienGroundShaker",
+   "desc_key": "Desc:AlienGroundShaker",
+   "kind": "unit",
+   "type": "Advanced Infantry. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Ichor Plating (Stasis Chamber)\\n     » Advanced Articulators (Stasis Chamber)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienGuardianTank",
+   "ids": [
+    "AlienGuardianTank"
+   ],
+   "kw_ids": [
+    "AlienGuardianTank"
+   ],
+   "type_key": "Type:AlienGuardianTank",
+   "desc_key": "Desc:AlienGuardianTank",
+   "kind": "unit",
+   "type": "Medium Tank. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Toggle Amphibious Mode\\n     » Toggle Ground Mode\\n     » Conversion Bolts\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Attenuated Forcefields (Nerve Center)",
+   "notes": [],
+   "unverified": [
+    "Conversion Bolts",
+    "Toggle Amphibious Mode",
+    "Toggle Ground Mode"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienGunWalker",
+   "ids": [
+    "AlienGunWalker"
+   ],
+   "kw_ids": [
+    "AlienGunWalker"
+   ],
+   "type_key": "Type:AlienGunWalker",
+   "desc_key": "Desc:AlienGunWalker",
+   "kind": "unit",
+   "type": "Medium Walker. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Attenuated Forcefields (Nerve Center)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienHarvester",
+   "ids": [
+    "AlienHarvester",
+    "AlienHarvesterPVEGameMode"
+   ],
+   "kw_ids": [
+    "AlienHarvester",
+    "AlienHarvesterPVEGameMode"
+   ],
+   "type_key": "Type:AlienHarvester",
+   "desc_key": "Desc:AlienHarvester",
+   "kind": "unit",
+   "type": "Utility Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Toggle Amphibious Mode\\n     » Toggle Ground Mode\\n     » Gathers Ichor for an Ichor Extractor\\nUpgrades:\\n     » Retribution Storm (Storm Obelisk)\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Attenuated Forcefields (Nerve Center)",
+   "notes": [
+    "type: object had no type text, chose \"Utility Vehicle\""
+   ],
+   "unverified": [
+    "Gathers Ichor for an Ichor Extractor",
+    "Toggle Amphibious Mode",
+    "Toggle Ground Mode"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienHiveStalker",
+   "ids": [
+    "AlienHiveStalker",
+    "AlienHiveStalkerSquad"
+   ],
+   "kw_ids": [
+    "AlienHiveStalker",
+    "AlienHiveStalkerSquad"
+   ],
+   "type_key": "Type:AlienHiveStalker",
+   "desc_key": "Desc:AlienHiveStalker",
+   "kind": "unit",
+   "type": "Airborne Infantry. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Heals in Ion Storms\\nUpgrades:\\n     » Attenuated Forcefields (Nerve Center)\\n     » Ionizing Hulls (Storm Obelisk)",
+   "notes": [
+    "ability \"Detects Stealth\" is not backed by the object data (kept from the old text, check live)"
+   ],
+   "unverified": [
+    "Heals in Ion Storms"
+   ],
+   "contradicted": [
+    "Detects Stealth"
+   ]
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienHunter",
+   "ids": [
+    "AlienHunter",
+    "AlienHunterSquad"
+   ],
+   "kw_ids": [
+    "AlienHunter",
+    "AlienHunterSquad"
+   ],
+   "type_key": "Type:AlienHunter",
+   "desc_key": "Desc:AlienHunter",
+   "kind": "unit",
+   "type": "Advanced Infantry. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Ichor Plating (Stasis Chamber)\\n     » Advanced Articulators (Stasis Chamber)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienIrradiator",
+   "ids": [
+    "AlienIrradiator"
+   ],
+   "kw_ids": [
+    "AlienIrradiator"
+   ],
+   "type_key": "Type:AlienIrradiator",
+   "desc_key": "Desc:AlienIrradiator",
+   "kind": "unit",
+   "type": "Medium Walker. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Deploy Corrosive Ichor Field\\n     » Start Tunneling\\n     » Subterranean Move\\n     » Weapon can spawn Visceroids\\n     » Weapon slows enemy Treaded Vehicles, Walkers\\n     » Weapon heals Tiberium-Based allies\\n     » Ichor Radiation: damages enemy Infantry nearby\\n     » Ichor Radiation: heals nearby Tiberium-Based allies\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Corrosive Ichor Mix (Technology Assembler)",
+   "notes": [],
+   "unverified": [
+    "Deploy Corrosive Ichor Field",
+    "Ichor Radiation: damages enemy Infantry nearby",
+    "Ichor Radiation: heals nearby Tiberium-Based allies",
+    "Start Tunneling",
+    "Subterranean Move",
+    "Weapon can spawn Visceroids",
+    "Weapon heals Tiberium-Based allies",
+    "Weapon slows enemy Treaded Vehicles, Walkers"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienLightningSpike",
+   "ids": [
+    "AlienLightningSpike"
+   ],
+   "kw_ids": [
+    "AlienLightningSpike"
+   ],
+   "type_key": "Type:AlienLightningSpike",
+   "desc_key": "Desc:AlienLightningSpike",
+   "kind": "structure",
+   "type": "Base Defense. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\n     » Charged by Shock Troopers or Stingrays\\nUpgrades:\\n     » EMP Storm (Storm Obelisk)",
+   "notes": [],
+   "unverified": [
+    "Charged by Shock Troopers or Stingrays"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienMCV",
+   "ids": [
+    "AlienMCV",
+    "AlienMCVPVEGameMode",
+    "AlienMCVPVEGameModeUnpacking",
+    "AlienMCVUnpacking"
+   ],
+   "kw_ids": [
+    "AlienMCV",
+    "AlienMCVPVEGameMode",
+    "AlienMCVPVEGameModeUnpacking",
+    "AlienMCVUnpacking"
+   ],
+   "type_key": "Type:AlienMCV",
+   "desc_key": "Desc:AlienMCV",
+   "kind": "unit",
+   "type": "Construction Aircraft. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Heals in Ion Storms\\n     » Unpacks into a Drone Platform\\nUpgrades:\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "type: object had no type text, chose \"Construction Aircraft\""
+   ],
+   "unverified": [
+    "Heals in Ion Storms",
+    "Unpacks into a Drone Platform"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienMastermind",
+   "ids": [
+    "AlienMastermind",
+    "AlienMastermindPVEGameMode"
+   ],
+   "kw_ids": [
+    "AlienMastermind",
+    "AlienMastermindPVEGameMode"
+   ],
+   "type_key": "Type:AlienMastermind",
+   "desc_key": "Desc:AlienMastermind",
+   "kind": "unit",
+   "type": "Commando. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Teleport\\n     » Teleport Allies\\n     » Mind Control: takes over an enemy unit or Structure\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Ichor Plating (Stasis Chamber)\\n     » Advanced Articulators (Stasis Chamber)",
+   "notes": [
+    "type: was \"The Alien Mastermind\", set to \"Commando\"",
+    "shared label: the text of AlienMastermind is used for AlienMastermind, AlienMastermindPVEGameMode; their own drafts differ in: AlienMastermindPVEGameMode"
+   ],
+   "unverified": [
+    "Mind Control: takes over an enemy unit or Structure",
+    "Teleport",
+    "Teleport Allies"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienMechapede",
+   "ids": [
+    "AlienMechapede"
+   ],
+   "kw_ids": [
+    "AlienMechapede"
+   ],
+   "type_key": "Type:AlienMechapede",
+   "desc_key": "Desc:AlienMechapede",
+   "kind": "unit",
+   "type": "Utility Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Mind Control\\n     » Mind Control: takes control of an enemy unit\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: was \"Mind Control Unit\", set to \"Utility Vehicle\""
+   ],
+   "unverified": [
+    "Mind Control",
+    "Mind Control: takes control of an enemy unit"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienMiniMCVOutpost",
+   "ids": [
+    "AlienMiniMCVOutpost",
+    "AlienMiniMCVOutpostPVEGameMode"
+   ],
+   "kw_ids": [
+    "AlienMiniMCVOutpost",
+    "AlienMiniMCVOutpostPVEGameMode"
+   ],
+   "type_key": "Type:Outpost",
+   "desc_key": "Desc:ALIENOutpost",
+   "kind": "structure",
+   "type": "Support Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Pack Up Explorer\\n     » Provides additional Ground Control\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: was \"Utility Platform. Weaponless\", set to \"Support Structure\""
+   ],
+   "unverified": [
+    "Pack Up Explorer",
+    "Provides additional Ground Control"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienMobileWarpBeacon",
+   "ids": [
+    "AlienMobileWarpBeacon",
+    "AlienMobileWarpBeaconPVEGameMode"
+   ],
+   "kw_ids": [
+    "AlienMobileWarpBeacon",
+    "AlienMobileWarpBeaconPVEGameMode"
+   ],
+   "type_key": "Type:AlienMobileWarpBeacon",
+   "desc_key": "Desc:AlienMobileWarpBeacon",
+   "kind": "unit",
+   "type": "Heavy Utility Walker. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Advanced Wormhole Production (Signal Transmitter)",
+   "notes": [
+    "type: was \"Heavy Utility Walker. Drone Damage Type: CANNON\", set to \"Heavy Utility Walker\"",
+    "damage type and strong vs. read from the spawned units"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienMoneyCrate",
+   "ids": [
+    "AlienMoneyCrate"
+   ],
+   "kw_ids": [
+    "AlienMoneyCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:PlayerMoneyCrate",
+   "kind": "structure",
+   "type": "Support Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Foundry\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Provides resource donations to allies\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: was \"Crate\", set to \"Support Structure\""
+   ],
+   "unverified": [
+    "Provides resource donations to allies"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienMothership",
+   "ids": [
+    "AlienMothership"
+   ],
+   "kw_ids": [
+    "AlienMothership"
+   ],
+   "type_key": "Type:AlienMothership",
+   "desc_key": "Desc:AlienMothership",
+   "kind": "unit",
+   "type": "Superheavy Capital Ship. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Spots targets for Scrin artillery\\nUpgrades:\\n     » Ionizing Hulls (Storm Obelisk)",
+   "notes": [],
+   "unverified": [
+    "Spots targets for Scrin artillery"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienPhaseGenerator",
+   "ids": [
+    "AlienPhaseGenerator"
+   ],
+   "kw_ids": [
+    "AlienPhaseGenerator"
+   ],
+   "type_key": "Type:AlienPhaseGenerator",
+   "desc_key": "Desc:AlienPhaseGenerator",
+   "kind": "structure",
+   "type": "Advanced Base Defense. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Built at: Drone Platform, Foundry\\nPower: -20\\nRequires: Signal Transmitter\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Activate Phase Shield\\n     » Limit: one Phase Generator at a time\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: was \"Advanced Base Defence. Armed with a powerful Phase Shield\", set to \"Advanced Base Defense\""
+   ],
+   "unverified": [
+    "Activate Phase Shield",
+    "Limit: one Phase Generator at a time"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienPhotonCannon",
+   "ids": [
+    "AlienPhotonCannon"
+   ],
+   "kw_ids": [
+    "AlienPhotonCannon"
+   ],
+   "type_key": "Type:AlienPhotonCannon",
+   "desc_key": "Desc:ALIENPhotonCannon",
+   "kind": "structure",
+   "type": "Base Defense. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Built at: None\\nPower: -10\\nRequires: Portal\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Conversion Beam\\n     » Detects Stealth\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)",
+   "notes": [],
+   "unverified": [
+    "Conversion Beam"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienPlanetaryAnnihilator",
+   "ids": [
+    "AlienPlanetaryAnnihilator"
+   ],
+   "kw_ids": [
+    "AlienPlanetaryAnnihilator"
+   ],
+   "type_key": "Type:AlienPlanetaryAnnihilator",
+   "desc_key": "Desc:AlienPlanetaryAnnihilator",
+   "kind": "unit",
+   "type": "Superheavy Walker. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » Leech Beam\\n     » Ichor Radiation: damages enemy Infantry nearby\\n     » Ichor Radiation: heals nearby Tiberium-Based allies\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)",
+   "notes": [
+    "type: was \"Superheavy Walker. Main Damage Type: CANNON\", set to \"Superheavy Walker\""
+   ],
+   "unverified": [
+    "Ichor Radiation: damages enemy Infantry nearby",
+    "Ichor Radiation: heals nearby Tiberium-Based allies",
+    "Leech Beam"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienPlanetaryAssaultCarrier",
+   "ids": [
+    "AlienPlanetaryAssaultCarrier"
+   ],
+   "kw_ids": [
+    "AlienPlanetaryAssaultCarrier"
+   ],
+   "type_key": "Type:AlienPlanetaryAssaultCarrier",
+   "desc_key": "Desc:AlienPlanetaryAssaultCarrier",
+   "kind": "unit",
+   "type": "Heavy Capital Ship. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Heals in Ion Storms\\n     » Create Ion Storm\\nUpgrades:\\n     » Planetary Devastation (Signal Transmitter)\\n     » Traveler Engines (Gravity Stabilizer)\\n     » Ionizing Hulls (Storm Obelisk)",
+   "notes": [
+    "type: was \"Heavy Capital Ship. Drone Damage Type: CANNON\", set to \"Heavy Capital Ship\"",
+    "damage type and strong vs. read from the spawned units"
+   ],
+   "unverified": [
+    "Create Ion Storm",
+    "Heals in Ion Storms"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienPlasmaMissileBattery",
+   "ids": [
+    "AlienPlasmaMissileBattery"
+   ],
+   "kw_ids": [
+    "AlienPlasmaMissileBattery"
+   ],
+   "type_key": "Type:AlienPlasmaMissileBattery",
+   "desc_key": "Desc:ALIENPlasmaMissileBattery",
+   "kind": "structure",
+   "type": "Base Defense. Damage Type: ROCKET\\nStrong vs. Aircraft.",
+   "desc": "Built at: None\\nPower: -8\\nRequires: Nerve Center\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienPortal",
+   "ids": [
+    "AlienPortal",
+    "AlienPortalPVEGameMode"
+   ],
+   "kw_ids": [
+    "AlienPortal",
+    "AlienPortalPVEGameMode"
+   ],
+   "type_key": "Type:AlienPortal",
+   "desc_key": "Desc:ALIENPortal",
+   "kind": "structure",
+   "type": "Production Structure. Damage Type: GUN, CANNON\\nStrong vs. Infantry, Vehicles, Aircraft.",
+   "desc": "Built at: None\\nPower: -7\\nRequires: Ichor Reactor\\nProduces:\\n     » Ravagers\\nResearches:\\n     » None\\nUnlocks:\\n     » Photon Cannon\\n     » Stasis Chamber\\nAbilities:\\n     » None\\nUpgrades:\\n     » Ionizing Atmosphere (Storm Obelisk)\\n     » Advanced Wormhole Production (Signal Transmitter)\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "type: object had no type text, chose \"Production Structure\"",
+    "damage type and strong vs. read from the spawned units",
+    "shared label: the text of AlienPortal is used for AlienPortal, AlienPortalPVEGameMode; their own drafts differ in: AlienPortalPVEGameMode"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienPowerProjector",
+   "ids": [
+    "AlienPowerProjector"
+   ],
+   "kw_ids": [
+    "AlienPowerProjector"
+   ],
+   "type_key": "Type:AlienPowerProjector",
+   "desc_key": "Desc:ALIENPowerProjector",
+   "kind": "structure",
+   "type": "Power Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: +20\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » Buzzer Hive\\n     » Nerve Center\\n     » Portal\\n     » Warp Sphere\\nAbilities:\\n     » Ichor Radiation: damages enemy Infantry nearby\\n     » Ichor Radiation: heals nearby Tiberium-Based allies\\nUpgrades:\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "type: object had no type text, chose \"Power Structure\""
+   ],
+   "unverified": [
+    "Ichor Radiation: damages enemy Infantry nearby",
+    "Ichor Radiation: heals nearby Tiberium-Based allies"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienPowerProjectorPVEGameMode",
+   "ids": [
+    "AlienPowerProjectorPVEGameMode"
+   ],
+   "kw_ids": [
+    "AlienPowerProjectorPVEGameMode"
+   ],
+   "type_key": "Type:AlienPowerProjector",
+   "desc_key": "Desc:ALIENPowerProjectorPVEGameMode",
+   "kind": "structure",
+   "type": "Power Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Drone Platform, Foundry\\nPower: +30\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Ichor Radiation: damages enemy Infantry nearby\\n     » Ichor Radiation: heals nearby Tiberium-Based allies\\nUpgrades:\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "type: object had no type text, chose \"Power Structure\""
+   ],
+   "unverified": [
+    "Ichor Radiation: damages enemy Infantry nearby",
+    "Ichor Radiation: heals nearby Tiberium-Based allies"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienRavager",
+   "ids": [
+    "AlienRavager",
+    "AlienRavagerSquad",
+    "AlienRavagerSquad_Veteran"
+   ],
+   "kw_ids": [
+    "AlienRavager",
+    "AlienRavagerSquad",
+    "AlienRavagerSquad_Veteran"
+   ],
+   "type_key": "Type:AlienRavager",
+   "desc_key": "Desc:AlienRavager",
+   "kind": "unit",
+   "type": "Advanced Infantry. Damage Type: SNIPER\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Ichor Agitation\\n     » Subterranean Move\\n     » Stealthed in Ichor Fields\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Ichor Plating (Stasis Chamber)\\n     » Advanced Articulators (Stasis Chamber)",
+   "notes": [
+    "ability \"Stealthed in Ichor Fields\" is not backed by the object data (kept from the old text, check live)"
+   ],
+   "unverified": [
+    "Ichor Agitation",
+    "Subterranean Move"
+   ],
+   "contradicted": [
+    "Stealthed in Ichor Fields"
+   ]
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienRazorDroneSquad",
+   "ids": [
+    "AlienRazorDroneSquad",
+    "AlienRazorDrones"
+   ],
+   "kw_ids": [
+    "AlienRazorDroneSquad",
+    "AlienRazorDrones"
+   ],
+   "type_key": "Type:AlienRazorDrones",
+   "desc_key": "Desc:AlienRazorDrones",
+   "kind": "unit",
+   "type": "Basic Infantry. Damage Type: ROCKET\\nStrong vs. Vehicles.",
+   "desc": "Abilities:\\n     » Explodes on death\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Ichor Plating (Stasis Chamber)\\n     » Advanced Articulators (Stasis Chamber)",
+   "notes": [
+    "squad: damage, abilities and upgrades read from its member AlienRazorDrones"
+   ],
+   "unverified": [
+    "Explodes on death"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienRazorback",
+   "ids": [
+    "AlienRazorback",
+    "AlienRazorbackDummySpawnerObject",
+    "AlienRazorback_Flying"
+   ],
+   "kw_ids": [
+    "AlienRazorback",
+    "AlienRazorbackDummySpawnerObject",
+    "AlienRazorback_Flying"
+   ],
+   "type_key": "Type:AlienRazorback",
+   "desc_key": "Desc:AlienRazorback",
+   "kind": "unit",
+   "type": "Light Tank. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Activate Flight Mode\\n     » Disable Flight Mode\\n     » Detects Stealth\\n     » Activate/Disable Flight Mode\\nUpgrades:\\n     » Attenuated Forcefields (Nerve Center)\\n     » Planetary Devastation (Signal Transmitter)\\n     » Blue Ichor Agglutination (Technology Assembler)",
+   "notes": [
+    "shared label: the text of AlienRazorback is used for AlienRazorback, AlienRazorbackDummySpawnerObject, AlienRazorback_Flying; their own drafts differ in: AlienRazorbackDummySpawnerObject"
+   ],
+   "unverified": [
+    "Activate Flight Mode",
+    "Activate/Disable Flight Mode",
+    "Disable Flight Mode"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienReactor",
+   "ids": [
+    "AlienReactor"
+   ],
+   "kw_ids": [
+    "AlienReactor"
+   ],
+   "type_key": "Type:AlienTechnologyAssembler",
+   "desc_key": "Desc:ALIENTechnologyAssembler",
+   "kind": "structure",
+   "type": "Advanced Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: -12\\nRequires: Nerve Center\\nProduces:\\n     » None\\nResearches:\\n     » Blue Ichor Agglutination\\n     » Corrosive Ichor Mix\\n     » Ion Shields\\nUnlocks:\\n     » Annihilator Tripod\\n     » Devastator Warship\\n     » Eradicator Hexapod\\n     » Ichor Wraith\\n     » Mastermind\\n     » Mechapede\\n     » Mobile Warp Beacon\\n     » Reaver\\n     » and 7 more\\nAbilities:\\n     » None\\nUpgrades:\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "type: object had no type text, chose \"Advanced Tech Structure\""
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienReaver",
+   "ids": [
+    "AlienReaver"
+   ],
+   "kw_ids": [
+    "AlienReaver"
+   ],
+   "type_key": "Type:AlienReaver",
+   "desc_key": "Desc:AlienReaver",
+   "kind": "unit",
+   "type": "Light Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Teleport\\n     » Toggle Amphibious Mode\\n     » Toggle Ground Mode\\n     » EMP laser: disables Vehicles and Structures\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: was \"Light Support Vehicle. Armed with an EMP Laser\", set to \"Light Vehicle\""
+   ],
+   "unverified": [
+    "EMP laser: disables Vehicles and Structures",
+    "Teleport",
+    "Toggle Amphibious Mode",
+    "Toggle Ground Mode"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienRiftGenerator",
+   "ids": [
+    "AlienRiftGenerator",
+    "AlienRiftGeneratorPVEGameMode"
+   ],
+   "kw_ids": [
+    "AlienRiftGenerator",
+    "AlienRiftGeneratorPVEGameMode"
+   ],
+   "type_key": "Type:AlienRiftGenerator",
+   "desc_key": "Desc:ALIENRiftGenerator",
+   "kind": "structure",
+   "type": "Strategic Structure. Damage Type: GUN, CANNON\\nStrong vs. Infantry, Vehicles, Aircraft.",
+   "desc": "Built at: None\\nPower: -20\\nRequires: Technology Assembler\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Charges the Overlord's Wrath Superweapon\\nUpgrades:\\n     » Ionizing Atmosphere (Storm Obelisk)\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "type: object had no type text, chose \"Strategic Structure\"",
+    "damage type and strong vs. read from the spawned units",
+    "shared label: the text of AlienRiftGenerator is used for AlienRiftGenerator, AlienRiftGeneratorPVEGameMode; their own drafts differ in: AlienRiftGeneratorPVEGameMode"
+   ],
+   "unverified": [
+    "Charges the Overlord's Wrath Superweapon"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienScourgeGunship",
+   "ids": [
+    "AlienScourgeGunship"
+   ],
+   "kw_ids": [
+    "AlienScourgeGunship"
+   ],
+   "type_key": "Type:AlienScourgeGunship",
+   "desc_key": "Desc:AlienScourgeGunship",
+   "kind": "unit",
+   "type": "Assault Aircraft. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\nUpgrades:\\n     » Traveler Engines (Gravity Stabilizer)\\n     » Ionizing Hulls (Storm Obelisk)",
+   "notes": [],
+   "unverified": [
+    "Can heal garrisoned Infantry",
+    "Garrison Infantry"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienSeekerTank",
+   "ids": [
+    "AlienSeekerTank"
+   ],
+   "kw_ids": [
+    "AlienSeekerTank"
+   ],
+   "type_key": "Type:AlienSeekerTank",
+   "desc_key": "Desc:AlienSeekerTank",
+   "kind": "unit",
+   "type": "Light Tank. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Toggle Amphibious Mode\\n     » Toggle Ground Mode\\n     » Detects Stealth\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Attenuated Forcefields (Nerve Center)",
+   "notes": [],
+   "unverified": [
+    "Toggle Amphibious Mode",
+    "Toggle Ground Mode"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienShockTrooper",
+   "ids": [
+    "AlienShockTrooper",
+    "AlienShockTrooperSquad",
+    "AlienShockTrooperSquad_Veteran"
+   ],
+   "kw_ids": [
+    "AlienShockTrooper",
+    "AlienShockTrooperSquad",
+    "AlienShockTrooperSquad_Veteran"
+   ],
+   "type_key": "Type:AlienShockTrooper",
+   "desc_key": "Desc:AlienShockTrooper",
+   "kind": "unit",
+   "type": "Advanced Infantry. Damage Type: ROCKET\\nStrong vs. Vehicles.",
+   "desc": "Abilities:\\n     » Teleport\\n     » Charge Defenses (1 Squad)\\nUpgrades:\\n     » Shock Pods (Nerve Center)\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Ichor Plating (Stasis Chamber)\\n     » Advanced Articulators (Stasis Chamber)",
+   "notes": [],
+   "unverified": [
+    "Charge Defenses (1 Squad)",
+    "Teleport"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienSignalTransmitter",
+   "ids": [
+    "AlienSignalTransmitter"
+   ],
+   "kw_ids": [
+    "AlienSignalTransmitter"
+   ],
+   "type_key": "Type:AlienSignalTransmitter",
+   "desc_key": "Desc:ALIENSignalTransmitter",
+   "kind": "structure",
+   "type": "Advanced Tech Structure. Damage Type: GUN, CANNON\\nStrong vs. Infantry, Vehicles, Aircraft.",
+   "desc": "Built at: None\\nPower: -15\\nRequires: Technology Assembler\\nProduces:\\n     » None\\nResearches:\\n     » Advanced Wormhole Production\\n     » Overlord's Blessing\\n     » Planetary Devastation\\nUnlocks:\\n     » Conqueror Battleship\\n     » Control Node\\n     » Phantasm\\n     » Phase Generator\\n     » Planetary Assault Carrier\\n     » Shard Walker\\nAbilities:\\n     » None\\nUpgrades:\\n     » Ionizing Atmosphere (Storm Obelisk)\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "damage type and strong vs. read from the spawned units"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienSporePod",
+   "ids": [
+    "AlienSporePod"
+   ],
+   "kw_ids": [
+    "AlienSporePod"
+   ],
+   "type_key": "Type:AlienTerraNexus",
+   "desc_key": "Desc:FSC_AlienSporePodIncome",
+   "kind": "structure",
+   "type": "Advanced Resource Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: -5\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Accelerates Tiberium growth\\n     » Generates $80 per second ($160 with Blessing)\\nUpgrades:\\n     » Overlord's Blessing (Signal Transmitter)",
+   "notes": [],
+   "unverified": [
+    "Accelerates Tiberium growth",
+    "Generates $80 per second ($160 with Blessing)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienStatisChamber",
+   "ids": [
+    "AlienStatisChamber"
+   ],
+   "kw_ids": [
+    "AlienStatisChamber"
+   ],
+   "type_key": "Type:AlienStasisChamber",
+   "desc_key": "Desc:ALIENStasisChamber",
+   "kind": "structure",
+   "type": "Advanced Production Structure. Damage Type: GUN, CANNON\\nStrong vs. Infantry, Vehicles, Aircraft.",
+   "desc": "Built at: None\\nPower: -8\\nRequires: Portal\\nProduces:\\n     » None\\nResearches:\\n     » Advanced Articulators\\n     » Ichor Plating\\n     » Overlord's Calling\\nUnlocks:\\n     » Cultists\\n     » Mastermind\\n     » Ravagers\\n     » Seismic Troopers\\n     » Shock Troopers\\nAbilities:\\n     » Replenishes nearby Scrin Infantry\\nUpgrades:\\n     » Ionizing Atmosphere (Storm Obelisk)\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "type: object had no type text, chose \"Advanced Production Structure\"",
+    "damage type and strong vs. read from the spawned units"
+   ],
+   "unverified": [
+    "Replenishes nearby Scrin Infantry"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienStingray",
+   "ids": [
+    "AlienStingray"
+   ],
+   "kw_ids": [
+    "AlienStingray"
+   ],
+   "type_key": "Type:AlienStingray",
+   "desc_key": "Desc:AlienStingray",
+   "kind": "unit",
+   "type": "Light Tank. Damage Type: ROCKET\\nStrong vs. Aircraft.",
+   "desc": "Abilities:\\n     » Charge Defenses\\n     » Toggle Amphibious Mode\\n     » Toggle Ground Mode\\n     » Detects Stealth\\n     » Destroys incoming missiles and plasma discs\\nUpgrades:\\n     » Retribution Storm (Storm Obelisk)\\n     » Attenuated Forcefields (Nerve Center)",
+   "notes": [],
+   "unverified": [
+    "Charge Defenses",
+    "Destroys incoming missiles and plasma discs",
+    "Toggle Amphibious Mode",
+    "Toggle Ground Mode"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienStormColumn",
+   "ids": [
+    "AlienStormColumn"
+   ],
+   "kw_ids": [
+    "AlienStormColumn"
+   ],
+   "type_key": "Type:AlienStormColumn",
+   "desc_key": "Desc:ALIENStormColumn",
+   "kind": "structure",
+   "type": "Advanced Base Defense. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Built at: None\\nPower: -15\\nRequires: Technology Assembler\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\n     » Summons an Ion Storm\\n     » Charged by Shock Troopers or Stingrays\\nUpgrades:\\n     » EMP Storm (Storm Obelisk)",
+   "notes": [
+    "damage type and strong vs. read from the spawned units"
+   ],
+   "unverified": [
+    "Charged by Shock Troopers or Stingrays",
+    "Summons an Ion Storm"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienStormObelisk",
+   "ids": [
+    "AlienStormObelisk"
+   ],
+   "kw_ids": [
+    "AlienStormObelisk"
+   ],
+   "type_key": "Type:AlienStormObelisk",
+   "desc_key": "Desc:AlienStormObelisk",
+   "kind": "structure",
+   "type": "Advanced Tech Structure. Damage Type: GUN, CANNON\\nStrong vs. Infantry, Vehicles, Aircraft.",
+   "desc": "Built at: Drone Platform, Foundry\\nPower: -15\\nRequires: Technology Assembler\\nProduces:\\n     » None\\nResearches:\\n     » EMP Storm\\n     » Ionizing Atmosphere\\n     » Ionizing Hulls\\n     » Retribution Storm\\nUnlocks:\\n     » Planetary Annihilator\\nAbilities:\\n     » Summons an Ion Storm\\nUpgrades:\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "damage type and strong vs. read from the spawned units"
+   ],
+   "unverified": [
+    "Summons an Ion Storm"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienStormrider",
+   "ids": [
+    "AlienStormrider"
+   ],
+   "kw_ids": [
+    "AlienStormrider"
+   ],
+   "type_key": "Type:AlienStormrider",
+   "desc_key": "Desc:AlienStormrider",
+   "kind": "unit",
+   "type": "Basic Aircraft. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Heals in Ion Storms\\nUpgrades:\\n     » Shock Pods (Nerve Center)\\n     » EMP Storm (Storm Obelisk)\\n     » Retribution Storm (Storm Obelisk)\\n     » Attenuated Forcefields (Nerve Center)\\n     » Ionizing Hulls (Storm Obelisk)",
+   "notes": [],
+   "unverified": [
+    "Heals in Ion Storms"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienTiberiumTower",
+   "ids": [
+    "AlienTiberiumTower",
+    "AlienTiberiumTowerPVEGameMode"
+   ],
+   "kw_ids": [
+    "AlienTiberiumTower",
+    "AlienTiberiumTowerPVEGameMode"
+   ],
+   "type_key": "Type:AlienTiberiumTower",
+   "desc_key": "Desc:ALIENTiberiumTower",
+   "kind": "structure",
+   "type": "Resource Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: -15\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » Ichor Harvester\\n     » Nerve Center\\n     » Warp Sphere\\nAbilities:\\n     » Ichor Radiation: damages enemy Infantry nearby\\n     » Ichor Radiation: heals nearby Tiberium-Based allies\\n     » Comes with an Ichor Harvester\\n     » Processes and stores Ichor\\nUpgrades:\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "type: object had no type text, chose \"Resource Structure\"",
+    "shared label: the text of AlienTiberiumTower is used for AlienTiberiumTower, AlienTiberiumTowerPVEGameMode; their own drafts differ in: AlienTiberiumTowerPVEGameMode"
+   ],
+   "unverified": [
+    "Comes with an Ichor Harvester",
+    "Ichor Radiation: damages enemy Infantry nearby",
+    "Ichor Radiation: heals nearby Tiberium-Based allies",
+    "Processes and stores Ichor"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienWallHub",
+   "ids": [
+    "AlienWallHub"
+   ],
+   "kw_ids": [
+    "AlienWallHub"
+   ],
+   "type_key": "Type:GenericWallHub",
+   "desc_key": "Desc:GenericWallHub",
+   "kind": "structure",
+   "type": "Base Defense. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Enables wall construction\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Enables wall construction"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienWallSegment",
+   "ids": [
+    "AlienWallSegment"
+   ],
+   "kw_ids": [
+    "AlienWallSegment"
+   ],
+   "type_key": "Type:GenericWallSegment",
+   "desc_key": "",
+   "kind": "structure",
+   "type": "Base Defense. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienWarpBeacon",
+   "ids": [
+    "AlienWarpBeacon",
+    "AlienWarpBeaconPVEGameMode"
+   ],
+   "kw_ids": [
+    "AlienWarpBeacon",
+    "AlienWarpBeaconPVEGameMode"
+   ],
+   "type_key": "Type:AlienWarpBeacon",
+   "desc_key": "Desc:ALIENWarpBeacon",
+   "kind": "structure",
+   "type": "Advanced Production Structure. Damage Type: GUN, CANNON\\nStrong vs. Infantry, Vehicles, Aircraft.",
+   "desc": "Built at: None\\nPower: -8\\nRequires: Nerve Center\\nProduces:\\n     » Conqueror Battleship\\n     » Razorback\\nResearches:\\n     » Traveler Engines\\nUnlocks:\\n     » None\\nAbilities:\\n     » Summons an Ion Storm\\nUpgrades:\\n     » Advanced Wormhole Production (Signal Transmitter)\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "type: object had no type text, chose \"Advanced Production Structure\"",
+    "damage type and strong vs. read from the spawned units",
+    "shared label: the text of AlienWarpBeacon is used for AlienWarpBeacon, AlienWarpBeaconPVEGameMode; their own drafts differ in: AlienWarpBeaconPVEGameMode"
+   ],
+   "unverified": [
+    "Summons an Ion Storm"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienWarpChasm",
+   "ids": [
+    "AlienWarpChasm",
+    "AlienWarpChasmPVEGameMode"
+   ],
+   "kw_ids": [
+    "AlienWarpChasm",
+    "AlienWarpChasmPVEGameMode"
+   ],
+   "type_key": "Type:AlienWarpChasm",
+   "desc_key": "Desc:AlienWarpChasm",
+   "kind": "structure",
+   "type": "Advanced Production Structure. Damage Type: GUN, CANNON\\nStrong vs. Infantry, Vehicles, Aircraft.",
+   "desc": "Built at: Drone Platform, Foundry\\nPower: -10\\nRequires: Technology Assembler\\nProduces:\\n     » Eradicator Hexapod\\n     » Ichor Contaminator\\n     » Mechapede\\n     » Mobile Warp Beacon\\n     » Phantasm\\n     » Planetary Annihilator\\n     » Razorback\\n     » Shard Walker\\n     » and 1 more\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » None\\nUpgrades:\\n     » Ionizing Atmosphere (Storm Obelisk)\\n     » Advanced Wormhole Production (Signal Transmitter)\\n     » Ion Shields (Technology Assembler)",
+   "notes": [
+    "damage type and strong vs. read from the spawned units",
+    "shared label: the text of AlienWarpChasm is used for AlienWarpChasm, AlienWarpChasmPVEGameMode; their own drafts differ in: AlienWarpChasmPVEGameMode"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienWraith",
+   "ids": [
+    "AlienWraith"
+   ],
+   "kw_ids": [
+    "AlienWraith"
+   ],
+   "type_key": "Type:AlienWraith",
+   "desc_key": "Desc:AlienWraith",
+   "kind": "unit",
+   "type": "Basic Aircraft. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Heals in Ion Storms\\n     » Weapon can spawn Visceroids\\n     » Weapon slows enemy Treaded Vehicles, Walkers\\n     » Weapon heals Tiberium-Based allies\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Attenuated Forcefields (Nerve Center)\\n     » Ionizing Hulls (Storm Obelisk)",
+   "notes": [],
+   "unverified": [
+    "Heals in Ion Storms",
+    "Weapon can spawn Visceroids",
+    "Weapon heals Tiberium-Based allies",
+    "Weapon slows enemy Treaded Vehicles, Walkers"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "Alien_ControlNode",
+   "ids": [
+    "Alien_ControlNode"
+   ],
+   "kw_ids": [
+    "Alien_ControlNode"
+   ],
+   "type_key": "Type:AlienControlNode",
+   "desc_key": "Desc:AlienControlNode",
+   "kind": "structure",
+   "type": "Strategic Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Drone Platform\\nPower: -40\\nRequires: Signal Transmitter\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Global Stealth Scan\\n     » Removes the shroud and Reveals the whole map\\nUpgrades:\\n     » Ion Shields (Technology Assembler)",
+   "notes": [],
+   "unverified": [
+    "Global Stealth Scan",
+    "Removes the shroud and Reveals the whole map"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_AlienDemeterTank",
+   "ids": [
+    "FSC_AlienDemeterTank"
+   ],
+   "kw_ids": [
+    "FSC_AlienDemeterTank"
+   ],
+   "type_key": "Type:FSC_AlienDemeterTank",
+   "desc_key": "Desc:FSC_AlienDemeterTank",
+   "kind": "unit",
+   "type": "Heavy Tank. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Attenuated Forcefields (Nerve Center)",
+   "notes": [
+    "type: object had no type text, chose \"Heavy Tank\""
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_AlienDominatorRavager",
+   "ids": [
+    "FSC_AlienDominatorRavager"
+   ],
+   "kw_ids": [
+    "FSC_AlienDominatorRavager"
+   ],
+   "type_key": "Type:FSC_AlienDominatorRavager",
+   "desc_key": "Desc:FSC_AlienDominatorRavager",
+   "kind": "unit",
+   "type": "Heavy Walker. Damage Type: LASER\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [
+    "type: object had no type text, chose \"Heavy Walker\""
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_AlienPhantasm",
+   "ids": [
+    "FSC_AlienPhantasm"
+   ],
+   "kw_ids": [
+    "FSC_AlienPhantasm"
+   ],
+   "type_key": "TYPE:FSC_AlienPhantasm",
+   "desc_key": "Desc:FSC_AlienPhantasm",
+   "kind": "unit",
+   "type": "Hovercraft. Damage Type: LASER\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Planetary Devastation (Signal Transmitter)\\n     » EMP Storm (Storm Obelisk)",
+   "notes": [
+    "type: was \"Heavy Hover Tank\", set to \"Hovercraft\"",
+    "damage type LASER set by hand from the weapon name (gravity laser emitter) and the old text; laser nugget damage not readable"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "ALIEN",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_AlienShardWalker",
+   "ids": [
+    "FSC_AlienShardWalker"
+   ],
+   "kw_ids": [
+    "FSC_AlienShardWalker"
+   ],
+   "type_key": "Type:FSC_AlienShardWalker",
+   "desc_key": "Desc:FSC_AlienShardWalker",
+   "kind": "unit",
+   "type": "Light Walker. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Blue Ichor Agglutination (Technology Assembler)\\n     » Attenuated Forcefields (Nerve Center)",
+   "notes": [
+    "type: was \"Anti-Infantry Walker\", set to \"Light Walker\""
+   ],
+   "unverified": [],
+   "contradicted": []
+  }
+ ]
+}

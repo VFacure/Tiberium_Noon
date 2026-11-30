@@ -1,0 +1,64 @@
+{
+  "build": "compile-112-004",
+  "passed": true,
+  "new_native_overrides": [
+    "AttributeModifier:FSC_PurifierInfantryLeadership",
+    "GameObject:GDICDMTower",
+    "GameObject:GDICDMTower2",
+    "GameObject:NODCDMTower",
+    "GameObject:NODCDMTower2",
+    "LogicCommandSet:GDIDropshipBayCommandSet",
+    "LogicCommandSet:NODDropshipBayCommandSet",
+    "WeaponTemplate:GDITitanCannon",
+    "WeaponTemplate:GDITitanForceFireDummyWeapon",
+    "WeaponTemplate:GDITitanRailCannon",
+    "WeaponTemplate:GDITitanRailCannonAccelerated",
+    "WeaponTemplate:GDITitanRailCannonAccelerated_Dummy",
+    "WeaponTemplate:GDITitanRailCannon_Dummy",
+    "WeaponTemplate:GDITitanSonicCannon",
+    "WeaponTemplate:GDITitanSonicCannon_Dummy"
+  ],
+  "moves": {
+    "GDI": [
+      "GDIRhino",
+      "GDIThunderhead"
+    ],
+    "NOD": [
+      "NODIndra",
+      "NODUnderminer"
+    ]
+  },
+  "unit_variants_checked": [
+    "FSC_GDIRhino",
+    "FSC_GDIRhino_Veteran",
+    "FSC_GDIRhino_Heroic",
+    "FSC_GDIRhino_Elite",
+    "FSC_GDIThunderhead_Heroic",
+    "FSC_GDIThunderhead_Veteran",
+    "FSC_GDIThunderhead_Elite",
+    "FSC_GDIThunderhead",
+    "FSC_NODIndra",
+    "FSC_NODUnderminer"
+  ],
+  "uplink_names": {
+    "GDIInfantry": "Orbital Command Uplink (Defensive)",
+    "GDIVehicle": "Orbital Command Uplink (Offensive)",
+    "GDIAircraft": "Orbital Command Uplink (Support)",
+    "NODInfantry": "Subterranean Operations Uplink (Defensive)",
+    "NODVehicle": "Subterranean Operations Uplink (Offensive)",
+    "NODAircraft": "Subterranean Operations Uplink (Support)"
+  },
+  "normal_infantry_producers_preserved": true,
+  "moved_vehicles_excluded_from_vehicle_factories": true,
+  "dropship_infantry_producers": [
+    "GDICDMTower2",
+    "GDICDMTower",
+    "NODCDMTower",
+    "NODCDMTower2"
+  ],
+  "campaign_paths": 43,
+  "mission_local_queues_checked": 42,
+  "mission_local_menus_checked": 18,
+  "unrelated_compiled_payloads_and_references_unchanged": true,
+  "live_tested": false
+}

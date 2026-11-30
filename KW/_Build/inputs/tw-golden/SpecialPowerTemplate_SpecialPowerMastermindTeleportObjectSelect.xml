@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPowerMastermindTeleportObjectSelect" TargetType="LOCATION" Flags="NEEDS_OBJECT_FILTER NO_FORBIDDEN_MODEL_STATES LIMIT_DISTANCE TARGET_NEEDS_OBJECT_STATUS IGNORE_SELF_IN_NEEDED_OBJECT_FILTER" ReloadTime="0s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="50" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="USER_50 LOCOMOTOR_NORMAL_UPGRADED" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="AIRBORNE_TARGET IN_STASIS OUT_OF_PHASE INSIDE_GARRISON POWERED_DOWN_EMP" MaxCastRange="999999" MinCastRange="0" ForbiddenObjectRange="0" EvaEventToPlayWhenSelectingTarget="SelectSpecialPowerTarget" NameOfVoiceNameToUseAsInitiateIntendToDoVoice="CA84DAC5" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="False">
+    <ObjectFilter Rule="ANY" Relationship="ALLIES" Alignment="NONE" Include="INFANTRY VEHICLE" Exclude="HUGE_VEHICLE">
+      <ExcludeThing>GDIArmadilloDeployed</ExcludeThing>
+      <ExcludeThing>GDIOrcaBattleFortressDeployed</ExcludeThing>
+      <ExcludeThing>NODReckonerDeployed</ExcludeThing>
+      <ExcludeThing>NODPhantomDeployed</ExcludeThing>
+      <ExcludeThing>AlienBuzzers_Slaved</ExcludeThing>
+    </ObjectFilter>
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+  </SpecialPowerTemplate>
+</AssetDeclaration>

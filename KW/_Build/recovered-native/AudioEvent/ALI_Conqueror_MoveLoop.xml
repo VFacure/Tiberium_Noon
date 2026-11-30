@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="ALI_Conqueror_MoveLoop"
+		Volume="100%"
+		VolumeShift="-5%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="LOOP FADE_ON_KILL FADE_ON_START"
+		MinRange="100"
+		MaxRange="300"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<Sound
+			Weight="1000">AUVeh_L_moveLoopa</Sound>
+		<Sound
+			Weight="1000">AUVeh_L_moveLoopb</Sound>
+		<Sound
+			Weight="1000">AUVeh_L_moveLoopc</Sound>
+		<Sound
+			Weight="1000">AUVeh_L_moveLoopd</Sound>
+		<Sound
+			Weight="1000">AUVeh_L_moveLoope</Sound>
+		<Sound
+			Weight="1000">AUVeh_L_moveLoopf</Sound>
+		<Sound
+			Weight="1000">AUVeh_L_moveLoopg</Sound>
+	</AudioEvent>
+</AssetDeclaration>

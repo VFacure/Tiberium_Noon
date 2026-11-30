@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_CloakingField" TargetType="LOCATION" Flags="NO_FORBIDDEN_OBJECTS WATER_OK TARGET_NEEDS_OBJECT_STATUS SHARED_SYNC IS_PLAYER_POWER IGNORE_MAP_EXTENTS" ReloadTime="120s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="100" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="IN_STASIS OUT_OF_PHASE" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="100" EvaEventToPlayWhenSelectingTarget="SelectUnit" RestrictionType="UNRESTRICTED" Money="-3000" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="True">
+    <ObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <ForbiddenObjectFilter Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="">
+      <IncludeThing>AlienCrystalShield</IncludeThing>
+    </ForbiddenObjectFilter>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_AlienEradicatorManipulateObject" TargetType="OBJECT" Flags="NEEDS_OBJECT_FILTER TARGET_NEEDS_OBJECT_STATUS" ReloadTime="60s" InitiateSound="ALI_MasterMind_ManipulateStart" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="0" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="UNATTACKABLE" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="0" NameOfVoiceNameToUseAsInitiateIntendToDoVoice="1D616110" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="False">
+    <ObjectFilter Rule="ANY" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="INFANTRY AIRCRAFT VEHICLE" Exclude="HUGE_VEHICLE">
+      <ExcludeThing>MultiplayerBeacon</ExcludeThing>
+      <ExcludeThing>AlienMultiplayerBeacon</ExcludeThing>
+      <ExcludeThing>Viceroid</ExcludeThing>
+      <ExcludeThing>MutantGhostStalker</ExcludeThing>
+      <ExcludeThing>GDICommando</ExcludeThing>
+      <ExcludeThing>GDICommando_EA</ExcludeThing>
+      <ExcludeThing>NODCommando</ExcludeThing>
+      <ExcludeThing>NODCyborgCommando</ExcludeThing>
+      <ExcludeThing>NODTerrorDrone</ExcludeThing>
+      <ExcludeThing>AlienBuzzers_Slaved</ExcludeThing>
+      <ExcludeThing>AlienMastermind</ExcludeThing>
+      <ExcludeThing>AlienCultist</ExcludeThing>
+      <ExcludeThing>AlienCultistSquad</ExcludeThing>
+      <ExcludeThing>AlienMechapede</ExcludeThing>
+    </ObjectFilter>
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+  </SpecialPowerTemplate>
+</AssetDeclaration>

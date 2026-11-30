@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <FXParticleSystemTemplate id="FSC_TibCoreMissileHitShardsRed" Priority="VERY_LOW_OR_ABOVE" Shader="W3D_ALPHA" Type="DRAWABLE" ParticleTexture="" Drawable="W3DMesh:EXTIBCLUSTER" SlaveSystem="" PerParticleAttachedSystem="" SystemLifetime="2" SortLevel="1" EmitterSound="" IsOneShot="False" IsGroundAligned="False" IsEmitAboveGroundOnly="False" IsParticleUpTowardsEmitter="False" UseMaximumHeight="False">
+    <SlavePosOffset x="0" y="0" z="0" />
+    <Lifetime Type="UNIFORM" Low="20" High="30" />
+    <Size Type="UNIFORM" Low="0.3" High="0.7" />
+    <StartSizeRate Type="CONSTANT" Low="0" High="0" />
+    <BurstDelay Type="CONSTANT" Low="0" High="0" />
+    <BurstCount Type="UNIFORM" Low="2" High="2" />
+    <InitialDelay Type="CONSTANT" Low="0" High="0" />
+    <Alphas>
+      <Alpha Type="UNIFORM" Low="1" High="1" RelativeAge="0%" Frame="1" />
+      <Alpha Type="UNIFORM" Low="1" High="1" RelativeAge="50%" Frame="2" />
+      <Alpha Type="UNIFORM" Low="1" High="1" RelativeAge="100%" Frame="3" />
+    </Alphas>
+    <Colors HouseColorSaturation="1" UseHouseColor="False">
+      <Color RelativeAge="0%" Frame="1">
+        <Color r="0.6" g="0.1" b="0.1" />
+      </Color>
+      <Color RelativeAge="50%" Frame="2">
+        <Color r="0.5" g="0.05" b="0.05" />
+      </Color>
+      <Color RelativeAge="100%" Frame="3">
+        <Color r="0.3" g="0" b="0" />
+      </Color>
+      <ColorScale Type="CONSTANT" Low="0" High="0" />
+    </Colors>
+    <Physics>
+      <Default Gravity="-0.5" Swirly="False" ParticlesAttachToBone="False">
+        <VelocityDamping Type="UNIFORM" Low="0.95" High="0.95" />
+        <DriftVelocity x="0" y="0" z="0" />
+      </Default>
+    </Physics>
+    <Draw>
+      <RenderObject SinkRate="0" MultiRenderObjects="False" SinkOnTerrainCollision="False">
+        <ObjectSet RenderGroup="" NumObjects="0" Percent="0%" Shader="W3D_DIFFUSE" />
+        <ObjectSet RenderGroup="" NumObjects="0" Percent="0%" Shader="W3D_DIFFUSE" />
+        <ObjectSet RenderGroup="" NumObjects="0" Percent="0%" Shader="W3D_DIFFUSE" />
+      </RenderObject>
+    </Draw>
+    <Volume>
+      <Point IsHollow="False" />
+    </Volume>
+    <Velocity>
+      <Ortho>
+        <Position>
+          <x Type="UNIFORM" Low="-2" High="2" />
+          <y Type="UNIFORM" Low="-2" High="2" />
+          <z Type="UNIFORM" Low="6" High="10" />
+        </Position>
+      </Ortho>
+    </Velocity>
+    <Event />
+    <Update>
+      <RenderObject Rotation="ROTATE_Y">
+        <AngleZ Type="UNIFORM" Low="0" High="7" />
+        <AngularRateZ Type="UNIFORM" Low="-0.2" High="0.2" />
+        <AngularDamping Type="UNIFORM" Low="0.9" High="1" />
+        <StartSize>
+          <x Type="UNIFORM" Low="0.05" High="0.2" />
+          <y Type="UNIFORM" Low="0.05" High="0.2" />
+          <z Type="UNIFORM" Low="0.05" High="0.2" />
+        </StartSize>
+        <SizeRate>
+          <x Type="UNIFORM" Low="0" High="0" />
+          <y Type="UNIFORM" Low="0" High="0" />
+          <z Type="UNIFORM" Low="0" High="0" />
+        </SizeRate>
+        <SizeDamping>
+          <x Type="UNIFORM" Low="0.5" High="0.5" />
+          <y Type="UNIFORM" Low="0.5" High="0.5" />
+          <z Type="UNIFORM" Low="0.5" High="0.5" />
+        </SizeDamping>
+      </RenderObject>
+    </Update>
+  </FXParticleSystemTemplate>
+</AssetDeclaration>

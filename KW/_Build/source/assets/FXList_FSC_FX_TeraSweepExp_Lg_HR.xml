@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <FXList id="FSC_FX_TeraSweepExp_Lg_HR" CullTracking="0s" CullTrackingMin="0" CullTrackingMax="0" PlayEvenIfShrouded="False" Tailorable="False">
+    <NuggetList>
+      <Sound RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Value="GDI_Marv_CannonProjectileImpacts" />
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TeraDistortRingA_Lg" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="5" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_TeraRingA_Lg_HR" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="5" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_TeraGlowRingA_Lg_HR" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="5" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_TeraGlowRadialEcho_Lg_HR" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="False" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="5" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_TeraGlowRadial2Echo_Lg_HR" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="False" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="5" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_TeraRingBEcho_Lg_HR" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="5" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_TeraSparkRingA_Lg_HR" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="5" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+    </NuggetList>
+  </FXList>
+</AssetDeclaration>

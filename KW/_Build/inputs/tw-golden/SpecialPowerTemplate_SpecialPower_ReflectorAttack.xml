@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_ReflectorAttack" TargetType="OBJECT" Flags="NEEDS_OBJECT_FILTER LIMIT_DISTANCE FIND_REACHABLE_TARGETS" ReloadTime="0s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="0" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="50000" MinCastRange="100" ForbiddenObjectRange="0" NameOfVoiceNameToUseAsInitiateIntendToDoVoice="069F5EEF" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="450" WaypointModeTerminal="True">
+    <ObjectFilter Rule="ALL" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="" Exclude="" />
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <GameDependency RequiredModelConditionsAny="" ForbiddenModelConditions="" RequiredObjectStatusAny="">
+      <ObjectFilter Rule="NONE" Relationship="ALLIES" Alignment="NONE" Include="" Exclude="">
+        <IncludeThing>NODVenom</IncludeThing>
+      </ObjectFilter>
+    </GameDependency>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

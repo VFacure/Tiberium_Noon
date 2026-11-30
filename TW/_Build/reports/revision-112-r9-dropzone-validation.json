@@ -1,0 +1,59 @@
+{
+  "build": "compile-112-056",
+  "checks": [
+    {
+      "check": "only the 19 intended assets differ from 055",
+      "passed": true,
+      "detail": "19 differ"
+    },
+    {
+      "check": "no asset removed or added",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "NODDropZone and NODDropZonePVEGameMode objects stay in the stream (campaign scripts, saves)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "every command set loses exactly one command (the Drop Zone build) and gains none",
+      "passed": true,
+      "detail": "{\"LogicCommandSet:FSC_Consumed_NODConstructionYardCommandSet\": {\"removed\": [\"7d464170:08814bc6\"], \"added\": [], \"before\": 32, \"after\": 31}, \"LogicCommandSet:NODConstructionYardCommandSet\": {\"removed\": [\"7d464170:08814bc6\"], \"added\": [], \"before\": 32, \"after\": 31}, \"LogicCommandSet:NODConstructionYardPVEGameModeCommandSet\": {\"removed\": [\"LogicCommand:Command_NOD_BuildDropZonePVEGameMode\"], \"added\": [], \"before\": 32, \"after\": 31}, \"LogicCommandSet:NODCraneCommandSet\": {\"removed\": [\"7d464170:08814bc6\"], \"added\": [], \"before\": 28, \"after\": 27}, \"LogicCommandSet:NODCranePVEGameModeCommandSet\": {\"removed\": [\"LogicCommand:Command_NOD_BuildDropZonePVEGameMode\"], \"added\": [], \"before\": 28, \"after\": 27}}"
+    },
+    {
+      "check": "yard sets: the Drop Zone slot (4) now holds Command_FR_OpeningCrawlerNOD, and it no longer ends the list",
+      "passed": true,
+      "detail": "{'LogicCommandSet:NODConstructionYardCommandSet': ['7d464170:739e5a5b', '7d464170:b13eb997', '7d464170:7b8c3ac5', 'LogicCommand:Command_FR_OpeningCrawlerNOD', '7d464170:50eca503', '7d464170:e1c6325b'], 'LogicCommandSet:NODConstructionYardPVEGameModeCommandSet': ['LogicCommand:Command_NOD_BuildPowerPlantPVEGameMode', 'LogicCommand:Command_NOD_BuildRefineryPVEGameMode', 'LogicCommand:Command_NOD_BuildBarracksPVEGameMode', 'LogicCommand:Command_FR_OpeningCrawlerNOD', '7d464170:50eca503', '7d464170:e1c6325b']}"
+    },
+    {
+      "check": "yard sets: every other command keeps its order (slots 1-3 and 5 onward unchanged, minus the two moved commands)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "crane / consumed sets: same order as before with only the Drop Zone entry gone",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all 16 Nod AI opening plans: every Drop Zone order became a Warmech Facility order, none left",
+      "passed": true,
+      "detail": "42 orders converted"
+    },
+    {
+      "check": "the AI opening-crawler dispatch is still ordered by the openings",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "archive entries other than data/mod.* and data/mod_l.* identical to 055 (incl. 43 campaign maps)",
+      "passed": true,
+      "detail": "['data/mod.bin', 'data/mod.imp', 'data/mod.manifest', 'data/mod_l.manifest']"
+    }
+  ],
+  "passed": true,
+  "failed": [],
+  "archive_sha256": "5e1f89ab4c1209507b2c6292b100034b94224a1a4ffc5eeab73e5b6c73ac0c7b",
+  "runtime_tested": false
+}

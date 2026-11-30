@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <GameObject id="FSC_EmergencyRequisitionsProviderAlien" Side="Neutral" EditorSorting="SYSTEM" KindOf="IMMOBILE UNATTACKABLE NO_COLLIDE NOT_AUTOACQUIRABLE IGNORE_FOR_VICTORY" CommandPoints="0">
+    <Behaviors>
+      <OCLSpecialPower id="ModuleTag_EmergencySupplies" SpecialPowerTemplate="SpecialPower_FSC_EmergencyRequisitionsAlien" OCL="OCL_FSC_EmergencyRequisitionsAlien" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <GrantUpgradeCreate id="ModuleTag_ProviderPresent" UpgradeToGrant="Upgrade_FSC_SupplyProviderCreated" />
+      <ReplaceSelfUpgrade id="ModuleTag_FSC_RetireStartingFunds" NewObjectUnpackTime="0s" DisabledDuringUnpack="False">
+        <TriggeredBy>Upgrade_FSC_StartingFundsRetire</TriggeredBy>
+        <ReplacementTemplate>FSC_FreeCrawlerSpent</ReplacementTemplate>
+      </ReplaceSelfUpgrade>
+    </Behaviors>
+    <Body>
+      <HighlanderBody id="ModuleTag_Body" MaxHealth="1" />
+    </Body>
+    <AI>
+      <AIUpdate id="ModuleTag_AI" AutoAcquireEnemiesWhenIdle="NO" />
+    </AI>
+    <VisionInfo VisionRange="0" ShroudClearingRange="0" />
+  </GameObject>
+</AssetDeclaration>

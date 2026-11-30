@@ -1,0 +1,1282 @@
+{
+  "build": "compile-112-052",
+  "unique_buildables": 34,
+  "additional_unique_montauk_summons": [
+    "NODDevilsTongue",
+    "NODRaiderTank_EP1"
+  ],
+  "crawler_count": 6,
+  "crawlers": [
+    {
+      "crawler": "GDIOffensiveCrawler",
+      "spawn_structure": "GDISpaceCommandUplink",
+      "price": 4500,
+      "weapon_forms": [
+        "FSC_GDIOffensiveCrawler",
+        "FSC_GDIOffensiveCrawler_Deployed"
+      ]
+    },
+    {
+      "crawler": "GDIDefensiveCrawler",
+      "spawn_structure": "GDISpaceCommandUplink",
+      "price": 4500,
+      "weapon_forms": [
+        "FSC_GDIDefensiveCrawler_Deployed"
+      ]
+    },
+    {
+      "crawler": "GDISupportCrawler",
+      "spawn_structure": "GDISpaceCommandUplink",
+      "price": 4500,
+      "weapon_forms": [
+        "FSC_GDISupportCrawler",
+        "FSC_GDISupportCrawler_StructureAircraft"
+      ]
+    },
+    {
+      "crawler": "NODOffensiveCrawler",
+      "spawn_structure": "NODTiberiumLiquidationFacility",
+      "price": 4500,
+      "weapon_forms": [
+        "FSC_NODOffensiveCrawler",
+        "FSC_NODOffensiveCrawler_Deployed"
+      ]
+    },
+    {
+      "crawler": "NODDefensiveCrawler",
+      "spawn_structure": "NODTiberiumLiquidationFacility",
+      "price": 4500,
+      "weapon_forms": [
+        "FSC_NODDefensiveCrawler_Deployed"
+      ]
+    },
+    {
+      "crawler": "NODSupportCrawler",
+      "spawn_structure": "NODTiberiumLiquidationFacility",
+      "price": 4500,
+      "weapon_forms": [
+        "FSC_NODSupportCrawler",
+        "FSC_NODSupportCrawler_StructureAircraft"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "producer": "GDIOffensiveCrawler_Deployed",
+      "units": [
+        "GDIBulldog",
+        "GDIHunterTank",
+        "GDISheppardTank",
+        "GDIWolf",
+        "GDIShockwave",
+        "GDIMammothTank_EP1",
+        "GDIMastodon"
+      ]
+    },
+    {
+      "producer": "GDISupportCrawler_StructureAircraft",
+      "units": [
+        "GDIOrca_EP1",
+        "GDIHurricane",
+        "GDIPaladin",
+        "GDIHammerhead_EP1",
+        "GDIArcus"
+      ]
+    },
+    {
+      "producer": "GDIDefensiveCrawler_Deployed",
+      "units": [
+        "GDIZoneEnforcerSquad",
+        "GDIZoneLancerSquad"
+      ]
+    },
+    {
+      "producer": "NODOffensiveCrawler_Deployed",
+      "units": [
+        "NODScorpionTank_EP1",
+        "NODFlameTank_EP1",
+        "NODStealthTank_EP1",
+        "NODCenturion",
+        "NODEiffel",
+        "NODMontauk"
+      ]
+    },
+    {
+      "producer": "NODSupportCrawler_StructureAircraft",
+      "units": [
+        "NODHarpy",
+        "NODViper",
+        "NODSiren",
+        "NODCobra",
+        "NODSalamander",
+        "NODBasilisk"
+      ]
+    },
+    {
+      "producer": "NODDefensiveCrawler_Deployed",
+      "units": [
+        "NODTemplarSquad"
+      ]
+    }
+  ],
+  "host_roster": {
+    "GDIOffensiveCrawler_Deployed": [
+      {
+        "command": "Command_ConstructGDIFalcon",
+        "target": "GDIFalcon",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIPredator",
+        "target": "GDIPredator",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIWolverine",
+        "target": "GDIWolverine",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIHarvester",
+        "target": "GDIHarvester",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIMCV",
+        "target": "GDIMCV",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIMRT",
+        "target": "GDIMRT",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDISonicTank",
+        "target": "GDISonicTank",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIRig",
+        "target": "GDIRig",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDISandstorm",
+        "target": "GDISandstorm",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIMobileEMP",
+        "target": "GDIMobileEMP",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIMammoth",
+        "target": "GDIMammoth",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIJuggernaught",
+        "target": "GDIJuggernaught",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIMarv",
+        "target": "GDIMARV",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIMammothMK2",
+        "target": "GDIMammothMK2",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDITiberiumSilo",
+        "target": "GDITiberiumSilo",
+        "queue_type": "OTHER_STRUCTURE",
+        "source_commandset": "GDIConstructionYardCommandSet",
+        "source_scope": "crawler economy 070",
+        "kind": "silo"
+      }
+    ],
+    "GDISupportCrawler_StructureVehicle": [
+      {
+        "command": "Command_ConstructGDIFalcon",
+        "target": "GDIFalcon",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIPredator",
+        "target": "GDIPredator",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIWolverine",
+        "target": "GDIWolverine",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIHarvester",
+        "target": "GDIHarvester",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIMCV",
+        "target": "GDIMCV",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIMRT",
+        "target": "GDIMRT",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDISonicTank",
+        "target": "GDISonicTank",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIRig",
+        "target": "GDIRig",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDISandstorm",
+        "target": "GDISandstorm",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIMobileEMP",
+        "target": "GDIMobileEMP",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIMammoth",
+        "target": "GDIMammoth",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIJuggernaught",
+        "target": "GDIJuggernaught",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIMarv",
+        "target": "GDIMARV",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDIMammothMK2",
+        "target": "GDIMammothMK2",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructGDITiberiumSilo",
+        "target": "GDITiberiumSilo",
+        "queue_type": "OTHER_STRUCTURE",
+        "source_commandset": "GDIConstructionYardCommandSet",
+        "source_scope": "crawler economy 070",
+        "kind": "silo"
+      }
+    ],
+    "GDISupportCrawler_StructureAircraft": [
+      {
+        "command": "Command_ConstructGDIOrca",
+        "target": "GDIOrca",
+        "queue_type": "AIRCRAFT",
+        "source_commandset": "GDIAirTowerCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "aircraft"
+      },
+      {
+        "command": "Command_ConstructGDIHammerhead",
+        "target": "GDIHammerhead",
+        "queue_type": "AIRCRAFT",
+        "source_commandset": "GDIAirTowerCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "aircraft"
+      },
+      {
+        "command": "Command_ConstructGDIFireHawk",
+        "target": "GDIFireHawk",
+        "queue_type": "AIRCRAFT",
+        "source_commandset": "GDIAirTowerCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "aircraft"
+      },
+      {
+        "command": "Command_ConstructGDITiberiumSilo",
+        "target": "GDITiberiumSilo",
+        "queue_type": "OTHER_STRUCTURE",
+        "source_commandset": "GDIConstructionYardCommandSet",
+        "source_scope": "crawler economy 070",
+        "kind": "silo"
+      }
+    ],
+    "GDIDefensiveCrawler_Deployed": [
+      {
+        "command": "Command_ConstructGDIRifleSoldierSquad",
+        "target": "GDIRifleSoldierSquad",
+        "queue_type": "INFANTRY",
+        "source_commandset": "GDIBarracksCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructGDIMissileSoldierSquad",
+        "target": "GDIMissileSoldierSquad",
+        "queue_type": "INFANTRY",
+        "source_commandset": "GDIBarracksCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructGDIEngineer",
+        "target": "GDIEngineer",
+        "queue_type": "INFANTRY",
+        "source_commandset": "GDIBarracksCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructGDIGrenadeSoldierSquad",
+        "target": "GDIGrenadeSoldierSquad",
+        "queue_type": "INFANTRY",
+        "source_commandset": "GDIBarracksCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructGDISniperSquad",
+        "target": "GDISniperSquad",
+        "queue_type": "INFANTRY",
+        "source_commandset": "GDIBarracksCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructGDIMedicSquad",
+        "target": "GDIMedicSquad",
+        "queue_type": "INFANTRY",
+        "source_commandset": "GDIBarracksCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructGDIZoneTrooperSquad",
+        "target": "GDIZoneTrooperSquad",
+        "queue_type": "INFANTRY",
+        "source_commandset": "GDIBarracksCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructGDIZoneRaiderSquad",
+        "target": "GDIZoneRaiderSquad",
+        "queue_type": "INFANTRY",
+        "source_commandset": "GDIBarracksCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructGDICommando",
+        "target": "GDICommando",
+        "queue_type": "INFANTRY",
+        "source_commandset": "GDIBarracksCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructGDIJetpackTrooper",
+        "target": "GDIJetpackTrooper",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIDropshipBayCommandSet",
+        "source_scope": "Dropship roster; Infantry & Dropship uplink only",
+        "kind": "dropship"
+      },
+      {
+        "command": "Command_ConstructGDIZoneDefenderSquad",
+        "target": "GDIZoneDefenderSquad",
+        "queue_type": "INFANTRY",
+        "source_commandset": "GDIDropshipBayCommandSet",
+        "source_scope": "Dropship roster; Infantry & Dropship uplink only",
+        "kind": "dropship",
+        "moved": "infantry_move_119"
+      },
+      {
+        "command": "Command_ConstructGDICommando_EA",
+        "target": "GDICommando_EA",
+        "queue_type": "INFANTRY",
+        "source_commandset": "GDIDropshipBayCommandSet",
+        "source_scope": "Dropship roster; Infantry & Dropship uplink only",
+        "kind": "dropship",
+        "moved": "infantry_move_119"
+      },
+      {
+        "command": "Command_ConstructGDITitan",
+        "target": "GDITitan",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIDropshipBayCommandSet",
+        "source_scope": "Dropship roster; Infantry & Dropship uplink only",
+        "kind": "dropship"
+      },
+      {
+        "command": "Command_ConstructGDIArmadillo",
+        "target": "GDIArmadillo",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIDropshipBayCommandSet",
+        "source_scope": "Dropship roster; Infantry & Dropship uplink only",
+        "kind": "dropship"
+      },
+      {
+        "command": "Command_ConstructGDIDisruptor",
+        "target": "GDIDisruptor",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIDropshipBayCommandSet",
+        "source_scope": "Dropship roster; Infantry & Dropship uplink only",
+        "kind": "dropship"
+      },
+      {
+        "command": "Command_ConstructGDIOrcaBattleFortress",
+        "target": "GDIOrcaBattleFortress",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIDropshipBayCommandSet",
+        "source_scope": "Dropship roster; Infantry & Dropship uplink only",
+        "kind": "dropship"
+      },
+      {
+        "command": "Command_ConstructGDITiberiumSilo",
+        "target": "GDITiberiumSilo",
+        "queue_type": "OTHER_STRUCTURE",
+        "source_commandset": "GDIConstructionYardCommandSet",
+        "source_scope": "crawler economy 070",
+        "kind": "silo"
+      },
+      {
+        "command": "Command_ConstructGDIMCV",
+        "target": "GDIMCV",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIReclamatorHubCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_FSC_Regular_GDIRhino",
+        "target": "FSC_GDIRhino",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIDropshipBayCommandSet",
+        "source_scope": "regular Resonance port; Orbital Command Uplink (Defensive)",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_FSC_Regular_GDIThunderhead",
+        "target": "FSC_GDIThunderhead",
+        "queue_type": "VEHICLE",
+        "source_commandset": "GDIDropshipBayCommandSet",
+        "source_scope": "regular Resonance port; Orbital Command Uplink (Defensive)",
+        "kind": "vehicle"
+      }
+    ],
+    "NODOffensiveCrawler_Deployed": [
+      {
+        "command": "Command_ConstructNODAttackBike",
+        "target": "NODAttackBike",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODScorpionBuggy",
+        "target": "NODScorpionBuggy",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODRaiderTank",
+        "target": "NODRaiderTank",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODHarvester",
+        "target": "NODHarvester",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODMCV",
+        "target": "NODMCV",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODFlameTank",
+        "target": "NODFlameTank",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODReckoner",
+        "target": "NODReckoner",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODBeamCannon",
+        "target": "NODBeamCannon",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODPhantom",
+        "target": "NODPhantom",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODStealthTank",
+        "target": "NODStealthTank",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODSpecterArtillery",
+        "target": "NODSpecterArtillery",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODAvatar",
+        "target": "NODAvatar",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODRedeemer",
+        "target": "NODRedeemer",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODDarkTwilight",
+        "target": "NODDarkTwilight",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_FSC_Regular_NODWidow",
+        "target": "FSC_NODWidow",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODDropZoneCommandSet",
+        "source_scope": "regular Resonance port; Subterranean Operations Uplink (Vehicle)",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_NOD_BuildTiberiumSilo",
+        "target": "NODTiberiumSilo",
+        "queue_type": "OTHER_STRUCTURE",
+        "source_commandset": "NODConstructionYardCommandSet",
+        "source_scope": "crawler economy 070",
+        "kind": "silo"
+      }
+    ],
+    "NODSupportCrawler_StructureVehicle": [
+      {
+        "command": "Command_ConstructNODAttackBike",
+        "target": "NODAttackBike",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODScorpionBuggy",
+        "target": "NODScorpionBuggy",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODRaiderTank",
+        "target": "NODRaiderTank",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODHarvester",
+        "target": "NODHarvester",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODMCV",
+        "target": "NODMCV",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODFlameTank",
+        "target": "NODFlameTank",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODReckoner",
+        "target": "NODReckoner",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODBeamCannon",
+        "target": "NODBeamCannon",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODPhantom",
+        "target": "NODPhantom",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODStealthTank",
+        "target": "NODStealthTank",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODSpecterArtillery",
+        "target": "NODSpecterArtillery",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODAvatar",
+        "target": "NODAvatar",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODRedeemer",
+        "target": "NODRedeemer",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_ConstructNODDarkTwilight",
+        "target": "NODDarkTwilight",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_FSC_Regular_NODWidow",
+        "target": "FSC_NODWidow",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODDropZoneCommandSet",
+        "source_scope": "regular Resonance port; Subterranean Operations Uplink (Vehicle)",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_NOD_BuildTiberiumSilo",
+        "target": "NODTiberiumSilo",
+        "queue_type": "OTHER_STRUCTURE",
+        "source_commandset": "NODConstructionYardCommandSet",
+        "source_scope": "crawler economy 070",
+        "kind": "silo"
+      }
+    ],
+    "NODSupportCrawler_StructureAircraft": [
+      {
+        "command": "Command_ConstructNODVenom",
+        "target": "NODVenom",
+        "queue_type": "AIRCRAFT",
+        "source_commandset": "NODHangarCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "aircraft"
+      },
+      {
+        "command": "Command_ConstructNODVertigo",
+        "target": "NODVertigo",
+        "queue_type": "AIRCRAFT",
+        "source_commandset": "NODHangarCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "aircraft"
+      },
+      {
+        "command": "Command_ConstructNODBanshee",
+        "target": "NODBanshee",
+        "queue_type": "AIRCRAFT",
+        "source_commandset": "NODHangarCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "aircraft"
+      },
+      {
+        "command": "Command_NOD_BuildTiberiumSilo",
+        "target": "NODTiberiumSilo",
+        "queue_type": "OTHER_STRUCTURE",
+        "source_commandset": "NODConstructionYardCommandSet",
+        "source_scope": "crawler economy 070",
+        "kind": "silo"
+      }
+    ],
+    "NODDefensiveCrawler_Deployed": [
+      {
+        "command": "Command_ConstructNODMilitantSquad",
+        "target": "NODMilitantSquad",
+        "queue_type": "INFANTRY",
+        "source_commandset": "NODHandOfNODCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructNODMilitantRocketSquad",
+        "target": "NODMilitantRocketSquad",
+        "queue_type": "INFANTRY",
+        "source_commandset": "NODHandOfNODCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructNODSaboteur",
+        "target": "NODSaboteur",
+        "queue_type": "INFANTRY",
+        "source_commandset": "NODHandOfNODCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructNODFanaticSquad",
+        "target": "NODFanaticSquad",
+        "queue_type": "INFANTRY",
+        "source_commandset": "NODHandOfNODCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructNODBlackHandSquad",
+        "target": "NODBlackHandSquad",
+        "queue_type": "INFANTRY",
+        "source_commandset": "NODHandOfNODCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructNODShadowSquad",
+        "target": "NODShadowSquad",
+        "queue_type": "INFANTRY",
+        "source_commandset": "NODHandOfNODCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructNODCommando",
+        "target": "NODCommando",
+        "queue_type": "INFANTRY",
+        "source_commandset": "NODHandOfNODCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "infantry"
+      },
+      {
+        "command": "Command_ConstructNODTerrorDrone",
+        "target": "NODTerrorDrone",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODDropshipBayCommandSet",
+        "source_scope": "Dropship roster; Infantry & Dropship uplink only",
+        "kind": "dropship"
+      },
+      {
+        "command": "Command_ConstructNODDecimatorSquad",
+        "target": "NODDecimatorSquad",
+        "queue_type": "INFANTRY",
+        "source_commandset": "NODDropshipBayCommandSet",
+        "source_scope": "Dropship roster; Infantry & Dropship uplink only",
+        "kind": "dropship",
+        "moved": "infantry_move_119"
+      },
+      {
+        "command": "Command_ConstructNODObliterator",
+        "target": "NODObliterator",
+        "queue_type": "INFANTRY",
+        "source_commandset": "NODDropshipBayCommandSet",
+        "source_scope": "Dropship roster; Infantry & Dropship uplink only",
+        "kind": "dropship",
+        "moved": "infantry_move_119"
+      },
+      {
+        "command": "Command_ConstructNODAvengerTank",
+        "target": "NODAvengerTank",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODDropshipBayCommandSet",
+        "source_scope": "Dropship roster; Infantry & Dropship uplink only",
+        "kind": "dropship"
+      },
+      {
+        "command": "Command_ConstructNODToxinTank",
+        "target": "NODToxinTank",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODDropshipBayCommandSet",
+        "source_scope": "Dropship roster; Infantry & Dropship uplink only",
+        "kind": "dropship"
+      },
+      {
+        "command": "Command_ConstructNODSpiderDrone",
+        "target": "NODSpiderDrone",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODDropshipBayCommandSet",
+        "source_scope": "Dropship roster; Infantry & Dropship uplink only",
+        "kind": "dropship"
+      },
+      {
+        "command": "Command_ConstructNODMantis",
+        "target": "NODMantis",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODDropshipBayCommandSet",
+        "source_scope": "Dropship roster; Infantry & Dropship uplink only",
+        "kind": "dropship"
+      },
+      {
+        "command": "Command_NOD_BuildTiberiumSilo",
+        "target": "NODTiberiumSilo",
+        "queue_type": "OTHER_STRUCTURE",
+        "source_commandset": "NODConstructionYardCommandSet",
+        "source_scope": "crawler economy 070",
+        "kind": "silo"
+      },
+      {
+        "command": "Command_ConstructNODMCV",
+        "target": "NODMCV",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODWarmechFacilityCommandSet",
+        "source_scope": "effective Firestorm host",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_FSC_Regular_NODIndra",
+        "target": "FSC_NODIndra",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODDropshipBayCommandSet",
+        "source_scope": "regular Resonance port; Subterranean Operations Uplink (Defensive)",
+        "kind": "vehicle"
+      },
+      {
+        "command": "Command_FSC_Regular_NODUnderminer",
+        "target": "FSC_NODUnderminer",
+        "queue_type": "VEHICLE",
+        "source_commandset": "NODDropshipBayCommandSet",
+        "source_scope": "regular Resonance port; Subterranean Operations Uplink (Defensive)",
+        "kind": "vehicle"
+      }
+    ]
+  },
+  "unique_host_buildables": 71,
+  "imported_defenses": [],
+  "normal_production": {
+    "GDIConstructionYardCommandSet": [
+      "Command_FSC_Construct_GDIArbalest",
+      "Command_FSC_Construct_GDIArbiter",
+      "Command_FSC_Construct_GDIAvalanche"
+    ],
+    "GDIConstructionYardPVEGameModeCommandSet": [
+      "Command_FSC_Construct_GDIArbalest",
+      "Command_FSC_Construct_GDIArbiter",
+      "Command_FSC_Construct_GDIAvalanche"
+    ],
+    "FSC_Consumed_GDIConstructionYardCommandSet": [
+      "Command_FSC_Construct_GDIArbalest",
+      "Command_FSC_Construct_GDIArbiter",
+      "Command_FSC_Construct_GDIAvalanche"
+    ],
+    "GDICraneCommandSet": [
+      "Command_FSC_Construct_GDIArbalest",
+      "Command_FSC_Construct_GDIArbiter",
+      "Command_FSC_Construct_GDIAvalanche",
+      "Command_ConstructGDITerraformingStation"
+    ],
+    "GDICranePVEGameModeCommandSet": [
+      "Command_FSC_Construct_GDIArbalest",
+      "Command_FSC_Construct_GDIArbiter",
+      "Command_FSC_Construct_GDIAvalanche",
+      "Command_ConstructGDITerraformingStation"
+    ],
+    "GDIAirTowerCommandSet": [
+      "Command_FSC_Construct_GDIArcus",
+      "Command_FSC_Construct_GDIHammerhead_EP1",
+      "Command_FSC_Construct_GDIHurricane",
+      "Command_FSC_Construct_GDIOrca_EP1",
+      "Command_FSC_Construct_GDIPaladin"
+    ],
+    "GDIReclamatorHubCommandSet": [
+      "Command_FSC_Construct_GDIBulldog",
+      "Command_FSC_Construct_GDIHunterTank",
+      "Command_FSC_Construct_GDIMammothTank_EP1",
+      "Command_FSC_Construct_GDIMastodon",
+      "Command_FSC_Construct_GDISheppardTank",
+      "Command_FSC_Construct_GDIShockwave",
+      "Command_FSC_Construct_GDIWolf"
+    ],
+    "GDIReclamatorHubPVEGameModeCommandSet": [
+      "Command_FSC_Construct_GDIBulldog",
+      "Command_FSC_Construct_GDIHunterTank",
+      "Command_FSC_Construct_GDIMammothTank_EP1",
+      "Command_FSC_Construct_GDIMastodon",
+      "Command_FSC_Construct_GDISheppardTank",
+      "Command_FSC_Construct_GDIShockwave",
+      "Command_FSC_Construct_GDIWolf"
+    ],
+    "GDIBarracksCommandSet": [
+      "Command_FSC_Construct_GDIZoneEnforcerSquad",
+      "Command_FSC_Construct_GDIZoneLancerSquad"
+    ],
+    "GDIBarracksPVEGameModeCommandSet": [
+      "Command_FSC_Construct_GDIZoneEnforcerSquad",
+      "Command_FSC_Construct_GDIZoneLancerSquad"
+    ],
+    "NODHangarCommandSet": [
+      "Command_FSC_Construct_NODBasilisk",
+      "Command_FSC_Construct_NODCobra",
+      "Command_FSC_Construct_NODHarpy",
+      "Command_FSC_Construct_NODSalamander",
+      "Command_FSC_Construct_NODSiren",
+      "Command_FSC_Construct_NODViper"
+    ],
+    "NODWarmechFacilityCommandSet": [
+      "Command_FSC_Construct_NODCenturion",
+      "Command_FSC_Construct_NODEiffel",
+      "Command_FSC_Construct_NODFlameTank_EP1",
+      "Command_FSC_Construct_NODMontauk",
+      "Command_FSC_Construct_NODScorpionTank_EP1",
+      "Command_FSC_Construct_NODStealthTank_EP1",
+      "Command_FSC_Regular_NODWidow"
+    ],
+    "NODWarmechFacilityPVEGameModeCommandSet": [
+      "Command_FSC_Construct_NODCenturion",
+      "Command_FSC_Construct_NODEiffel",
+      "Command_FSC_Construct_NODFlameTank_EP1",
+      "Command_FSC_Construct_NODMontauk",
+      "Command_FSC_Construct_NODScorpionTank_EP1",
+      "Command_FSC_Construct_NODStealthTank_EP1",
+      "Command_FSC_Regular_NODWidow"
+    ],
+    "NODHandOfNODCommandSet": [
+      "Command_FSC_Construct_NODTemplarSquad",
+      "Command_PurchaseCyberneticAugmentation"
+    ],
+    "NODHandOfNODPVEGameModeCommandSet": [
+      "Command_FSC_Construct_NODTemplarSquad",
+      "Command_PurchaseCyberneticAugmentation"
+    ],
+    "NODConstructionYardCommandSet": [
+      "Command_FSC_Construct_NODFlameColumn",
+      "Command_FSC_Construct_NODIgnitor",
+      "Command_FSC_Construct_NODObeliskOfRevelation",
+      "Command_FSC_Construct_NODTrebuchetBattery"
+    ],
+    "NODConstructionYardPVEGameModeCommandSet": [
+      "Command_FSC_Construct_NODFlameColumn",
+      "Command_FSC_Construct_NODIgnitor",
+      "Command_FSC_Construct_NODObeliskOfRevelation",
+      "Command_FSC_Construct_NODTrebuchetBattery"
+    ],
+    "FSC_Consumed_NODConstructionYardCommandSet": [
+      "Command_FSC_Construct_NODFlameColumn",
+      "Command_FSC_Construct_NODIgnitor",
+      "Command_FSC_Construct_NODObeliskOfRevelation",
+      "Command_FSC_Construct_NODTrebuchetBattery"
+    ],
+    "NODCraneCommandSet": [
+      "Command_FSC_Construct_NODFlameColumn",
+      "Command_FSC_Construct_NODIgnitor",
+      "Command_FSC_Construct_NODObeliskOfRevelation",
+      "Command_FSC_Construct_NODTrebuchetBattery",
+      "Command_NOD_BuildObeliskOfLight"
+    ],
+    "NODCranePVEGameModeCommandSet": [
+      "Command_FSC_Construct_NODFlameColumn",
+      "Command_FSC_Construct_NODIgnitor",
+      "Command_FSC_Construct_NODObeliskOfRevelation",
+      "Command_FSC_Construct_NODTrebuchetBattery",
+      "Command_NOD_BuildObeliskOfLight"
+    ],
+    "GDIWarFactoryCommandSet": [
+      "Command_FSC_Construct_GDIBulldog",
+      "Command_FSC_Construct_GDIHunterTank",
+      "Command_FSC_Construct_GDIMammothTank_EP1",
+      "Command_FSC_Construct_GDIMastodon",
+      "Command_FSC_Construct_GDISheppardTank",
+      "Command_FSC_Construct_GDIShockwave",
+      "Command_FSC_Construct_GDIWolf"
+    ],
+    "GDIWarFactoryPVEGameModeCommandSet": [
+      "Command_FSC_Construct_GDIBulldog",
+      "Command_FSC_Construct_GDIHunterTank",
+      "Command_FSC_Construct_GDIMammothTank_EP1",
+      "Command_FSC_Construct_GDIMastodon",
+      "Command_FSC_Construct_GDISheppardTank",
+      "Command_FSC_Construct_GDIShockwave",
+      "Command_FSC_Construct_GDIWolf"
+    ],
+    "NODDropZoneCommandSet": [
+      "Command_FSC_Construct_NODCenturion",
+      "Command_FSC_Construct_NODEiffel",
+      "Command_FSC_Construct_NODFlameTank_EP1",
+      "Command_FSC_Construct_NODMontauk",
+      "Command_FSC_Construct_NODScorpionTank_EP1",
+      "Command_FSC_Construct_NODStealthTank_EP1",
+      "Command_FSC_Regular_NODWidow"
+    ],
+    "NODDropZonePVEGameModeCommandSet": [
+      "Command_FSC_Construct_NODCenturion",
+      "Command_FSC_Construct_NODEiffel",
+      "Command_FSC_Construct_NODFlameTank_EP1",
+      "Command_FSC_Construct_NODMontauk",
+      "Command_FSC_Construct_NODScorpionTank_EP1",
+      "Command_FSC_Construct_NODStealthTank_EP1",
+      "Command_FSC_Regular_NODWidow"
+    ],
+    "AlienGatewayCommandSet": [
+      "Command_FSC_Regular_AlienPhantasm",
+      "Command_FSC_Regular_AlienShardWalker"
+    ],
+    "AlienGatewayPVEGameModeCommandSet": [
+      "Command_FSC_Regular_AlienPhantasm",
+      "Command_FSC_Regular_AlienShardWalker"
+    ],
+    "AlienWarpChasmCommandSet": [
+      "Command_FSC_Regular_AlienPhantasm",
+      "Command_FSC_Regular_AlienShardWalker"
+    ],
+    "AlienWarpChasmPVEGameModeCommandSet": [
+      "Command_FSC_Regular_AlienPhantasm",
+      "Command_FSC_Regular_AlienShardWalker"
+    ],
+    "AlienFoundryCommandSet": [
+      "Command_ConstructAlienStormColumn"
+    ],
+    "AlienFoundryPVEGameModeCommandSet": [
+      "Command_ConstructAlienStormColumn"
+    ],
+    "NODTempleCommandSet": [
+      "Command_PurchasePurifyingLaser"
+    ],
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet": [
+      "Command_FSC_Regular_GDIRhino",
+      "Command_FSC_Regular_GDIThunderhead"
+    ],
+    "GDIDropshipBayCommandSet": [
+      "Command_FSC_Regular_GDIRhino",
+      "Command_FSC_Regular_GDIThunderhead",
+      "Command_FSC_Construct_GDIZoneEnforcerSquad",
+      "Command_FSC_Construct_GDIZoneLancerSquad"
+    ],
+    "FSC_NODDefensiveCrawler_DeployedCommandSet": [
+      "Command_FSC_Regular_NODIndra",
+      "Command_FSC_Regular_NODUnderminer"
+    ],
+    "NODDropshipBayCommandSet": [
+      "Command_FSC_Regular_NODIndra",
+      "Command_FSC_Regular_NODUnderminer",
+      "Command_FSC_Construct_NODTemplarSquad"
+    ]
+  },
+  "imported_unit_uplinks": {
+    "FSC_GDIZoneEnforcerSquad": "GDIInfantry",
+    "FSC_GDIZoneLancerSquad": "GDIInfantry",
+    "FSC_GDIBulldog": "GDIVehicle",
+    "FSC_GDIHunterTank": "GDIVehicle",
+    "FSC_GDIMammothTank_EP1": "GDIVehicle",
+    "FSC_GDIMastodon": "GDIVehicle",
+    "FSC_GDISheppardTank": "GDIVehicle",
+    "FSC_GDIShockwave": "GDIVehicle",
+    "FSC_GDIWolf": "GDIVehicle",
+    "FSC_GDIArcus": "GDIAircraft",
+    "FSC_GDIHammerhead_EP1": "GDIAircraft",
+    "FSC_GDIHurricane": "GDIAircraft",
+    "FSC_GDIOrca_EP1": "GDIAircraft",
+    "FSC_GDIPaladin": "GDIAircraft",
+    "FSC_NODTemplarSquad": "NODInfantry",
+    "FSC_NODCenturion": "NODVehicle",
+    "FSC_NODEiffel": "NODVehicle",
+    "FSC_NODFlameTank_EP1": "NODVehicle",
+    "FSC_NODMontauk": "NODVehicle",
+    "FSC_NODScorpionTank_EP1": "NODVehicle",
+    "FSC_NODStealthTank_EP1": "NODVehicle",
+    "FSC_NODBasilisk": "NODAircraft",
+    "FSC_NODCobra": "NODAircraft",
+    "FSC_NODHarpy": "NODAircraft",
+    "FSC_NODSalamander": "NODAircraft",
+    "FSC_NODSiren": "NODAircraft",
+    "FSC_NODViper": "NODAircraft",
+    "FSC_GDIRhino": "GDIInfantry",
+    "FSC_GDIThunderhead": "GDIInfantry",
+    "FSC_NODIndra": "NODInfantry",
+    "FSC_NODUnderminer": "NODInfantry",
+    "FSC_NODWidow": "NODVehicle"
+  },
+  "imported_defense_buildings": {
+    "FSC_GDIArbalest": "GDISpaceCommandUplink",
+    "FSC_GDIArbiter": "GDISpaceCommandUplink",
+    "FSC_GDIAvalanche": "GDISpaceCommandUplink",
+    "FSC_NODFlameColumn": "NODTiberiumLiquidationFacility",
+    "FSC_NODIgnitor": "NODTiberiumLiquidationFacility",
+    "FSC_NODObeliskOfRevelation": "NODTiberiumLiquidationFacility",
+    "FSC_NODTrebuchetBattery": "NODTiberiumLiquidationFacility"
+  },
+  "duplicate_new_ui_ids": 0,
+  "all_new_unit_queues_match_producer_types": true,
+  "resonance_research_gates_removed": true,
+  "all_unit_research_commands_use_internal_object_modes": true,
+  "scrin_free_mobile_warp_beacons": {
+    "power": "SpecialPower_FSC_FreeAlienMobilePortals",
+    "command": "Command_FSC_FreeAlienMobilePortals",
+    "ocl": "OCL_FSC_FreeAlienMobilePortals",
+    "provider": "FSC_FreeCrawlerProviderAlien",
+    "startup_ocl": "OCL_FSC_CreateFreeProviderAlien",
+    "provider_flag": "Upgrade_FSC_AlienFreeProviderCreated",
+    "unit": "AlienMobileWarpBeacon",
+    "count": 3,
+    "one_use": true,
+    "campaign_and_skirmish": true,
+    "native_cap": 3
+  },
+  "free_choices": 6,
+  "free_choice_shared_player_marker": "Upgrade_FSC_FreeCrawlerChosen",
+  "free_choices_available_at_start": true,
+  "runtime_tested": false
+}

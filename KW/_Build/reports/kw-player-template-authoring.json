@@ -1,0 +1,102 @@
+{
+  "file": "candidate\\data\\ini\\playertemplate.ini",
+  "changes": [
+    {
+      "template": "FactionGDI",
+      "family": "GDI",
+      "playable": true,
+      "native_side": "GDI",
+      "side": "GDI",
+      "starting_building": "GDIDeploymentPodBeacon",
+      "initial_upgrades": "Upgrade_AnyFaction Upgrade_GDIFaction"
+    },
+    {
+      "template": "FactionSteelTalons",
+      "family": "GDI",
+      "playable": false,
+      "native_side": "SteelTalons",
+      "side": "SteelTalons",
+      "starting_building": "GDIDeploymentPodBeacon",
+      "initial_upgrades": "Upgrade_SteelTalonsFaction Upgrade_AnyFaction Upgrade_GDIFaction"
+    },
+    {
+      "template": "FactionZOCOM",
+      "family": "GDI",
+      "playable": false,
+      "native_side": "ZOCOM",
+      "side": "ZOCOM",
+      "starting_building": "GDIDeploymentPodBeacon",
+      "initial_upgrades": "Upgrade_ZOCOMFaction Upgrade_AnyFaction Upgrade_GDIFaction"
+    },
+    {
+      "template": "FactionNOD",
+      "family": "NOD",
+      "playable": true,
+      "native_side": "NOD",
+      "side": "NOD",
+      "starting_building": "NODDeploymentPodBeacon",
+      "initial_upgrades": "Upgrade_AnyFaction Upgrade_NODFaction"
+    },
+    {
+      "template": "FactionBlackHand",
+      "family": "NOD",
+      "playable": false,
+      "native_side": "BlackHand",
+      "side": "BlackHand",
+      "starting_building": "NODDeploymentPodBeacon",
+      "initial_upgrades": "Upgrade_BlackHandFaction Upgrade_AnyFaction Upgrade_NODFaction"
+    },
+    {
+      "template": "FactionMarkedOfKane",
+      "family": "NOD",
+      "playable": false,
+      "native_side": "MarkedOfKane",
+      "side": "MarkedOfKane",
+      "starting_building": "NODDeploymentPodBeacon",
+      "initial_upgrades": "Upgrade_MarkedOfKaneFaction Upgrade_AnyFaction Upgrade_NODFaction"
+    },
+    {
+      "template": "FactionAlien",
+      "family": "Alien",
+      "playable": true,
+      "native_side": "Alien",
+      "side": "Alien",
+      "starting_building": "AlienDeploymentMeteorBeacon",
+      "initial_upgrades": "Upgrade_AnyFaction Upgrade_AlienFaction"
+    },
+    {
+      "template": "FactionReaper17",
+      "family": "Alien",
+      "playable": false,
+      "native_side": "Reaper17",
+      "side": "Reaper17",
+      "starting_building": "AlienDeploymentMeteorBeacon",
+      "initial_upgrades": "Upgrade_Reaper17Faction Upgrade_AnyFaction Upgrade_AlienFaction"
+    },
+    {
+      "template": "FactionTraveler59",
+      "family": "Alien",
+      "playable": false,
+      "native_side": "Traveler59",
+      "side": "Traveler59",
+      "starting_building": "AlienDeploymentMeteorBeacon",
+      "initial_upgrades": "Upgrade_Traveler59Faction Upgrade_AnyFaction Upgrade_AlienFaction"
+    }
+  ],
+  "playable_factions": [
+    "FactionGDI",
+    "FactionSteelTalons",
+    "FactionZOCOM",
+    "FactionNOD",
+    "FactionBlackHand",
+    "FactionMarkedOfKane",
+    "FactionAlien",
+    "FactionReaper17",
+    "FactionTraveler59"
+  ],
+  "native_faction_templates_preserved": 14,
+  "hidden_campaign_army_aliases": 6,
+  "army_alias_source": "source\\kw-generated\\CampaignArmyAliases.xml",
+  "native_front_end_images_and_music_preserved": true,
+  "army_aliases_compiled": false
+}

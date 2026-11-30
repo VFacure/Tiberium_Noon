@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_BurrowMines" TargetType="LOCATION" Flags="NO_FORBIDDEN_OBJECTS SHARED_SYNC IS_PLAYER_POWER" ReloadTime="180s" InitiateSound="" InitiateAtLocationSound="NOD_BurrowMine_TargetCursorMS" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="150" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="150" EvaEventToPlayWhenSelectingTarget="SelectLocation" RestrictionType="UNRESTRICTED" Money="-1500" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="True">
+    <ObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <ForbiddenObjectFilter Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="">
+      <IncludeThing>AlienCrystalShield</IncludeThing>
+    </ForbiddenObjectFilter>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

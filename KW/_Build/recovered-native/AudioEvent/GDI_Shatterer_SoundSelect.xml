@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="GDI_Shatterer_SoundSelect"
+		Volume="60%"
+		VolumeShift="-9.999999%"
+		PerFileVolumeShift="0%"
+		MinVolume="60%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD PLAYER"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-10"
+			High="10" />
+		<Sound
+			Weight="1000">GUShatt_sounSelea</Sound>
+		<Sound
+			Weight="1000">GUShatt_sounSeleb</Sound>
+		<Sound
+			Weight="1000">GUShatt_sounSelec</Sound>
+		<Sound
+			Weight="1000">GUShatt_sounSeled</Sound>
+		<Sound
+			Weight="1000">GUShatt_sounSelee</Sound>
+		<Sound
+			Weight="1000">GUShatt_sounSelef</Sound>
+		<Sound
+			Weight="1000">GUShatt_sounSeleg</Sound>
+	</AudioEvent>
+</AssetDeclaration>

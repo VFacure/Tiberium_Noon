@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_WormHole" DisplayName="SPECIALPOWER:WormHole" TargetType="LOCATION" Flags="NO_FORBIDDEN_OBJECTS PATHABLE_ONLY NOT_CLIFF_CELL SHARED_SYNC IS_PLAYER_POWER NOT_ON_BRIDGE NOT_BENEATH_BRIDGE" ReloadTime="240s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="50" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="55" EvaEventToPlayWhenSelectingTarget="SelectWormholeLocation" RestrictionType="UNRESTRICTED" Money="-3500" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="True">
+    <ObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <ForbiddenObjectFilter Rule="NONE" Relationship="" Alignment="NONE" Include="STRUCTURE" Exclude="">
+      <IncludeThing>GDIArmadilloDeployed</IncludeThing>
+      <IncludeThing>GDIOrcaBattleFortressUnpacking</IncludeThing>
+      <IncludeThing>GDIOrcaBattleFortressDeployed</IncludeThing>
+      <IncludeThing>NODPhantomDeployed</IncludeThing>
+      <IncludeThing>NODReckonerDeployed</IncludeThing>
+      <IncludeThing>AlienMCVUnpacking</IncludeThing>
+    </ForbiddenObjectFilter>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

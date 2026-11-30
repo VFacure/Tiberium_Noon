@@ -1,0 +1,64 @@
+{
+ "tool": "tools/author_c45.py",
+ "files": [
+  {
+   "file": "_Build\\source\\assets\\LogicCommandSet_NODTiberiumLiquidationFacilityCommandSet.xml",
+   "before_sha256": "fb0be627558247094e10ac9bd9fd89177b39cf7bffaea9ba2ee918a8945ed8f1",
+   "after_sha256": "da59e512dfc8cb5f7f60f42e57b7ad8568bcb38a2287bc266049a127c6b38299"
+  },
+  {
+   "file": "_Build\\source\\assets\\LogicCommandSet_AlienReactorCommandSet.xml",
+   "before_sha256": "20acd3a1ed1310e7e1a94b9dc75bc27bae4d09d203294f58048dac159a0e7eed",
+   "after_sha256": "8d85c19daccf762b766db975c0768d8c3edd9d425684ed4380cc5a8ef857599c"
+  },
+  {
+   "file": "_Build\\source\\assets\\LogicCommandSet_NODTechAssemblyPlantCommandSet.xml",
+   "before_sha256": "28ffd48bb924c99e25b9c8832872667a5f37187acc72584b256028576db5f534",
+   "after_sha256": "d927f320cf05e2b40b0b170e9df1d43c80f871a9d2fb379dd30a54542179aec8"
+  },
+  {
+   "file": "_Build\\source\\kw-converted\\c45_LogicCommandSet_NODVenomCommandSet.xml",
+   "before_sha256": null,
+   "after_sha256": "cd25bafcadb5b9b166b66dd96c07b0076d285444400357181558e32d7140d24f"
+  },
+  {
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODVenom.xml",
+   "before_sha256": "65a17abf2e693751f8e2a305dca41baa33daf6e3e1752ad995e12b0b19c28f57",
+   "after_sha256": "c58bf3fc92dd2c7fee4d70b8289f4cd3b9839fd349c25a3982be5635ba3faa3e"
+  },
+  {
+   "file": "_Build\\source\\kw-converted\\render_GameObject_AlienGateway.xml",
+   "before_sha256": "3d8764afbe1402de6b715383a514902e9f02811ba4293ac402630f2e69e909e5",
+   "after_sha256": "a084d5bc72ff26cd7d6e54134da3b73cad1a03b11f88b62d2a236810d3513b3d"
+  }
+ ],
+ "conversions_added": {
+  "inputs\\tw-golden\\LogicCommandSet_NODVenomCommandSet.xml": "source\\kw-converted\\c45_LogicCommandSet_NODVenomCommandSet.xml"
+ },
+ "object_edits": [
+  {
+   "asset": "NODTiberiumLiquidationFacilityCommandSet",
+   "why": "C-45: Seed Tiberium and Tiberium Vein Detonation buttons"
+  },
+  {
+   "asset": "AlienReactorCommandSet",
+   "why": "C-45: Ichor Seed button"
+  },
+  {
+   "asset": "NODTechAssemblyPlantCommandSet",
+   "why": "C-45: Cloaking Field button and Signature Generator research"
+  },
+  {
+   "asset": "NODVenomCommandSet",
+   "why": "C-45: Signature Generator button"
+  },
+  {
+   "asset": "NODVenom",
+   "why": "C-45: Signature Generator modules back on the Nod Venom"
+  },
+  {
+   "asset": "AlienGateway",
+   "why": "C-45: Reconstruction Drones module back on the Scrin Gateway"
+  }
+ ]
+}

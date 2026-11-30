@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXList
+		id="FX_InfGibBlood"
+		CullTracking="0s"
+		CullTrackingMin="0"
+		CullTrackingMax="0"
+		PlayEvenIfShrouded="False"
+		Tailorable="False">
+		<NuggetList>
+			<Sound
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Value="InfGibBloodSplat" />
+			<DynamicDecal
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="False"
+				Decal="SYBLOODDOT"
+				Shader="ALPHA"
+				Size="15"
+				OpacityStart="0"
+				OpacityPeak="1"
+				OpacityEnd="0"
+				OpacityFadeTimeOne="1s"
+				OpacityFadeTimeTwo="2s"
+				OpacityPeakTime="6s"
+				StartingDelay="0s"
+				Lifetime="10s"
+				OrientToObject="True">
+				<Color
+					R="255"
+					G="255"
+					B="255" />
+				<Offset
+					x="0"
+					y="0" />
+			</DynamicDecal>
+		</NuggetList>
+	</FXList>
+</AssetDeclaration>

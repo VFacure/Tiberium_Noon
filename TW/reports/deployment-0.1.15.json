@@ -1,0 +1,42 @@
+{
+ "version": "0.1.15",
+ "deployed": "2026-11-22",
+ "folder": "Documents/Command & Conquer 3 Tiberium Wars/Mods/Tiberium_Noon",
+ "game_running_at_deploy": false,
+ "files": {
+  "Tiberium_Noon.big": {
+   "bytes": 3032110962,
+   "sha256": "b843e168659399d77950d072b6f766f3bd63959c47e8ba5aeb9763bbe5347e64",
+   "equals_build": true
+  },
+  "Tiberium_Noon.skudef": {
+   "bytes": 41,
+   "sha256": "50e21b2ec035d9f9c96d50f6b8790bfe4b831f909fe92e1b59a86c476fd33567",
+   "equals_build": true
+  }
+ },
+ "rollback": {
+  "folder": "Documents/Command & Conquer 3 Tiberium Wars/Tiberium_Noon_Rollback",
+  "files": {
+   "Tiberium_Noon.big": {
+    "sha256": "eab30dcaed89d06ad2d34909375efb9c8f490e513977346fe05a8e15a9afa10b"
+   },
+   "Tiberium_Noon.skudef": {
+    "sha256": "50e21b2ec035d9f9c96d50f6b8790bfe4b831f909fe92e1b59a86c476fd33567"
+   }
+  },
+  "how": "Close the game, then copy the two files from Tiberium_Noon_Rollback back over the files in Mods/Tiberium_Noon."
+ },
+ "deleted_previous_rollback": [
+  {
+   "path": "C:\\Users\\Vinicius Facure\\Documents\\Command & Conquer 3 Tiberium Wars\\Tiberium_Noon_Rollback\\Tiberium_Noon.big",
+   "bytes": 3032101988
+  },
+  {
+   "path": "C:\\Users\\Vinicius Facure\\Documents\\Command & Conquer 3 Tiberium Wars\\Tiberium_Noon_Rollback\\Tiberium_Noon.skudef",
+   "bytes": 41
+  }
+ ],
+ "freed_bytes": 3032102029,
+ "game_folder_touched": false
+}

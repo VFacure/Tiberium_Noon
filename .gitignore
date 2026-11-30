@@ -1,0 +1,56 @@
+# Tiberium Noon: one repository, two editions (KW/ and TW/), sources and docs only.
+# Built game files, compiled streams, third-party binary media and build output never go into git.
+__pycache__/
+*.pyc
+.env
+.git-credentials
+
+# Archives and built game files
+*.big
+*.zip
+*.7z
+*.pending
+*.part*
+
+# Compiled stream data
+*.bin
+*.relo
+*.imp
+*.manifest
+*.version
+*.pkl
+
+# Third-party binary media and native binaries
+*.dds
+*.tga
+*.snr
+*.sns
+*.cdata
+*.w3x
+*.dll
+*.exe
+*.dat
+
+# Build output and scratch, both editions
+build/
+dist/
+_Runtime/
+**/AudioEncoded/
+KW/_Build/*
+!KW/_Build/source/
+!KW/_Build/recovered-native/
+!KW/_Build/inputs/
+!KW/_Build/reports/
+TW/_AddonBuild/compile-*/
+TW/_AddonBuild/ai-candidates/
+TW/_AddonBuild/release-candidate/
+TW/_AddonBuild/campaign-evidence/
+TW/_AddonBuild/decompiled/
+TW/_AddonBuild/stock/
+TW/_Build/ai-candidates/
+TW/_Build/compile-*/
+
+# Shared cloned asset library: the files stay local, the manifests are committed.
+/_assets/*
+!/_assets/MANIFEST/
+_shared/live_tests/

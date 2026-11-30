@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="N_4_5_NODReactiveDefend"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<ConstantHeuristic
+				Weight="1" />
+		</Heuristic>
+		<Tactic
+			Tactic="ReactiveDefense"
+			TargetType="Targetless"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="1"
+				IncludeKindOf="CAN_ATTACK"
+				ExcludeKindOf="BOMBER_AIRCRAFT"
+				AlwaysRecruit="True"
+				AlwaysRelease="True"
+				AutoReinforce="False" />
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

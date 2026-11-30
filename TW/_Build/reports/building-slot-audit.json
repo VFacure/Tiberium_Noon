@@ -1,0 +1,2902 @@
+{
+  "changed_assets": [
+    "GameObject:GDIConstructionYard",
+    "GameObject:GDIMCV",
+    "GameObject:GDISpaceCommandUplink",
+    "GameObject:NODConstructionYard",
+    "GameObject:NODMCV",
+    "GameObject:NODTemple",
+    "LogicCommandSet:AlienControlCenterCommandSet",
+    "LogicCommandSet:AlienGatewayCommandSet",
+    "LogicCommandSet:AlienGatewayPVEGameModeCommandSet",
+    "LogicCommandSet:AlienReactorCommandSet",
+    "LogicCommandSet:AlienRiftGeneratorCommandSet",
+    "LogicCommandSet:AlienSignalTransmitterCommandSet",
+    "LogicCommandSet:AlienStatisChamberCommandSet",
+    "LogicCommandSet:AlienStormObeliskCommandSet",
+    "LogicCommandSet:AlienWarpBeaconCommandSet",
+    "LogicCommandSet:AlienWarpBeaconPVEGameModeCommandSet",
+    "LogicCommandSet:FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "LogicCommandSet:FSC_GDISupportCrawler_StructureVehicleCommandSet",
+    "LogicCommandSet:GDIAdvLabCommandSet",
+    "LogicCommandSet:GDIAirTowerCommandSet",
+    "LogicCommandSet:GDIArmoryCommandSet",
+    "LogicCommandSet:GDIBattleBaseCommandSet",
+    "LogicCommandSet:GDICommandPostCommandSet",
+    "LogicCommandSet:GDIConstructionYardCommandSet",
+    "LogicCommandSet:GDIGolumCannonCommandSet",
+    "LogicCommandSet:GDIMedicalBayCommandSet",
+    "LogicCommandSet:GDIMissileBatteryCommandSet",
+    "LogicCommandSet:GDIRippleRocketBatteryCommandSet",
+    "LogicCommandSet:GDISpaceCommandUplinkCommandSet",
+    "LogicCommandSet:MultifunctionUpgradeCenterCommandSet",
+    "LogicCommandSet:NODConstructionYardCommandSet",
+    "LogicCommandSet:NODHangarCommandSet",
+    "LogicCommandSet:NODObeliskCommandSet",
+    "LogicCommandSet:NODOperationsCenterCommandSet",
+    "LogicCommandSet:NODSecretShrineCommandSet",
+    "LogicCommandSet:NODTechAssemblyPlantCommandSet",
+    "LogicCommandSet:NODTempleCommandSet",
+    "LogicCommandSet:NODTempleOfNODCommandSet",
+    "LogicCommandSet:NODTiberiumLiquidationFacilityCommandSet",
+    "SpecialPowerTemplate:SpecialPower_FSC_SpawnGDIDefensiveCrawler",
+    "SpecialPowerTemplate:SpecialPower_FSC_SpawnGDIOffensiveCrawler",
+    "SpecialPowerTemplate:SpecialPower_FSC_SpawnGDISupportCrawler",
+    "SpecialPowerTemplate:SpecialPower_FSC_SpawnNODDefensiveCrawler",
+    "SpecialPowerTemplate:SpecialPower_FSC_SpawnNODOffensiveCrawler",
+    "SpecialPowerTemplate:SpecialPower_FSC_SpawnNODSupportCrawler"
+  ],
+  "structures_reviewed": 139,
+  "commandsets_reviewed": 95,
+  "over_four": [],
+  "rows": [
+    {
+      "commandset": "GenericStructureSelfRepairCommandSet",
+      "objects": [
+        "TiberiumSilo",
+        "TiberiumSiloPVEGameMode",
+        "TiberiumSpike",
+        "TiberiumSpikePVEGameMode",
+        "NeutralObservationPost",
+        "SubwayHub"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_SelfRepair"
+      ]
+    },
+    {
+      "commandset": "AlienWallHubCommandSet",
+      "objects": [
+        "AlienWallHub"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_Alien_BeginWallSpan"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_Alien_BeginWallSpan",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "GDIWallHubCommandSet",
+      "objects": [
+        "GDIWallHub"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_GDI_BeginWallSpan"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_GDI_BeginWallSpan",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "GenericStructureNoPowerToggleCommandSet",
+      "objects": [
+        "GDITiberiumSilo",
+        "NODTiberiumSilo",
+        "AlienSporePod"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "AlienFoundryCommandSet",
+      "objects": [
+        "AlienFoundry"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_ConstructAlienPowerProjector",
+        "Command_ConstructAlienTiberiumTower",
+        "Command_ConstructAlienPortal",
+        "Command_ConstructAlienGateway",
+        "Command_ConstructAlienControlCenter",
+        "Command_ConstructAlienWarpBeacon",
+        "Command_ConstructAlienStatisChamber",
+        "Command_ConstructAlienReactor",
+        "Command_ConstructAlienSignalTransmitter",
+        "Command_ConstructAlienWarpChasm",
+        "Command_ConstructAlienStormObelisk",
+        "Command_ConstructAlienBuzzerHive",
+        "Command_ConstructAlienPhotonCannon",
+        "Command_ConstructAlienPlasmaMissileBattery",
+        "Command_ConstructAlienSporePod",
+        "Command_ConstructAlienWallHub",
+        "Command_ConstructAlienMoneyCrate",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "GDIMiniMCVOutpostCommandSet",
+      "objects": [
+        "GDIMiniMCVOutpostPVEGameMode",
+        "GDIMiniMCVOutpost"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_RepairVehicle",
+        "Command_PackUpSurveyor"
+      ],
+      "slot_count": 2,
+      "research": [],
+      "all_commands_after": [
+        "Command_RepairVehicle",
+        "Command_PackUpSurveyor",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "AlienFoundryPVEGameModeCommandSet",
+      "objects": [
+        "AlienFoundryPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_ConstructAlienPowerProjectorPVEGameMode",
+        "Command_ConstructAlienTiberiumTowerPVEGameMode",
+        "Command_ConstructAlienPortalPVEGameMode",
+        "Command_ConstructAlienGatewayPVEGameMode",
+        "Command_ConstructAlienControlCenter",
+        "Command_ConstructAlienWarpBeaconPVEGameMode",
+        "Command_ConstructAlienStatisChamber",
+        "Command_ConstructAlienReactor",
+        "Command_ConstructAlienSignalTransmitter",
+        "Command_ConstructAlienWarpChasmPVEGameMode",
+        "Command_ConstructAlienStormObelisk",
+        "Command_ConstructAlienBuzzerHive",
+        "Command_ConstructAlienPhotonCannon",
+        "Command_ConstructAlienPlasmaMissileBattery",
+        "Command_ConstructAlienSporePod",
+        "Command_ConstructAlienWallHub",
+        "Command_ConstructAlienMoneyCrate",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "NODWallHubCommandSet",
+      "objects": [
+        "NODWallHub"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_NOD_BeginWallSpan"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_NOD_BeginWallSpan",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "AllUnitsConstruct_CommandSet",
+      "objects": [
+        "ReinforcementBay"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructGDIRifleSoldierSquad",
+        "Command_ConstructGDIMissileSoldierSquad",
+        "Command_ConstructGDIEngineer",
+        "Command_ConstructGDIEngineerPVEGameMode",
+        "Command_ConstructGDIGrenadeSoldierSquad",
+        "Command_ConstructGDISniperSquad",
+        "Command_ConstructGDIMedicSquad",
+        "Command_ConstructGDIZoneTrooperSquad",
+        "Command_ConstructGDIZoneRaiderSquad",
+        "Command_ConstructGDICommando",
+        "Command_ConstructGDIJetpackTrooper",
+        "Command_ConstructGDIZoneDefenderSquad",
+        "Command_ConstructGDICommando_EA",
+        "Command_ConstructGDIPitbull",
+        "Command_ConstructGDIAPC",
+        "Command_ConstructGDIFalcon",
+        "Command_ConstructGDIPredator",
+        "Command_ConstructGDIWolverine",
+        "Command_ConstructGDIHarvester",
+        "Command_ConstructGDIHarvesterPVEGameMode",
+        "Command_ConstructGDIMCV",
+        "Command_ConstructGDIMCVPVEGameMode",
+        "Command_ConstructGDIMRT",
+        "Command_ConstructGDISonicTank",
+        "Command_ConstructGDIRig",
+        "Command_ConstructGDISandstorm",
+        "Command_ConstructGDIMobileEMP",
+        "Command_ConstructGDIMammoth",
+        "Command_ConstructGDIJuggernaught",
+        "Command_ConstructGDITitan",
+        "Command_ConstructGDIArmadillo",
+        "Command_ConstructGDIDisruptor",
+        "Command_ConstructGDIMarv",
+        "Command_ConstructGDIMammothMK2",
+        "Command_ConstructGDISurveyor",
+        "Command_ConstructGDIOrca",
+        "Command_ConstructGDIHammerhead",
+        "Command_ConstructGDIFireHawk",
+        "Command_ConstructGDIKodiak",
+        "Command_ConstructGDIOrcaBattleFortress",
+        "Command_ConstructNODConfessorSquad",
+        "Command_ConstructNODMilitantSquad",
+        "Command_ConstructNODMilitantRocketSquad",
+        "Command_ConstructNODSaboteur",
+        "Command_ConstructNODSaboteurPVEGameMode",
+        "Command_ConstructNODFanaticSquad",
+        "Command_ConstructNODBlackHandSquad",
+        "Command_ConstructNODShadowSquad",
+        "Command_ConstructNODCommando",
+        "Command_ConstructNODTerrorDrone",
+        "Command_ConstructNODDecimatorSquad",
+        "Command_ConstructNODObliterator",
+        "Command_ConstructNODCyborgInfantrySquad",
+        "Command_ConstructNODTiberiumTrooperSquad",
+        "Command_ConstructNODPummelerSquad",
+        "Command_ConstructNODReaper",
+        "Command_ConstructNODCyborgCommando",
+        "Command_ConstructNODAttackBike",
+        "Command_ConstructNODScorpionBuggy",
+        "Command_ConstructNODRaiderTank",
+        "Command_ConstructNODHarvester",
+        "Command_ConstructNODHarvesterPVEGameMode",
+        "Command_ConstructNODMCV",
+        "Command_ConstructNODMCVPVEGameMode",
+        "Command_ConstructNODFlameTank",
+        "Command_ConstructNODReckoner",
+        "Command_ConstructNODBeamCannon",
+        "Command_ConstructNODPhantom",
+        "Command_ConstructNODStealthTank",
+        "Command_ConstructNODSpecterArtillery",
+        "Command_ConstructNODAvatar",
+        "Command_ConstructNODAvengerTank",
+        "Command_ConstructNODToxinTank",
+        "Command_ConstructNODSpiderDrone",
+        "Command_ConstructNODRedeemer",
+        "Command_ConstructNODDarkTwilight",
+        "Command_ConstructNODEmissary",
+        "Command_ConstructNODVenom",
+        "Command_ConstructNODVertigo",
+        "Command_ConstructNODBanshee",
+        "Command_ConstructNODLeviathan",
+        "Command_ConstructNODMantis",
+        "Command_ConstructNeutralMutantPitbull",
+        "Command_ConstructNeutralMutantHumvee",
+        "Command_ConstructNeutralMutantAPC",
+        "Command_ConstructNeutralMutantDevilsTongue",
+        "Command_ConstructNeutralMutantMammoth",
+        "Command_ConstructNeutralMutantMLRS",
+        "Command_ConstructAlienBuzzers",
+        "Command_ConstructAlienRazorDroneSquad",
+        "Command_ConstructAlienAssimilator",
+        "Command_ConstructAlienAssimilatorPVEGameMode",
+        "Command_ConstructAlienShockTrooperSquad",
+        "Command_ConstructAlienRavagerSquad",
+        "Command_ConstructAlienMastermind",
+        "Command_ConstructAlienMastermindPVEGameMode",
+        "Command_ConstructAlienHunterSquad",
+        "Command_ConstructAlienCultistSquad",
+        "Command_ConstructAlienGroundShakerSquad",
+        "Command_ConstructAlienContaminator",
+        "Command_ConstructAlienSeekerTank",
+        "Command_ConstructAlienHarvester",
+        "Command_ConstructAlienHarvesterPVEGameMode",
+        "Command_ConstructAlienRazorback",
+        "Command_ConstructAlienCorrupter",
+        "Command_ConstructAlienStingray",
+        "Command_ConstructAlienMechapede",
+        "Command_ConstructAlienMobileWarpBeacon",
+        "Command_ConstructAlienMobileWarpBeaconPVEGameMode",
+        "Command_ConstructAlienAnnihilatorTripod",
+        "Command_ConstructAlienGuardianTank",
+        "Command_ConstructAlienIrradiator",
+        "Command_ConstructAlienReaver",
+        "Command_ConstructAlienEradicatorHexapod",
+        "Command_ConstructAlienPlanetaryAnnihilator",
+        "Command_ConstructAlienExplorer",
+        "Command_ConstructAlienMCV",
+        "Command_ConstructAlienMCVPVEGameMode",
+        "Command_ConstructAlienStormRider",
+        "Command_ConstructAlienDevastatorWarship",
+        "Command_ConstructAlienPlanetaryAssaultCarrier",
+        "Command_ConstructAlienConquerorBattleship",
+        "Command_ConstructAlienScourgeGunship",
+        "Command_ConstructMutantMarauderSquad",
+        "Command_ConstructNeutralMutantFiendSquad",
+        "Command_ConstructNeutralMutantSalvager",
+        "Command_ConstructNeutralMutantSalvagerPVEGameMode",
+        "Command_ConstructNeutralMutantViceroidSquad",
+        "Command_ConstructNeutralMutantSkirmisherSquad",
+        "Command_ConstructNeutralMutantGhostStalker",
+        "Command_SelfRepair"
+      ]
+    },
+    {
+      "commandset": "NODDefenseTurretCommandSet",
+      "objects": [
+        "NODCompoundLaserCannonSpawn",
+        "NODLaserCannonSpawn",
+        "DefensiveTower",
+        "NODCompoundNODShredderTurret",
+        "NODShredderTurret",
+        "NODRocketBunkerSpawn",
+        "NODCompoundRocketBunkerSpawn"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_SelfRepair",
+        "Command_Stop"
+      ]
+    },
+    {
+      "commandset": "AlienControlCenterCommandSet",
+      "objects": [
+        "AlienControlCenter"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_SpectralScan",
+        "Command_TiberiumVibrationScan",
+        "Command_SpecialPowerSwarm",
+        "Command_LightningSpike"
+      ],
+      "local_slots": [
+        "Command_PurchaseUpgradeMinorForcefieldGenerator",
+        "Command_PurchaseUpgradeShockPods",
+        "Command_PurchaseUpgradeChannelingNetwork"
+      ],
+      "slot_count": 3,
+      "research": [
+        "Command_PurchaseUpgradeMinorForcefieldGenerator",
+        "Command_PurchaseUpgradeShockPods",
+        "Command_PurchaseUpgradeChannelingNetwork"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeMinorForcefieldGenerator",
+        "Command_PurchaseUpgradeShockPods",
+        "Command_PurchaseUpgradeChannelingNetwork",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "MutantHovelPVEGameModeCommandSet",
+      "objects": [
+        "MutantHovelPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructMutantMarauderSquad",
+        "Command_ConstructNeutralMutantFiendSquad",
+        "Command_ConstructNeutralMutantSalvagerPVEGameMode",
+        "Command_ConstructNeutralMutantViceroidSquad",
+        "Command_ConstructNeutralMutantSkirmisherSquad",
+        "Command_ConstructNeutralMutantGhostStalker",
+        "Command_SelfRepair",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_MutantInfantry"
+      ]
+    },
+    {
+      "commandset": "MultifunctionUpgradeCenterCommandSet",
+      "objects": [
+        "SatelliteLaunchFacility"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_MultifunctionUpgradeCenterROF",
+        "Command_MultifunctionUpgradeCenterSpeed",
+        "Command_MultifunctionUpgradeCenterDamage",
+        "Command_MultifunctionUpgradeCenterArmor"
+      ],
+      "slot_count": 4,
+      "research": [
+        "Command_MultifunctionUpgradeCenterROF"
+      ],
+      "all_commands_after": [
+        "Command_MultifunctionUpgradeCenterROF",
+        "Command_MultifunctionUpgradeCenterSpeed",
+        "Command_MultifunctionUpgradeCenterDamage",
+        "Command_MultifunctionUpgradeCenterArmor",
+        "Command_SelfRepair"
+      ]
+    },
+    {
+      "commandset": "MutantHovelCommandSet",
+      "objects": [
+        "MutantHovel"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructMutantMarauderSquad",
+        "Command_ConstructNeutralMutantFiendSquad",
+        "Command_ConstructNeutralMutantSalvager",
+        "Command_ConstructNeutralMutantViceroidSquad",
+        "Command_ConstructNeutralMutantSkirmisherSquad",
+        "Command_ConstructNeutralMutantGhostStalker",
+        "Command_SelfRepair",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_MutantInfantry"
+      ]
+    },
+    {
+      "commandset": "AlienPortalPVEGameModeCommandSet",
+      "objects": [
+        "AlienPortalPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructAlienBuzzers",
+        "Command_ConstructAlienRazorDroneSquad",
+        "Command_ConstructAlienAssimilatorPVEGameMode",
+        "Command_ConstructAlienShockTrooperSquad",
+        "Command_ConstructAlienRavagerSquad",
+        "Command_ConstructAlienMastermindPVEGameMode",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_AlienInfantry"
+      ]
+    },
+    {
+      "commandset": "AlienPortalCommandSet",
+      "objects": [
+        "AlienPortal"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructAlienBuzzers",
+        "Command_ConstructAlienRazorDroneSquad",
+        "Command_ConstructAlienAssimilator",
+        "Command_ConstructAlienShockTrooperSquad",
+        "Command_ConstructAlienRavagerSquad",
+        "Command_ConstructAlienMastermind",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_AlienInfantry"
+      ]
+    },
+    {
+      "commandset": "AlienSignalTransmitterCommandSet",
+      "objects": [
+        "AlienSignalTransmitter"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_SummonMothership",
+        "Command_SpecialPowerTemporalWormhole",
+        "Command_AlienBlinkPods"
+      ],
+      "local_slots": [
+        "Command_PurchaseUpgradePlanetaryDevastation",
+        "Command_PurchaseUpgradeAdvancedProduction",
+        "Command_PurchaseUpgradeOverlordsBlessing"
+      ],
+      "slot_count": 3,
+      "research": [
+        "Command_PurchaseUpgradePlanetaryDevastation",
+        "Command_PurchaseUpgradeAdvancedProduction",
+        "Command_PurchaseUpgradeOverlordsBlessing"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradePlanetaryDevastation",
+        "Command_PurchaseUpgradeAdvancedProduction",
+        "Command_PurchaseUpgradeOverlordsBlessing",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "NODMiniMCVOutpostCommandSet",
+      "objects": [
+        "NODMiniMCVOutpostPVEGameMode",
+        "NODMiniMCVOutpost"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PackUpEmissary"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_PackUpEmissary",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "AlienRiftGeneratorCommandSet",
+      "objects": [
+        "AlienRiftGeneratorPVEGameMode",
+        "AlienRiftGenerator"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_OverlordsWrathSuperweapon"
+      ],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "GDIMedicHospitalCommandSet",
+      "objects": [
+        "GDIMedicHospital"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_Evacuate"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_Evacuate",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "AlienPhaseGeneratorCommandSet",
+      "objects": [
+        "AlienPhaseGenerator"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_SpecialPowerAlienPhaseShield"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_SpecialPowerAlienPhaseShield",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "AlienStatisChamberCommandSet",
+      "objects": [
+        "AlienStatisChamber"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_SpecialPowerCrystalField"
+      ],
+      "local_slots": [
+        "Command_PurchaseUpgradeBlinkPack",
+        "Command_PurchaseUpgradeIchorPlating",
+        "Command_PurchaseUpgradeAdvancedArticulators",
+        "Command_PurchaseUpgradeOverlordsCalling"
+      ],
+      "slot_count": 4,
+      "research": [
+        "Command_PurchaseUpgradeBlinkPack",
+        "Command_PurchaseUpgradeIchorPlating",
+        "Command_PurchaseUpgradeAdvancedArticulators",
+        "Command_PurchaseUpgradeOverlordsCalling"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeBlinkPack",
+        "Command_PurchaseUpgradeIchorPlating",
+        "Command_PurchaseUpgradeAdvancedArticulators",
+        "Command_PurchaseUpgradeOverlordsCalling",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "AlienDronePlatformCommandSet",
+      "objects": [
+        "AlienDronePlatform"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PackALIENMCV"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_ConstructAlienPowerProjector",
+        "Command_ConstructAlienTiberiumTower",
+        "Command_ConstructAlienPortal",
+        "Command_ConstructAlienGateway",
+        "Command_ConstructAlienControlCenter",
+        "Command_ConstructAlienWarpBeacon",
+        "Command_ConstructAlienStatisChamber",
+        "Command_ConstructAlienReactor",
+        "Command_ConstructAlienSignalTransmitter",
+        "Command_ConstructAlienFoundry",
+        "Command_ConstructAlienWarpChasm",
+        "Command_ConstructAlienStormObelisk",
+        "Command_ConstructAlienBuzzerHive",
+        "Command_ConstructAlienPhotonCannon",
+        "Command_ConstructAlienPlasmaMissileBattery",
+        "Command_ConstructAlienSporePod",
+        "Command_ConstructAlienStormColumn",
+        "Command_ConstructAlienRiftGenerator",
+        "Command_ConstructAlienPhaseGenerator",
+        "Command_ConstructAlienWallHub",
+        "Command_ConstructAlienControlNode",
+        "Command_ConstructAlienExplorer",
+        "Command_PackALIENMCV",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "AlienDronePlatformPVEGameModeCommandSet",
+      "objects": [
+        "AlienDronePlatformPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PackALIENMCV"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_ConstructAlienPowerProjectorPVEGameMode",
+        "Command_ConstructAlienTiberiumTowerPVEGameMode",
+        "Command_ConstructAlienPortalPVEGameMode",
+        "Command_ConstructAlienGatewayPVEGameMode",
+        "Command_ConstructAlienControlCenter",
+        "Command_ConstructAlienWarpBeaconPVEGameMode",
+        "Command_ConstructAlienStatisChamber",
+        "Command_ConstructAlienReactor",
+        "Command_ConstructAlienSignalTransmitter",
+        "Command_ConstructAlienFoundryPVEGameMode",
+        "Command_ConstructAlienWarpChasmPVEGameMode",
+        "Command_ConstructAlienStormObelisk",
+        "Command_ConstructAlienBuzzerHive",
+        "Command_ConstructAlienPhotonCannon",
+        "Command_ConstructAlienPlasmaMissileBattery",
+        "Command_ConstructAlienSporePod",
+        "Command_ConstructAlienStormColumn",
+        "Command_ConstructAlienRiftGeneratorPVEGameMode",
+        "Command_ConstructAlienPhaseGenerator",
+        "Command_ConstructAlienWallHub",
+        "Command_ConstructAlienControlNode",
+        "Command_ConstructAlienExplorerPVEGameMode",
+        "Command_PackALIENMCV",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "AlienGatewayPVEGameModeCommandSet",
+      "objects": [
+        "AlienGatewayPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_SpecialPowerAlienIchorPod"
+      ],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructAlienContaminator",
+        "Command_ConstructAlienRazorback",
+        "Command_ConstructAlienHarvesterPVEGameMode",
+        "Command_ConstructAlienDevourerTank",
+        "Command_ConstructAlienCorrupter",
+        "Command_ConstructAlienStingray",
+        "Command_ConstructAlienMechapede",
+        "Command_ConstructAlienMobileWarpBeaconPVEGameMode",
+        "Command_ConstructAlienAnnihilatorTripod",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_AlienVehicle"
+      ]
+    },
+    {
+      "commandset": "AlienGatewayCommandSet",
+      "objects": [
+        "AlienGateway"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_SpecialPowerAlienIchorPod"
+      ],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructAlienContaminator",
+        "Command_ConstructAlienRazorback",
+        "Command_ConstructAlienHarvester",
+        "Command_ConstructAlienDevourerTank",
+        "Command_ConstructAlienCorrupter",
+        "Command_ConstructAlienStingray",
+        "Command_ConstructAlienMechapede",
+        "Command_ConstructAlienMobileWarpBeacon",
+        "Command_ConstructAlienAnnihilatorTripod",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_AlienVehicle"
+      ]
+    },
+    {
+      "commandset": "AlienReactorCommandSet",
+      "objects": [
+        "AlienReactor"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_SpecialPowerPhaseField",
+        "Command_AlienSeedTiberium"
+      ],
+      "local_slots": [
+        "Command_PurchaseUpgradeForcefieldGenerator",
+        "Command_PurchaseUpgradeBlueIchorInfusion",
+        "Command_PurchaseUpgradeCorrosiveIchor",
+        "Command_PurchaseIonShields"
+      ],
+      "slot_count": 4,
+      "research": [
+        "Command_PurchaseUpgradeForcefieldGenerator",
+        "Command_PurchaseUpgradeBlueIchorInfusion",
+        "Command_PurchaseUpgradeCorrosiveIchor",
+        "Command_PurchaseIonShields"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeForcefieldGenerator",
+        "Command_PurchaseUpgradeBlueIchorInfusion",
+        "Command_PurchaseUpgradeCorrosiveIchor",
+        "Command_PurchaseIonShields",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "AlienMiniMCVOutpostCommandSet",
+      "objects": [
+        "AlienMiniMCVOutpost",
+        "AlienMiniMCVOutpostPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PackUpExplorer"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_PackUpExplorer",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "NODCraneCommandSet",
+      "objects": [
+        "NODCrane"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_NOD_BuildPowerPlant",
+        "Command_NOD_BuildRefinery",
+        "Command_NOD_BuildBarracks",
+        "Command_NOD_BuildDropZone",
+        "Command_NOD_BuildOperationsCenter",
+        "Command_NOD_BuildHangar",
+        "Command_NOD_BuildSecretShrine",
+        "Command_NOD_BuildTechAssemblyPlant",
+        "Command_NOD_BuildTiberiumLiquidationFacility",
+        "Command_NOD_BuildWarmechFacility",
+        "Command_NOD_BuildRedemptionTemple",
+        "Command_NOD_BuildShredderTurretHub",
+        "Command_NOD_BuildLaserCannon",
+        "Command_NOD_BuildRocketBunker",
+        "Command_NOD_BuildTiberiumSilo",
+        "Command_NOD_BuildDisruptionTower",
+        "Command_NOD_BuildPropagandaTower",
+        "Command_NOD_BuildWallHub",
+        "Command_ConstructNODMoneyCrate",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "NODCranePVEGameModeCommandSet",
+      "objects": [
+        "NODCranePVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_NOD_BuildPowerPlantPVEGameMode",
+        "Command_NOD_BuildRefineryPVEGameMode",
+        "Command_NOD_BuildBarracksPVEGameMode",
+        "Command_NOD_BuildDropZonePVEGameMode",
+        "Command_NOD_BuildOperationsCenter",
+        "Command_NOD_BuildHangar",
+        "Command_NOD_BuildSecretShrine",
+        "Command_NOD_BuildTechAssemblyPlant",
+        "Command_NOD_BuildTiberiumLiquidationFacility",
+        "Command_NOD_BuildWarmechFacilityPVEGameMode",
+        "Command_NOD_BuildRedemptionTemple",
+        "Command_NOD_BuildShredderTurretHub",
+        "Command_NOD_BuildLaserCannon",
+        "Command_NOD_BuildRocketBunker",
+        "Command_NOD_BuildTiberiumSilo",
+        "Command_NOD_BuildDisruptionTower",
+        "Command_NOD_BuildPropagandaTower",
+        "Command_NOD_BuildWallHub",
+        "Command_ConstructNODMoneyCrate",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "AlienStormObeliskCommandSet",
+      "objects": [
+        "AlienStormObelisk"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_IonSuperstorm"
+      ],
+      "local_slots": [
+        "Command_PurchaseUpgradeIonAtmosphere",
+        "Command_PurchaseUpgradeIonStormArmor",
+        "Command_PurchaseUpgradeIonRetribution",
+        "Command_PurchaseUpgradeIonEMPStorm"
+      ],
+      "slot_count": 4,
+      "research": [
+        "Command_PurchaseUpgradeIonAtmosphere",
+        "Command_PurchaseUpgradeIonStormArmor",
+        "Command_PurchaseUpgradeIonRetribution",
+        "Command_PurchaseUpgradeIonEMPStorm"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeIonAtmosphere",
+        "Command_PurchaseUpgradeIonStormArmor",
+        "Command_PurchaseUpgradeIonRetribution",
+        "Command_PurchaseUpgradeIonEMPStorm",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "GenericDefenseStructureCommandSet",
+      "objects": [
+        "AlienLightningSpike",
+        "AlienStormColumn",
+        "GDITerraformingStation",
+        "GDIAABattery",
+        "AlienBuzzerHive",
+        "NODIncineratorTower",
+        "GDIWatchTower",
+        "NODLaserCannon",
+        "AlienPlasmaMissileBattery",
+        "NODShredderTurretHub",
+        "NODRocketBunker"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_Stop"
+      ]
+    },
+    {
+      "commandset": "GDICraneCommandSet",
+      "objects": [
+        "GDICrane"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_ConstructGDIPowerPlant",
+        "Command_ConstructGDIRefinery",
+        "Command_ConstructGDIBarracks",
+        "Command_ConstructGDIWarfactory",
+        "Command_ConstructGDICommandPost",
+        "Command_ConstructGDIAirTower",
+        "Command_ConstructGDIMedicalCenter",
+        "Command_ConstructGDIArmory",
+        "Command_ConstructGDISpaceCommandUplink",
+        "Command_ConstructGDIReclamatorHub",
+        "Command_ConstructGDIAdvancedLab",
+        "Command_ConstructGDIWatchTower",
+        "Command_ConstructGDIGolumCannon",
+        "Command_ConstructGDIMissileBattery",
+        "Command_ConstructGDITiberiumSilo",
+        "Command_ConstructGDIWallHub",
+        "Command_ConstructGDIMoneyCrate",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "GDICranePVEGameModeCommandSet",
+      "objects": [
+        "GDICranePVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_ConstructGDIPowerPlantPVEGameMode",
+        "Command_ConstructGDIRefineryPVEGameMode",
+        "Command_ConstructGDIBarracksPVEGameMode",
+        "Command_ConstructGDIWarfactoryPVEGameMode",
+        "Command_ConstructGDICommandPost",
+        "Command_ConstructGDIAirTower",
+        "Command_ConstructGDIMedicalCenter",
+        "Command_ConstructGDIArmory",
+        "Command_ConstructGDISpaceCommandUplink",
+        "Command_ConstructGDIReclamatorHubPVEGameMode",
+        "Command_ConstructGDIAdvancedLab",
+        "Command_ConstructGDIWatchTower",
+        "Command_ConstructGDIGolumCannon",
+        "Command_ConstructGDIMissileBattery",
+        "Command_ConstructGDITiberiumSilo",
+        "Command_ConstructGDIWallHub",
+        "Command_ConstructGDIMoneyCrate",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "NODTempleOfNODCommandSet",
+      "objects": [
+        "NODTempleOfNOD",
+        "NODTempleOfNODPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_TempleOfNodNuclearMissile"
+      ],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "AlienWarpBeaconCommandSet",
+      "objects": [
+        "AlienWarpBeacon"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PurchaseUpgradeTravelerEngines",
+        "Command_AlienRecallAllAircraft"
+      ],
+      "slot_count": 2,
+      "research": [
+        "Command_PurchaseUpgradeTravelerEngines"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeTravelerEngines",
+        "Command_StanceDrillDown",
+        "Command_ConstructAlienRazorback_Flying",
+        "Command_ConstructAlienStormRider",
+        "Command_ConstructAlienMCV",
+        "Command_ConstructAlienDevastatorWarship",
+        "Command_ConstructAlienPlanetaryAssaultCarrier",
+        "Command_ConstructAlienConquerorBattleship",
+        "Command_AlienRecallAllAircraft",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_AlienAircraft"
+      ]
+    },
+    {
+      "commandset": "GDIBarracksPVEGameModeCommandSet",
+      "objects": [
+        "GDIBarracksPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructGDIRifleSoldierSquad",
+        "Command_ConstructGDIMissileSoldierSquad",
+        "Command_ConstructGDIEngineerPVEGameMode",
+        "Command_ConstructGDIGrenadeSoldierSquad",
+        "Command_ConstructGDISniperSquad",
+        "Command_ConstructGDIMedicSquad",
+        "Command_ConstructGDIZoneTrooperSquad",
+        "Command_ConstructGDIZoneRaiderSquad",
+        "Command_ConstructGDICommando",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_GDIInfantry"
+      ]
+    },
+    {
+      "commandset": "GDIBarracksCommandSet",
+      "objects": [
+        "GDIBarracks"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructGDIRifleSoldierSquad",
+        "Command_ConstructGDIMissileSoldierSquad",
+        "Command_ConstructGDIEngineer",
+        "Command_ConstructGDIGrenadeSoldierSquad",
+        "Command_ConstructGDISniperSquad",
+        "Command_ConstructGDIMedicSquad",
+        "Command_ConstructGDIZoneTrooperSquad",
+        "Command_ConstructGDIZoneRaiderSquad",
+        "Command_ConstructGDICommando",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_GDIInfantry"
+      ]
+    },
+    {
+      "commandset": "AlienWarpBeaconPVEGameModeCommandSet",
+      "objects": [
+        "AlienWarpBeaconPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PurchaseUpgradeTravelerEngines",
+        "Command_AlienRecallAllAircraft"
+      ],
+      "slot_count": 2,
+      "research": [
+        "Command_PurchaseUpgradeTravelerEngines"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeTravelerEngines",
+        "Command_StanceDrillDown",
+        "Command_ConstructAlienRazorback_Flying",
+        "Command_ConstructAlienStormRider",
+        "Command_ConstructAlienMCVPVEGameMode",
+        "Command_ConstructAlienDevastatorWarship",
+        "Command_ConstructAlienPlanetaryAssaultCarrier",
+        "Command_ConstructAlienConquerorBattleship",
+        "Command_AlienRecallAllAircraft",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_AlienAircraft"
+      ]
+    },
+    {
+      "commandset": "GenericStructureCommandSet",
+      "objects": [
+        "AlienTiberiumTower",
+        "AlienTiberiumTowerPVEGameMode",
+        "NODPropagandaTower",
+        "NODRefinery",
+        "NODRefineryPVEGameMode",
+        "GDIRefineryPVEGameMode",
+        "GDIRefinery",
+        "GDITiberiumProcessingPlant"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "GDIConstructionYardPVEGameModeCommandSet",
+      "objects": [
+        "GDIConstructionYardPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PackGDIMCV"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_ConstructGDIPowerPlantPVEGameMode",
+        "Command_ConstructGDIRefineryPVEGameMode",
+        "Command_ConstructGDIBarracksPVEGameMode",
+        "Command_ConstructGDIWarfactoryPVEGameMode",
+        "Command_ConstructGDICommandPost",
+        "Command_ConstructGDIAirTower",
+        "Command_ConstructGDIMedicalCenter",
+        "Command_ConstructGDIArmory",
+        "Command_ConstructGDISpaceCommandUplink",
+        "Command_ConstructGDICranePVEGameMode",
+        "Command_ConstructGDIReclamatorHubPVEGameMode",
+        "Command_ConstructGDIAdvancedLab",
+        "Command_ConstructGDIWatchTower",
+        "Command_ConstructGDIGolumCannon",
+        "Command_ConstructGDIMissileBattery",
+        "Command_ConstructGDITiberiumSilo",
+        "Command_ConstructGDITerraformingStation",
+        "Command_ConstructGDIRippleRocketBattery",
+        "Command_ConstructGDITiberiumProcessingPlant",
+        "Command_ConstructGDIIonCannonControlPVEGameMode",
+        "Command_ConstructGDIASATDefence",
+        "Command_ConstructGDISurveyorPVEGameMode",
+        "Command_ConstructGDIWallHub",
+        "Command_PackGDIMCV",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "NODConstructionYardPVEGameModeCommandSet",
+      "objects": [
+        "NODConstructionYardPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PackNODMCV"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_NOD_BuildPowerPlantPVEGameMode",
+        "Command_NOD_BuildRefineryPVEGameMode",
+        "Command_NOD_BuildBarracksPVEGameMode",
+        "Command_NOD_BuildDropZonePVEGameMode",
+        "Command_NOD_BuildOperationsCenter",
+        "Command_NOD_BuildHangar",
+        "Command_NOD_BuildSecretShrine",
+        "Command_NOD_BuildTechAssemblyPlant",
+        "Command_NOD_BuildTiberiumLiquidationFacility",
+        "Command_NOD_BuildCranePVEGameMode",
+        "Command_NOD_BuildWarmechFacilityPVEGameMode",
+        "Command_NOD_BuildRedemptionTemple",
+        "Command_NOD_BuildShredderTurretHub",
+        "Command_NOD_BuildLaserCannon",
+        "Command_NOD_BuildRocketBunker",
+        "Command_NOD_BuildTiberiumSilo",
+        "Command_NOD_BuildDisruptionTower",
+        "Command_NOD_BuildPropagandaTower",
+        "Command_NOD_BuildObeliskOfLight",
+        "Command_NOD_BuildIncineratorTower",
+        "Command_NOD_BuildTempleOfNODPVEGameMode",
+        "Command_ConstructNODEmissaryPVEGameMode",
+        "Command_NOD_BuildWallHub",
+        "Command_NOD_BuildSpySatellite",
+        "Command_PackNODMCV",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "GDIConstructionYardCommandSet",
+      "objects": [
+        "GDIConstructionYard"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_FSC_FreeGDIOffensiveCrawler",
+        "Command_FSC_FreeGDIDefensiveCrawler",
+        "Command_FSC_FreeGDISupportCrawler"
+      ],
+      "local_slots": [
+        "Command_PackGDIMCV"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_ConstructGDIPowerPlant",
+        "Command_ConstructGDIRefinery",
+        "Command_ConstructGDIBarracks",
+        "Command_ConstructGDIWarfactory",
+        "Command_ConstructGDICommandPost",
+        "Command_ConstructGDIAirTower",
+        "Command_ConstructGDIMedicalCenter",
+        "Command_ConstructGDIArmory",
+        "Command_ConstructGDISpaceCommandUplink",
+        "Command_ConstructGDICrane",
+        "Command_ConstructGDIReclamatorHub",
+        "Command_ConstructGDIAdvancedLab",
+        "Command_ConstructGDIWatchTower",
+        "Command_ConstructGDIGolumCannon",
+        "Command_ConstructGDIMissileBattery",
+        "Command_ConstructGDITiberiumSilo",
+        "Command_ConstructGDIColossus",
+        "Command_ConstructGDITerraformingStation",
+        "Command_ConstructGDIRippleRocketBattery",
+        "Command_ConstructGDITiberiumProcessingPlant",
+        "Command_ConstructGDIIonCannonControl",
+        "Command_ConstructGDIASATDefence",
+        "Command_ConstructGDISurveyor",
+        "Command_ConstructGDIWallHub",
+        "Command_PackGDIMCV",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "FSC_Consumed_GDIConstructionYardCommandSet",
+      "objects": [
+        "GDIConstructionYard"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PackGDIMCV"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_ConstructGDIPowerPlant",
+        "Command_ConstructGDIRefinery",
+        "Command_ConstructGDIBarracks",
+        "Command_ConstructGDIWarfactory",
+        "Command_ConstructGDICommandPost",
+        "Command_ConstructGDIAirTower",
+        "Command_ConstructGDIMedicalCenter",
+        "Command_ConstructGDIArmory",
+        "Command_ConstructGDISpaceCommandUplink",
+        "Command_ConstructGDICrane",
+        "Command_ConstructGDIReclamatorHub",
+        "Command_ConstructGDIAdvancedLab",
+        "Command_ConstructGDIWatchTower",
+        "Command_ConstructGDIGolumCannon",
+        "Command_ConstructGDIMissileBattery",
+        "Command_ConstructGDITiberiumSilo",
+        "Command_ConstructGDIColossus",
+        "Command_ConstructGDITerraformingStation",
+        "Command_ConstructGDIRippleRocketBattery",
+        "Command_ConstructGDITiberiumProcessingPlant",
+        "Command_ConstructGDIIonCannonControl",
+        "Command_ConstructGDIASATDefence",
+        "Command_ConstructGDISurveyor",
+        "Command_ConstructGDIWallHub",
+        "Command_PackGDIMCV",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "FSC_Consumed_NODConstructionYardCommandSet",
+      "objects": [
+        "NODConstructionYard"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PackNODMCV"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_NOD_BuildPowerPlant",
+        "Command_NOD_BuildRefinery",
+        "Command_NOD_BuildBarracks",
+        "Command_NOD_BuildDropZone",
+        "Command_NOD_BuildOperationsCenter",
+        "Command_NOD_BuildHangar",
+        "Command_NOD_BuildSecretShrine",
+        "Command_NOD_BuildTechAssemblyPlant",
+        "Command_NOD_BuildTiberiumLiquidationFacility",
+        "Command_NOD_BuildCrane",
+        "Command_NOD_BuildWarmechFacility",
+        "Command_NOD_BuildRedemptionTemple",
+        "Command_NOD_BuildShredderTurretHub",
+        "Command_NOD_BuildLaserCannon",
+        "Command_NOD_BuildRocketBunker",
+        "Command_NOD_BuildTiberiumSilo",
+        "Command_ConstructGDIPaladinTank",
+        "Command_NOD_BuildDisruptionTower",
+        "Command_NOD_BuildPropagandaTower",
+        "Command_NOD_BuildObeliskOfLight",
+        "Command_NOD_BuildIncineratorTower",
+        "Command_NOD_BuildTempleOfNOD",
+        "Command_ConstructNODEmissary",
+        "Command_NOD_BuildWallHub",
+        "Command_NOD_BuildSpySatellite",
+        "Command_PackNODMCV",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "NODConstructionYardCommandSet",
+      "objects": [
+        "NODConstructionYard"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_FSC_FreeNODOffensiveCrawler",
+        "Command_FSC_FreeNODDefensiveCrawler",
+        "Command_FSC_FreeNODSupportCrawler"
+      ],
+      "local_slots": [
+        "Command_PackNODMCV"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_NOD_BuildPowerPlant",
+        "Command_NOD_BuildRefinery",
+        "Command_NOD_BuildBarracks",
+        "Command_NOD_BuildDropZone",
+        "Command_NOD_BuildOperationsCenter",
+        "Command_NOD_BuildHangar",
+        "Command_NOD_BuildSecretShrine",
+        "Command_NOD_BuildTechAssemblyPlant",
+        "Command_NOD_BuildTiberiumLiquidationFacility",
+        "Command_NOD_BuildCrane",
+        "Command_NOD_BuildWarmechFacility",
+        "Command_NOD_BuildRedemptionTemple",
+        "Command_NOD_BuildShredderTurretHub",
+        "Command_NOD_BuildLaserCannon",
+        "Command_NOD_BuildRocketBunker",
+        "Command_NOD_BuildTiberiumSilo",
+        "Command_ConstructGDIPaladinTank",
+        "Command_NOD_BuildDisruptionTower",
+        "Command_NOD_BuildPropagandaTower",
+        "Command_NOD_BuildObeliskOfLight",
+        "Command_NOD_BuildIncineratorTower",
+        "Command_NOD_BuildTempleOfNOD",
+        "Command_ConstructNODEmissary",
+        "Command_NOD_BuildWallHub",
+        "Command_NOD_BuildSpySatellite",
+        "Command_PackNODMCV",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "GDISpaceCommandUplinkCommandSet",
+      "objects": [
+        "GDISpaceCommandUplink"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_FSC_SpawnGDISupportCrawler",
+        "Command_FSC_SpawnGDIDefensiveCrawler",
+        "Command_FSC_SpawnGDIOffensiveCrawler",
+        "Command_SpaceCommandGDIDropPods",
+        "Command_SpaceCommandGDIShockwave",
+        "Command_SummonGDIKodiak"
+      ],
+      "local_slots": [
+        "Command_PurchaseGDIEnhancedResonanceTech",
+        "Command_PurchaseGDISonicWeaponry"
+      ],
+      "slot_count": 2,
+      "research": [
+        "Command_PurchaseGDIEnhancedResonanceTech",
+        "Command_PurchaseGDISonicWeaponry"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseGDIEnhancedResonanceTech",
+        "Command_PurchaseGDISonicWeaponry",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "NODHandOfNODPVEGameModeCommandSet",
+      "objects": [
+        "NODHandOfNODPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructNODMilitantSquad",
+        "Command_ConstructNODMilitantRocketSquad",
+        "Command_ConstructNODSaboteurPVEGameMode",
+        "Command_ConstructNODFanaticSquad",
+        "Command_ConstructNODBlackHandSquad",
+        "Command_ConstructNODShadowSquad",
+        "Command_ConstructNODCommando",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_NODInfantry"
+      ]
+    },
+    {
+      "commandset": "NODHandOfNODCommandSet",
+      "objects": [
+        "NODHandOfNOD"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructNODMilitantSquad",
+        "Command_ConstructNODMilitantRocketSquad",
+        "Command_ConstructNODSaboteur",
+        "Command_ConstructNODFanaticSquad",
+        "Command_ConstructNODBlackHandSquad",
+        "Command_ConstructNODShadowSquad",
+        "Command_ConstructNODCommando",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_NODInfantry"
+      ]
+    },
+    {
+      "commandset": "NODObeliskCommandSet",
+      "objects": [
+        "NODObelisk"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PurchaseUpgradeObeliskDarkCrystal"
+      ],
+      "slot_count": 1,
+      "research": [
+        "Command_PurchaseUpgradeObeliskDarkCrystal"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeObeliskDarkCrystal",
+        "Command_StanceDrillDown",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_Stop"
+      ]
+    },
+    {
+      "commandset": "AlienDropshipBayCommandSet",
+      "objects": [
+        "AlienCDMTower2",
+        "AlienCDMTower"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructAlienHunterSquad",
+        "Command_ConstructAlienCultistSquad",
+        "Command_ConstructAlienGroundShakerSquad",
+        "Command_ConstructAlienGuardianTank",
+        "Command_ConstructAlienIrradiator",
+        "Command_ConstructAlienReaver",
+        "Command_ConstructAlienScourgeGunship",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_AlienDropship"
+      ]
+    },
+    {
+      "commandset": "NODDropZoneCommandSet",
+      "objects": [
+        "NODDropZone"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_RepairVehicle"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructNODAttackBike",
+        "Command_ConstructNODScorpionBuggy",
+        "Command_ConstructNODRaiderTank",
+        "Command_ConstructNODHarvester",
+        "Command_ConstructNODMCV",
+        "Command_ConstructNODFlameTank",
+        "Command_ConstructNODReckoner",
+        "Command_ConstructNODBeamCannon",
+        "Command_ConstructNODPhantom",
+        "Command_ConstructNODStealthTank",
+        "Command_ConstructNODSpecterArtillery",
+        "Command_ConstructNODAvatar",
+        "Command_RepairVehicle",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_NODVehicle"
+      ]
+    },
+    {
+      "commandset": "NODDropshipBayCommandSet",
+      "objects": [
+        "NODCDMTower2",
+        "NODCDMTower"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructNODTerrorDrone",
+        "Command_ConstructNODDecimatorSquad",
+        "Command_ConstructNODObliterator",
+        "Command_ConstructNODAvengerTank",
+        "Command_ConstructNODToxinTank",
+        "Command_ConstructNODSpiderDrone",
+        "Command_ConstructNODMantis",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_NODDropship"
+      ]
+    },
+    {
+      "commandset": "GDIWarFactoryCommandSet",
+      "objects": [
+        "GDIWarFactory"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_RepairVehicle"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructGDIFalcon",
+        "Command_ConstructGDIPredator",
+        "Command_ConstructGDIWolverine",
+        "Command_ConstructGDIHarvester",
+        "Command_ConstructGDIMCV",
+        "Command_ConstructGDIMRT",
+        "Command_ConstructGDISonicTank",
+        "Command_ConstructGDIRig",
+        "Command_ConstructGDISandstorm",
+        "Command_ConstructGDIMobileEMP",
+        "Command_ConstructGDIMammoth",
+        "Command_ConstructGDIJuggernaught",
+        "Command_RepairVehicle",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_GDIVehicle"
+      ]
+    },
+    {
+      "commandset": "GDIDropshipBayCommandSet",
+      "objects": [
+        "GDICDMTower2",
+        "GDICDMTower"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructGDIJetpackTrooper",
+        "Command_ConstructGDIZoneDefenderSquad",
+        "Command_ConstructGDICommando_EA",
+        "Command_ConstructGDITitan",
+        "Command_ConstructGDIArmadillo",
+        "Command_ConstructGDIDisruptor",
+        "Command_ConstructGDIOrcaBattleFortress",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_GDIDropship"
+      ]
+    },
+    {
+      "commandset": "ForgottenDropshipBayCommandSet",
+      "objects": [
+        "ForgottenCDMTower2",
+        "ForgottenCDMTower"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructNeutralMutantPitbull",
+        "Command_ConstructNeutralMutantHumvee",
+        "Command_ConstructNeutralMutantAPC",
+        "Command_ConstructNeutralMutantDevilsTongue",
+        "Command_ConstructNeutralMutantMammoth",
+        "Command_ConstructNeutralMutantMLRS",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_MutantDropship"
+      ]
+    },
+    {
+      "commandset": "NeutralDropshipBayCommandSet",
+      "objects": [
+        "CDMTower"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructGDIJetpackTrooper",
+        "Command_ConstructGDIZoneDefenderSquad",
+        "Command_ConstructGDICommando_EA",
+        "Command_ConstructNODTerrorDrone",
+        "Command_ConstructNODDecimatorSquad",
+        "Command_ConstructNODObliterator",
+        "Command_ConstructAlienHunterSquad",
+        "Command_ConstructAlienCultistSquad",
+        "Command_ConstructAlienGroundShakerSquad",
+        "Command_ConstructGDITitan",
+        "Command_ConstructGDIArmadillo",
+        "Command_ConstructGDIDisruptor",
+        "Command_ConstructNODAvengerTank",
+        "Command_ConstructNODToxinTank",
+        "Command_ConstructNODSpiderDrone",
+        "Command_ConstructAlienGuardianTank",
+        "Command_ConstructAlienIrradiator",
+        "Command_ConstructAlienReaver",
+        "Command_ConstructGDIOrcaBattleFortress",
+        "Command_ConstructNODMantis",
+        "Command_ConstructAlienScourgeGunship",
+        "Command_ConstructNeutralMutantPitbull",
+        "Command_ConstructNeutralMutantHumvee",
+        "Command_ConstructNeutralMutantAPC",
+        "Command_ConstructNeutralMutantDevilsTongue",
+        "Command_ConstructNeutralMutantMammoth",
+        "Command_ConstructNeutralMutantMLRS",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_GDIDropship"
+      ]
+    },
+    {
+      "commandset": "NODDropZonePVEGameModeCommandSet",
+      "objects": [
+        "NODDropZonePVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_RepairVehicle"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructNODAttackBike",
+        "Command_ConstructNODScorpionBuggy",
+        "Command_ConstructNODRaiderTank",
+        "Command_ConstructNODHarvesterPVEGameMode",
+        "Command_ConstructNODMCVPVEGameMode",
+        "Command_ConstructNODFlameTank",
+        "Command_ConstructNODReckoner",
+        "Command_ConstructNODBeamCannon",
+        "Command_ConstructNODPhantom",
+        "Command_ConstructNODStealthTank",
+        "Command_ConstructNODSpecterArtillery",
+        "Command_ConstructNODAvatar",
+        "Command_RepairVehicle",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_NODVehicle"
+      ]
+    },
+    {
+      "commandset": "GDIWarFactoryPVEGameModeCommandSet",
+      "objects": [
+        "GDIWarFactoryPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_RepairVehicle"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructGDIFalcon",
+        "Command_ConstructGDIPredator",
+        "Command_ConstructGDIWolverine",
+        "Command_ConstructGDIHarvesterPVEGameMode",
+        "Command_ConstructGDIMCVPVEGameMode",
+        "Command_ConstructGDIMRT",
+        "Command_ConstructGDISonicTank",
+        "Command_ConstructGDIRig",
+        "Command_ConstructGDISandstorm",
+        "Command_ConstructGDIMobileEMP",
+        "Command_ConstructGDIMammoth",
+        "Command_ConstructGDIJuggernaught",
+        "Command_RepairVehicle",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_GDIVehicle"
+      ]
+    },
+    {
+      "commandset": "GenericSpySatCommandSet",
+      "objects": [
+        "Alien_ControlNode",
+        "NODSpySatellite",
+        "GDI_ASATDefense"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_GlobalStealthScan"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_GlobalStealthScan",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "GDIMedicalBayCommandSet",
+      "objects": [
+        "GDIMedicalBay"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_CommandPostCallHunterKiller",
+        "Command_CallSupportMedicSupportTeam"
+      ],
+      "local_slots": [
+        "Command_PurchaseUpgradeGDIHEAmmo",
+        "Command_PurchaseUpgradeLaserRangeFinder",
+        "Command_PurchaseUpgradeSelfRepair",
+        "Command_RepairVehicle"
+      ],
+      "slot_count": 4,
+      "research": [
+        "Command_PurchaseUpgradeGDIHEAmmo",
+        "Command_PurchaseUpgradeLaserRangeFinder",
+        "Command_PurchaseUpgradeSelfRepair"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeGDIHEAmmo",
+        "Command_PurchaseUpgradeLaserRangeFinder",
+        "Command_PurchaseUpgradeSelfRepair",
+        "Command_RepairVehicle",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "NODHangarCommandSet",
+      "objects": [
+        "NODHangar"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_CallInSpyPlane",
+        "Command_CallSupportTemplarDrop",
+        "Command_NODBurrowMines"
+      ],
+      "local_slots": [
+        "Command_PurchaseNODStealthGenerator",
+        "Command_PurchaseNODBansheeExplosiveMixture",
+        "Command_NODRecallAllAircraft",
+        "Command_RepairAircraft"
+      ],
+      "slot_count": 4,
+      "research": [
+        "Command_PurchaseNODStealthGenerator",
+        "Command_PurchaseNODBansheeExplosiveMixture"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseNODStealthGenerator",
+        "Command_PurchaseNODBansheeExplosiveMixture",
+        "Command_StanceDrillDown",
+        "Command_ConstructNODVenom",
+        "Command_ConstructNODVertigo",
+        "Command_ConstructNODBanshee",
+        "Command_NODRecallAllAircraft",
+        "Command_RepairAircraft",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_NODAircraft"
+      ]
+    },
+    {
+      "commandset": "GDIArmoryCommandSet",
+      "objects": [
+        "GDIArmory"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_CallColossusStrike"
+      ],
+      "local_slots": [
+        "Command_PurchaseUpgradeCeramicArmor",
+        "Command_PurchaseUpgradeTankRailgun",
+        "Command_PurchaseUpgradeThermobaricMissiles",
+        "Command_PurchaseSonicRepulsionField"
+      ],
+      "slot_count": 4,
+      "research": [
+        "Command_PurchaseUpgradeCeramicArmor",
+        "Command_PurchaseUpgradeTankRailgun",
+        "Command_PurchaseUpgradeThermobaricMissiles",
+        "Command_PurchaseSonicRepulsionField"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeCeramicArmor",
+        "Command_PurchaseUpgradeTankRailgun",
+        "Command_PurchaseUpgradeThermobaricMissiles",
+        "Command_PurchaseSonicRepulsionField",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "AlienPhotonCannonCommandSet",
+      "objects": [
+        "AlienPhotonCannon"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PhotonCannonConversionBeam"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_PhotonCannonConversionBeam",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_Stop"
+      ]
+    },
+    {
+      "commandset": "MutantAPCDeployedCommandSet",
+      "objects": [
+        "MutantAPCDeployed"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PackUpMutantAPC",
+        "Command_Evacuate"
+      ],
+      "slot_count": 2,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_PackUpMutantAPC",
+        "Command_Evacuate",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "NODTechAssemblyPlantCommandSet",
+      "objects": [
+        "NODTechAssemblyPlant"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_CloakingField",
+        "Command_CallSupportPhantomArmy"
+      ],
+      "local_slots": [
+        "Command_PurchasePurifyingLaser",
+        "Command_PurchaseUpgradeTibCoreMissiles",
+        "Command_PurchaseFirestormIgnition",
+        "Command_PurchaseLaserFencing"
+      ],
+      "slot_count": 4,
+      "research": [
+        "Command_PurchasePurifyingLaser",
+        "Command_PurchaseUpgradeTibCoreMissiles",
+        "Command_PurchaseFirestormIgnition",
+        "Command_PurchaseLaserFencing"
+      ],
+      "all_commands_after": [
+        "Command_PurchasePurifyingLaser",
+        "Command_PurchaseUpgradeTibCoreMissiles",
+        "Command_PurchaseFirestormIgnition",
+        "Command_PurchaseLaserFencing",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "NODOperationsCenterCommandSet",
+      "objects": [
+        "NODOperationsCenter"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_SelectObjectsForClone",
+        "Command_SpawnObjectsForClone",
+        "Command_FireRadarJammingMissile"
+      ],
+      "local_slots": [
+        "Command_UpgradeNODDozerBlades",
+        "Command_PurchaseUpgradeNODQuadTurrets",
+        "Command_PurchasePropagandaBuff",
+        "Command_UpgradeNODEmpBurst"
+      ],
+      "slot_count": 4,
+      "research": [
+        "Command_UpgradeNODDozerBlades",
+        "Command_PurchaseUpgradeNODQuadTurrets",
+        "Command_PurchasePropagandaBuff",
+        "Command_UpgradeNODEmpBurst"
+      ],
+      "all_commands_after": [
+        "Command_UpgradeNODDozerBlades",
+        "Command_PurchaseUpgradeNODQuadTurrets",
+        "Command_PurchasePropagandaBuff",
+        "Command_UpgradeNODEmpBurst",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "GDIAdvLabCommandSet",
+      "objects": [
+        "GDIAdvancedLab"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_SpecialPowerSupersonicAirAttack",
+        "Command_SpecialPowerMjolnirStrike"
+      ],
+      "local_slots": [
+        "Command_PurchaseUpgradeGDIOverkill",
+        "Command_PurchaseUpgradeRailgunAccelerator",
+        "Command_PurchaseUpgradeAdaptiveArmor"
+      ],
+      "slot_count": 3,
+      "research": [
+        "Command_PurchaseUpgradeGDIOverkill",
+        "Command_PurchaseUpgradeRailgunAccelerator",
+        "Command_PurchaseUpgradeAdaptiveArmor"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeGDIOverkill",
+        "Command_PurchaseUpgradeRailgunAccelerator",
+        "Command_PurchaseUpgradeAdaptiveArmor",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "NODSecretShrineCommandSet",
+      "objects": [
+        "NODSecretShrine"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_RedShadowStrikeTeam"
+      ],
+      "local_slots": [
+        "Command_PurchaseUpgradeChargedParticleBeam",
+        "Command_PurchaseBlackHandBlackTemplarsUpgrade",
+        "Command_PurchaseUpgradePurifyingFlame",
+        "Command_PurchaseUpgradeTiberiumInfusion"
+      ],
+      "slot_count": 4,
+      "research": [
+        "Command_PurchaseUpgradeChargedParticleBeam",
+        "Command_PurchaseBlackHandBlackTemplarsUpgrade",
+        "Command_PurchaseUpgradePurifyingFlame",
+        "Command_PurchaseUpgradeTiberiumInfusion"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeChargedParticleBeam",
+        "Command_PurchaseBlackHandBlackTemplarsUpgrade",
+        "Command_PurchaseUpgradePurifyingFlame",
+        "Command_PurchaseUpgradeTiberiumInfusion",
+        "Command_StanceDrillDown",
+        "Command_ConstructNODCyborgInfantrySquad",
+        "Command_ConstructNODTiberiumTrooperSquad",
+        "Command_ConstructNODPummelerSquad",
+        "Command_ConstructNODReaper",
+        "Command_ConstructNODCyborgCommando",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_NODSSInfantry"
+      ]
+    },
+    {
+      "commandset": "NODTempleCommandSet",
+      "objects": [
+        "NODTemple"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_FSC_SpawnNODSupportCrawler",
+        "Command_FSC_SpawnNODDefensiveCrawler",
+        "Command_FSC_SpawnNODOffensiveCrawler",
+        "Command_Redemption",
+        "Command_ComputerCounterMeasures",
+        "Command_SummonNODLeviathan",
+        "Command_TiberiumFacilityAirDispersion"
+      ],
+      "local_slots": [
+        "Command_PurchaseAvatarCommandeer",
+        "Command_PurchaseCyberneticAugmentation",
+        "Command_PurchaseUpgradeDisruptionModules"
+      ],
+      "slot_count": 3,
+      "research": [
+        "Command_PurchaseAvatarCommandeer",
+        "Command_PurchaseCyberneticAugmentation",
+        "Command_PurchaseUpgradeDisruptionModules"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseAvatarCommandeer",
+        "Command_PurchaseCyberneticAugmentation",
+        "Command_PurchaseUpgradeDisruptionModules",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "GDICommandPostCommandSet",
+      "objects": [
+        "GDICommandPost"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_CommandPostRadarScan",
+        "Command_CommandPostBombingRun"
+      ],
+      "local_slots": [
+        "Command_UpgradeFieldSuits",
+        "Command_PurchaseUpgradeCompositePacks",
+        "Command_PurchaseEMPGrenades",
+        "Command_PurchaseUpgradeGDIBattleDrone"
+      ],
+      "slot_count": 4,
+      "research": [
+        "Command_UpgradeFieldSuits",
+        "Command_PurchaseUpgradeCompositePacks",
+        "Command_PurchaseEMPGrenades",
+        "Command_PurchaseUpgradeGDIBattleDrone"
+      ],
+      "all_commands_after": [
+        "Command_UpgradeFieldSuits",
+        "Command_PurchaseUpgradeCompositePacks",
+        "Command_PurchaseEMPGrenades",
+        "Command_PurchaseUpgradeGDIBattleDrone",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "AlienWarpChasmCommandSet",
+      "objects": [
+        "AlienWarpChasm"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructAlienContaminator",
+        "Command_ConstructAlienRazorback",
+        "Command_ConstructAlienHarvester",
+        "Command_ConstructAlienDevourerTank",
+        "Command_ConstructAlienCorrupter",
+        "Command_ConstructAlienStingray",
+        "Command_ConstructAlienMechapede",
+        "Command_ConstructAlienMobileWarpBeacon",
+        "Command_ConstructAlienAnnihilatorTripod",
+        "Command_ConstructAlienEradicatorHexapod",
+        "Command_ConstructAlienPlanetaryAnnihilator",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_AlienVehicle"
+      ]
+    },
+    {
+      "commandset": "AlienWarpChasmPVEGameModeCommandSet",
+      "objects": [
+        "AlienWarpChasmPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructAlienContaminator",
+        "Command_ConstructAlienRazorback",
+        "Command_ConstructAlienHarvesterPVEGameMode",
+        "Command_ConstructAlienDevourerTank",
+        "Command_ConstructAlienCorrupter",
+        "Command_ConstructAlienStingray",
+        "Command_ConstructAlienMechapede",
+        "Command_ConstructAlienMobileWarpBeaconPVEGameMode",
+        "Command_ConstructAlienAnnihilatorTripod",
+        "Command_ConstructAlienEradicatorHexapod",
+        "Command_ConstructAlienPlanetaryAnnihilator",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_AlienVehicle"
+      ]
+    },
+    {
+      "commandset": "GDIAirTowerCommandSet",
+      "objects": [
+        "GDIAirTower"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_CommandPostCallBloodhound",
+        "Command_CommandPostCallAirborne"
+      ],
+      "local_slots": [
+        "Command_PurchaseUpgradeGDIAirSupremacy",
+        "Command_PurchaseUpgradeStratofighterBooster",
+        "Command_GDIRecallAllAircraft",
+        "Command_RepairAircraft"
+      ],
+      "slot_count": 4,
+      "research": [
+        "Command_PurchaseUpgradeGDIAirSupremacy",
+        "Command_PurchaseUpgradeStratofighterBooster"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeGDIAirSupremacy",
+        "Command_PurchaseUpgradeStratofighterBooster",
+        "Command_StanceDrillDown",
+        "Command_ConstructGDIOrca",
+        "Command_ConstructGDIHammerhead",
+        "Command_ConstructGDIFireHawk",
+        "Command_GDIRecallAllAircraft",
+        "Command_RepairAircraft",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_GDIAircraft"
+      ]
+    },
+    {
+      "commandset": "NODTiberiumLiquidationFacilityCommandSet",
+      "objects": [
+        "NODTiberiumLiquidationFacility"
+      ],
+      "removed_duplicate_sidebar_commands": [
+        "Command_TiberiumFacilitySeedTiberium",
+        "Command_ChemicalPlantTibVeinDetonation",
+        "Command_LaunchCatalystMissile"
+      ],
+      "local_slots": [
+        "Command_PurchaseUpgradeBlueTibCore",
+        "Command_PurchaseUpgradeBlueTibCatalyst",
+        "Command_PurchaseUpgradeContaminationField"
+      ],
+      "slot_count": 3,
+      "research": [
+        "Command_PurchaseUpgradeBlueTibCore",
+        "Command_PurchaseUpgradeBlueTibCatalyst",
+        "Command_PurchaseUpgradeContaminationField"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeBlueTibCore",
+        "Command_PurchaseUpgradeBlueTibCatalyst",
+        "Command_PurchaseUpgradeContaminationField",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell"
+      ]
+    },
+    {
+      "commandset": "GDIRippleRocketBatteryCommandSet",
+      "objects": [
+        "GDIRippleRocketBattery"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_SelectLoadout_MissileArtillery",
+        "Command_SelectLoadout_SonicArtillery"
+      ],
+      "slot_count": 2,
+      "research": [
+        "Command_SelectLoadout_MissileArtillery",
+        "Command_SelectLoadout_SonicArtillery"
+      ],
+      "all_commands_after": [
+        "Command_SelectLoadout_MissileArtillery",
+        "Command_SelectLoadout_SonicArtillery",
+        "Command_StanceDrillDown",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_Stop"
+      ]
+    },
+    {
+      "commandset": "GDIMissileBatteryCommandSet",
+      "objects": [
+        "GDIMissileBattery"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_SelectLoadout_MissileBatteryMissile",
+        "Command_SelectLoadout_MissileBatterySonicShell"
+      ],
+      "slot_count": 2,
+      "research": [
+        "Command_SelectLoadout_MissileBatteryMissile",
+        "Command_SelectLoadout_MissileBatterySonicShell"
+      ],
+      "all_commands_after": [
+        "Command_SelectLoadout_MissileBatteryMissile",
+        "Command_SelectLoadout_MissileBatterySonicShell",
+        "Command_StanceDrillDown",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_Stop"
+      ]
+    },
+    {
+      "commandset": "GDIReclamatorHubCommandSet",
+      "objects": [
+        "GDIReclamatorHub"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_RepairVehicle"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructGDIFalcon",
+        "Command_ConstructGDIPredator",
+        "Command_ConstructGDIWolverine",
+        "Command_ConstructGDIHarvester",
+        "Command_ConstructGDIMCV",
+        "Command_ConstructGDIMRT",
+        "Command_ConstructGDISonicTank",
+        "Command_ConstructGDIRig",
+        "Command_ConstructGDISandstorm",
+        "Command_ConstructGDIMobileEMP",
+        "Command_ConstructGDIMammoth",
+        "Command_ConstructGDIJuggernaught",
+        "Command_ConstructGDIMarv",
+        "Command_ConstructGDIMammothMK2",
+        "Command_RepairVehicle",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_GDIVehicle"
+      ]
+    },
+    {
+      "commandset": "GDIReclamatorHubPVEGameModeCommandSet",
+      "objects": [
+        "GDIReclamatorHubPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_RepairVehicle"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructGDIFalcon",
+        "Command_ConstructGDIPredator",
+        "Command_ConstructGDIWolverine",
+        "Command_ConstructGDIHarvesterPVEGameMode",
+        "Command_ConstructGDIMCVPVEGameMode",
+        "Command_ConstructGDIMRT",
+        "Command_ConstructGDISonicTank",
+        "Command_ConstructGDIRig",
+        "Command_ConstructGDISandstorm",
+        "Command_ConstructGDIMobileEMP",
+        "Command_ConstructGDIMammoth",
+        "Command_ConstructGDIJuggernaught",
+        "Command_ConstructGDIMarv",
+        "Command_ConstructGDIMammothMK2",
+        "Command_RepairVehicle",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_GDIVehicle"
+      ]
+    },
+    {
+      "commandset": "GDIGolumCannonCommandSet",
+      "objects": [
+        "GDIGolumCannon"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_SelectLoad_GolemCannonRailCannon",
+        "Command_SelectLoad_GolemCannonSonicCannon"
+      ],
+      "slot_count": 2,
+      "research": [
+        "Command_SelectLoad_GolemCannonRailCannon",
+        "Command_SelectLoad_GolemCannonSonicCannon"
+      ],
+      "all_commands_after": [
+        "Command_SelectLoad_GolemCannonRailCannon",
+        "Command_SelectLoad_GolemCannonSonicCannon",
+        "Command_StanceDrillDown",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_Stop"
+      ]
+    },
+    {
+      "commandset": "NODWarmechFacilityCommandSet",
+      "objects": [
+        "NODWarmechFacility"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_RepairVehicle"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructNODAttackBike",
+        "Command_ConstructNODScorpionBuggy",
+        "Command_ConstructNODRaiderTank",
+        "Command_ConstructNODHarvester",
+        "Command_ConstructNODMCV",
+        "Command_ConstructNODFlameTank",
+        "Command_ConstructNODReckoner",
+        "Command_ConstructNODBeamCannon",
+        "Command_ConstructNODPhantom",
+        "Command_ConstructNODStealthTank",
+        "Command_ConstructNODSpecterArtillery",
+        "Command_ConstructNODAvatar",
+        "Command_ConstructNODRedeemer",
+        "Command_ConstructNODDarkTwilight",
+        "Command_RepairVehicle",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_NODVehicle"
+      ]
+    },
+    {
+      "commandset": "NODWarmechFacilityPVEGameModeCommandSet",
+      "objects": [
+        "NODWarmechFacilityPVEGameMode"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_RepairVehicle"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_StanceDrillDown",
+        "Command_ConstructNODAttackBike",
+        "Command_ConstructNODScorpionBuggy",
+        "Command_ConstructNODRaiderTank",
+        "Command_ConstructNODHarvesterPVEGameMode",
+        "Command_ConstructNODMCVPVEGameMode",
+        "Command_ConstructNODFlameTank",
+        "Command_ConstructNODReckoner",
+        "Command_ConstructNODBeamCannon",
+        "Command_ConstructNODPhantom",
+        "Command_ConstructNODStealthTank",
+        "Command_ConstructNODSpecterArtillery",
+        "Command_ConstructNODAvatar",
+        "Command_ConstructNODRedeemer",
+        "Command_ConstructNODDarkTwilight",
+        "Command_RepairVehicle",
+        "Command_TogglePower",
+        "Command_SelfRepair",
+        "Command_Sell",
+        "Command_SetDefaultBuilding",
+        "Command_SetRallyPoint_NODVehicle"
+      ]
+    },
+    {
+      "commandset": "GDIBattleBaseCommandSet",
+      "objects": [
+        "GDIBattleBase_Heroic",
+        "GDIBattleBase_Veteran",
+        "GDIBattleBase_Elite",
+        "GDIBattleBase"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_SelectLoad_BattlebaseRailCannon",
+        "Command_SelectLoad_BattlebaseSonicCannon",
+        "Command_PackRig",
+        "Command_RepairUnit"
+      ],
+      "slot_count": 4,
+      "research": [
+        "Command_SelectLoad_BattlebaseRailCannon",
+        "Command_SelectLoad_BattlebaseSonicCannon"
+      ],
+      "all_commands_after": [
+        "Command_SelectLoad_BattlebaseRailCannon",
+        "Command_SelectLoad_BattlebaseSonicCannon",
+        "Command_StanceDrillDown",
+        "Command_PackRig",
+        "Command_RepairUnit",
+        "Command_Stop"
+      ]
+    },
+    {
+      "commandset": "FSC_GDIArbalestCommandSet",
+      "objects": [
+        "FSC_GDIArbalest"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "FSC_Command_HeatRay_SelectLoadout",
+        "FSC_Command_SpiralRay_SelectLoadout",
+        "FSC_Command_GDIArbalest_ArmorUp_SelectUpgrade",
+        "FSC_Command_GDIArbalest_ArmorDown_SelectUpgrade"
+      ],
+      "slot_count": 4,
+      "research": [
+        "FSC_Command_HeatRay_SelectLoadout",
+        "FSC_Command_SpiralRay_SelectLoadout",
+        "FSC_Command_GDIArbalest_ArmorUp_SelectUpgrade",
+        "FSC_Command_GDIArbalest_ArmorDown_SelectUpgrade"
+      ],
+      "all_commands_after": [
+        "FSC_Command_HeatRay_SelectLoadout",
+        "FSC_Command_SpiralRay_SelectLoadout",
+        "FSC_Command_GDIArbalest_ArmorUp_SelectUpgrade",
+        "FSC_Command_GDIArbalest_ArmorDown_SelectUpgrade",
+        "Command_Stop"
+      ]
+    },
+    {
+      "commandset": "FSC_GDIArbiterCommandSet",
+      "objects": [
+        "FSC_GDIArbiter"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "FSC_Command_FireGDIArbiterEMPRing"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "FSC_Command_FireGDIArbiterEMPRing",
+        "Command_Stop"
+      ]
+    },
+    {
+      "commandset": "FSC_GenericEmptyCommandSet",
+      "objects": [
+        "FSC_GDIAvalanche",
+        "FSC_NODFlameColumn",
+        "FSC_NODTrebuchetBattery"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [],
+      "slot_count": 0,
+      "research": [],
+      "all_commands_after": []
+    },
+    {
+      "commandset": "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+      "objects": [
+        "FSC_GDIDefensiveCrawler_Deployed"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PurchaseUpgradeGDIOverkill",
+        "FSC_Command_PackUniCrawler"
+      ],
+      "slot_count": 2,
+      "research": [
+        "Command_PurchaseUpgradeGDIOverkill"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeGDIOverkill",
+        "Command_ConstructGDIRifleSoldierSquad",
+        "Command_ConstructGDIMissileSoldierSquad",
+        "Command_ConstructGDIEngineer",
+        "Command_ConstructGDIGrenadeSoldierSquad",
+        "Command_ConstructGDISniperSquad",
+        "Command_ConstructGDIMedicSquad",
+        "Command_ConstructGDIZoneTrooperSquad",
+        "Command_ConstructGDIZoneRaiderSquad",
+        "Command_ConstructGDICommando",
+        "Command_ConstructGDIWatchTower",
+        "Command_ConstructGDIGolumCannon",
+        "Command_ConstructGDIMissileBattery",
+        "Command_ConstructGDITiberiumSilo",
+        "Command_ConstructGDITerraformingStation",
+        "Command_ConstructGDIRippleRocketBattery",
+        "Command_ConstructGDIASATDefence",
+        "Command_ConstructGDIWallHub",
+        "Command_FSC_Construct_GDIZoneEnforcerSquad",
+        "Command_FSC_Construct_GDIZoneLancerSquad",
+        "Command_FSC_Construct_GDIArbalest",
+        "Command_FSC_Construct_GDIArbiter",
+        "Command_FSC_Construct_GDIAvalanche",
+        "FSC_Command_PackUniCrawler"
+      ]
+    },
+    {
+      "commandset": "FSC_GDIOffensiveCrawler_DeployedCommandSet",
+      "objects": [
+        "FSC_GDIOffensiveCrawler_Deployed"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "FSC_Command_PackUniCrawler"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_ConstructGDIFalcon",
+        "Command_ConstructGDIPredator",
+        "Command_ConstructGDIWolverine",
+        "Command_ConstructGDIHarvester",
+        "Command_ConstructGDIMCV",
+        "Command_ConstructGDIMRT",
+        "Command_ConstructGDISonicTank",
+        "Command_ConstructGDIRig",
+        "Command_ConstructGDISandstorm",
+        "Command_ConstructGDIMobileEMP",
+        "Command_ConstructGDIMammoth",
+        "Command_ConstructGDIJuggernaught",
+        "Command_ConstructGDIMarv",
+        "Command_ConstructGDIMammothMK2",
+        "Command_FSC_Construct_GDIHunterTank",
+        "Command_FSC_Construct_GDISheppardTank",
+        "Command_FSC_Construct_GDIWolf",
+        "Command_FSC_Construct_GDIShockwave",
+        "Command_FSC_Construct_GDITitan_EP1",
+        "Command_FSC_Construct_GDIMammothTank_EP1",
+        "Command_FSC_Construct_GDIMastodon",
+        "FSC_Command_PackUniCrawler"
+      ]
+    },
+    {
+      "commandset": "FSC_GDISupportCrawler_StructureAircraftCommandSet",
+      "objects": [
+        "FSC_GDISupportCrawler_StructureAircraft"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PurchaseUpgradeGDIOverkill",
+        "FSC_Command_PackUniCrawler"
+      ],
+      "slot_count": 2,
+      "research": [
+        "Command_PurchaseUpgradeGDIOverkill"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeGDIOverkill",
+        "Command_ConstructGDIOrca",
+        "Command_ConstructGDIHammerhead",
+        "Command_ConstructGDIFireHawk",
+        "Command_FSC_Construct_GDIOrca_EP1",
+        "Command_FSC_Construct_GDIHurricane",
+        "Command_FSC_Construct_GDIPaladin",
+        "Command_FSC_Construct_GDIHammerhead_EP1",
+        "Command_FSC_Construct_GDIArcus",
+        "FSC_Command_PackUniCrawler"
+      ]
+    },
+    {
+      "commandset": "FSC_GDISupportCrawler_StructureVehicleCommandSet",
+      "objects": [
+        "FSC_GDISupportCrawler_StructureVehicle"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "Command_PurchaseUpgradeGDIOverkill",
+        "FSC_Command_PackUniCrawler"
+      ],
+      "slot_count": 2,
+      "research": [
+        "Command_PurchaseUpgradeGDIOverkill"
+      ],
+      "all_commands_after": [
+        "Command_PurchaseUpgradeGDIOverkill",
+        "Command_ConstructGDIFalcon",
+        "Command_ConstructGDIPredator",
+        "Command_ConstructGDIWolverine",
+        "Command_ConstructGDIHarvester",
+        "Command_ConstructGDIMCV",
+        "Command_ConstructGDIMRT",
+        "Command_ConstructGDISonicTank",
+        "Command_ConstructGDIRig",
+        "Command_ConstructGDISandstorm",
+        "Command_ConstructGDIMobileEMP",
+        "Command_ConstructGDIMammoth",
+        "Command_ConstructGDIJuggernaught",
+        "Command_ConstructGDIMarv",
+        "Command_ConstructGDIMammothMK2",
+        "Command_FSC_Construct_GDIBulldog",
+        "Command_FSC_Construct_GDIHunterTank",
+        "Command_FSC_Construct_GDISheppardTank",
+        "Command_FSC_Construct_GDIWolf",
+        "FSC_Command_PackUniCrawler"
+      ]
+    },
+    {
+      "commandset": "FSC_NODDefensiveCrawler_DeployedCommandSet",
+      "objects": [
+        "FSC_NODDefensiveCrawler_Deployed"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "FSC_Command_PackUniCrawler"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_ConstructNODMilitantSquad",
+        "Command_ConstructNODMilitantRocketSquad",
+        "Command_ConstructNODSaboteur",
+        "Command_ConstructNODFanaticSquad",
+        "Command_ConstructNODBlackHandSquad",
+        "Command_ConstructNODShadowSquad",
+        "Command_ConstructNODCommando",
+        "Command_NOD_BuildShredderTurretHub",
+        "Command_NOD_BuildLaserCannon",
+        "Command_NOD_BuildRocketBunker",
+        "Command_NOD_BuildTiberiumSilo",
+        "Command_NOD_BuildDisruptionTower",
+        "Command_NOD_BuildPropagandaTower",
+        "Command_NOD_BuildObeliskOfLight",
+        "Command_NOD_BuildIncineratorTower",
+        "Command_NOD_BuildWallHub",
+        "Command_FSC_Construct_NODTemplarSquad",
+        "Command_FSC_Construct_NODEnlightenedSquad",
+        "Command_FSC_Construct_NODHighConfessor",
+        "Command_FSC_Construct_NODReaperSquad",
+        "Command_FSC_Construct_NODCyborgCommando_EP1",
+        "Command_FSC_Construct_NODTrebuchetBattery",
+        "Command_FSC_Construct_NODFlameColumn",
+        "Command_FSC_Construct_NODObeliskOfRevelation",
+        "Command_FSC_Construct_NODIgnitor",
+        "FSC_Command_PackUniCrawler"
+      ]
+    },
+    {
+      "commandset": "FSC_NODObeliskOfRevelationCommandSet",
+      "objects": [
+        "FSC_NODObeliskOfRevelation"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "FSC_Command_NODObeliskOfRevelationChargeLinkUp"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "FSC_Command_NODObeliskOfRevelationChargeLinkUp",
+        "Command_Stop"
+      ]
+    },
+    {
+      "commandset": "FSC_NODOffensiveCrawler_DeployedCommandSet",
+      "objects": [
+        "FSC_NODOffensiveCrawler_Deployed"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "FSC_Command_PackUniCrawler"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_ConstructNODAttackBike",
+        "Command_ConstructNODScorpionBuggy",
+        "Command_ConstructNODRaiderTank",
+        "Command_ConstructNODHarvester",
+        "Command_ConstructNODMCV",
+        "Command_ConstructNODFlameTank",
+        "Command_ConstructNODReckoner",
+        "Command_ConstructNODBeamCannon",
+        "Command_ConstructNODPhantom",
+        "Command_ConstructNODStealthTank",
+        "Command_ConstructNODSpecterArtillery",
+        "Command_ConstructNODAvatar",
+        "Command_ConstructNODRedeemer",
+        "Command_ConstructNODDarkTwilight",
+        "Command_FSC_Construct_NODScorpionTank_EP1",
+        "Command_FSC_Construct_NODFlameTank_EP1",
+        "Command_FSC_Construct_NODStealthTank_EP1",
+        "Command_FSC_Construct_NODCenturion",
+        "Command_FSC_Construct_NODEiffel",
+        "Command_FSC_Construct_NODMontauk",
+        "FSC_Command_PackUniCrawler"
+      ]
+    },
+    {
+      "commandset": "FSC_NODSupportCrawler_StructureAircraftCommandSet",
+      "objects": [
+        "FSC_NODSupportCrawler_StructureAircraft"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "FSC_Command_PackUniCrawler"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_ConstructNODVenom",
+        "Command_ConstructNODVertigo",
+        "Command_ConstructNODBanshee",
+        "Command_FSC_Construct_NODHarpy",
+        "Command_FSC_Construct_NODViper",
+        "Command_FSC_Construct_NODSiren",
+        "Command_FSC_Construct_NODCobra",
+        "Command_FSC_Construct_NODSalamander",
+        "Command_FSC_Construct_NODBasilisk",
+        "FSC_Command_PackUniCrawler"
+      ]
+    },
+    {
+      "commandset": "FSC_NODSupportCrawler_StructureVehicleCommandSet",
+      "objects": [
+        "FSC_NODSupportCrawler_StructureVehicle"
+      ],
+      "removed_duplicate_sidebar_commands": [],
+      "local_slots": [
+        "FSC_Command_PackUniCrawler"
+      ],
+      "slot_count": 1,
+      "research": [],
+      "all_commands_after": [
+        "Command_ConstructNODAttackBike",
+        "Command_ConstructNODScorpionBuggy",
+        "Command_ConstructNODRaiderTank",
+        "Command_ConstructNODHarvester",
+        "Command_ConstructNODMCV",
+        "Command_ConstructNODFlameTank",
+        "Command_ConstructNODReckoner",
+        "Command_ConstructNODBeamCannon",
+        "Command_ConstructNODPhantom",
+        "Command_ConstructNODStealthTank",
+        "Command_ConstructNODSpecterArtillery",
+        "Command_ConstructNODAvatar",
+        "Command_ConstructNODRedeemer",
+        "Command_ConstructNODDarkTwilight",
+        "Command_FSC_Construct_NODScorpionTank_EP1",
+        "FSC_Command_PackUniCrawler"
+      ]
+    }
+  ],
+  "gameplay_tested": false
+}

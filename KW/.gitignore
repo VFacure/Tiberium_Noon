@@ -1,0 +1,29 @@
+# Kane's Wrath edition: git holds sources (XML definitions), tools, docs and small JSON records.
+# Built game files, compiled streams, encoded audio, textures, game data and build output stay local.
+build/
+dist/
+__pycache__/
+*.pyc
+*.zip
+*.big
+*.pending
+*.skudef.bak
+_archive/
+_Runtime/
+
+_Build/*
+!_Build/source/
+!_Build/recovered-native/
+!_Build/inputs/
+!_Build/reports/
+_Build/**/*.*
+!_Build/**/*.xml
+!_Build/**/*.json
+_Build/source/AudioEncoded/
+_Build/inputs/kw-runtime/
+_Build/inputs/tw-runtime/
+# Extracted third-party model and animation data stays local.
+_Build/recovered-native/W3DMesh/
+_Build/**/W3DMesh_*.xml
+_Build/**/W3DAnimation_*.xml
+_Build/**/W3DHierarchy_*.xml

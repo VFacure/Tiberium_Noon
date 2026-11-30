@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIBudgetStateDefinition
+		id="N_4_5_PartialProductionBudget">
+		<Heuristic>
+			<ConstantHeuristic
+				Weight="1" />
+		</Heuristic>
+		<Budget>
+			<AccountShare
+				Account="INVESTMENT"
+				Percent="0%" />
+			<AccountShare
+				Account="SPECIAL_OPERATIONS"
+				Percent="15%" />
+			<AccountShare
+				Account="PRODUCTION"
+				Percent="79.99999%" />
+			<AccountShare
+				Account="DEFENSE"
+				Percent="0%" />
+			<AccountShare
+				Account="TECHNOLOGY"
+				Percent="0%" />
+			<AccountShare
+				Account="SLUSH_FUND"
+				Percent="5%" />
+		</Budget>
+	</AIBudgetStateDefinition>
+</AssetDeclaration>

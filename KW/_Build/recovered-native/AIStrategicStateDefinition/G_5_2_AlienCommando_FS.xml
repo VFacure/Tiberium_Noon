@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="G_5_2_AlienCommando_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<PathToTargetHeuristic
+				PathExists="True" />
+			<IntervalHeuristic
+				IntervalTime="90s"
+				ActiveTime="30s" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="SafestToGroundStructureHeuristic"
+			WeightMultiplier="1"
+			TargetType="Commando" />
+		<Tactic
+			Tactic="FlankAttack"
+			TargetType="Commando"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="1"
+				MaxUnits="1"
+				IncludeKindOf="INFANTRY"
+				ExcludeKindOf="AIRCRAFT"
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False">
+				<CreateUnits
+					MinUnits="1"
+					MaxUnits="1"
+					UnitName="AlienMastermindPVEGameMode"
+					ExperienceLevel="1" />
+			</TeamTemplate>
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

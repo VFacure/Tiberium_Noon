@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="AlienCaptureTechPVEGameMode_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<EnemyNearbyHeuristic
+				Distance="600"
+				AttackerKindOf=""
+				DefenderKindOf=""
+				EnemyNearby="False" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="ClosestNeutralTechHeuristic"
+			WeightMultiplier="1"
+			TargetType="CaptureTech" />
+		<Tactic
+			Tactic="Engineer"
+			TargetType="CaptureTech"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="1"
+				MaxUnits="1"
+				IncludeKindOf=""
+				ExcludeKindOf=""
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False">
+				<CreateUnits
+					MinUnits="1"
+					MaxUnits="1"
+					UnitName="AlienAssimilatorPVEGameMode"
+					ExperienceLevel="1" />
+			</TeamTemplate>
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

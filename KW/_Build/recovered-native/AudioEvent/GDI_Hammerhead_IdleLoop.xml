@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="GDI_Hammerhead_IdleLoop"
+		Volume="40%"
+		VolumeShift="-5%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="LOWEST"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="LOOP FADE_ON_KILL FADE_ON_START"
+		MinRange="100"
+		MaxRange="300"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-10"
+			High="10" />
+		<Sound
+			Weight="1000">GUHamme_idleLoopa</Sound>
+		<Sound
+			Weight="1000">GUHamme_idleLoopb</Sound>
+		<Sound
+			Weight="1000">GUHamme_idleLoopc</Sound>
+		<Sound
+			Weight="1000">GUHamme_idleLoopd</Sound>
+		<Sound
+			Weight="1000">GUHamme_idleLoope</Sound>
+		<Sound
+			Weight="1000">GUHamme_idleLoopf</Sound>
+		<Sound
+			Weight="1000">GUHamme_idleLoopg</Sound>
+		<Sound
+			Weight="1000">GUHamme_idleLooph</Sound>
+	</AudioEvent>
+</AssetDeclaration>

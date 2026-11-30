@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_NUHARPYBLADES" Hierarchy="FSC_NUHARPYBLADES">
+    <SubObject BoneIndex="5" SubObjectID="OBBOX01">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_NUHARPYBLADES.OBBOX01</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="4" SubObjectID="MESH01">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUHARPYBLADES.MESH01</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="3" SubObjectID="BLADES">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUHARPYBLADES.BLADES</Mesh>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

@@ -1,0 +1,8 @@
+{
+  "purpose": "C-35 (KW port of TW B-05): the only tooltip text that quotes silo or Growth Accelerator income. Each entry replaces exactly one occurrence of 'old' with 'new' inside the accepted Firestorm label; build_kw_localization.py asserts it. Cost, build time and the build cap are shown by the game from the object.",
+  "replace": {
+    "Desc:FSC_GDITiberiumSiloIncome": {"old": "Generates $40 per second", "new": "Generates $80 per second"},
+    "Desc:FSC_NODTiberiumSiloIncome": {"old": "Generates $40 per second", "new": "Generates $80 per second"},
+    "Desc:FSC_AlienSporePodIncome": {"old": "Generates $80 per second ($160 with Blessing)", "new": "Generates $40 per second ($80 with Blessing)"}
+  }
+}

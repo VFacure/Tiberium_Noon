@@ -1,0 +1,94 @@
+{
+ "removed": [],
+ "text_edits": {},
+ "text_delete": [],
+ "binary": [],
+ "queue_sets_changed": {
+  "NODTiberiumLiquidationFacilityCommandSet": {
+   "before": [
+    "Command_PurchaseUpgradeBlueTibCore",
+    "Command_PurchaseUpgradeBlueTibCatalyst",
+    "Command_PurchaseUpgradeContaminationField",
+    "Command_TogglePower",
+    "Command_SelfRepair",
+    "Command_Sell",
+    "Command_FSC_PurchaseRedTiberiumCore"
+   ],
+   "after": [
+    "Command_PurchaseUpgradeBlueTibCore",
+    "Command_PurchaseUpgradeBlueTibCatalyst",
+    "Command_PurchaseUpgradeContaminationField",
+    "Command_TiberiumFacilitySeedTiberium",
+    "Command_ChemicalPlantTibVeinDetonation",
+    "Command_TogglePower",
+    "Command_SelfRepair",
+    "Command_Sell",
+    "Command_FSC_PurchaseRedTiberiumCore"
+   ]
+  },
+  "AlienReactorCommandSet": {
+   "before": [
+    "Command_PurchaseUpgradeForcefieldGenerator",
+    "Command_PurchaseUpgradeBlueIchorInfusion",
+    "Command_PurchaseUpgradeCorrosiveIchor",
+    "Command_PurchaseIonShields",
+    "Command_TogglePower",
+    "Command_SelfRepair",
+    "Command_Sell"
+   ],
+   "after": [
+    "Command_PurchaseUpgradeForcefieldGenerator",
+    "Command_PurchaseUpgradeBlueIchorInfusion",
+    "Command_PurchaseUpgradeCorrosiveIchor",
+    "Command_PurchaseIonShields",
+    "Command_AlienSeedTiberium",
+    "Command_TogglePower",
+    "Command_SelfRepair",
+    "Command_Sell"
+   ]
+  },
+  "NODTechAssemblyPlantCommandSet": {
+   "before": [
+    "Command_PurchaseUpgradeTibCoreMissiles",
+    "Command_PurchaseFirestormIgnition",
+    "Command_PurchaseLaserFencing",
+    "Command_TogglePower",
+    "Command_SelfRepair",
+    "Command_Sell"
+   ],
+   "after": [
+    "Command_PurchaseUpgradeTibCoreMissiles",
+    "Command_PurchaseFirestormIgnition",
+    "Command_PurchaseLaserFencing",
+    "Command_CloakingField",
+    "Command_UpgradeNODSignatureGenerator",
+    "Command_TogglePower",
+    "Command_SelfRepair",
+    "Command_Sell"
+   ]
+  },
+  "NODVenomCommandSet": {
+   "before": [
+    "Command_StanceDrillDown",
+    "Command_ActivateVenomStealth",
+    "Command_AttackMove",
+    "Command_Stop"
+   ],
+   "after": [
+    "Command_StanceDrillDown",
+    "Command_ActivateVenomStealth",
+    "Command_NODSignatureGenerator",
+    "Command_AttackMove",
+    "Command_Stop"
+   ]
+  }
+ },
+ "doc": [
+  "LogicCommandSet:NODTiberiumLiquidationFacilityCommandSet rebased on the shipped decompile, then edited [LogicCommandSet_NODTiberiumLiquidationFacilityCommandSet.xml] C-45 spell buttons",
+  "LogicCommandSet:AlienReactorCommandSet rebased on the shipped decompile, then edited [LogicCommandSet_AlienReactorCommandSet.xml] C-45 spell buttons",
+  "LogicCommandSet:NODTechAssemblyPlantCommandSet rebased on the shipped decompile, then edited [LogicCommandSet_NODTechAssemblyPlantCommandSet.xml] C-45 spell buttons",
+  "LogicCommandSet:NODVenomCommandSet NEW source file LogicCommandSet_NODVenomCommandSet.xml C-45 spell buttons",
+  "GameObject:NODVenom NEW source file GameObject_NODVenom.xml C-45 Signature Generator modules back on the Nod Venom",
+  "GameObject:AlienGateway NEW source file GameObject_AlienGateway.xml C-45 Reconstruction Drones module back on the Scrin Gateway"
+ ]
+}

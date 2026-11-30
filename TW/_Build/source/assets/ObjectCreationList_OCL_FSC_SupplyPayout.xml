@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <ObjectCreationList id="OCL_FSC_SupplyPayout">
+    <CreateObject Count="1" Disposition="ON_GROUND_ALIGNED" Options="IGNORE_COMMANDPOINT_LIMIT">
+      <CreateObject>FSC_SupplyCredit</CreateObject>
+    </CreateObject>
+    <CreateObject Count="1" Disposition="ON_GROUND_ALIGNED" Options="IGNORE_COMMANDPOINT_LIMIT">
+      <CreateObject>FSC_SupplyVisualCrate</CreateObject>
+    </CreateObject>
+  </ObjectCreationList>
+</AssetDeclaration>

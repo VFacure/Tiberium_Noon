@@ -1,0 +1,15 @@
+namespace SAGE.CSF;
+
+public enum Language
+{
+	ENGLISH_US,
+	ENGLISH_UK,
+	GERMAN,
+	FRENCH,
+	SPANISH,
+	ITALIAN,
+	JAPANESE,
+	UNUSED_00,
+	KOREAN,
+	CHINESE
+}

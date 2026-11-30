@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <!-- C-43 (tools/author_c43.py): the ground Mantis build command; the Scrin requisition money object. -->
+  <LogicCommand id="Command_C43_ConstructFSC_NODMantis" Type="UNIT_BUILD" Options="">
+    <Object>FSC_NODMantis</Object>
+  </LogicCommand>
+  <GameObject id="FSC_C43_SupplyClickMoneyAlien" Side="Neutral" EditorSorting="SYSTEM" KindOf="IMMOBILE UNATTACKABLE NO_COLLIDE NOT_AUTOACQUIRABLE IGNORE_FOR_VICTORY STRUCTURE" CommandPoints="0">
+    <Behaviors>
+      <DistributedMoney id="ModuleTag_TemporaryCreditReserve" Capacity="99999999" OnDieSpawnPercentage="0%" RedistributeMoneyOnDeathType="SUICIDED" />
+      <AutoDepositUpdate id="ModuleTag_GrantCredits" DepositInterval="1s" DepositAmount="10000" InitialCaptureBonus="0" UpgradeBonusScalar="1" Flags="ACTIVE_WHEN_REPAIRING" GiveNoXP="True" OnlyWhenGarrisoned="False" />
+      <LifetimeUpdate id="ModuleTag_Cleanup" MinLifetime="1.5s" MaxLifetime="1.5s" DeathType="SUICIDED" />
+      <DestroyDie id="ModuleTag_Remove" />
+    </Behaviors>
+    <Body>
+      <ActiveBody id="ModuleTag_Body" MaxHealth="1" InitialHealth="1" />
+    </Body>
+    <VisionInfo VisionRange="0" ShroudClearingRange="0" />
+  </GameObject>
+</AssetDeclaration>

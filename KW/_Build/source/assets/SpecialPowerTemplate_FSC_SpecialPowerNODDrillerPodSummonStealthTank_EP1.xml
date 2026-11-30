@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="FSC_SpecialPowerNODDrillerPodSummonStealthTank_EP1" TargetType="LOCATION" Flags="NO_FORBIDDEN_OBJECTS NOT_CLIFF_CELL SHARED_SYNC IS_PLAYER_POWER" ReloadTime="300s" InitiateSound="" InitiateAtLocationSound="AudioEvent:FSC_NOD_StealthTank_VoiceInitial" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="150" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="125" EvaEventToPlayWhenSelectingTarget="SelectSpecialPowerTarget" RestrictionType="UNRESTRICTED" Money="-6000" TimerImage="" ReachableTargetsCircleDisplayRadius="0" MetaGameOperation="INVALID" ActiveMetaGamePhases="" StrikeForceRejectStatus="" WaypointModeTerminal="True" StrikeForceRejectMatchAll="False">
+    <ObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+    <ForbiddenObjectFilter Rule="ANY" Relationship="" Alignment="NONE" Include="STRUCTURE" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+    <GameDependency>
+      <RequiredObject>NODTemple</RequiredObject>
+    </GameDependency>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

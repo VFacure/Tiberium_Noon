@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_GSM_STRUCTUREK_SKN" Hierarchy="FSC_GSM_STRUCTUREK_SKL">
+    <SubObject BoneIndex="0" SubObjectID="GSM_STRUCTUREK">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GSM_STRUCTUREK_SKN.GSM_STRUCTUREK</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_GSM_STRUCTUREK_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="RADAR">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GSM_STRUCTUREK_SKN.RADAR</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="RADAR_EMP">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GSM_STRUCTUREK_SKN.RADAR_EMP</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="BARREL">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GSM_STRUCTUREK_SKN.BARREL</Mesh>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

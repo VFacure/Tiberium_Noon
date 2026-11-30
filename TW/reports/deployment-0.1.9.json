@@ -1,0 +1,32 @@
+{
+ "version": "0.1.9",
+ "deployed": "2026-11-21",
+ "folder": "Documents/Command & Conquer 3 Tiberium Wars/Mods/Tiberium_Noon",
+ "game_running_at_deploy": false,
+ "files": {
+  "Tiberium_Noon.big": {
+   "bytes": 3024851124,
+   "sha256": "87e60a3c0a5daec0f6c24d3a677d96e2a4b13e618f4e492af476ac1cb1a0cfbe",
+   "equals_build": true
+  },
+  "Tiberium_Noon.skudef": {
+   "bytes": 41,
+   "sha256": "50e21b2ec035d9f9c96d50f6b8790bfe4b831f909fe92e1b59a86c476fd33567",
+   "equals_build": true
+  }
+ },
+ "rollback": {
+  "folder": "Documents/Command & Conquer 3 Tiberium Wars/Tiberium_Noon_Rollback",
+  "files": {
+   "Tiberium_Noon.big": {
+    "sha256": "aa720ef32176324a03365a985f00059aef6f500006c508f9be2e0e6b69c08f30"
+   },
+   "Tiberium_Noon.skudef": {
+    "sha256": "50e21b2ec035d9f9c96d50f6b8790bfe4b831f909fe92e1b59a86c476fd33567"
+   }
+  },
+  "how": "Close the game, then copy the two files from Tiberium_Noon_Rollback back over the files in Mods/Tiberium_Noon."
+ },
+ "note": "the first deploy run was interrupted during the copy (rollback step done, installed copy partial); the copy was finished by _Build/reports/finish_deploy.py and verified by sha256",
+ "game_folder_touched": false
+}

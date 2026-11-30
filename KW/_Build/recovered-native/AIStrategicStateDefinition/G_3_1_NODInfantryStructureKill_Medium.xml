@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="G_3_1_NODInfantryStructureKill_Medium"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<IntervalHeuristic
+				IntervalTime="45s"
+				ActiveTime="30s" />
+			<ConstantHeuristic
+				Weight="1" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="ClosestStructureHeuristic"
+			WeightMultiplier="1"
+			TargetType="Structure" />
+		<Tactic
+			Tactic="SimpleAttack"
+			TargetType="Structure"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="3"
+				MaxUnits="5"
+				IncludeKindOf="CAN_ATTACK INFANTRY"
+				ExcludeKindOf="AIRCRAFT"
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <ArmorTemplate id="FSC_GenericAdvancedDefenseStructureAntiReflectorArmor" Default="100%" DamageScalar="100%" SideDamageScalar="100%" RearDamageScalar="100%" FlankedPenalty="100%">
+    <Armor Damage="CANNON" Percent="50%" />
+    <Armor Damage="ROCKET" Percent="35%" />
+    <Armor Damage="GRENADE" Percent="50%" />
+    <Armor Damage="GUN" Percent="25%" />
+    <Armor Damage="SNIPER" Percent="1%" />
+    <Armor Damage="BLAST" Percent="50%" />
+    <Armor Damage="LASER" Percent="35%" />
+    <Armor Damage="FORCE" Percent="50%" />
+    <Armor Damage="REFLECTED" Percent="50%" />
+  </ArmorTemplate>
+</AssetDeclaration>

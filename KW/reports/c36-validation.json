@@ -1,0 +1,256 @@
+{
+ "stream": {
+  "passed": true,
+  "changed": [
+   "GameObject:FR_AIControllerGDIDefensive",
+   "GameObject:FR_AIControllerGDIOffensive",
+   "GameObject:FR_AIControllerGDISupport",
+   "GameObject:FR_AIControllerNODDefensive",
+   "GameObject:FR_AIControllerNODOffensive",
+   "GameObject:FR_AIControllerNODSupport",
+   "GameObject:FR_AI_FSC_GDIDefensiveCrawler_Deployed",
+   "GameObject:FR_AI_FSC_GDIOffensiveCrawler_Deployed",
+   "GameObject:FR_AI_FSC_GDISupportCrawler_StructureAircraft",
+   "GameObject:FR_AI_FSC_NODDefensiveCrawler_Deployed",
+   "GameObject:FR_AI_FSC_NODOffensiveCrawler_Deployed",
+   "GameObject:FR_AI_FSC_NODSupportCrawler_StructureAircraft",
+   "GameObject:FSC_NODCenturion",
+   "LogicCommandSet:FR_AIControllerCommandsGDIDefensive",
+   "LogicCommandSet:FR_AIControllerCommandsGDIOffensive",
+   "LogicCommandSet:FR_AIControllerCommandsGDISupport",
+   "LogicCommandSet:FR_AIControllerCommandsNODDefensive",
+   "LogicCommandSet:FR_AIControllerCommandsNODOffensive",
+   "LogicCommandSet:FR_AIControllerCommandsNODSupport",
+   "LogicCommandSet:FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet",
+   "LogicCommandSet:FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet",
+   "LogicCommandSet:FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet",
+   "LogicCommandSet:FSC_GDIDefensiveCrawler_DeployedCommandSet",
+   "LogicCommandSet:FSC_GDISupportCrawler_StructureAircraftCommandSet",
+   "LogicCommandSet:FSC_NODDefensiveCrawler_DeployedCommandSet",
+   "PackedTextureImage:Button_PurchaseAvatarInvisibility",
+   "PackedTextureImage:Button_UpgradeRailGun"
+  ],
+  "added": [
+   "GameObject:FR_AIOpeningSiloPatternGDIA",
+   "GameObject:FR_AIOpeningSiloPatternGDIB",
+   "GameObject:FR_AIOpeningSiloPatternGDIC",
+   "GameObject:FR_AIOpeningSiloPatternGDID",
+   "GameObject:FR_AIOpeningSiloPatternNODA",
+   "GameObject:FR_AIOpeningSiloPatternNODB",
+   "GameObject:FR_AIOpeningSiloPatternNODC",
+   "GameObject:FR_AIOpeningSiloPatternNODD",
+   "GameObject:FR_AIOpeningSilosMarker",
+   "GameObject:FSC_SupportCrawlerOrder_GDIHarvester",
+   "GameObject:FSC_SupportCrawlerOrder_GDIMRT",
+   "LogicCommand:Command_FR_AIDeployGDIDefensive",
+   "LogicCommand:Command_FR_AIDeployGDIOffensive",
+   "LogicCommand:Command_FR_AIDeployGDISupport",
+   "LogicCommand:Command_FR_AIDeployNODDefensive",
+   "LogicCommand:Command_FR_AIDeployNODOffensive",
+   "LogicCommand:Command_FR_AIDeployNODSupport",
+   "LogicCommand:Command_FSC_SupportCrawlerOrder_GDIHarvester",
+   "LogicCommand:Command_FSC_SupportCrawlerOrder_GDIMRT",
+   "ObjectCreationList:FR_OCL_AIOpeningSiloPairGDIA",
+   "ObjectCreationList:FR_OCL_AIOpeningSiloPairGDIB",
+   "ObjectCreationList:FR_OCL_AIOpeningSiloPairGDIC",
+   "ObjectCreationList:FR_OCL_AIOpeningSiloPairGDID",
+   "ObjectCreationList:FR_OCL_AIOpeningSiloPairNODA",
+   "ObjectCreationList:FR_OCL_AIOpeningSiloPairNODB",
+   "ObjectCreationList:FR_OCL_AIOpeningSiloPairNODC",
+   "ObjectCreationList:FR_OCL_AIOpeningSiloPairNODD",
+   "ObjectCreationList:FR_OCL_AIOpeningSilosGDI",
+   "ObjectCreationList:FR_OCL_AIOpeningSilosNOD",
+   "SpecialPowerTemplate:SpecialPower_FR_AIDeployGDIDefensive",
+   "SpecialPowerTemplate:SpecialPower_FR_AIDeployGDIOffensive",
+   "SpecialPowerTemplate:SpecialPower_FR_AIDeployGDISupport",
+   "SpecialPowerTemplate:SpecialPower_FR_AIDeployNODDefensive",
+   "SpecialPowerTemplate:SpecialPower_FR_AIDeployNODOffensive",
+   "SpecialPowerTemplate:SpecialPower_FR_AIDeployNODSupport",
+   "UpgradeTemplate:Upgrade_FR_AIOpeningSilosGiven",
+   "UpgradeTemplate:Upgrade_FSC_SupportCrawlerOrderDeliver"
+  ],
+  "removed": [],
+  "unexpected": [],
+  "missing_added": [],
+  "unchanged_from_list": [],
+  "equal": 45404
+ },
+ "queues": {
+  "passed": true,
+  "checked": 8,
+  "bad": []
+ },
+ "proxies": {
+  "passed": true,
+  "detail": {
+   "GDIMRT": {
+    "kindof_ok": true,
+    "replaces_with_real": true,
+    "command_targets_proxy": true
+   },
+   "GDIHarvester": {
+    "kindof_ok": true,
+    "replaces_with_real": true,
+    "command_targets_proxy": true
+   }
+  }
+ },
+ "silos": {
+  "passed": true,
+  "detail": {
+   "GDI": {
+    "pairs": 4,
+    "two_per_pair": true,
+    "only_silos": true,
+    "guarded": true,
+    "crawlers_seeding": 3
+   },
+   "NOD": {
+    "pairs": 4,
+    "two_per_pair": true,
+    "only_silos": true,
+    "guarded": true,
+    "crawlers_seeding": 3
+   }
+  }
+ },
+ "deploy": {
+  "passed": true,
+  "detail": {
+   "GDIOffensive": {
+    "power": true,
+    "ai_hook": true,
+    "brutal": true
+   },
+   "GDIDefensive": {
+    "power": true,
+    "ai_hook": true,
+    "brutal": true
+   },
+   "GDISupport": {
+    "power": true,
+    "ai_hook": true,
+    "brutal": true
+   },
+   "NODOffensive": {
+    "power": true,
+    "ai_hook": true,
+    "brutal": true
+   },
+   "NODDefensive": {
+    "power": true,
+    "ai_hook": true,
+    "brutal": true
+   },
+   "NODSupport": {
+    "power": true,
+    "ai_hook": true,
+    "brutal": true
+   }
+  }
+ },
+ "icons": {
+  "passed": true,
+  "detail": {
+   "Button_UpgradeRailGun": {
+    "texture": "Texture:PackedImages_022",
+    "x": 133,
+    "y": 133
+   },
+   "Button_PurchaseAvatarInvisibility": {
+    "texture": "Texture:PackedImages_016",
+    "x": 67,
+    "y": 133
+   }
+  }
+ },
+ "centurion": {
+  "passed": true,
+  "display": [
+   "Upgrade_NodTechCenterChargedParticleBeam",
+   "Upgrade_FSC_NODElectromagneticPlating"
+  ]
+ },
+ "entries": {
+  "passed": true,
+  "changed": [
+   "cnc3.csf",
+   "data/maps/official/cm_1_1_rio_insurrection/map_2.bin",
+   "data/maps/official/cm_1_1_rio_insurrection/map_2.imp",
+   "data/maps/official/cm_1_1_rio_insurrection/map_2.manifest",
+   "data/maps/official/cm_1_1_rio_insurrection/map_2.relo",
+   "data/maps/official/cm_1_2_steel_talons/map_2.bin",
+   "data/maps/official/cm_1_2_steel_talons/map_2.imp",
+   "data/maps/official/cm_1_2_steel_talons/map_2.manifest",
+   "data/maps/official/cm_1_2_steel_talons/map_2.relo",
+   "data/maps/official/cm_1_3_brother_marcion/map_2.bin",
+   "data/maps/official/cm_1_3_brother_marcion/map_2.imp",
+   "data/maps/official/cm_1_3_brother_marcion/map_2.manifest",
+   "data/maps/official/cm_1_3_brother_marcion/map_2.relo",
+   "data/maps/official/cm_1_4_tib_research/map_2.bin",
+   "data/maps/official/cm_1_4_tib_research/map_2.imp",
+   "data/maps/official/cm_1_4_tib_research/map_2.manifest",
+   "data/maps/official/cm_1_4_tib_research/map_2.relo",
+   "data/maps/official/cm_2_1_capture_tech/map.bin",
+   "data/maps/official/cm_2_1_capture_tech/map.imp",
+   "data/maps/official/cm_2_1_capture_tech/map.manifest",
+   "data/maps/official/cm_2_1_capture_tech/map.relo",
+   "data/maps/official/cm_2_2_treasury_raid/map_2.bin",
+   "data/maps/official/cm_2_2_treasury_raid/map_2.imp",
+   "data/maps/official/cm_2_2_treasury_raid/map_2.manifest",
+   "data/maps/official/cm_2_2_treasury_raid/map_2.relo",
+   "data/maps/official/cm_2_3_capture_giraud/map_2.bin",
+   "data/maps/official/cm_2_3_capture_giraud/map_2.imp",
+   "data/maps/official/cm_2_3_capture_giraud/map_2.manifest",
+   "data/maps/official/cm_2_3_capture_giraud/map_2.relo",
+   "data/maps/official/cm_2_4_marv/map_2.bin",
+   "data/maps/official/cm_2_4_marv/map_2.imp",
+   "data/maps/official/cm_2_4_marv/map_2.manifest",
+   "data/maps/official/cm_2_4_marv/map_2.relo",
+   "data/maps/official/cm_2_5_temple_prime/map_2.bin",
+   "data/maps/official/cm_2_5_temple_prime/map_2.imp",
+   "data/maps/official/cm_2_5_temple_prime/map_2.manifest",
+   "data/maps/official/cm_2_5_temple_prime/map_2.relo",
+   "data/maps/official/cm_2_6_traveler59/map_2.bin",
+   "data/maps/official/cm_2_6_traveler59/map_2.imp",
+   "data/maps/official/cm_2_6_traveler59/map_2.manifest",
+   "data/maps/official/cm_2_6_traveler59/map_2.relo",
+   "data/maps/official/cm_2_7_tacitus_a/map_2.bin",
+   "data/maps/official/cm_2_7_tacitus_a/map_2.imp",
+   "data/maps/official/cm_2_7_tacitus_a/map_2.manifest",
+   "data/maps/official/cm_2_7_tacitus_a/map_2.relo",
+   "data/maps/official/cm_3_1_marked_of_kane/map_2.bin",
+   "data/maps/official/cm_3_1_marked_of_kane/map_2.imp",
+   "data/maps/official/cm_3_1_marked_of_kane/map_2.manifest",
+   "data/maps/official/cm_3_1_marked_of_kane/map_2.relo",
+   "data/maps/official/cm_3_2_tacitus_b/map_2.bin",
+   "data/maps/official/cm_3_2_tacitus_b/map_2.imp",
+   "data/maps/official/cm_3_2_tacitus_b/map_2.manifest",
+   "data/maps/official/cm_3_2_tacitus_b/map_2.relo",
+   "data/maps/official/map_sp_tutorial_pc/map_2.bin",
+   "data/maps/official/map_sp_tutorial_pc/map_2.imp",
+   "data/maps/official/map_sp_tutorial_pc/map_2.manifest",
+   "data/maps/official/map_sp_tutorial_pc/map_2.relo",
+   "data/static_l_mod.bin",
+   "data/static_l_mod.imp",
+   "data/static_l_mod.manifest",
+   "data/static_l_mod.relo",
+   "data/static_mod.bin",
+   "data/static_mod.imp",
+   "data/static_mod.manifest",
+   "data/static_mod.relo",
+   "data/stringhashes.bin",
+   "data/stringhashes.imp",
+   "data/stringhashes.manifest",
+   "data/stringhashes.relo"
+  ],
+  "unexplained_changed": [],
+  "other_added_or_removed": [],
+  "cdata_renamed": 5919,
+  "cdata_renamed_byte_identical": 5919,
+  "stringhashes_growth_bytes": 1660,
+  "csf_labels_changed": 58,
+  "csf_tech_labels_as_approved": true
+ },
+ "passed": true
+}

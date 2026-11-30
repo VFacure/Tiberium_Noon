@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="NOD_Reckoner_MoveStart"
+		Volume="55%"
+		VolumeShift="-9.999999%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-40"
+			High="-25" />
+		<Sound
+			Weight="1000">NURecko_moveStara</Sound>
+		<Sound
+			Weight="1000">NURecko_moveStarb</Sound>
+		<Sound
+			Weight="1000">NURecko_moveStarc</Sound>
+		<Sound
+			Weight="1000">NURecko_moveStard</Sound>
+		<Sound
+			Weight="1000">NURecko_moveStare</Sound>
+		<Sound
+			Weight="1000">NURecko_moveStarf</Sound>
+		<Sound
+			Weight="1000">NURecko_moveStarg</Sound>
+		<Sound
+			Weight="1000">NURecko_moveStarh</Sound>
+	</AudioEvent>
+</AssetDeclaration>

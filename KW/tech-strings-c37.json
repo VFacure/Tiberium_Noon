@@ -1,0 +1,177 @@
+{
+ "purpose": "C-37: whole-label text edits (tools/author_c37.py). build_kw_localization.py asserts each label's before text and sets the after text.",
+ "set": {
+  "Desc:GDIZoneTrooper": {
+   "before": "Abilities:\n     » Jump Jets\n     » Immune to Suppression\n     » Immune to Tiberium Radiation\n     » Call for Transport (Airfield)\n     » Spots targets for Behemoth, Specter, Devastator\nUpgrades:\n     » Composite Packs (Command Post)",
+   "after": "Abilities:\n     » Jump Jets\n     » Immune to Suppression\n     » Immune to Tiberium Radiation\n     » Call for Transport (Airfield)\n     » Spots targets for Behemoth, Specter, Devastator\nUpgrades:\n     » Composite Packs (Command Post)\n     » Rail Accelerators (Advanced Battle Lab)"
+  },
+  "Desc:GDIZoneDefender": {
+   "before": "Abilities:\n     » Jump Jets\n     » Immune to Suppression\n     » Immune to Tiberium Radiation\n     » Call for Transport (Airfield)\n     » Spots targets for Behemoth, Specter, Devastator\nUpgrades:\n     » Composite Packs (Command Post)",
+   "after": "Abilities:\n     » Jump Jets\n     » Immune to Suppression\n     » Immune to Tiberium Radiation\n     » Call for Transport (Airfield)\n     » Spots targets for Behemoth, Specter, Devastator\nUpgrades:\n     » Composite Packs (Command Post)\n     » Resonance Amplifiers (Space Command Uplink)"
+  },
+  "Desc:FSC_Unit_GDIZoneLancerSquad": {
+   "before": "Abilities:\n     » Detects Stealth (100m)\n     » Immune to Tiberium Radiation\n     » Call for Transport (Airfield)\nUpgrades:\n     » Composite Packs (Command Post)",
+   "after": "Abilities:\n     » Jump Jets\n     » Detects Stealth (100m)\n     » Immune to Tiberium Radiation\n     » Call for Transport (Airfield)\nUpgrades:\n     » Composite Packs (Command Post)\n     » Laser Range-Finder (Tank Armory)"
+  },
+  "Desc:FSC_GDIZoneLancer": {
+   "before": "Abilities:\n     » Detects Stealth (100m)\n     » Call for Transport (Airfield)\nUpgrades:\n     » Composite Packs (Command Post)",
+   "after": "Abilities:\n     » Jump Jets\n     » Detects Stealth (100m)\n     » Call for Transport (Airfield)\nUpgrades:\n     » Composite Packs (Command Post)\n     » Laser Range-Finder (Tank Armory)"
+  },
+  "Desc:FSC_Unit_GDIZoneEnforcerSquad": {
+   "before": "Abilities:\n     » Immune to Tiberium Radiation\nUpgrades:\n     » Composite Packs (Command Post)\n     » HE Ammo (Tank Armory)",
+   "after": "Abilities:\n     » Jump Jets\n     » Immune to Tiberium Radiation\nUpgrades:\n     » Composite Packs (Command Post)\n     » HE Ammo (Tank Armory)"
+  },
+  "Desc:GDIZoneCommando": {
+   "before": "Abilities:\n     » Jump Jets\n     » Immune to Suppression\n     » Immune to Mind Control\n     » Immune to Tiberium Radiation\n     » Call for Transport (Airfield)\n     » Spots targets for Behemoth, Specter, Devastator\n     » Only one may be trained at a time\nUpgrades:\n     » Composite Packs (Command Post)",
+   "after": "Abilities:\n     » Jump Jets\n     » Immune to Suppression\n     » Immune to Mind Control\n     » Immune to Tiberium Radiation\n     » Call for Transport (Airfield)\n     » Spots targets for Behemoth, Specter, Devastator\n     » Only one may be trained at a time\nUpgrades:\n     » Composite Packs (Command Post)\n     » Laser Range-Finder (Tank Armory)"
+  },
+  "Desc:FSC_Unit_GDIPaladin": {
+   "before": "Abilities:\n     » None\nUpgrades:\n     » Adaptive Armor (Advanced Battle Lab)",
+   "after": "Abilities:\n     » None\nUpgrades:\n     » Adaptive Armor (Advanced Battle Lab)\n     » Overkill (Advanced Battle Lab)"
+  },
+  "Desc:FSC_GDISupportCrawler": {
+   "before": "Abilities:\n     » Deploys to produce aircraft and vehicles\n     » Researches Orbital Command Uplink (Support)\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Weaponized Crawlers (Support) (Deployed crawler)",
+   "after": "Abilities:\n     » Deploys to produce aircraft and vehicles\n     » Researches Orbital Command Uplink (Support)\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Weaponized Crawlers (Support) (Deployed crawler)\n     » Thermobaric Missiles (Tech Center)"
+  },
+  "Desc:FSC_GDISupportCrawler_StructureAircraft": {
+   "before": "Built at: None\nPower: +15\nRequires: None\nProduces:\n     » Arcus\n     » Falcon\n     » Firehawk\n     » Guardian MRT\n     » Hammerhead Gunship\n     » Hammerhead MK.II\n     » Heavy Harvester\n     » Hurricane\n     » and 5 more\nResearches:\n     » Orbital Command Uplink (Support)\n     » Weaponized Crawlers (Support)\nUnlocks:\n     » None\nAbilities:\n     » Can pack up into a Crawler\nUpgrades:\n     » Weaponized Crawlers (Support) (Deployed crawler)",
+   "after": "Built at: None\nPower: +15\nRequires: None\nProduces:\n     » Arcus\n     » Falcon\n     » Firehawk\n     » Guardian MRT\n     » Hammerhead Gunship\n     » Hammerhead MK.II\n     » Heavy Harvester\n     » Hurricane\n     » and 5 more\nResearches:\n     » Orbital Command Uplink (Support)\n     » Weaponized Crawlers (Support)\nUnlocks:\n     » None\nAbilities:\n     » Can pack up into a Crawler\nUpgrades:\n     » Weaponized Crawlers (Support) (Deployed crawler)\n     » Thermobaric Missiles (Tech Center)"
+  },
+  "Desc:NODAvengerTank": {
+   "before": "Abilities:\n     » Dig In/Out\n     » Immune to Tiberium slow-down effects\nUpgrades:\n     » Firestorm Ignition (Tech Lab)",
+   "after": "Abilities:\n     » Dig In/Out\n     » Immune to Tiberium slow-down effects\nUpgrades:\n     » Firestorm Ignition (Tech Lab)\n     » Electromagnetic Plating (Temple of Redemption)"
+  },
+  "Desc:NODBeamCannon": {
+   "before": "Abilities:\n     » Dig In/Out\n     » Reflector Beam\n     » Charge Defenses (up to 3)\n     » Immune to Tiberium slow-down effects\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Purifying Laser (Temple of Redemption)",
+   "after": "Abilities:\n     » Dig In/Out\n     » Reflector Beam\n     » Charge Defenses (up to 3)\n     » Immune to Tiberium slow-down effects\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Purifying Laser (Temple of Redemption)\n     » Electromagnetic Plating (Temple of Redemption)"
+  },
+  "Desc:NODFlameTank": {
+   "before": "Abilities:\n     » Can clear garrisoned Structures\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Purifying Flame (Secret Shrine)",
+   "after": "Abilities:\n     » Can clear garrisoned Structures\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Purifying Flame (Secret Shrine)\n     » Electromagnetic Plating (Temple of Redemption)"
+  },
+  "Desc:NODSpecterArtillery": {
+   "before": "Abilities:\n     » Bombard Spotted Target\n     » Stealthed\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Firestorm Ignition (Tech Lab)",
+   "after": "Abilities:\n     » Bombard Spotted Target\n     » Stealthed\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Firestorm Ignition (Tech Lab)\n     » Electromagnetic Plating (Temple of Redemption)"
+  },
+  "Desc:NODSpiderDrone": {
+   "before": "Abilities:\n     » Stealthed\n     » Reflector Beam\n     » Charge Defenses (up to 3)\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Purifying Laser (Temple of Redemption)",
+   "after": "Abilities:\n     » Stealthed\n     » Reflector Beam\n     » Charge Defenses (up to 3)\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Purifying Laser (Temple of Redemption)\n     » Electromagnetic Plating (Temple of Redemption)"
+  },
+  "Desc:NODVertigo": {
+   "before": "Abilities:\n     » Deploy Disruption Pod\n     » Stealthed\nUpgrades:\n     » Firestorm Ignition (Tech Lab)",
+   "after": "Abilities:\n     » Deploy Disruption Pod\n     » Stealthed\nUpgrades:\n     » Firestorm Ignition (Tech Lab)\n     » Electromagnetic Plating (Temple of Redemption)"
+  },
+  "Desc:NODHarvester": {
+   "before": "Abilities:\n     » Stealthed\n     » Call for Transport (Air Tower)\n     » Gathers Tiberium for a Tiberium Refinery\nUpgrades:\n     » Disruption Modules (Temple of Redemption)",
+   "after": "Abilities:\n     » Stealthed\n     » Call for Transport (Air Tower)\n     » Gathers Tiberium for a Tiberium Refinery\nUpgrades:\n     » Disruption Modules (Temple of Redemption)\n     » Electromagnetic Plating (Temple of Redemption)"
+  },
+  "Desc:NODTerrorDrone": {
+   "before": "Abilities:\n     » Detects Stealth\n     » Infects Vehicles (damage over time)\n     » Immune to Hallucinogenic effects\n     » Immune to Mind Control\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Disruption Modules (Temple of Redemption)",
+   "after": "Abilities:\n     » Detects Stealth\n     » Infects Vehicles (damage over time)\n     » Immune to Hallucinogenic effects\n     » Immune to Mind Control\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Disruption Modules (Temple of Redemption)\n     » Electromagnetic Plating (Temple of Redemption)"
+  },
+  "Desc:FSC_NODDefensiveCrawler": {
+   "before": "Abilities:\n     » Deploys to train Infantry and produce Vehicles\n     » Researches Subterranean Uplink (Defensive)\nUpgrades:\n     » Weaponized Crawlers (Defensive) (Deployed crawler)",
+   "after": "Abilities:\n     » Deploys to train Infantry and produce Vehicles\n     » Researches Subterranean Uplink (Defensive)\nUpgrades:\n     » Weaponized Crawlers (Defensive) (Deployed crawler)\n     » Electromagnetic Plating (Temple of Redemption)"
+  },
+  "Desc:FSC_NODDefensiveCrawler_Deployed": {
+   "before": "Built at: None\nPower: +15\nRequires: None\nProduces:\n     » Avenger Tank\n     » Cyborg Decimator\n     » Cyborg Obliterator\n     » Indra\n     » Liquefier Tank\n     » Mantis\n     » Spider Drone\n     » Templar\n     » and 2 more\nResearches:\n     » Subterranean Operations Uplink (Defensive)\n     » Weaponized Crawlers (Defensive)\nUnlocks:\n     » None\nAbilities:\n     » Deploys to train Infantry and produce Vehicles\nUpgrades:\n     » Weaponized Crawlers (Defensive) (Deployed crawler)",
+   "after": "Built at: None\nPower: +15\nRequires: None\nProduces:\n     » Avenger Tank\n     » Cyborg Decimator\n     » Cyborg Obliterator\n     » Indra\n     » Liquefier Tank\n     » Mantis\n     » Spider Drone\n     » Templar\n     » and 2 more\nResearches:\n     » Subterranean Operations Uplink (Defensive)\n     » Weaponized Crawlers (Defensive)\nUnlocks:\n     » None\nAbilities:\n     » Deploys to train Infantry and produce Vehicles\nUpgrades:\n     » Weaponized Crawlers (Defensive) (Deployed crawler)\n     » Electromagnetic Plating (Temple of Redemption)"
+  },
+  "Desc:NODPhantom": {
+   "before": "Abilities:\n     » Unpack Phantom\n     » Deploy into a Stealth Generator\n     » Call for Transport (Air Tower)\nUpgrades:\n     » None",
+   "after": "Abilities:\n     » Unpack Phantom\n     » Deploy into a Stealth Generator\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Disruption Modules (Temple of Redemption)\n     » Electromagnetic Plating (Temple of Redemption)"
+  },
+  "Desc:NODCyborgInfantry": {
+   "before": "Abilities:\n     » Heals in Tiberium\n     » Immune to Suppression\n     » Immune to Tiberium Radiation\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Charged Particle Beams (Secret Shrine)",
+   "after": "Abilities:\n     » Heals in Tiberium\n     » Immune to Suppression\n     » Immune to Tiberium Radiation\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Charged Particle Beams (Secret Shrine)\n     » Cybernetic Augmentation (Hand of Nod)"
+  },
+  "Desc:NODReaper": {
+   "before": "Abilities:\n     » Detects Stealth\n     » Heals in Tiberium\n     » Immune to Suppression\n     » Immune to Tiberium Radiation\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Purifying Laser (Temple of Redemption)",
+   "after": "Abilities:\n     » Detects Stealth\n     » Heals in Tiberium\n     » Immune to Suppression\n     » Immune to Tiberium Radiation\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Purifying Laser (Temple of Redemption)\n     » Cybernetic Augmentation (Hand of Nod)"
+  },
+  "Desc:NODObliterator": {
+   "before": "Abilities:\n     » Detects Stealth\n     » Heals in Tiberium\n     » Immune to Suppression\n     » Immune to Tiberium Radiation\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Blue Tiberium Core (Chemical Plant)",
+   "after": "Abilities:\n     » Detects Stealth\n     » Heals in Tiberium\n     » Immune to Suppression\n     » Immune to Tiberium Radiation\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Blue Tiberium Core (Chemical Plant)\n     » Cybernetic Augmentation (Hand of Nod)"
+  },
+  "Desc:FSC_Unit_NODTemplarSquad": {
+   "before": "Abilities:\n     » Immune to Tiberium Radiation\nUpgrades:\n     » Purifying Laser (Temple of Redemption)",
+   "after": "Abilities:\n     » Immune to Tiberium Radiation\nUpgrades:\n     » Purifying Laser (Temple of Redemption)\n     » Cybernetic Augmentation (Hand of Nod)"
+  },
+  "Desc:AlienBuzzers": {
+   "before": "Abilities:\n     » Combine with Vehicle\n     » Can clear garrisoned Structures\n     » Combine with Scrin Vehicles\nUpgrades:\n     » Blue Ichor Agglutination (Technology Assembler)\n     » Ichor Plating (Stasis Chamber)",
+   "after": "Abilities:\n     » Combine with Vehicle\n     » Can clear garrisoned Structures\n     » Combine with Scrin Vehicles\nUpgrades:\n     » Blue Ichor Agglutination (Technology Assembler)\n     » Ichor Plating (Stasis Chamber)\n     » Advanced Articulators (Stasis Chamber)"
+  },
+  "Desc:AlienMechapede": {
+   "before": "Abilities:\n     » Mind Control\n     » Mind Control: takes control of an enemy unit\nUpgrades:\n     » None",
+   "after": "Abilities:\n     » Mind Control\n     » Mind Control: takes control of an enemy unit\nUpgrades:\n     » Forcefield Generators (Technology Assembler)\n     » Ionizing Hulls (Storm Obelisk)"
+  },
+  "Desc:GDILaserRangeFinder": {
+   "before": "Upgrades all Predator Tanks, Paladin Tanks, Mammoth Tanks, Colossus Walkers, and the MARV with laser designators\nIncreases vision radius and attack range\n\nLeft-click to begin researching",
+   "after": "Upgrades all Predator Tanks, Paladin Tanks, Mammoth Tanks, Colossus Walkers, Zone Lancers, the Zone Commando and the MARV with laser designators\nIncreases vision radius and attack range\n\nLeft-click to begin researching"
+  },
+  "Desc:AlienAdvancedArticulators": {
+   "before": "Upgrades all Disintegrators, Assimilators, Shock Troopers, Ravagers, and the Mastermind with Advanced Articulators\nIncreases Movement Speed\n\nLeft-click to begin researching",
+   "after": "Upgrades all Disintegrators, Assimilators, Buzzers, Shock Troopers, Ravagers, and the Mastermind with Advanced Articulators\nIncreases Movement Speed\n\nLeft-click to begin researching"
+  },
+  "Desc:UpgradeIonStormArmor": {
+   "before": "Upgrades all Hive Stalkers, Stormriders, Ichor Wraiths, Devastator Warships, Planetary Assault Carriers, and the Conqueror Battleship with a permanent Ion Plating-like armor\n\nLeft-click to begin researching",
+   "after": "Upgrades all Hive Stalkers, Stormriders, Ichor Wraiths, Mechapedes, Devastator Warships, Planetary Assault Carriers, and the Conqueror Battleship with a permanent Ion Plating-like armor\n\nLeft-click to begin researching"
+  },
+  "Desc:NODDisruptionModules": {
+   "before": "Upgrades all Disruption Towers, Deployed Phantoms, and Stealthed Harvesters with modules to cloak themselves, bypassing restrictions that the normal employed stealth field wouldn't allow\nLeft-click to begin researching",
+   "after": "Upgrades all Disruption Towers, Phantoms, Stealthed Harvesters, and Terror Drones with modules to cloak themselves, bypassing restrictions that the normal employed stealth field wouldn't allow\nLeft-click to begin researching"
+  },
+  "UpgradeDesc:FSC_CyberneticAugmentation": {
+   "before": "Improves cyborg armor and movement speed.",
+   "after": "Improves Nod infantry armor and movement speed, cyborgs included."
+  },
+  "UpgradeDesc:FSC_GDIArmoryRailgunTechAccelerator": {
+   "before": "Increases railgun rate of fire.",
+   "after": "Increases railgun rate of fire, Zone Trooper railguns included."
+  },
+  "UpgradeDesc:FSC_GDIEnhancedResonanceTech": {
+   "before": "Improves sonic weapon damage.",
+   "after": "Improves sonic weapon damage, Zone Defender sonic cannons included."
+  },
+  "UpgradeDesc:FSC_GDIOverkill": {
+   "before": "Increases the blast radius of affected weapons.",
+   "after": "Increases the damage and blast radius of affected weapons, the Paladin laser included."
+  },
+  "UpgradeDesc:FSC_FSC_NODElectromagneticPlating": {
+   "before": "Improves vehicle and aircraft armor and resistance to EMP.",
+   "after": "Improves the armor and EMP resistance of every Nod vehicle and aircraft except the base roster, and of the Harvester, Terror Drone, Phantom and Defensive Crawler."
+  },
+  "Desc:ThermobaricMissiles": {
+   "before": "Upgrades all missile weapons with Hellfire Thermobaric Warheads\nIncreases Attack Damage\n\nLeft-click to begin researching",
+   "after": "Upgrades all missile weapons with Hellfire Thermobaric Warheads, the Support Crawler rocket pods included\nIncreases Attack Damage\n\nLeft-click to begin researching"
+  },
+  "UpgradeDesc:FSC_WeaponizedSupportCrawlers": {
+   "before": "Arms support crawlers and improves their armor and mobility.",
+   "after": "Arms support crawlers and improves their armor and mobility. Their rocket pods need Thermobaric Missiles for full damage."
+  },
+  "Desc:GDIOrca": {
+   "before": "Abilities:\n     » Pulse Scan\n     » Deploy Sensor Pod\nUpgrades:\n     » Ceramic Plating (Tech Center)\n     » Thermobaric Missiles (Tech Center)\n     » Air Supremacy (Airfield)",
+   "after": "Abilities:\n     » Pulse Scan\n     » Deploy Sensor Pod\nUpgrades:\n     » Ceramic Plating (Tech Center)\n     » Thermobaric Missiles (Tech Center)"
+  },
+  "Desc:GDIHammerhead": {
+   "before": "Abilities:\n     » Garrison Infantry\n     » Can heal garrisoned Infantry\nUpgrades:\n     » Ceramic Plating (Tech Center)\n     » HE Ammo (Tank Armory)\n     » Air Supremacy (Airfield)",
+   "after": "Abilities:\n     » Garrison Infantry\n     » Can heal garrisoned Infantry\nUpgrades:\n     » Ceramic Plating (Tech Center)\n     » HE Ammo (Tank Armory)"
+  },
+  "Desc:GDIFirehawk": {
+   "before": "Abilities:\n     » Select Loadout\n     » Stratofighter\nUpgrades:\n     » Ceramic Plating (Tech Center)\n     » Thermobaric Missiles (Tech Center)\n     » Air Supremacy (Airfield)",
+   "after": "Abilities:\n     » Select Loadout\n     » Stratofighter\nUpgrades:\n     » Ceramic Plating (Tech Center)\n     » Thermobaric Missiles (Tech Center)"
+  },
+  "Desc:GDIAirfield": {
+   "before": "Built at: Construction Yard, Crane\nPower: -8\nRequires: Command Post\nProduces:\n     » Arcus\n     » Firehawk\n     » Hammerhead Gunship\n     » Hammerhead MK.II\n     » Hurricane\n     » Orca Fighter\n     » Orca MK.IV\n     » Paladin\nResearches:\n     » Air Supremacy\n     » Stratofighter Booster\nUnlocks:\n     » None\nAbilities:\n     » Repairs nearby Aircraft\n     » Support Power: Bloodhounds\n     » Support Power: GDI Airborne\n     » Enables Call for Transport\nUpgrades:\n     » Battle Drones (Command Post)\n     » Sonic Repulsion Field (Tech Center)",
+   "after": "Built at: Construction Yard, Crane\nPower: -8\nRequires: Command Post\nProduces:\n     » Arcus\n     » Firehawk\n     » Hammerhead Gunship\n     » Hammerhead MK.II\n     » Hurricane\n     » Orca Fighter\n     » Orca MK.IV\n     » Paladin\nResearches:\n     » Stratofighter Booster\nUnlocks:\n     » None\nAbilities:\n     » Repairs nearby Aircraft\n     » Support Power: Bloodhounds\n     » Support Power: GDI Airborne\n     » Enables Call for Transport\nUpgrades:\n     » Battle Drones (Command Post)\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDIKodiak": {
+   "before": "Abilities:\n     » None\nUpgrades:\n     » HE Ammo (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Overkill (Advanced Battle Lab)",
+   "after": "Abilities:\n     » None\nUpgrades:\n     » Adaptive Armor (Advanced Battle Lab)\n     » Overkill (Advanced Battle Lab)"
+  },
+  "Desc:NODSaboteur": {
+   "before": "Abilities:\n     » Place Booby Trap\n     » Repair Bridge\n     » Capture Walker Husk\n     » Capture or Repair Structure\n     » Repairs nearby Vehicles and Structures\n     » Stealthed while standing still\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Blue Tiberium Core (Chemical Plant)\n     » Cybernetic Augmentation (Hand of Nod)\n     » Tiberium Infusion (Secret Shrine)",
+   "after": "Abilities:\n     » Place Booby Trap\n     » Repair Bridge\n     » Capture Walker Husk\n     » Capture or Repair Structure\n     » Repairs nearby Vehicles and Structures\n     » Stealthed while standing still\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Cybernetic Augmentation (Hand of Nod)\n     » Tiberium Infusion (Secret Shrine)"
+  }
+ }
+}

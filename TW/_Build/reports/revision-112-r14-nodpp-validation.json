@@ -1,0 +1,123 @@
+{
+  "build": "compile-112-062",
+  "archive_sha256": "b919191fe3936e1f637a432a6eefec3969d0f2803c2bea2e97f7656f018fc83d",
+  "passed": true,
+  "failed": [],
+  "checks": [
+    {
+      "check": "candidate archive hash equals the package record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "same asset list and order as 061",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exactly the two Nod yard command sets differ from 061 (so GDI, Scrin, the AI plans, AI sets, objects and prices are byte-identical)",
+      "passed": true,
+      "detail": "['LogicCommandSet:NODConstructionYardCommandSet', 'LogicCommandSet:NODConstructionYardPVEGameModeCommandSet']"
+    },
+    {
+      "check": "LogicCommandSet:NODConstructionYardCommandSet: before had the dispatch at slot 4 (index 3)",
+      "passed": true,
+      "detail": "['Command_NOD_BuildPowerPlant', 'Command_NOD_BuildRefinery', 'Command_NOD_BuildBarracks', 'Command_FR_OpeningCrawlerNOD', 'Command_NOD_BuildOperationsCenter']"
+    },
+    {
+      "check": "LogicCommandSet:NODConstructionYardCommandSet: after has the dispatch last and exactly once",
+      "passed": true,
+      "detail": "['Command_FSC_Construct_NODTrebuchetBattery', 'Command_FR_OpeningCrawlerNOD']"
+    },
+    {
+      "check": "LogicCommandSet:NODConstructionYardCommandSet: same commands, same count",
+      "passed": true,
+      "detail": "31"
+    },
+    {
+      "check": "LogicCommandSet:NODConstructionYardCommandSet: every other command keeps its relative order, one slot up from slot 5 onward",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "LogicCommandSet:NODConstructionYardCommandSet: exactly one power plant command and no other power plant button",
+      "passed": true,
+      "detail": "['Command_NOD_BuildPowerPlant']"
+    },
+    {
+      "check": "LogicCommandSet:NODConstructionYardCommandSet: slot 4 is now the Operations Center (the old slot 5)",
+      "passed": true,
+      "detail": "Command_NOD_BuildOperationsCenter"
+    },
+    {
+      "check": "LogicCommandSet:NODConstructionYardCommandSet: slots 1-3 unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "LogicCommandSet:NODConstructionYardPVEGameModeCommandSet: before had the dispatch at slot 4 (index 3)",
+      "passed": true,
+      "detail": "['Command_NOD_BuildPowerPlantPVEGameMode', 'Command_NOD_BuildRefineryPVEGameMode', 'Command_NOD_BuildBarracksPVEGameMode', 'Command_FR_OpeningCrawlerNOD', 'Command_NOD_BuildOperationsCenter']"
+    },
+    {
+      "check": "LogicCommandSet:NODConstructionYardPVEGameModeCommandSet: after has the dispatch last and exactly once",
+      "passed": true,
+      "detail": "['Command_FSC_Construct_NODTrebuchetBattery', 'Command_FR_OpeningCrawlerNOD']"
+    },
+    {
+      "check": "LogicCommandSet:NODConstructionYardPVEGameModeCommandSet: same commands, same count",
+      "passed": true,
+      "detail": "31"
+    },
+    {
+      "check": "LogicCommandSet:NODConstructionYardPVEGameModeCommandSet: every other command keeps its relative order, one slot up from slot 5 onward",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "LogicCommandSet:NODConstructionYardPVEGameModeCommandSet: exactly one power plant command and no other power plant button",
+      "passed": true,
+      "detail": "['Command_NOD_BuildPowerPlantPVEGameMode']"
+    },
+    {
+      "check": "LogicCommandSet:NODConstructionYardPVEGameModeCommandSet: slot 4 is now the Operations Center (the old slot 5)",
+      "passed": true,
+      "detail": "Command_NOD_BuildOperationsCenter"
+    },
+    {
+      "check": "LogicCommandSet:NODConstructionYardPVEGameModeCommandSet: slots 1-3 unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Command_FR_OpeningCrawlerNOD asset byte-identical to 061",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "every Nod/GDI SkirmishOpeningMove plan byte-identical to 061 (AI still orders FR_OpeningCrawlerDispatchNOD/GDI first)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "FR_OpeningCrawlerDispatchNOD object stays resolvable in the stream",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mod.str byte-identical to 061",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "archive entry list identical to 061; other entries byte-identical (checked at packaging)",
+      "passed": true,
+      "detail": "(2566, 2555)"
+    },
+    {
+      "check": "verify_gameplay.py passes",
+      "passed": true,
+      "detail": "Gameplay source checks passed: 6 crawlers, 34 buildables, 0 defenses\n"
+    }
+  ]
+}

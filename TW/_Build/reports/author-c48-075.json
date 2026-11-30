@@ -1,0 +1,30 @@
+{
+ "removed": [],
+ "text_edits": {},
+ "text_delete": [],
+ "binary": [],
+ "queue_sets_changed": {
+  "GDIBattleshipCommandSet": {
+   "before": [
+    "Command_StanceDrillDown",
+    "Command_Stop",
+    "Command_AttackMove",
+    "Command_GDIBattleship_RemoveLocomotor",
+    "Command_BattleshipBombardFORINTRO"
+   ],
+   "after": [
+    "Command_StanceDrillDown",
+    "Command_BattleshipBombard",
+    "Command_Stop",
+    "Command_AttackMove",
+    "Command_GDIBattleship_RemoveLocomotor",
+    "Command_BattleshipBombardFORINTRO"
+   ]
+  }
+ },
+ "doc": [
+  "LogicCommandSet:GDIBattleshipCommandSet NEW source file LogicCommandSet_GDIBattleshipCommandSet.xml C-48 Battleship Bombard on the GDI Battleship set",
+  "LogicCommand:Command_BattleshipBombard NEW source file LogicCommand_Command_BattleshipBombard.xml C-48 the KW ability command (new in TW)",
+  "UnitAbilityButtonTemplateStore:UnitAbilityButtonTemplateStore_FS rebased on the source, then edited [UnitAbilityButtonTemplateStore_UnitAbilityButtonTemplateStore_FS.xml] C-48 Bombard button"
+ ]
+}

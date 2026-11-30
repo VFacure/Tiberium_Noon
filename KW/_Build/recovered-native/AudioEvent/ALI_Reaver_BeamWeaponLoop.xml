@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="ALI_Reaver_BeamWeaponLoop"
+		Volume="70%"
+		VolumeShift="-5%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="LOOP ALLOW_KILL_MID_FILE"
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-5"
+			High="5" />
+		<Attack
+			Weight="1000">NUBeamC_wea1Swela</Attack>
+		<Attack
+			Weight="1000">NUBeamC_wea1Swelb</Attack>
+		<Attack
+			Weight="1000">NUBeamC_wea1Swelc</Attack>
+		<Attack
+			Weight="1000">NUBeamC_wea1Sweld</Attack>
+		<Attack
+			Weight="1000">NUBeamC_wea1Swele</Attack>
+		<Attack
+			Weight="1000">NUBeamC_wea1Swelf</Attack>
+		<Sound
+			Weight="1000">AUReaver_WeapLoopa</Sound>
+		<Sound
+			Weight="1000">AUReaver_WeapLoopb</Sound>
+		<Sound
+			Weight="1000">AUReaver_WeapLoopc</Sound>
+		<Sound
+			Weight="1000">AUReaver_WeapLoopd</Sound>
+		<Sound
+			Weight="1000">AUReaver_WeapLoope</Sound>
+		<Decay
+			Weight="1000">AUReaver_WeapEnda</Decay>
+		<Decay
+			Weight="1000">AUReaver_WeapEndb</Decay>
+		<Decay
+			Weight="1000">AUReaver_WeapEndc</Decay>
+		<Decay
+			Weight="1000">AUReaver_WeapEndd</Decay>
+		<Decay
+			Weight="1000">AUReaver_WeapEnde</Decay>
+	</AudioEvent>
+</AssetDeclaration>

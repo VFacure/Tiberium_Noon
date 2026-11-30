@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="N_5_5_GDIFinalAssault_Hard_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<ConstantHeuristic
+				Weight="999" />
+			<TimerHeuristic
+				StartTime="1500s"
+				EndTime="-1s" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="ClosestPhaseGeneratorHeuristic"
+			WeightMultiplier="1"
+			TargetType="FocusedTarget" />
+		<Tactic
+			Tactic="SimpleAttack"
+			TargetType="FocusedTarget"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="25"
+				IncludeKindOf="CAN_ATTACK"
+				ExcludeKindOf=""
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="400%"
+			UnitPreferenceDefensiveModifier="400%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIZoneTrooperSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="500%"
+			UnitPreferenceDefensiveModifier="500%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIZoneRaiderSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="600%"
+			UnitPreferenceDefensiveModifier="600%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIMammoth" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="700%"
+			UnitPreferenceDefensiveModifier="700%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIJuggernaught" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="999%"
+			UnitPreferenceDefensiveModifier="999%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIMARV" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="999%"
+			UnitPreferenceDefensiveModifier="999%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIMammothMK2" />
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

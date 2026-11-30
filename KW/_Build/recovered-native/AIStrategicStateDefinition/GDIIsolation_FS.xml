@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="GDIIsolation_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<PathToTargetHeuristic
+				PathExists="False" />
+			<ConstantHeuristic
+				Weight="999" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="SafestToGroundStructureHeuristic"
+			WeightMultiplier="1"
+			TargetType="Isolation" />
+		<Tactic
+			Tactic="DefenseAvoidanceAttack"
+			TargetType="Isolation"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="4"
+				IncludeKindOf="CAN_ATTACK AIRCRAFT"
+				ExcludeKindOf=""
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False">
+				<CreateUnits
+					MinUnits="1"
+					MaxUnits="1"
+					UnitName="GDIOrca"
+					ExperienceLevel="1" />
+				<CreateUnits
+					MinUnits="1"
+					MaxUnits="1"
+					UnitName="GDIOrca"
+					ExperienceLevel="1" />
+				<CreateUnits
+					MinUnits="1"
+					MaxUnits="1"
+					UnitName="GDIOrca"
+					ExperienceLevel="1" />
+				<CreateUnits
+					MinUnits="1"
+					MaxUnits="1"
+					UnitName="GDIOrca"
+					ExperienceLevel="1" />
+			</TeamTemplate>
+		</Tactic>
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="999%"
+			UnitPreferenceDefensiveModifier="999%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIOrca" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="999%"
+			UnitPreferenceDefensiveModifier="999%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIHammerhead" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="999%"
+			UnitPreferenceDefensiveModifier="999%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIFireHawk" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="999%"
+			UnitPreferenceDefensiveModifier="999%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIJetpackTrooper" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="MutantMarauderSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="MutantFiendSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="MutantViceroidSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="MutantSkirmisherSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="MutantPitbull" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="MutantHumvee" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="MutantMammoth" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIRifleSoldierSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIMissileSoldierSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIGrenadeSoldierSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDISniperSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIZoneTrooperSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIZoneRaiderSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIZoneDefenderSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIFalcon" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIPredator" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIWolverine" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDISonicTank" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDISandstorm" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIMobileEMP" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIMammoth" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIJuggernaught" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDITitan" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIDisruptor" />
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

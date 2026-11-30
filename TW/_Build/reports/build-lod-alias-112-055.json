@@ -1,0 +1,15 @@
+{
+  "build": "compile-112-055",
+  "method": "build_lod_alias.py recipe applied to the deployed 053 data/mod.manifest; every other file is the 053 root",
+  "control_recipe_reproduces_052_mod_l": {
+    "data/mod_l.manifest": true,
+    "data/mod_l.bin": true,
+    "data/mod_l.imp": true,
+    "data/mod_l.relo": true,
+    "data/mod_l.version": true
+  },
+  "files_from_053_root": 2561,
+  "alias_assets": 26298,
+  "alias_header_binary_bytes": 448878926,
+  "passed": true
+}

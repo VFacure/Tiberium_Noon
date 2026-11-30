@@ -1,0 +1,1250 @@
+{
+ "faction": "NEUTRAL",
+ "standard": "DESCRIPTION_STANDARD.md",
+ "generator": "tools/curate_main.py",
+ "type_extra": [
+  "Crate",
+  "Tech Structure",
+  "Tiberium Crystal",
+  "Support Power"
+ ],
+ "entries": [
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AlienCDMTower",
+   "ids": [
+    "AlienCDMTower",
+    "AlienCDMTower2",
+    "CDMTower",
+    "ForgottenCDMTower",
+    "ForgottenCDMTower2",
+    "GDICDMTower",
+    "GDICDMTower2",
+    "NODCDMTower",
+    "NODCDMTower2"
+   ],
+   "kw_ids": [
+    "AlienCDMTower",
+    "AlienCDMTower2",
+    "CDMTower",
+    "ForgottenCDMTower",
+    "ForgottenCDMTower2",
+    "GDICDMTower",
+    "GDICDMTower2",
+    "NODCDMTower",
+    "NODCDMTower2"
+   ],
+   "type_key": "Type:TechBuildingMutantHovel",
+   "desc_key": "Desc:TechBuildingDropshipBay",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Dropship Bay",
+   "type": "Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: -8\\nRequires: None\\nProduces:\\n     » Units of the capturing faction\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Trains reinforcements for the capturing faction\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Trains reinforcements for the capturing faction"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "ArmorCrate",
+   "ids": [
+    "ArmorCrate"
+   ],
+   "kw_ids": [
+    "ArmorCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:ArmorCrate",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Armor Crate",
+   "type": "Crate. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Grants extra armor to the unit that grabs it\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Grants extra armor to the unit that grabs it"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "AttackRangeCrate",
+   "ids": [
+    "AttackRangeCrate"
+   ],
+   "kw_ids": [
+    "AttackRangeCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:AttackRangeCrate",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Attack Range Crate",
+   "type": "Crate. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Grants extra vision and range to the unit\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Grants extra vision and range to the unit"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "CDMTower_Destroyed",
+   "ids": [
+    "CDMTower_Destroyed"
+   ],
+   "kw_ids": [
+    "CDMTower_Destroyed"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:TechBuildingDropshipBayDestroyed",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Destroyed Dropship Bay",
+   "type": "Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Can be recaptured to recover the Dropship Bay\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Can be recaptured to recover the Dropship Bay"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "CloakingCrate",
+   "ids": [
+    "CloakingCrate"
+   ],
+   "kw_ids": [
+    "CloakingCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:CloakingCrate",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Cloaking Crate",
+   "type": "Crate. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Grants stealth to the unit that grabs it\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Grants stealth to the unit that grabs it"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "ElectroMagneticPulseControlCenter",
+   "ids": [
+    "ElectroMagneticPulseControlCenter"
+   ],
+   "kw_ids": [
+    "ElectroMagneticPulseControlCenter"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:EMPControlCenter",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "EMP Control Center",
+   "type": "Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "ElectroMagneticPulseControlCenter_Destroyed",
+   "ids": [
+    "ElectroMagneticPulseControlCenter_Destroyed"
+   ],
+   "kw_ids": [
+    "ElectroMagneticPulseControlCenter_Destroyed"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:TechBuildingEMPCenterDestroyed",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Destroyed EMP Control Center",
+   "type": "Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Can be recaptured to recover the EMP Control Center\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Can be recaptured to recover the EMP Control Center"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_SupplyRequisitionCrate",
+   "ids": [
+    "FSC_SupplyRequisitionCrate"
+   ],
+   "kw_ids": [
+    "FSC_SupplyRequisitionCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:FSC_SupplyRequisitionCrate",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Supply Crate",
+   "type": "Crate. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Gives resources to the player\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Gives resources to the player"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_SupplyVisualCrate",
+   "ids": [
+    "FSC_SupplyVisualCrate",
+    "MoneyCrate"
+   ],
+   "kw_ids": [
+    "FSC_SupplyVisualCrate",
+    "MoneyCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:MoneyCrate",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Money Crate",
+   "type": "Crate. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Gives $1,000 to the player\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Gives $1,000 to the player"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FirepowerCrate",
+   "ids": [
+    "FirepowerCrate"
+   ],
+   "kw_ids": [
+    "FirepowerCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:FirepowerCrate",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Firepower Crate",
+   "type": "Crate. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Grants extra firepower to the unit\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Grants extra firepower to the unit"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "HealCrate",
+   "ids": [
+    "HealCrate"
+   ],
+   "kw_ids": [
+    "HealCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:HealingCrate",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Healing Crate",
+   "type": "Crate. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Heals all units and Structures of the player\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Heals all units and Structures of the player"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantHovel",
+   "ids": [
+    "MutantHovel",
+    "MutantHovelPVEGameMode"
+   ],
+   "kw_ids": [
+    "MutantHovel",
+    "MutantHovelPVEGameMode"
+   ],
+   "type_key": "Type:TechBuildingMutantHovel",
+   "desc_key": "Desc:TechBuildingMutantHovel",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Mutant Hovel",
+   "type": "Production Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » Ghost Stalker\\n     » Mutant Marauder Squad\\n     » Mutant Salvager\\n     » Mutant Skirmisher Squad\\n     » Mutant Visceroids\\n     » Tamed Tiberian Fiends\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Strengthens nearby allied mutant Infantry\\n     » Replenishes Mutant Infantry Squads\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Strengthens nearby allied mutant Infantry",
+    "Replenishes Mutant Infantry Squads"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantHovel_Destroyed",
+   "ids": [
+    "MutantHovel_Destroyed",
+    "MutantHovel_DestroyedPVEGameMode"
+   ],
+   "kw_ids": [
+    "MutantHovel_Destroyed",
+    "MutantHovel_DestroyedPVEGameMode"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:TechBuildingMutantHovelDestroyed",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Destroyed Mutant Hovel",
+   "type": "Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Can be recaptured to recover the Mutant Hovel\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Can be recaptured to recover the Mutant Hovel"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NeutralExpansionOutpost",
+   "ids": [
+    "NeutralExpansionOutpost"
+   ],
+   "kw_ids": [
+    "NeutralExpansionOutpost"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:TechBuildingExpansionPoint",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Expansion Point",
+   "type": "Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Capturing it provides ground control nearby\\n     » Ground control allows structure placement\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Capturing it provides ground control nearby",
+    "Ground control allows structure placement"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NeutralExpansionOutpost_Destroyed",
+   "ids": [
+    "NeutralExpansionOutpost_Destroyed"
+   ],
+   "kw_ids": [
+    "NeutralExpansionOutpost_Destroyed"
+   ],
+   "type_key": "Type:Outpost",
+   "desc_key": "Desc:TechBuildingExpansionPointDestroyed",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Destroyed Expansion Outpost",
+   "type": "Utility Platform. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Can be recaptured to recover the Outpost\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Can be recaptured to recover the Outpost"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NeutralObservationPost",
+   "ids": [
+    "NeutralObservationPost"
+   ],
+   "kw_ids": [
+    "NeutralObservationPost"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:NeutralObservationPost",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Observation Post",
+   "type": "Tech Structure. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Capturing it provides vision and stealth detection\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Capturing it provides vision and stealth detection"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "NeutralObservationPost_Destroyed",
+   "ids": [
+    "NeutralObservationPost_Destroyed"
+   ],
+   "kw_ids": [
+    "NeutralObservationPost_Destroyed"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:TechBuildingObservationPostDestroyed",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Destroyed Observation Post",
+   "type": "Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Can be recaptured to recover the Observation Post\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Can be recaptured to recover the Observation Post"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "ROFCrate",
+   "ids": [
+    "ROFCrate"
+   ],
+   "kw_ids": [
+    "ROFCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:ROFCrate",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Rate-Of-Fire Crate",
+   "type": "Crate. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Grants extra rate of fire to the unit\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Grants extra rate of fire to the unit"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "ReinforcementBay",
+   "ids": [
+    "ReinforcementBay"
+   ],
+   "kw_ids": [
+    "ReinforcementBay"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:TechBuildingReinforcementBay",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Reinforcement Bay",
+   "type": "Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » Units of the capturing faction\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Trains reinforcements for the capturing faction\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Trains reinforcements for the capturing faction"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "ReinforcementBay_Destroyed",
+   "ids": [
+    "ReinforcementBay_Destroyed"
+   ],
+   "kw_ids": [
+    "ReinforcementBay_Destroyed"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:TechBuildingReinforcementBayDestroyed",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Destroyed Reinforcement Bay",
+   "type": "Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Can be recaptured to recover the Reinforcement Bay\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Can be recaptured to recover the Reinforcement Bay"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "SatelliteLaunchFacility",
+   "ids": [
+    "SatelliteLaunchFacility"
+   ],
+   "kw_ids": [
+    "SatelliteLaunchFacility"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:SatelliteLaunchFacility",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Heavy Research Facility",
+   "type": "Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » Rate-Of-Fire Boost\\nUnlocks:\\n     » None\\nAbilities:\\n     » Capturing it provides global upgrades\\n     » Only 2 upgrades at a time, lost if destroyed\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Capturing it provides global upgrades",
+    "Only 2 upgrades at a time, lost if destroyed"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "SatelliteLaunchFacility_Destroyed",
+   "ids": [
+    "SatelliteLaunchFacility_Destroyed"
+   ],
+   "kw_ids": [
+    "SatelliteLaunchFacility_Destroyed"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:SatelliteLaunchFacilityDestroyed",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Destroyed Research Facility",
+   "type": "Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Can be recaptured to recover the Research Facility\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Can be recaptured to recover the Research Facility"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "ShroudCrate",
+   "ids": [
+    "ShroudCrate"
+   ],
+   "kw_ids": [
+    "ShroudCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:ShroudCrate",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Shroud Crate",
+   "type": "Crate. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Reveals the whole map for a while, to allies too\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Reveals the whole map for a while, to allies too"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "SpeedCrate",
+   "ids": [
+    "SpeedCrate"
+   ],
+   "kw_ids": [
+    "SpeedCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:SpeedCrate",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Mobility Crate",
+   "type": "Crate. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Grants extra mobility to the unit\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Grants extra mobility to the unit"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "SubwayHub",
+   "ids": [
+    "SubwayHub"
+   ],
+   "kw_ids": [
+    "SubwayHub"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:TechBuildingSubwayHub",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Subway Hub",
+   "type": "Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Required for Subway Entrances to link up\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Required for Subway Entrances to link up"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "SubwayNode",
+   "ids": [
+    "SubwayNode"
+   ],
+   "kw_ids": [
+    "SubwayNode"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:TechBuildingSubwayNode",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Subway Entrance",
+   "type": "Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Infantry and light Vehicles travel between Nodes\\n     » Excludes Harvesters and expansion units\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Infantry and light Vehicles travel between Nodes",
+    "Excludes Harvesters and expansion units"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "TibFieldCrate",
+   "ids": [
+    "TibFieldCrate"
+   ],
+   "kw_ids": [
+    "TibFieldCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:TibFieldCrate",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Tiberium Field Crate",
+   "type": "Crate. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Spawns a small Tiberium Field for the player\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Spawns a small Tiberium Field for the player"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "TiberiumCrystal",
+   "ids": [
+    "TiberiumCrystal",
+    "TiberiumCrystalNoStageGrowth"
+   ],
+   "kw_ids": [
+    "TiberiumCrystal",
+    "TiberiumCrystalNoStageGrowth"
+   ],
+   "type_key": "Type:GreenTiberiumCrystal",
+   "desc_key": "Desc:TiberiumCrystal",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Tiberium Riparius",
+   "type": "Tiberium Crystal. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Harvest to generate resources\\n     » Standard value\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Harvest to generate resources",
+    "Standard value"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "TiberiumCrystalBlue",
+   "ids": [
+    "TiberiumCrystalBlue",
+    "TiberiumCrystalBlueNoStageGrowth"
+   ],
+   "kw_ids": [
+    "TiberiumCrystalBlue",
+    "TiberiumCrystalBlueNoStageGrowth"
+   ],
+   "type_key": "Type:BlueTiberiumCrystal",
+   "desc_key": "Desc:TiberiumCrystal",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Tiberium Vinifera",
+   "type": "Tiberium Crystal. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Harvest to generate resources\\n     » High value\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Harvest to generate resources",
+    "High value"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "TiberiumCrystalRed",
+   "ids": [
+    "TiberiumCrystalRed",
+    "TiberiumCrystalRedNoStageGrowth"
+   ],
+   "kw_ids": [
+    "TiberiumCrystalRed",
+    "TiberiumCrystalRedNoStageGrowth"
+   ],
+   "type_key": "Type:RedTiberiumCrystal",
+   "desc_key": "Desc:TiberiumCrystal",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Tiberium Cruentus",
+   "type": "Tiberium Crystal. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Harvest to generate resources\\n     » Very high value\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Harvest to generate resources",
+    "Very high value"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "TiberiumSilo",
+   "ids": [
+    "TiberiumSilo"
+   ],
+   "kw_ids": [
+    "TiberiumSilo"
+   ],
+   "type_key": "Type:TechBuildingTiberiumSpike",
+   "desc_key": "Desc:FSC_TiberiumSiloIncome",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Tiberium Silo",
+   "type": "Resource Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Capturing it generates $20 per second\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Capturing it generates $20 per second"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "TiberiumSiloPVEGameMode",
+   "ids": [
+    "TiberiumSiloPVEGameMode"
+   ],
+   "kw_ids": [
+    "TiberiumSiloPVEGameMode"
+   ],
+   "type_key": "Type:TechBuildingTiberiumSpike",
+   "desc_key": "Desc:FSC_TiberiumSiloPVEGameModeIncome",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Tiberium Silo",
+   "type": "Resource Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Capturing it generates $50 per second\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Capturing it generates $50 per second"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "TiberiumSilo_Destroyed",
+   "ids": [
+    "TiberiumSilo_Destroyed",
+    "TiberiumSilo_DestroyedPVEGameMode"
+   ],
+   "kw_ids": [
+    "TiberiumSilo_Destroyed",
+    "TiberiumSilo_DestroyedPVEGameMode"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:TechBuildingTiberiumSiloDestroyed",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Destroyed Tiberium Silo",
+   "type": "Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Can be recaptured to recover the Tiberium Silo\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Can be recaptured to recover the Tiberium Silo"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "TiberiumSpike",
+   "ids": [
+    "TiberiumSpike",
+    "TiberiumSpikePVEGameMode"
+   ],
+   "kw_ids": [
+    "TiberiumSpike",
+    "TiberiumSpikePVEGameMode"
+   ],
+   "type_key": "Type:TechBuildingTiberiumSpike",
+   "desc_key": "Desc:TechBuildingTiberiumSpike",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Tiberium Spike",
+   "type": "Resource Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Capturing it provides a constant flow of resources\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Capturing it provides a constant flow of resources"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "TiberiumSpike_Destroyed",
+   "ids": [
+    "TiberiumSpike_Destroyed",
+    "TiberiumSpike_DestroyedPVEGameMode"
+   ],
+   "kw_ids": [
+    "TiberiumSpike_Destroyed",
+    "TiberiumSpike_DestroyedPVEGameMode"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:TechBuildingTiberiumSpikeDestroyed",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Destroyed Tiberium Spike",
+   "type": "Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Can be recaptured to recover the Tiberium Spike\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Can be recaptured to recover the Tiberium Spike"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "UnitCrate",
+   "ids": [
+    "UnitCrate"
+   ],
+   "kw_ids": [
+    "UnitCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:UnitCrate",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Unit Crate",
+   "type": "Crate. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Gives a bonus unit to the player\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Gives a bonus unit to the player"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "VeterancyCrate",
+   "ids": [
+    "VeterancyCrate"
+   ],
+   "kw_ids": [
+    "VeterancyCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:VeterancyCrate",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Veterancy Crate",
+   "type": "Crate. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Grants veterancy to the units of the player\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Grants veterancy to the units of the player"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "Viceroid",
+   "ids": [
+    "Viceroid"
+   ],
+   "kw_ids": [
+    "Viceroid"
+   ],
+   "type_key": "Type:Visceroid",
+   "desc_key": "Desc:Visceroid",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Visceroid",
+   "type": "Feral Unit. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Immune to Suppression\\n     » Immune to Tiberium Radiation\\n     » Heals in Tiberium\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Immune to Suppression",
+    "Immune to Tiberium Radiation",
+    "Heals in Tiberium"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "DefensivePlayerPower",
+   "ids": [
+    "DefensivePlayerPower"
+   ],
+   "kw_ids": [
+    "DefensivePlayerPower"
+   ],
+   "type_key": "Type:DefensivePlayerPower",
+   "desc_key": "desc:DefensivePlayerPower",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "",
+   "type": "Support Power. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [
+    "no XML for this object: curated by hand from its current string"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "IntelligencePlayerPower",
+   "ids": [
+    "IntelligencePlayerPower"
+   ],
+   "kw_ids": [
+    "IntelligencePlayerPower"
+   ],
+   "type_key": "Type:IntelligencePlayerPower",
+   "desc_key": "desc:IntelligencePlayerPower",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "",
+   "type": "Support Power. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [
+    "no XML for this object: curated by hand from its current string"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "OffensivePlayerPower",
+   "ids": [
+    "OffensivePlayerPower"
+   ],
+   "kw_ids": [
+    "OffensivePlayerPower"
+   ],
+   "type_key": "Type:OffensivePlayerPower",
+   "desc_key": "desc:OffensivePlayerPower",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "",
+   "type": "Support Power. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [
+    "no XML for this object: curated by hand from its current string"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "ReinforcementPlayerPower",
+   "ids": [
+    "ReinforcementPlayerPower"
+   ],
+   "kw_ids": [
+    "ReinforcementPlayerPower"
+   ],
+   "type_key": "Type:ReinforcementPlayerPower",
+   "desc_key": "desc:ReinforcementPlayerPower",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "",
+   "type": "Support Power. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [
+    "no XML for this object: curated by hand from its current string"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "ReinforcementsPlayerPower",
+   "ids": [
+    "ReinforcementsPlayerPower"
+   ],
+   "kw_ids": [
+    "ReinforcementsPlayerPower"
+   ],
+   "type_key": "Type:ReinforcementsPlayerPower",
+   "desc_key": "desc:ReinforcementsPlayerPower",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "",
+   "type": "Support Power. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [
+    "no XML for this object: curated by hand from its current string"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "ResourcePlayerPower",
+   "ids": [
+    "ResourcePlayerPower"
+   ],
+   "kw_ids": [
+    "ResourcePlayerPower"
+   ],
+   "type_key": "Type:ResourcePlayerPower",
+   "desc_key": "desc:ResourcePlayerPower",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "",
+   "type": "Support Power. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [
+    "no XML for this object: curated by hand from its current string"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "SuperweaponPlayerPower",
+   "ids": [
+    "SuperweaponPlayerPower"
+   ],
+   "kw_ids": [
+    "SuperweaponPlayerPower"
+   ],
+   "type_key": "Type:SuperweaponPlayerPower",
+   "desc_key": "desc:SuperweaponPlayerPower",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "",
+   "type": "Support Power. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [
+    "no XML for this object: curated by hand from its current string"
+   ],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "NEUTRAL",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "UtilityPlayerPower",
+   "ids": [
+    "UtilityPlayerPower"
+   ],
+   "kw_ids": [
+    "UtilityPlayerPower"
+   ],
+   "type_key": "Type:UtilityPlayerPower",
+   "desc_key": "desc:UtilityPlayerPower",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "",
+   "type": "Support Power. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [
+    "no XML for this object: curated by hand from its current string"
+   ],
+   "unverified": [],
+   "contradicted": []
+  }
+ ]
+}

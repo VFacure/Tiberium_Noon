@@ -1,0 +1,652 @@
+{
+ "tool": "tools/author_c39.py",
+ "files": [
+  {
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODHandOfNOD.xml",
+   "before_sha256": "9f5c881c9cdf4c856bee98c08566ac06723b6607ceb0328661f0020bf49b173e",
+   "after_sha256": "caf3692b03fcb208ad2a6fb068ff53d8843bc0451910b31b9bdbea7801cea785"
+  },
+  {
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODHandOfNODPVEGameMode.xml",
+   "before_sha256": "d85b58d25cd270c5e5db662d6bac32576c7e58faf328b4b766b32764fe657a2f",
+   "after_sha256": "f6cd8054c87bc022915280eb37415b31c7482771f9d361f6f22d23d7a5ca3463"
+  },
+  {
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODSecretShrine.xml",
+   "before_sha256": "c6dc6070e070dc2d8e823a0b194d81e99bf28033c500b2759f6aae3749dbfa50",
+   "after_sha256": "1db63bafa74992b06037cb486618ac3b8dace1eefe9100f7fdd6f28614744d89"
+  },
+  {
+   "file": "_Build\\source\\kw-converted\\render_GameObject_GDIDefensiveCrawler_Deployed.xml",
+   "before_sha256": "943061be289bd10f10a04940aa745bf8572f973a3f8632f0e876cdbb8baf91a8",
+   "after_sha256": "a1d46e26937b41e5b72044768dd99614433cb0b346d395ecb31cadae5fb556b5"
+  },
+  {
+   "file": "_Build\\source\\kw-converted\\render_GameObject_GDIOffensiveCrawler_Deployed.xml",
+   "before_sha256": "8f68e35497357ce383825a345248f02132e2fa924328b98e62e5438aae8f35bb",
+   "after_sha256": "572186b409ea04465d8b1d89063018e97a43c00a40c171aefe5944228409cb10"
+  },
+  {
+   "file": "_Build\\source\\kw-converted\\render_GameObject_GDISupportCrawler_StructureAircraft.xml",
+   "before_sha256": "ed659a3269ac1d1cd514fc40fd196d78e66c85c3db2e218775e3c67db176f5ac",
+   "after_sha256": "45f15f8ca4df358949ec9ca04a259db203cc9d411f244be6adb97ddc8b6da32e"
+  },
+  {
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODDefensiveCrawler_Deployed.xml",
+   "before_sha256": "f0420d7cea2d1478c65b8b388476760ca1d2f2450b4fa575886c3968a1126ba2",
+   "after_sha256": "55860474e31605c3c8ef316ae1e9475db628f6a525d947b5a2f9d64a75266485"
+  },
+  {
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODOffensiveCrawler_Deployed.xml",
+   "before_sha256": "809e9959032937c0328b42038578fc08ef1c45d1e878e01bf14e4c7f44720627",
+   "after_sha256": "0832964e75d8209fe1304a065414ec6d5e0034078a0ce87025781692b5dc2aad"
+  },
+  {
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODSupportCrawler_StructureAircraft.xml",
+   "before_sha256": "a7c2c28a286bd713089665e902f97b2af3f446ae4ec01f0d6dab6f6ce4dba775",
+   "after_sha256": "d7a057e8c10bc63eea4dd75202f1ec86e84b47cd080cf206d59a05ec2a58f69d"
+  },
+  {
+   "file": "_Build\\source\\kw-generated\\CrawlerAI.xml",
+   "before_sha256": "bc4a646f5a93c517b5e11a46349952a1cbd05d7267228db4fb9a8b627eb26f0e",
+   "after_sha256": "99e4ee7b23f82bbb8e2745b9c0d774fcba40eaf2f07e0b17aff86df22ea8e3aa"
+  },
+  {
+   "file": "_Build\\source\\kw-converted\\render_GameObject_GDIZoneLancer.xml",
+   "before_sha256": "d9c785e1b5c1179d62b7c9fbc031b79615570e7443a6d96cb6092b0568a82b7c",
+   "after_sha256": "6638deaffda2fb326f8992fae8396b163c9798f61be89551f690411e53a13a21"
+  },
+  {
+   "file": "_Build\\source\\kw-converted\\render_GameObject_GDIZoneEnforcer.xml",
+   "before_sha256": "cd312fb1feb18d058d5b51f753e94fb139c6788be8d4cfaa75957a18fecbbc11",
+   "after_sha256": "62ab974c79eebe72b1f88f66a37c82e4b485fec8613b11c3cb0b4b61fd5bffd6"
+  },
+  {
+   "file": "_Build\\recovered-native\\FXParticleSystemTemplate\\GDIZTJumpTrailFire.xml",
+   "before_sha256": "1dd653fbbc338274b02734b23b98a18c87bd8850ab4966dce27eb229a4c35ed9",
+   "after_sha256": "0ca48292a978ae40baf77c8806c2fd2986272eb4c62115f84cccd82128991a8a"
+  },
+  {
+   "file": "_Build\\recovered-native\\FXParticleSystemTemplate\\GDIZTJumpTrailSmoke.xml",
+   "before_sha256": "bda7021880d6eae10ace65fe6981479febc8f424a30327c9d42f73b64aca26f4",
+   "after_sha256": "0fe4b6f7ab56cf4a153a1a19cb9a20be584d8617c4d99581874231ff8a671445"
+  },
+  {
+   "file": "_Build\\recovered-native\\FXParticleSystemTemplate\\GDIZTFireDust.xml",
+   "before_sha256": "c7f3c5ee3df20dd00947095a7690067bf5298c9e157a10aae9e53752c720bd25",
+   "after_sha256": "dea7641546acc6be6da0cd5543302cf6f2a33880562e5aa1733c07f57b27c3a4"
+  },
+  {
+   "file": "_Build\\recovered-native\\FXParticleSystemTemplate\\GDIZTFireDist.xml",
+   "before_sha256": "1e7ee349174dbbc784d23525b0bc80c486cb0f92f785f89e505e62ba2f05a259",
+   "after_sha256": "1b9df8716eba563edac8aa347c4a2397b7259f2466689ca0df61c114907c11a7"
+  },
+  {
+   "file": "_Build\\recovered-native\\FXParticleSystemTemplate\\GDIZTFireFire.xml",
+   "before_sha256": "12d9028b2861d4ee3015c2a263eed5f83db7d2d8ec4f4675033c69dd0dbe959f",
+   "after_sha256": "f460b59339e5e51632265cb4e84858e06a8ea8effa7758e17d4dd325d90e8874"
+  }
+ ],
+ "edits": [
+  {
+   "object": "NODHandOfNOD",
+   "edit": "research queue ModuleTag_FSC_CyberneticResearch: Type UPGRADE -> INVALID (first in the queue map; queues ['INFANTRY', 'UPGRADE'])",
+   "item": "P"
+  },
+  {
+   "object": "NODHandOfNODPVEGameMode",
+   "edit": "research queue ModuleTag_FSC_CyberneticResearch: Type UPGRADE -> INVALID (first in the queue map; queues ['INFANTRY', 'UPGRADE'])",
+   "item": "P"
+  },
+  {
+   "object": "NODSecretShrine",
+   "edit": "research queue ED4A53AD: Type UPGRADE -> INVALID (first in the queue map; queues ['UPGRADE', 'INFANTRY'])",
+   "item": "P"
+  },
+  {
+   "object": "FSC_GDIDefensiveCrawler_Deployed",
+   "edit": "research queue ModuleTag_FSC_OverkillResearch: Type UPGRADE -> INVALID (first in the queue map; queues ['OTHER_STRUCTURE', 'INFANTRY', 'UPGRADE', 'VEHICLE'])",
+   "item": "P"
+  },
+  {
+   "object": "FSC_GDIOffensiveCrawler_Deployed",
+   "edit": "research queue ModuleTag_FSC_ResearchQueue: Type UPGRADE -> INVALID (first in the queue map; queues ['VEHICLE', 'UPGRADE', 'OTHER_STRUCTURE'])",
+   "item": "P"
+  },
+  {
+   "object": "FSC_GDISupportCrawler_StructureAircraft",
+   "edit": "research queue ModuleTag_FSC_OverkillResearch: Type UPGRADE -> INVALID (first in the queue map; queues ['AIRCRAFT', 'VEHICLE', 'UPGRADE', 'OTHER_STRUCTURE'])",
+   "item": "P"
+  },
+  {
+   "object": "FSC_NODDefensiveCrawler_Deployed",
+   "edit": "research queue ModuleTag_FSC_ResearchQueue: Type UPGRADE -> INVALID (first in the queue map; queues ['OTHER_STRUCTURE', 'INFANTRY', 'UPGRADE', 'VEHICLE'])",
+   "item": "P"
+  },
+  {
+   "object": "FSC_NODOffensiveCrawler_Deployed",
+   "edit": "research queue ModuleTag_FSC_ResearchQueue: Type UPGRADE -> INVALID (first in the queue map; queues ['VEHICLE', 'UPGRADE', 'OTHER_STRUCTURE'])",
+   "item": "P"
+  },
+  {
+   "object": "FSC_NODSupportCrawler_StructureAircraft",
+   "edit": "research queue ModuleTag_FSC_ResearchQueue: Type UPGRADE -> INVALID (first in the queue map; queues ['AIRCRAFT', 'VEHICLE', 'UPGRADE', 'OTHER_STRUCTURE'])",
+   "item": "P"
+  },
+  {
+   "object": "FR_AI_FSC_GDIDefensiveCrawler_Deployed",
+   "edit": "research queue ModuleTag_FSC_OverkillResearch: Type UPGRADE -> INVALID (first in the queue map; queues ['OTHER_STRUCTURE', 'INFANTRY', 'UPGRADE', 'VEHICLE'])",
+   "item": "P"
+  },
+  {
+   "object": "FR_AI_FSC_GDIOffensiveCrawler_Deployed",
+   "edit": "research queue ModuleTag_FSC_ResearchQueue: Type UPGRADE -> INVALID (first in the queue map; queues ['VEHICLE', 'UPGRADE', 'OTHER_STRUCTURE'])",
+   "item": "P"
+  },
+  {
+   "object": "FR_AI_FSC_GDISupportCrawler_StructureAircraft",
+   "edit": "research queue ModuleTag_FSC_OverkillResearch: Type UPGRADE -> INVALID (first in the queue map; queues ['AIRCRAFT', 'VEHICLE', 'UPGRADE', 'OTHER_STRUCTURE'])",
+   "item": "P"
+  },
+  {
+   "object": "FR_AI_FSC_NODDefensiveCrawler_Deployed",
+   "edit": "research queue ModuleTag_FSC_ResearchQueue: Type UPGRADE -> INVALID (first in the queue map; queues ['OTHER_STRUCTURE', 'INFANTRY', 'UPGRADE', 'VEHICLE'])",
+   "item": "P"
+  },
+  {
+   "object": "FR_AI_FSC_NODOffensiveCrawler_Deployed",
+   "edit": "research queue ModuleTag_FSC_ResearchQueue: Type UPGRADE -> INVALID (first in the queue map; queues ['VEHICLE', 'UPGRADE', 'OTHER_STRUCTURE'])",
+   "item": "P"
+  },
+  {
+   "object": "FR_AI_FSC_NODSupportCrawler_StructureAircraft",
+   "edit": "research queue ModuleTag_FSC_ResearchQueue: Type UPGRADE -> INVALID (first in the queue map; queues ['AIRCRAFT', 'VEHICLE', 'UPGRADE', 'OTHER_STRUCTURE'])",
+   "item": "P"
+  },
+  {
+   "object": "FSC_GDIZoneLancer",
+   "edit": "jump draw states moved before STATE_stunned_flailing, stock order (SPECIAL_WEAPON_ONE UNPACKING, SPECIAL_WEAPON_ONE PACKING, THROWN_PROJECTILE)",
+   "item": "J"
+  },
+  {
+   "object": "FSC_GDIZoneEnforcer",
+   "edit": "jump draw states moved before STATE_stunned_flailing, stock order (SPECIAL_WEAPON_ONE UNPACKING, ABOUT_TO_HIT, SPECIAL_WEAPON_ONE PACKING, THROWN_PROJECTILE)",
+   "item": "J"
+  },
+  {
+   "object": "GDIZTJumpTrailFire",
+   "edit": "SystemLifetime 45 -> 270",
+   "item": "J"
+  },
+  {
+   "object": "GDIZTJumpTrailSmoke",
+   "edit": "SystemLifetime 45 -> 270",
+   "item": "J"
+  },
+  {
+   "object": "GDIZTFireDust",
+   "edit": "SystemLifetime 1 -> 270, BurstDelay 0 -> 8",
+   "item": "J"
+  },
+  {
+   "object": "GDIZTFireDist",
+   "edit": "SystemLifetime 1 -> 270, BurstDelay 0 -> 8",
+   "item": "J"
+  },
+  {
+   "object": "GDIZTFireFire",
+   "edit": "SystemLifetime 1 -> 270, BurstDelay 0 -> 8",
+   "item": "J"
+  }
+ ],
+ "research_queues": [
+  {
+   "object": "NODHandOfNOD",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODHandOfNOD.xml",
+   "queues_before": [
+    "INFANTRY",
+    "UPGRADE"
+   ],
+   "research_queue": "ModuleTag_FSC_CyberneticResearch",
+   "research_queue_type_after": "INVALID"
+  },
+  {
+   "object": "NODHandOfNODPVEGameMode",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODHandOfNODPVEGameMode.xml",
+   "queues_before": [
+    "INFANTRY",
+    "UPGRADE"
+   ],
+   "research_queue": "ModuleTag_FSC_CyberneticResearch",
+   "research_queue_type_after": "INVALID"
+  },
+  {
+   "object": "NODSecretShrine",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODSecretShrine.xml",
+   "queues_before": [
+    "UPGRADE",
+    "INFANTRY"
+   ],
+   "research_queue": "ED4A53AD",
+   "research_queue_type_after": "INVALID"
+  },
+  {
+   "object": "FSC_GDIDefensiveCrawler_Deployed",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_GDIDefensiveCrawler_Deployed.xml",
+   "queues_before": [
+    "OTHER_STRUCTURE",
+    "INFANTRY",
+    "UPGRADE",
+    "VEHICLE"
+   ],
+   "research_queue": "ModuleTag_FSC_OverkillResearch",
+   "research_queue_type_after": "INVALID"
+  },
+  {
+   "object": "FSC_GDIOffensiveCrawler_Deployed",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_GDIOffensiveCrawler_Deployed.xml",
+   "queues_before": [
+    "VEHICLE",
+    "UPGRADE",
+    "OTHER_STRUCTURE"
+   ],
+   "research_queue": "ModuleTag_FSC_ResearchQueue",
+   "research_queue_type_after": "INVALID"
+  },
+  {
+   "object": "FSC_GDISupportCrawler_StructureAircraft",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_GDISupportCrawler_StructureAircraft.xml",
+   "queues_before": [
+    "AIRCRAFT",
+    "VEHICLE",
+    "UPGRADE",
+    "OTHER_STRUCTURE"
+   ],
+   "research_queue": "ModuleTag_FSC_OverkillResearch",
+   "research_queue_type_after": "INVALID"
+  },
+  {
+   "object": "FSC_NODDefensiveCrawler_Deployed",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODDefensiveCrawler_Deployed.xml",
+   "queues_before": [
+    "OTHER_STRUCTURE",
+    "INFANTRY",
+    "UPGRADE",
+    "VEHICLE"
+   ],
+   "research_queue": "ModuleTag_FSC_ResearchQueue",
+   "research_queue_type_after": "INVALID"
+  },
+  {
+   "object": "FSC_NODOffensiveCrawler_Deployed",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODOffensiveCrawler_Deployed.xml",
+   "queues_before": [
+    "VEHICLE",
+    "UPGRADE",
+    "OTHER_STRUCTURE"
+   ],
+   "research_queue": "ModuleTag_FSC_ResearchQueue",
+   "research_queue_type_after": "INVALID"
+  },
+  {
+   "object": "FSC_NODSupportCrawler_StructureAircraft",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODSupportCrawler_StructureAircraft.xml",
+   "queues_before": [
+    "AIRCRAFT",
+    "VEHICLE",
+    "UPGRADE",
+    "OTHER_STRUCTURE"
+   ],
+   "research_queue": "ModuleTag_FSC_ResearchQueue",
+   "research_queue_type_after": "INVALID"
+  },
+  {
+   "object": "FR_AI_FSC_GDIDefensiveCrawler_Deployed",
+   "file": "_Build\\source\\kw-generated\\CrawlerAI.xml",
+   "queues_before": [
+    "OTHER_STRUCTURE",
+    "INFANTRY",
+    "UPGRADE",
+    "VEHICLE"
+   ],
+   "research_queue": "ModuleTag_FSC_OverkillResearch",
+   "research_queue_type_after": "INVALID"
+  },
+  {
+   "object": "FR_AI_FSC_GDIOffensiveCrawler_Deployed",
+   "file": "_Build\\source\\kw-generated\\CrawlerAI.xml",
+   "queues_before": [
+    "VEHICLE",
+    "UPGRADE",
+    "OTHER_STRUCTURE"
+   ],
+   "research_queue": "ModuleTag_FSC_ResearchQueue",
+   "research_queue_type_after": "INVALID"
+  },
+  {
+   "object": "FR_AI_FSC_GDISupportCrawler_StructureAircraft",
+   "file": "_Build\\source\\kw-generated\\CrawlerAI.xml",
+   "queues_before": [
+    "AIRCRAFT",
+    "VEHICLE",
+    "UPGRADE",
+    "OTHER_STRUCTURE"
+   ],
+   "research_queue": "ModuleTag_FSC_OverkillResearch",
+   "research_queue_type_after": "INVALID"
+  },
+  {
+   "object": "FR_AI_FSC_NODDefensiveCrawler_Deployed",
+   "file": "_Build\\source\\kw-generated\\CrawlerAI.xml",
+   "queues_before": [
+    "OTHER_STRUCTURE",
+    "INFANTRY",
+    "UPGRADE",
+    "VEHICLE"
+   ],
+   "research_queue": "ModuleTag_FSC_ResearchQueue",
+   "research_queue_type_after": "INVALID"
+  },
+  {
+   "object": "FR_AI_FSC_NODOffensiveCrawler_Deployed",
+   "file": "_Build\\source\\kw-generated\\CrawlerAI.xml",
+   "queues_before": [
+    "VEHICLE",
+    "UPGRADE",
+    "OTHER_STRUCTURE"
+   ],
+   "research_queue": "ModuleTag_FSC_ResearchQueue",
+   "research_queue_type_after": "INVALID"
+  },
+  {
+   "object": "FR_AI_FSC_NODSupportCrawler_StructureAircraft",
+   "file": "_Build\\source\\kw-generated\\CrawlerAI.xml",
+   "queues_before": [
+    "AIRCRAFT",
+    "VEHICLE",
+    "UPGRADE",
+    "OTHER_STRUCTURE"
+   ],
+   "research_queue": "ModuleTag_FSC_ResearchQueue",
+   "research_queue_type_after": "INVALID"
+  }
+ ],
+ "made_by_target_buildings": {
+  "NODHandOfNOD": {
+   "FSC_NODTemplarSquad": "INFANTRY",
+   "NODDecimatorSquad": "INFANTRY",
+   "NODObliterator": "INFANTRY"
+  },
+  "NODHandOfNODPVEGameMode": {
+   "NODSaboteurPVEGameMode": "INFANTRY",
+   "FSC_NODTemplarSquad": "INFANTRY",
+   "NODDecimatorSquad": "INFANTRY",
+   "NODObliterator": "INFANTRY"
+  },
+  "NODSecretShrine": {
+   "NODCyborgInfantrySquad": "INFANTRY",
+   "NODTiberiumTrooperSquad": "INFANTRY",
+   "NODPummelerSquad": "INFANTRY",
+   "NODReaper": "INFANTRY",
+   "NODCyborgCommando": "INFANTRY"
+  },
+  "FSC_GDIDefensiveCrawler_Deployed": {
+   "GDIFalcon": "VEHICLE",
+   "GDIMRT": "VEHICLE",
+   "GDIMedicSquad": "INFANTRY",
+   "GDIZoneRaiderSquad": "INFANTRY",
+   "FSC_GDIZoneEnforcerSquad": "INFANTRY",
+   "GDIZoneDefenderSquad": "INFANTRY",
+   "FSC_GDIZoneLancerSquad": "INFANTRY",
+   "FSC_GDIRhino": "VEHICLE",
+   "FSC_GDIThunderhead": "VEHICLE",
+   "GDIJetpackTrooper": "VEHICLE",
+   "GDITitan": "VEHICLE",
+   "GDIArmadillo": "VEHICLE",
+   "GDICommando_EA": "INFANTRY",
+   "GDIDisruptor": "VEHICLE",
+   "GDIOrcaBattleFortress": "VEHICLE"
+  },
+  "FSC_GDIOffensiveCrawler_Deployed": {
+   "GDIFalcon": "VEHICLE",
+   "GDIWolverine": "VEHICLE",
+   "GDIMRT": "VEHICLE",
+   "GDISonicTank": "VEHICLE",
+   "GDISandstorm": "VEHICLE",
+   "GDIMobileEMP": "VEHICLE",
+   "FSC_GDIBulldog": "VEHICLE",
+   "FSC_GDIHunterTank": "VEHICLE",
+   "FSC_GDIMammothTank_EP1": "VEHICLE",
+   "FSC_GDIMastodon": "VEHICLE",
+   "FSC_GDISheppardTank": "VEHICLE",
+   "FSC_GDIShockwave": "VEHICLE",
+   "FSC_GDIWolf": "VEHICLE",
+   "GDIMARV": "VEHICLE",
+   "GDIMammothMK2": "VEHICLE"
+  },
+  "FSC_GDISupportCrawler_StructureAircraft": {
+   "GDIHammerhead": "AIRCRAFT",
+   "FSC_GDIArcus": "AIRCRAFT",
+   "FSC_GDIHammerhead_EP1": "AIRCRAFT",
+   "FSC_GDIHurricane": "AIRCRAFT",
+   "FSC_GDIOrca_EP1": "AIRCRAFT",
+   "FSC_GDIPaladin": "AIRCRAFT",
+   "GDIFalcon": "VEHICLE",
+   "FSC_SupportCrawlerOrder_GDIHarvester": "VEHICLE",
+   "FSC_SupportCrawlerOrder_GDIMRT": "VEHICLE"
+  },
+  "FSC_NODDefensiveCrawler_Deployed": {
+   "FSC_NODTemplarSquad": "INFANTRY",
+   "NODDecimatorSquad": "INFANTRY",
+   "NODObliterator": "INFANTRY",
+   "FSC_NODIndra": "VEHICLE",
+   "FSC_NODUnderminer": "VEHICLE",
+   "NODTerrorDrone": "VEHICLE",
+   "NODAvengerTank": "VEHICLE",
+   "NODToxinTank": "VEHICLE",
+   "NODSpiderDrone": "VEHICLE",
+   "NODMantis": "VEHICLE"
+  },
+  "FSC_NODOffensiveCrawler_Deployed": {
+   "NODReckoner": "VEHICLE",
+   "NODPhantom": "VEHICLE",
+   "NODSpecterArtillery": "VEHICLE",
+   "FSC_NODCenturion": "VEHICLE",
+   "FSC_NODEiffel": "VEHICLE",
+   "FSC_NODFlameTank_EP1": "VEHICLE",
+   "FSC_NODMontauk": "VEHICLE",
+   "FSC_NODScorpionTank_EP1": "VEHICLE",
+   "FSC_NODStealthTank_EP1": "VEHICLE",
+   "FSC_NODWidow": "VEHICLE",
+   "NODRedeemer": "VEHICLE",
+   "NODDarkTwilight": "VEHICLE"
+  },
+  "FSC_NODSupportCrawler_StructureAircraft": {
+   "NODBanshee": "AIRCRAFT",
+   "FSC_NODBasilisk": "AIRCRAFT",
+   "FSC_NODCobra": "AIRCRAFT",
+   "FSC_NODHarpy": "AIRCRAFT",
+   "FSC_NODSalamander": "AIRCRAFT",
+   "FSC_NODSiren": "AIRCRAFT",
+   "FSC_NODViper": "AIRCRAFT"
+  },
+  "FR_AI_FSC_GDIDefensiveCrawler_Deployed": {
+   "GDIFalcon": "VEHICLE",
+   "GDIMRT": "VEHICLE",
+   "GDIMedicSquad": "INFANTRY",
+   "GDIZoneRaiderSquad": "INFANTRY",
+   "FSC_GDIZoneEnforcerSquad": "INFANTRY",
+   "GDIZoneDefenderSquad": "INFANTRY",
+   "FSC_GDIZoneLancerSquad": "INFANTRY",
+   "FSC_GDIRhino": "VEHICLE",
+   "FSC_GDIThunderhead": "VEHICLE",
+   "GDIJetpackTrooper": "VEHICLE",
+   "GDITitan": "VEHICLE",
+   "GDIArmadillo": "VEHICLE",
+   "GDICommando_EA": "INFANTRY",
+   "GDIDisruptor": "VEHICLE",
+   "GDIOrcaBattleFortress": "VEHICLE"
+  },
+  "FR_AI_FSC_GDIOffensiveCrawler_Deployed": {
+   "GDIFalcon": "VEHICLE",
+   "GDIWolverine": "VEHICLE",
+   "GDIMRT": "VEHICLE",
+   "GDISonicTank": "VEHICLE",
+   "GDISandstorm": "VEHICLE",
+   "GDIMobileEMP": "VEHICLE",
+   "FSC_GDIBulldog": "VEHICLE",
+   "FSC_GDIHunterTank": "VEHICLE",
+   "FSC_GDIMammothTank_EP1": "VEHICLE",
+   "FSC_GDIMastodon": "VEHICLE",
+   "FSC_GDISheppardTank": "VEHICLE",
+   "FSC_GDIShockwave": "VEHICLE",
+   "FSC_GDIWolf": "VEHICLE",
+   "GDIMARV": "VEHICLE",
+   "GDIMammothMK2": "VEHICLE"
+  },
+  "FR_AI_FSC_GDISupportCrawler_StructureAircraft": {
+   "GDIHammerhead": "AIRCRAFT",
+   "FSC_GDIArcus": "AIRCRAFT",
+   "FSC_GDIHammerhead_EP1": "AIRCRAFT",
+   "FSC_GDIHurricane": "AIRCRAFT",
+   "FSC_GDIOrca_EP1": "AIRCRAFT",
+   "FSC_GDIPaladin": "AIRCRAFT",
+   "GDIFalcon": "VEHICLE",
+   "FSC_SupportCrawlerOrder_GDIHarvester": "VEHICLE",
+   "FSC_SupportCrawlerOrder_GDIMRT": "VEHICLE"
+  },
+  "FR_AI_FSC_NODDefensiveCrawler_Deployed": {
+   "FSC_NODTemplarSquad": "INFANTRY",
+   "NODDecimatorSquad": "INFANTRY",
+   "NODObliterator": "INFANTRY",
+   "FSC_NODIndra": "VEHICLE",
+   "FSC_NODUnderminer": "VEHICLE",
+   "NODTerrorDrone": "VEHICLE",
+   "NODAvengerTank": "VEHICLE",
+   "NODToxinTank": "VEHICLE",
+   "NODSpiderDrone": "VEHICLE",
+   "NODMantis": "VEHICLE"
+  },
+  "FR_AI_FSC_NODOffensiveCrawler_Deployed": {
+   "NODReckoner": "VEHICLE",
+   "NODPhantom": "VEHICLE",
+   "NODSpecterArtillery": "VEHICLE",
+   "FSC_NODCenturion": "VEHICLE",
+   "FSC_NODEiffel": "VEHICLE",
+   "FSC_NODFlameTank_EP1": "VEHICLE",
+   "FSC_NODMontauk": "VEHICLE",
+   "FSC_NODScorpionTank_EP1": "VEHICLE",
+   "FSC_NODStealthTank_EP1": "VEHICLE",
+   "FSC_NODWidow": "VEHICLE",
+   "NODRedeemer": "VEHICLE",
+   "NODDarkTwilight": "VEHICLE"
+  },
+  "FR_AI_FSC_NODSupportCrawler_StructureAircraft": {
+   "NODBanshee": "AIRCRAFT",
+   "FSC_NODBasilisk": "AIRCRAFT",
+   "FSC_NODCobra": "AIRCRAFT",
+   "FSC_NODHarpy": "AIRCRAFT",
+   "FSC_NODSalamander": "AIRCRAFT",
+   "FSC_NODSiren": "AIRCRAFT",
+   "FSC_NODViper": "AIRCRAFT"
+  }
+ },
+ "command_sets_checked": {
+  "NODHandOfNOD": [
+   "NODHandOfNODCommandSet"
+  ],
+  "NODHandOfNODPVEGameMode": [
+   "NODHandOfNODPVEGameModeCommandSet"
+  ],
+  "NODSecretShrine": [
+   "NODSecretShrineCommandSet"
+  ],
+  "FSC_GDIDefensiveCrawler_Deployed": [
+   "FSC_GDIDefensiveCrawler_DeployedCommandSet"
+  ],
+  "FSC_GDIOffensiveCrawler_Deployed": [
+   "FSC_GDIOffensiveCrawler_DeployedCommandSet"
+  ],
+  "FSC_GDISupportCrawler_StructureAircraft": [
+   "FSC_GDISupportCrawler_StructureAircraftCommandSet"
+  ],
+  "FSC_NODDefensiveCrawler_Deployed": [
+   "FSC_NODDefensiveCrawler_DeployedCommandSet"
+  ],
+  "FSC_NODOffensiveCrawler_Deployed": [
+   "FSC_NODOffensiveCrawler_DeployedCommandSet"
+  ],
+  "FSC_NODSupportCrawler_StructureAircraft": [
+   "FSC_NODSupportCrawler_StructureAircraftCommandSet"
+  ],
+  "FR_AI_FSC_GDIDefensiveCrawler_Deployed": [
+   "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet"
+  ],
+  "FR_AI_FSC_GDIOffensiveCrawler_Deployed": [
+   "FR_AI_FSC_GDIOffensiveCrawler_DeployedCommandSet"
+  ],
+  "FR_AI_FSC_GDISupportCrawler_StructureAircraft": [
+   "FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet"
+  ],
+  "FR_AI_FSC_NODDefensiveCrawler_Deployed": [
+   "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet"
+  ],
+  "FR_AI_FSC_NODOffensiveCrawler_Deployed": [
+   "FR_AI_FSC_NODOffensiveCrawler_DeployedCommandSet"
+  ],
+  "FR_AI_FSC_NODSupportCrawler_StructureAircraft": [
+   "FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet"
+  ]
+ },
+ "jump_fx_templates": [
+  {
+   "template": "GDIZTJumpTrailFire",
+   "SystemLifetime": [
+    "45",
+    "270"
+   ],
+   "BurstDelay": "unchanged"
+  },
+  {
+   "template": "GDIZTJumpTrailSmoke",
+   "SystemLifetime": [
+    "45",
+    "270"
+   ],
+   "BurstDelay": "unchanged"
+  },
+  {
+   "template": "GDIZTFireDust",
+   "SystemLifetime": [
+    "1",
+    "270"
+   ],
+   "BurstDelay": [
+    "0",
+    "8"
+   ]
+  },
+  {
+   "template": "GDIZTFireDist",
+   "SystemLifetime": [
+    "1",
+    "270"
+   ],
+   "BurstDelay": [
+    "0",
+    "8"
+   ]
+  },
+  {
+   "template": "GDIZTFireFire",
+   "SystemLifetime": [
+    "1",
+    "270"
+   ],
+   "BurstDelay": [
+    "0",
+    "8"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+  "file": "source\\kw-generated\\ModeBootstrap.xml",
+  "families": [
+    {
+      "family": "GDI",
+      "required_faction_upgrade": "Upgrade_GDIFaction",
+      "free_provider": "FSC_FreeCrawlerProviderGDI",
+      "free_deduplication_upgrade": "Upgrade_FR_FreeChoiceProviderCreatedGDI",
+      "supply_provider": "FSC_EmergencyRequisitionsProviderGDI"
+    },
+    {
+      "family": "NOD",
+      "required_faction_upgrade": "Upgrade_NODFaction",
+      "free_provider": "FSC_FreeCrawlerProviderNOD",
+      "free_deduplication_upgrade": "Upgrade_FR_FreeChoiceProviderCreatedNOD",
+      "supply_provider": "FSC_EmergencyRequisitionsProviderNOD"
+    },
+    {
+      "family": "Alien",
+      "required_faction_upgrade": "Upgrade_AlienFaction",
+      "free_provider": "FSC_FreeCrawlerProviderAlien",
+      "free_deduplication_upgrade": "Upgrade_FR_FreeChoiceProviderCreatedAlien",
+      "supply_provider": "FSC_EmergencyRequisitionsProviderAlien"
+    }
+  ],
+  "bootstrap_host": "PlayerSpellBook",
+  "host_hook": "ObjectCreationUpgrade, matching the working KW Resonance multiplayer spellbook mechanism",
+  "one_shot_update": true,
+  "temporary_helper_lifetime_seconds": 0.2,
+  "existing_mcv_and_campaign_entry_points_retained": true,
+  "free_choice_and_supply_spent_flags_unchanged": true,
+  "provider_victory_flags_preserved": true,
+  "research_or_combat_values_changed": false,
+  "purpose": "Global Conquest battles can start with a strike force and no MCV. Campaign uses explicit map providers as well; the shared markers prevent duplicate free providers.",
+  "compiled": false
+}

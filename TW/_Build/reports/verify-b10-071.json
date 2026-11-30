@@ -1,0 +1,245 @@
+{
+ "build": "compile-112-071",
+ "task": "B-10",
+ "passed": true,
+ "checks": [
+  {
+   "check": "same assets, same order",
+   "passed": true,
+   "detail": "(26292, 26292)"
+  },
+  {
+   "check": "exactly the five jump FX templates differ",
+   "passed": true,
+   "detail": "['FXParticleSystemTemplate:GDIZTFireDist', 'FXParticleSystemTemplate:GDIZTFireDust', 'FXParticleSystemTemplate:GDIZTFireFire', 'FXParticleSystemTemplate:GDIZTJumpTrailFire', 'FXParticleSystemTemplate:GDIZTJumpTrailSmoke']"
+  },
+  {
+   "check": "no GameObject, weapon, string or AI asset differs",
+   "passed": true,
+   "detail": "['FXParticleSystemTemplate:GDIZTFireDist', 'FXParticleSystemTemplate:GDIZTFireDust', 'FXParticleSystemTemplate:GDIZTFireFire', 'FXParticleSystemTemplate:GDIZTJumpTrailFire', 'FXParticleSystemTemplate:GDIZTJumpTrailSmoke']"
+  },
+  {
+   "check": "Disruption Tower untouched",
+   "passed": true,
+   "detail": "['FXParticleSystemTemplate:GDIZTFireDist', 'FXParticleSystemTemplate:GDIZTFireDust', 'FXParticleSystemTemplate:GDIZTFireFire', 'FXParticleSystemTemplate:GDIZTJumpTrailFire', 'FXParticleSystemTemplate:GDIZTJumpTrailSmoke']"
+  },
+  {
+   "check": "GDIZTJumpTrailFire: SystemLifetime now 270",
+   "passed": true,
+   "detail": "[('replace', ['\\t\\tSystemLifetime=\"45\"'], ['\\t\\tSystemLifetime=\"270\"'])]"
+  },
+  {
+   "check": "GDIZTJumpTrailFire: BurstDelay unchanged",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GDIZTJumpTrailFire: only the intended lines changed (1)",
+   "passed": true,
+   "detail": "[('replace', ['\\t\\tSystemLifetime=\"45\"'], ['\\t\\tSystemLifetime=\"270\"'])]"
+  },
+  {
+   "check": "GDIZTJumpTrailSmoke: SystemLifetime now 270",
+   "passed": true,
+   "detail": "[('replace', ['\\t\\tSystemLifetime=\"45\"'], ['\\t\\tSystemLifetime=\"270\"'])]"
+  },
+  {
+   "check": "GDIZTJumpTrailSmoke: BurstDelay unchanged",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GDIZTJumpTrailSmoke: only the intended lines changed (1)",
+   "passed": true,
+   "detail": "[('replace', ['\\t\\tSystemLifetime=\"45\"'], ['\\t\\tSystemLifetime=\"270\"'])]"
+  },
+  {
+   "check": "GDIZTFireDust: SystemLifetime now 270",
+   "passed": true,
+   "detail": "[('replace', ['\\t\\tSystemLifetime=\"1\"'], ['\\t\\tSystemLifetime=\"270\"']), ('replace', ['\\t\\t\\tLow=\"0\"', '\\t\\t\\tHigh=\"0\" />'], ['\\t\\t\\tLow=\"8\"', '\\t\\t\\tHigh=\"8\" />'])]"
+  },
+  {
+   "check": "GDIZTFireDust: BurstDelay now 8",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GDIZTFireDust: only the intended lines changed (3)",
+   "passed": true,
+   "detail": "[('replace', ['\\t\\tSystemLifetime=\"1\"'], ['\\t\\tSystemLifetime=\"270\"']), ('replace', ['\\t\\t\\tLow=\"0\"', '\\t\\t\\tHigh=\"0\" />'], ['\\t\\t\\tLow=\"8\"', '\\t\\t\\tHigh=\"8\" />'])]"
+  },
+  {
+   "check": "GDIZTFireDist: SystemLifetime now 270",
+   "passed": true,
+   "detail": "[('replace', ['\\t\\tSystemLifetime=\"1\"'], ['\\t\\tSystemLifetime=\"270\"']), ('replace', ['\\t\\t\\tLow=\"0\"', '\\t\\t\\tHigh=\"0\" />'], ['\\t\\t\\tLow=\"8\"', '\\t\\t\\tHigh=\"8\" />'])]"
+  },
+  {
+   "check": "GDIZTFireDist: BurstDelay now 8",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GDIZTFireDist: only the intended lines changed (3)",
+   "passed": true,
+   "detail": "[('replace', ['\\t\\tSystemLifetime=\"1\"'], ['\\t\\tSystemLifetime=\"270\"']), ('replace', ['\\t\\t\\tLow=\"0\"', '\\t\\t\\tHigh=\"0\" />'], ['\\t\\t\\tLow=\"8\"', '\\t\\t\\tHigh=\"8\" />'])]"
+  },
+  {
+   "check": "GDIZTFireFire: SystemLifetime now 270",
+   "passed": true,
+   "detail": "[('replace', ['\\t\\tSystemLifetime=\"1\"'], ['\\t\\tSystemLifetime=\"270\"']), ('replace', ['\\t\\t\\tLow=\"0\"', '\\t\\t\\tHigh=\"0\" />'], ['\\t\\t\\tLow=\"8\"', '\\t\\t\\tHigh=\"8\" />'])]"
+  },
+  {
+   "check": "GDIZTFireFire: BurstDelay now 8",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GDIZTFireFire: only the intended lines changed (3)",
+   "passed": true,
+   "detail": "[('replace', ['\\t\\tSystemLifetime=\"1\"'], ['\\t\\tSystemLifetime=\"270\"']), ('replace', ['\\t\\t\\tLow=\"0\"', '\\t\\t\\tHigh=\"0\" />'], ['\\t\\t\\tLow=\"8\"', '\\t\\t\\tHigh=\"8\" />'])]"
+  },
+  {
+   "check": "GDIZTJumpStartDist unchanged",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GDIZTJumpStartFire unchanged",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GDIZTLandDust unchanged",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "FSC_GDIZoneLancer unchanged",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "FSC_GDIZoneEnforcer unchanged",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GDIZoneTrooper unchanged",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GDIZoneDefender unchanged",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GameObject_GDIZoneTrooper.xml: State_JumpJetJumping still draws the trail FX by id",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GameObject_GDIZoneDefender.xml: State_JumpJetJumping still draws the trail FX by id",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GameObject_GDIZoneLancer.xml: State_JumpJetJumping still draws the trail FX by id",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GameObject_GDIZoneEnforcer.xml: State_JumpJetJumping still draws the trail FX by id",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "archive: only the stream and alias entries changed",
+   "passed": true,
+   "detail": "['data/mod.bin', 'data/mod.manifest', 'data/mod_l.manifest']"
+  }
+ ],
+ "failed": [],
+ "fx": {
+  "GDIZTJumpTrailFire": [
+   [
+    [
+     "\t\tSystemLifetime=\"45\""
+    ],
+    [
+     "\t\tSystemLifetime=\"270\""
+    ]
+   ]
+  ],
+  "GDIZTJumpTrailSmoke": [
+   [
+    [
+     "\t\tSystemLifetime=\"45\""
+    ],
+    [
+     "\t\tSystemLifetime=\"270\""
+    ]
+   ]
+  ],
+  "GDIZTFireDust": [
+   [
+    [
+     "\t\tSystemLifetime=\"1\""
+    ],
+    [
+     "\t\tSystemLifetime=\"270\""
+    ]
+   ],
+   [
+    [
+     "\t\t\tLow=\"0\"",
+     "\t\t\tHigh=\"0\" />"
+    ],
+    [
+     "\t\t\tLow=\"8\"",
+     "\t\t\tHigh=\"8\" />"
+    ]
+   ]
+  ],
+  "GDIZTFireDist": [
+   [
+    [
+     "\t\tSystemLifetime=\"1\""
+    ],
+    [
+     "\t\tSystemLifetime=\"270\""
+    ]
+   ],
+   [
+    [
+     "\t\t\tLow=\"0\"",
+     "\t\t\tHigh=\"0\" />"
+    ],
+    [
+     "\t\t\tLow=\"8\"",
+     "\t\t\tHigh=\"8\" />"
+    ]
+   ]
+  ],
+  "GDIZTFireFire": [
+   [
+    [
+     "\t\tSystemLifetime=\"1\""
+    ],
+    [
+     "\t\tSystemLifetime=\"270\""
+    ]
+   ],
+   [
+    [
+     "\t\t\tLow=\"0\"",
+     "\t\t\tHigh=\"0\" />"
+    ],
+    [
+     "\t\t\tLow=\"8\"",
+     "\t\t\tHigh=\"8\" />"
+    ]
+   ]
+  ]
+ }
+}

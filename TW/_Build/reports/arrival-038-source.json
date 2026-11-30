@@ -1,0 +1,170 @@
+{
+  "arrivals": [
+    {
+      "spawn": "FR_OCL_Arrival_GDIMCV",
+      "visual": "FR_ArrivalVisual_GDIDeploymentDropPod",
+      "mcv": "GDIMCV",
+      "yard": "GDIConstructionYard"
+    },
+    {
+      "spawn": "FR_OCL_Arrival_GDIMCVPVEGameMode",
+      "visual": "FR_ArrivalVisual_GDIDeploymentDropPodPVEGameMode",
+      "mcv": "GDIMCVPVEGameMode",
+      "yard": "GDIConstructionYardPVEGameMode"
+    },
+    {
+      "spawn": "FR_OCL_Arrival_NODMCV",
+      "visual": "FR_ArrivalVisual_NODDeploymentBurrowPod",
+      "mcv": "NODMCV",
+      "yard": "NODConstructionYard"
+    },
+    {
+      "spawn": "FR_OCL_Arrival_NODMCVPVEGameMode",
+      "visual": "FR_ArrivalVisual_NODDeploymentBurrowPodPVEGameMode",
+      "mcv": "NODMCVPVEGameMode",
+      "yard": "NODConstructionYardPVEGameMode"
+    },
+    {
+      "spawn": "FR_OCL_Arrival_AlienMCV",
+      "visual": "FR_ArrivalVisual_AlienDeploymentMeteor",
+      "mcv": "AlienMCV",
+      "yard": "AlienDronePlatform"
+    },
+    {
+      "spawn": "FR_OCL_Arrival_AlienMCVPVEGameMode",
+      "visual": "FR_ArrivalVisual_AlienDeploymentMeteorPVEGameMode",
+      "mcv": "AlienMCVPVEGameMode",
+      "yard": "AlienDronePlatformPVEGameMode"
+    }
+  ],
+  "ai_difficulty_upgrades": [
+    "Upgrade_EasyAIMultiPlayer",
+    "Upgrade_MediumAIMultiPlayer",
+    "Upgrade_HardAIMultiPlayer",
+    "Upgrade_EasyAISinglePlayer",
+    "Upgrade_MediumAISinglePlayer",
+    "Upgrade_HardAISinglePlayer"
+  ],
+  "previous_assets": [
+    {
+      "asset": "GameObject:AlienDeploymentMeteor",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_AlienDeploymentMeteor.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_AlienDeploymentMeteor.xml",
+      "kind": "cosmetic_delivery_no_ground_effects"
+    },
+    {
+      "asset": "GameObject:AlienDeploymentMeteorBeacon",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_AlienDeploymentMeteorBeacon.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_AlienDeploymentMeteorBeacon.xml",
+      "kind": "cosmetic_delivery_no_ground_effects"
+    },
+    {
+      "asset": "GameObject:AlienDeploymentMeteorPVEGameMode",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_AlienDeploymentMeteorPVEGameMode.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_AlienDeploymentMeteorPVEGameMode.xml",
+      "kind": "cosmetic_delivery_no_ground_effects"
+    },
+    {
+      "asset": "GameObject:FSC_Delivery_GDIDefensiveCrawler",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_FSC_Delivery_GDIDefensiveCrawler.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_FSC_Delivery_GDIDefensiveCrawler.xml",
+      "kind": "cosmetic_delivery_no_ground_effects"
+    },
+    {
+      "asset": "GameObject:FSC_Delivery_GDIOffensiveCrawler",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_FSC_Delivery_GDIOffensiveCrawler.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_FSC_Delivery_GDIOffensiveCrawler.xml",
+      "kind": "cosmetic_delivery_no_ground_effects"
+    },
+    {
+      "asset": "GameObject:FSC_Delivery_GDISupportCrawler",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_FSC_Delivery_GDISupportCrawler.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_FSC_Delivery_GDISupportCrawler.xml",
+      "kind": "cosmetic_delivery_no_ground_effects"
+    },
+    {
+      "asset": "GameObject:FSC_Delivery_NODDefensiveCrawler",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_FSC_Delivery_NODDefensiveCrawler.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_FSC_Delivery_NODDefensiveCrawler.xml",
+      "kind": "cosmetic_delivery_no_ground_effects"
+    },
+    {
+      "asset": "GameObject:FSC_Delivery_NODOffensiveCrawler",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_FSC_Delivery_NODOffensiveCrawler.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_FSC_Delivery_NODOffensiveCrawler.xml",
+      "kind": "cosmetic_delivery_no_ground_effects"
+    },
+    {
+      "asset": "GameObject:FSC_Delivery_NODSupportCrawler",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_FSC_Delivery_NODSupportCrawler.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_FSC_Delivery_NODSupportCrawler.xml",
+      "kind": "cosmetic_delivery_no_ground_effects"
+    },
+    {
+      "asset": "GameObject:GDIDeploymentDropPod",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_GDIDeploymentDropPod.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_GDIDeploymentDropPod.xml",
+      "kind": "cosmetic_delivery_no_ground_effects"
+    },
+    {
+      "asset": "GameObject:GDIDeploymentDropPodPVEGameMode",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_GDIDeploymentDropPodPVEGameMode.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_GDIDeploymentDropPodPVEGameMode.xml",
+      "kind": "cosmetic_delivery_no_ground_effects"
+    },
+    {
+      "asset": "GameObject:GDIDeploymentPodBeacon",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_GDIDeploymentPodBeacon.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_GDIDeploymentPodBeacon.xml",
+      "kind": "cosmetic_delivery_no_ground_effects"
+    },
+    {
+      "asset": "GameObject:NODDeploymentBurrowPod",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_NODDeploymentBurrowPod.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_NODDeploymentBurrowPod.xml",
+      "kind": "cosmetic_delivery_no_ground_effects"
+    },
+    {
+      "asset": "GameObject:NODDeploymentBurrowPodPVEGameMode",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_NODDeploymentBurrowPodPVEGameMode.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_NODDeploymentBurrowPodPVEGameMode.xml",
+      "kind": "cosmetic_delivery_no_ground_effects"
+    },
+    {
+      "asset": "GameObject:NODDeploymentPodBeacon",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_NODDeploymentPodBeacon.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_NODDeploymentPodBeacon.xml",
+      "kind": "cosmetic_delivery_no_ground_effects"
+    },
+    {
+      "asset": "GameObject:GDIMCV",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_GDIMCV.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_GDIMCV.xml",
+      "kind": "ai_mcv_move_into_unpack_range"
+    },
+    {
+      "asset": "GameObject:NODMCV",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_NODMCV.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_NODMCV.xml",
+      "kind": "ai_mcv_move_into_unpack_range"
+    },
+    {
+      "asset": "GameObject:AlienMCV",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\GameObject_AlienMCV.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\GameObject_AlienMCV.xml",
+      "kind": "ai_mcv_move_into_unpack_range"
+    },
+    {
+      "asset": "ObjectCreationList:OCL_SummonAlienMCV",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\ObjectCreationList_OCL_SummonAlienMCV.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\ObjectCreationList_OCL_SummonAlienMCV.xml",
+      "kind": "mcv_ocl_no_debris"
+    },
+    {
+      "asset": "ObjectCreationList:OCL_SummonAlienMCVPVEGameMode",
+      "source": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\source\\assets\\ObjectCreationList_OCL_SummonAlienMCVPVEGameMode.xml",
+      "before": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\followup-035-baseline\\source\\assets\\ObjectCreationList_OCL_SummonAlienMCVPVEGameMode.xml",
+      "kind": "mcv_ocl_no_debris"
+    }
+  ]
+}

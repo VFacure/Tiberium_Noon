@@ -1,0 +1,27 @@
+{
+  "build": "compile-112-063",
+  "method": "incremental merge into the deployed 062 stream (058 rule: new vs control compile, no drift)",
+  "taken_from_new_compile_changed": [
+    "GameObject:GDIConstructionYard",
+    "GameObject:GDIConstructionYardPVEGameMode",
+    "GameObject:NODConstructionYard",
+    "GameObject:NODConstructionYardPVEGameMode",
+    "LogicCommandSet:GDIConstructionYardCommandSet",
+    "LogicCommandSet:GDIConstructionYardPVEGameModeCommandSet",
+    "LogicCommandSet:NODConstructionYardCommandSet",
+    "LogicCommandSet:NODConstructionYardPVEGameModeCommandSet"
+  ],
+  "added": [
+    "LogicCommandSet:FR_AI_GDIConstructionYardCommandSet",
+    "LogicCommandSet:FR_AI_GDIConstructionYardPVEGameModeCommandSet",
+    "LogicCommandSet:FR_AI_NODConstructionYardCommandSet",
+    "LogicCommandSet:FR_AI_NODConstructionYardPVEGameModeCommandSet",
+    "UpgradeTemplate:Upgrade_BrutalAIMultiPlayer",
+    "UpgradeTemplate:Upgrade_BrutalAISinglePlayer"
+  ],
+  "removed": [],
+  "assets_total": 26297,
+  "unchanged_062_assets_byte_identical": 26283,
+  "alias_assets": 26297,
+  "passed": true
+}

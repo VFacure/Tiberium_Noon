@@ -1,0 +1,70 @@
+{
+  "build": "compile-112-077",
+  "task": "B-42",
+  "method": "incremental merge into the shipped 076 stream (new vs control compile, control equal to shipped up to float rounding); the fourteen changed assets replace their shipped copies; dependency order; alias regenerated; text and scripts unchanged",
+  "changed_assets": [
+    "SpecialPowerTemplate:SpecialPower_FSC_FreeAlienMobilePortals",
+    "SpecialPowerTemplate:SpecialPower_FSC_FreeGDIDefensiveCrawler",
+    "SpecialPowerTemplate:SpecialPower_FSC_FreeGDIOffensiveCrawler",
+    "SpecialPowerTemplate:SpecialPower_FSC_FreeGDISupportCrawler",
+    "SpecialPowerTemplate:SpecialPower_FSC_FreeNODDefensiveCrawler",
+    "SpecialPowerTemplate:SpecialPower_FSC_FreeNODOffensiveCrawler",
+    "SpecialPowerTemplate:SpecialPower_FSC_FreeNODSupportCrawler",
+    "W3DMesh:FSC_Fix069_NUM_VEHICLEE_FP.NUM_VEHICLEE",
+    "W3DMesh:FSC_Fix069_NUM_VEHICLEE_FP.TREADSSTOP",
+    "W3DMesh:FSC_GUTITAN_FP.GUTITAN",
+    "W3DMesh:FSC_NUARTY_FP",
+    "W3DMesh:FSC_NUDEVIL_FP.NUDEVIL_FP",
+    "W3DMesh:FSC_NUSCORPTANK_FP",
+    "W3DMesh:FSC_Wolf_FormationPreview",
+    "W3DMesh:FXIMPCYBORG_FP",
+    "W3DMesh:NUPURIFIER_FP.S_GENERATOR",
+    "W3DMesh:NUTERRORDRONE_FP.NUTERRORDRONE_FP"
+  ],
+  "shipped_bytes_restored": {
+    "W3DMesh:FSC_Fix069_NUM_VEHICLEE_FP.NUM_VEHICLEE": {
+      "words": 10096,
+      "mode": "position"
+    },
+    "W3DMesh:FSC_Fix069_NUM_VEHICLEE_FP.TREADSSTOP": {
+      "words": 1481,
+      "mode": "position"
+    },
+    "W3DMesh:FSC_NUARTY_FP": {
+      "words": 2,
+      "mode": "tail",
+      "shift": 9440
+    },
+    "W3DMesh:FSC_Wolf_FormationPreview": {
+      "words": 10031,
+      "mode": "position"
+    },
+    "W3DMesh:NUPURIFIER_FP.S_GENERATOR": {
+      "words": 2,
+      "mode": "tail",
+      "shift": 640
+    },
+    "W3DMesh:NUTERRORDRONE_FP.NUTERRORDRONE_FP": {
+      "mode": "whole (control decompiles to the shipped mesh)"
+    }
+  },
+  "assets_total": 26611,
+  "untouched_assets_byte_identical": 26594,
+  "alias_assets": 26611,
+  "archive": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\ai-candidates\\compile-112-077.big",
+  "bytes": 2051524526,
+  "sha256": "ab6d2ce357d81c8b1e5745b2e841da9ef3fca144bc4413863a8505b7f3abd9da",
+  "entries": 2566,
+  "entries_changed": [
+    "data/mod.bin",
+    "data/mod.imp",
+    "data/mod.manifest",
+    "data/mod.relo",
+    "data/mod_l.manifest"
+  ],
+  "other_entries_byte_identical": 2561,
+  "previous_build": "compile-112-076",
+  "previous_sha256": "a8c6a5b15137d5a22640461c0b7b1b20426c09caa7b456d4cbd783234e2262a9",
+  "created_at": "2026-11-30T00:28:06.043651-03:00",
+  "passed": true
+}

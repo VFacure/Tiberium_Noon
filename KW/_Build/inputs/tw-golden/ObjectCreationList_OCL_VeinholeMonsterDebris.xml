@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <ObjectCreationList id="OCL_VeinholeMonsterDebris">
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="LIKE_EXISTING" VelocityScale="0.2" MinForceMagnitude="1" MaxForceMagnitude="1" MinLifetime="3s" MaxLifetime="5s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="USER_2" TempModelConditionTime="6s" DispositionIntensity="1" DispositionAngle="0d" MinForcePitch="-90d" MaxForcePitch="10d" MinForceYaw="-180d" MaxForceYaw="180d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>VeinholeMonsterHusk</CreateObject>
+    </CreateObject>
+  </ObjectCreationList>
+</AssetDeclaration>

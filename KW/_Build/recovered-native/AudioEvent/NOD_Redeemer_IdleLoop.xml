@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="NOD_Redeemer_IdleLoop"
+		Volume="45%"
+		VolumeShift="-5%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="LOWEST"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="LOOP FADE_ON_KILL FADE_ON_START"
+		MinRange="10"
+		MaxRange="450"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-15"
+			High="-6" />
+		<Sound
+			Weight="1000">NUAvata_idleLoopa</Sound>
+		<Sound
+			Weight="1000">NUAvata_idleLoopb</Sound>
+		<Sound
+			Weight="1000">NUAvata_idleLoopc</Sound>
+		<Sound
+			Weight="1000">NUAvata_idleLoopd</Sound>
+		<Sound
+			Weight="1000">NUAvata_idleLoope</Sound>
+		<Sound
+			Weight="1000">NUAvata_idleLoopf</Sound>
+		<Sound
+			Weight="1000">NUAvata_idleLoopg</Sound>
+		<Sound
+			Weight="1000">NUAvata_idleLooph</Sound>
+		<Sound
+			Weight="1000">NUAvata_idleLoopi</Sound>
+	</AudioEvent>
+</AssetDeclaration>

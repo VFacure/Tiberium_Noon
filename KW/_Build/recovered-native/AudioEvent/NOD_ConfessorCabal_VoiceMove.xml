@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="NOD_ConfessorCabal_VoiceMove"
+		Volume="105%"
+		VolumeShift="0%"
+		PerFileVolumeShift="0%"
+		MinVolume="100%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="HIGH"
+		Type="WORLD VOICE PLAYER"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="VOICE">
+		<PitchShift
+			Low="-1"
+			High="1" />
+		<Sound
+			Weight="1000">NUConfe_voicMovea</Sound>
+		<Sound
+			Weight="1000">NUConfe_voicMoveb</Sound>
+		<Sound
+			Weight="1000">NUConfe_voicMovec</Sound>
+		<Sound
+			Weight="1000">NUConfe_voicMoved</Sound>
+		<Sound
+			Weight="1000">NUConfe_voicMovee</Sound>
+		<Sound
+			Weight="1000">NUConfe_voicMovef</Sound>
+		<Sound
+			Weight="1000">NUConfe_voicMoveg</Sound>
+		<Sound
+			Weight="1000">NUConfe_voicMoveh</Sound>
+		<Sound
+			Weight="1000">NUConfe_voicMovei</Sound>
+	</AudioEvent>
+</AssetDeclaration>

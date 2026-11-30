@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <FXList id="FSC_FX_GDIArbiter_EMPResonatorBurst" CullTracking="0s" CullTrackingMin="0" CullTrackingMax="0" PlayEvenIfShrouded="False" Tailorable="False">
+    <NuggetList>
+      <Sound RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Value="FSC_GDI_Arbiter_EMPResonator_FireA" />
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIArbiterExplosion" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIArbiterFlashes" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIArbiterEngulfSpark" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="-35" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIArbiterEngulfDistort" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="-35" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIArbiterLightningRing" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIArbiterRadial" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIArbiterRadialSpark" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIArbiterBurstGlow" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIArbiterShockwave" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIArbiterSpark" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIArbiterBurst" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIArbiterDistort" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIArbiterEngulf" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="False" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="-35" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+    </NuggetList>
+  </FXList>
+</AssetDeclaration>

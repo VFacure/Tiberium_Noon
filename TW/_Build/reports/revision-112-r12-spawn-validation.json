@@ -1,0 +1,58 @@
+{
+  "build": "compile-112-060",
+  "archive_sha256": "b8cbcea99119bb69b9425444616b032741980e99a6186d7e207d8be86af867e3",
+  "passed": true,
+  "failed": [],
+  "checks": [
+    {
+      "check": "candidate archive hash equals the package record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "same asset list and order as 059",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exactly the two squad members differ from 059",
+      "passed": true,
+      "detail": "['GameObject:GDIZoneDefender', 'GameObject:NODDecimator']"
+    },
+    {
+      "check": "GameObject:GDIZoneDefender: ProductionQueueType byte 324 is INFANTRY (2), was VEHICLE (3), only byte changed",
+      "passed": true,
+      "detail": "[324]"
+    },
+    {
+      "check": "GameObject:GDIZoneDefenderSquad: every object image INFANTRY (2) as in 059",
+      "passed": true,
+      "detail": "[0, 14156]"
+    },
+    {
+      "check": "GameObject:NODDecimator: ProductionQueueType byte 324 is INFANTRY (2), was VEHICLE (3), only byte changed",
+      "passed": true,
+      "detail": "[324]"
+    },
+    {
+      "check": "GameObject:NODDecimatorSquad: every object image INFANTRY (2) as in 059",
+      "passed": true,
+      "detail": "[0, 12364]"
+    },
+    {
+      "check": "mod.str byte-identical to 059",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "archive entry list identical to 059; other entries byte-identical (checked at packaging)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "verify_gameplay.py passes",
+      "passed": true,
+      "detail": "Gameplay source checks passed: 6 crawlers, 34 buildables, 0 defenses\n"
+    }
+  ]
+}

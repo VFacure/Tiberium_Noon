@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="NOD_VertigoBomb_MoveLift"
+		Volume="30%"
+		VolumeShift="-9.999999%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-10"
+			High="10" />
+		<Delay
+			Low="200"
+			High="400" />
+		<Sound
+			Weight="1000">NUVertigo_moveStara</Sound>
+		<Sound
+			Weight="1000">NUVertigo_moveStarb</Sound>
+		<Sound
+			Weight="1000">NUVertigo_moveStarc</Sound>
+		<Sound
+			Weight="1000">NUVertigo_moveStard</Sound>
+	</AudioEvent>
+</AssetDeclaration>

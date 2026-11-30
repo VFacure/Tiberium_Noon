@@ -1,0 +1,139 @@
+{
+ "version": "0.1.3",
+ "archive": "Tiberium_Noon.big",
+ "archive_sha256": "c7a3a9ad5f6b4e1aad3dea875368b7d9c166c45748d257513e80129af3d7f109",
+ "passed": true,
+ "failed": [],
+ "checks": [
+  {
+   "check": "input compile-112-066.big matches its pinned sha256",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "input Firestorm_1.12.big matches its pinned sha256",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "archive below the 4 GiB BIG4 limit",
+   "passed": true,
+   "detail": "3030567757"
+  },
+  {
+   "check": "no duplicate path in the merged archive",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "the 14 main menu entries of the base are the only paths not shipped (docs/MAIN_MENU_REVERT.md)",
+   "passed": true,
+   "detail": "['data/aptui/mainmenu.bin', 'data/aptui/mainmenu.imp', 'data/aptui/mainmenu.manifest', 'data/aptui/mainmenu.relo', 'data/aptui/mainmenu.version', 'data/maps/official/fs_mainmenu_shellmap/fs_mainmenu_shellmap.map', 'data/maps/official/fs_mainmenu_shellmap/fs_mainmenu_shellmap.tga', 'data/maps/official/fs_mainmenu_shellmap/map.version', 'data/maps/official/fs_mainmenu_shellmap/map.xml', 'data/maps/official/fs_mainmenu_shellmap/map_12.bin', 'data/maps/official/fs_mainmenu_shellmap/map_12.imp', 'data/maps/official/fs_mainmenu_shellmap/map_12.manifest', 'data/maps/official/fs_mainmenu_shellmap/map_12.relo', 'data/maps/official/fs_mainmenu_shellmap/overrides.xml']"
+  },
+  {
+   "check": "no entry lost and none invented: merged paths == 064 paths + base paths - the 14 main menu entries",
+   "passed": true,
+   "detail": "{'lost': [], 'invented': []}"
+  },
+  {
+   "check": "stored path spellings kept as in their source archive",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "every entry equals the entry the game read before (7318 compared), except the intended ones",
+   "passed": true,
+   "detail": "['data/mod.str', 'data/ini/gamedata.ini', 'data/ini/video.ini']"
+  },
+  {
+   "check": "data/mod.str differs only by the version label (Firestorm V1.12 -> Tiberium Noon V0.1.3)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/ini/gamedata.ini differs only by the shell map lines (back to the stock Maps/ShellMap1 and Assault.map)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/ini/video.ini differs only by the main menu video (Filename = NONE -> MainMenu, as in the stock file)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "209 base paths are shadowed by the 064 build (3 of them byte-identical)",
+   "passed": true,
+   "detail": "(209, ['data/ini/playertemplate.ini', 'data/mod.version', 'data/mod_l.version'])"
+  },
+  {
+   "check": "the compiled data stream (data/mod.* and data/mod_l.*) is byte-identical to the addon input (compile-112-066)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "the data stream holds the same 26,293 assets as the addon input, same names and hashes",
+   "passed": true,
+   "detail": "26293"
+  },
+  {
+   "check": "inputs/compile-112-064.big (the rollback input) matches its pinned sha256",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "the addon input holds exactly the entries of 064, and only data/mod.* and data/mod_l.* differ",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "the addon stream is the 064 stream minus the four Firestorm main menu logo assets, every other asset with the same name and hashes",
+   "passed": true,
+   "detail": "26297"
+  },
+  {
+   "check": "the 43 campaign maps of the 064 build are present, every entry of their folders as the game read it",
+   "passed": true,
+   "detail": "(43, ['map_sp_alien_1_1_london', 'map_sp_alien_1_2_munich', 'map_sp_alien_1_3_croatia', 'map_sp_alien_1_5_italy', 'map_sp_aliens_1_1_london'])"
+  },
+  {
+   "check": "skudef loads only the merged archive with the TW 1.9 game version",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-065.big is the build recorded by build-menu-065.json",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-066.big is the build recorded by build-balance-066.json (previous build: 065)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-064.big is the build the 064 validators check",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "_Build/tools/verify_gameplay.py passes",
+   "passed": true,
+   "detail": "Gameplay source checks passed: 6 crawlers, 34 buildables, 0 defenses\n"
+  },
+  {
+   "check": "_Build/tools/verify_warfactory_064.py passes",
+   "passed": true,
+   "detail": " NODSuperweaponAndMegaUnitRush_FS unchanged (it never ordered the War Factory) \nPASS NODSuperweaponAndMegaUnitRushPVEGameMode_FS unchanged (it never ordered the War Factory) \nPASS AI can build what its plans order: FR_AI_NODConstructionYardCommandSet holds Command_NOD_BuildDropZone \nPASS AI can build what its plans order: FR_AI_NODConstructionYardPVEGameModeCommandSet holds Command_NOD_BuildDropZonePVEGameMode \nPASS mod.str byte-identical to 063 \nPASS archive entry list identical to 063; other entries byte-identical (checked at packaging) \nPASS verify_gameplay.py passes \n42 checks; ALL PASSED\n"
+  },
+  {
+   "check": "_Build/tools/verify_balance_066.py passes",
+   "passed": true,
+   "detail": "ers from 065 only by 5 attribute(s): BuildCost=\"500\" -> BuildCost=\"1000\", BuildTime=\"5\" -> BuildTime=\"10\", MaxSimultaneousOfType=\"8\" -> MaxSimultaneousOfType=\"2\", MaxHealth=\"3000\" -> MaxHealth=\"6000\", DepositAmount=\"40\" -> DepositAmount=\"80\" \nPASS decompiled GameObject:AlienSporePod: the XML differs from 065 only by 1 attribute(s): DepositAmount=\"80\" -> DepositAmount=\"40\" \nPASS data/mod.str: same keys, exactly the three income descriptions differ \nPASS each description differs only by its number text \nPASS archive: only data/mod.* and data/mod_l.* entries differ from 065 \n9 checks; ALL PASSED\n"
+  },
+  {
+   "check": "no file of the TW tree names a predecessor project",
+   "passed": true,
+   "detail": "[]"
+  }
+ ]
+}

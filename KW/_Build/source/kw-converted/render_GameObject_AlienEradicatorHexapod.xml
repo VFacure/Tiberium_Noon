@@ -1,0 +1,638 @@
+<?xml version="1.0"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <GameObject id="AlienEradicatorHexapod" KindOf="SELECTABLE CAN_ATTACK CAN_CAST_REFLECTIONS HUGE_VEHICLE SCORE ATTACK_NEEDS_LINE_OF_SIGHT LARGE_RECTANGLE_PATHFIND VEHICLE UNIQUE_UNIT TIBERIUM_BASED HEALED_BY_TIBERIUM LINE_OF_SIGHT_IGNORES_BUILDINGS CAN_BE_FAVORITE_UNIT SLAVE_OWNER" Description="Desc:AlienEradicatorHexapod" TypeDescription="Type:AlienEradicatorHexapod" RadarPriority="UNIT" BuildCompletion="APPEARS_AT_RALLY_POINT" FenceWidth="0" FenceXOffset="0" RemoveTerrainRadius="0" EmotionRange="0" PlacementViewAngle="0d" BuildFadeInOnCreateTimeSeconds="0s" FactoryExitWidth="0" FactoryExtraBibWidth="0" Side="ALIEN" EditorName="AlienEradicatorHexapod" EditorSorting="UNIT" BountyValue="0" BuildTime="50" BuildFadeInOnCreateTime="0" EnergyProduction="0" EnergyBonus="0" CommandSet="AlienEradicatorHexapodCommandSet" SelectPortrait="Portrait_AlienEradicatorHexapod" ButtonImage="Portrait_AlienEradicatorHexapod" VoicePriority="230" MinZIncreaseForVoiceMoveToHigherGround="-1" CrowdResponse="" CampnessValue="0" CampnessValueRadius="600" Scale="1" HealthBoxScale="1.5" HealthBoxHeightOffset="10" OcclusionDelay="0" LiveCameraPitch="0" FormationWidth="1" FormationDepth="1" InstanceScaleFuzziness="0" ThreatRadius="-1" RamPower="0" RamZMult="1" ShockwaveResistance="100" CommandPoints="100" CommandPointBonus="0" VoiceAttackChargeTimeout="0" MaxDistanceForEngaged="0" EngagedStateTimeout="0" ThreatLevel="1" SlopeLimitIndex="0" PathfindDiameter="-1" SupplyOverride="0" DisplayMeleeDamage="-1" DisplayRangedDamage="-1" HeroSortOrder="2147483647" FiringArc="360" CamouflageDetectionMultiplier="1" SelectionPriority="2147483647" ProductionQueueType="VEHICLE" BuildPlacementTypeFlag="INVALID" BuildOnRequiredObjectKindOf="" UnitCategory="VEHICLE" WeaponCategory="CANNON" HasFiredRecentlyTime="2s" UnitTypeIcon="CommandoIcon" ReinvisibilityDelay="3s" BuildCost="5000" RefundValue="0" ThreatValue="0" MaxSimultaneousOfType="1" TransportSlotCount="1" IsTrainable="True" IsForbidden="False" IsPrerequisite="False" IsGrabbable="False" IsHarvestable="False" StructureRubbleHeight="0" ForceLuaRegistration="False" ShowHealthInSelectionDecal="False" KeepSelectableWhenDead="False" IsAutoBuilt="False" CanPathThroughGates="True" ShouldClearShotsOnIdle="False" BuildInProximityToSamePlayerStucture="True">
+    <DisplayName>Name:AlienEradicatorHexapod</DisplayName>
+    <GameDependency RequiredModelConditionsAny="" ForbiddenModelConditions="" RequiredObjectStatusAny="">
+      <RequiredObject>AlienReactor</RequiredObject>
+    </GameDependency>
+    <ArmorSet Armor="AlienEpicVehicleUnitArmor" DamageFX="AlienVehicleDamageFX" Conditions="" />
+    <LocomotorSet Speed="40" Condition="NORMAL" Locomotor="AlienEradicatorHexapodLocomotor" />
+    <Draws>
+      <ScriptedModelDraw id="50DF2C46" InitialRecoilSpeed="2" MaxRecoilDistance="3" RecoilDamping="0.4" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="EXEradicatorTracks" ExtraPublicBone="B_TentacleTipLF B_TentacleTipRR" DependencySharedModelFlags="" TrackMarksLeftBone="B_TentacleTipLF" TrackMarksRightBone="B_TentacleTipRR" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="True" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:AUERADHEX_SKN" ExtraMesh="False" />
+          <WeaponFireFXBone WeaponSlotID="1" WeaponSlotType="PRIMARY_WEAPON" BoneName="FX_MAINWEAPON" />
+          <WeaponLaunchBone WeaponSlotID="1" WeaponSlotType="PRIMARY_WEAPON" BoneName="FX_MAINWEAPON" />
+          <Turret TurretArtAngle="0d" TurretArtPitch="0d" TurretID="1" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="FORMATION_PREVIEW" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DMesh:AUERADHEX_FP" ExtraMesh="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DYING USER_3" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:AUERADHEX_D1" ExtraMesh="False" />
+          <Texture Original="AUEradHex2" New="AUEradHex2_D" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterAmbientCloudBlue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterDamagedSpurtBlue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt2Blue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt3" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterAmbientDistort" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_AUHealthBase_LM" FXParticleSystemTemplate="AlienDamageLrgFire01" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_AUHealthBase_LM" FXParticleSystemTemplate="AlienDamageLrgFireGlow01" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_AUHealthBase_LM" FXParticleSystemTemplate="AlienDamageLrgFireGlow02" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_leg_RightFront02" FXParticleSystemTemplate="AlienCorrupterAmbientDrip2Blue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterAmbientDrip2Blue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterAmbientCloudBlue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterDamagedSpurtBlue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt2Blue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt3" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_leg_RightFront02" FXParticleSystemTemplate="AlienDamageInfantryIchor" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DYING" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:AUERADHEX_D1" ExtraMesh="False" />
+          <Texture Original="AUEradHex2" New="AUEradHex2_D" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterAmbientCloud" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt2" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt3" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterAmbientDistort" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_AUHealthBase_LM" FXParticleSystemTemplate="AlienDamageLrgFire01" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_AUHealthBase_LM" FXParticleSystemTemplate="AlienDamageLrgFireGlow01" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_AUHealthBase_LM" FXParticleSystemTemplate="AlienDamageLrgFireGlow02" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_leg_RightFront02" FXParticleSystemTemplate="AlienCorrupterAmbientDrip2" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterAmbientDrip2" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterAmbientCloud" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt2" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt3" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_leg_RightFront02" FXParticleSystemTemplate="AlienDamageInfantryIchor" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="REALLYDAMAGED USER_3" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:AUERADHEX_SKN" ExtraMesh="False" />
+          <Texture Original="AUEradHex" New="AUEradHex_D" />
+          <Texture Original="AUEradHex2" New="AUEradHex2_D" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterAmbientCloudBlue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterDamagedSpurtBlue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt2Blue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt3" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterAmbientDistort" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_AUHealthBase_LM" FXParticleSystemTemplate="AlienDamageLrgFire01" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_AUHealthBase_LM" FXParticleSystemTemplate="AlienDamageLrgFireGlow01" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_AUHealthBase_LM" FXParticleSystemTemplate="AlienDamageLrgFireGlow02" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_leg_RightFront02" FXParticleSystemTemplate="AlienCorrupterAmbientDrip2Blue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterAmbientDrip2Blue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterAmbientCloudBlue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterDamagedSpurtBlue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt2Blue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt3" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_leg_RightFront02" FXParticleSystemTemplate="AlienDamageInfantryIchor" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="REALLYDAMAGED" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:AUERADHEX_SKN" ExtraMesh="False" />
+          <Texture Original="AUEradHex" New="AUEradHex_D" />
+          <Texture Original="AUEradHex2" New="AUEradHex2_D" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterAmbientCloud" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt2" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt3" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienCorrupterAmbientDistort" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_AUHealthBase_LM" FXParticleSystemTemplate="AlienDamageLrgFire01" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_AUHealthBase_LM" FXParticleSystemTemplate="AlienDamageLrgFireGlow01" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_AUHealthBase_LM" FXParticleSystemTemplate="AlienDamageLrgFireGlow02" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_leg_RightFront02" FXParticleSystemTemplate="AlienCorrupterAmbientDrip2" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterAmbientDrip2" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterAmbientCloud" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt2" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterDamagedSpurt3" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="B_leg_RightFront02" FXParticleSystemTemplate="AlienDamageInfantryIchor" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DAMAGED USER_3" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:AUERADHEX_SKN" ExtraMesh="False" />
+          <Texture Original="AUEradHex" New="AUEradHex_Blue" />
+          <Texture Original="AUEradHex2" New="AUEradHex2_Blue" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienDamageLrgFire01" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienDamageLrgFire01" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterAmbientDrip2Blue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DAMAGED" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:AUERADHEX_SKN" ExtraMesh="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienDamageLrgFire01" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_R08" FXParticleSystemTemplate="AlienDamageLrgFire01" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="FX_MainWeapon" FXParticleSystemTemplate="AlienCorrupterAmbientDrip2" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_3" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:AUERADHEX_SKN" ExtraMesh="False" />
+          <Texture Original="AUEradHex" New="AUEradHex_Blue" />
+          <Texture Original="AUEradHex2" New="AUEradHex2_Blue" />
+        </ModelConditionState>
+        <AnimationState ParseCondStateType="PARSE_DEFAULT" StateName="STATE_Idle" Flags="RESTART_ANIM_WHEN_COMPLETE" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="True" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_BIDZ" AnimationMode="ONCE" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="5" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Animation AnimationName="AUERADHEX_BIDB" AnimationMode="ONCE" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="3" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Animation AnimationName="AUERADHEX_BIDC" AnimationMode="ONCE" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="2" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Script> Prev = CurDrawablePrevAnimationState(); if Prev == "STATE_Selected" or Prev == "STATE_Run" then CurDrawableSetTransitionAnimState("TRANS_SelectedToIdle") end; </Script>
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="FORMATION_PREVIEW" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False" />
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="COMING_OUT_OF_FACTORY" StateName="STATE_built" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_BLDA" AnimationMode="MANUAL" Distance="0" AnimationBlendTime="0" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DYING" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_DIEA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="50" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <FXEvent Frame="6" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="23" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="39" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="55" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDust_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDirt_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="AFFECTED_BY_EMP" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_BIDZ" AnimationMode="MANUAL" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="TURN_LEFT_HIGH_SPEED" StateName="STATE_Run" Flags="MAINTAIN_FRAME_ACROSS_STATES" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_WLKA" AnimationMode="LOOP" Distance="60" AnimationBlendTime="5" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <FXEvent Frame="10" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="10" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="27" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="32" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="48" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="50" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTMID" FireWhenSkipped="True" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDust_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDirt_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="TURN_RIGHT_HIGH_SPEED" StateName="STATE_Run" Flags="MAINTAIN_FRAME_ACROSS_STATES" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_WLKA" AnimationMode="LOOP" Distance="60" AnimationBlendTime="5" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <FXEvent Frame="10" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="10" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="27" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="32" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="48" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="50" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTMID" FireWhenSkipped="True" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDust_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDirt_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="TURN_LEFT" StateName="STATE_Run" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_TRNL" AnimationMode="LOOP" Distance="60" AnimationBlendTime="5" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <FXEvent Frame="10" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="14" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="16" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="20" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="23" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="23" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="39" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="39" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="45" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="45" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="45" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTMID" FireWhenSkipped="True" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDust_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDirt_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="TURN_RIGHT" StateName="STATE_Run" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_TRNR" AnimationMode="LOOP" Distance="60" AnimationBlendTime="5" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <FXEvent Frame="11" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="14" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="16" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="20" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="23" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="23" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="39" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="39" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="44" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="45" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="45" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTREAR" FireWhenSkipped="True" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDust_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDirt_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="MOVING ATTACKING" StateName="STATE_Run" Flags="MAINTAIN_FRAME_ACROSS_STATES" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_WLKA" AnimationMode="LOOP" Distance="70" AnimationBlendTime="5" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Script> Prev = CurDrawablePrevAnimationState(); if Prev == "STATE_built" then CurDrawableSetTransitionAnimState("TRANS_built") end; </Script>
+          <FXEvent Frame="10" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="10" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="27" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="32" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="48" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="50" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTMID" FireWhenSkipped="True" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDust_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDirt_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="MOVING" StateName="STATE_Run" Flags="MAINTAIN_FRAME_ACROSS_STATES" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_WLKA" AnimationMode="LOOP" Distance="70" AnimationBlendTime="5" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Script> Prev = CurDrawablePrevAnimationState(); if Prev == "STATE_built" then CurDrawableSetTransitionAnimState("TRANS_built") end; </Script>
+          <FXEvent Frame="10" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="10" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="27" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="32" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="48" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="50" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTMID" FireWhenSkipped="True" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDust_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDirt_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="WEAPONSLOTID_01" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_ATKA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <FXEvent Frame="11" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="14" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="19" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="19" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="34" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="37" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="49" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="52" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="117" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="117" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="129" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="129" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTREAR" FireWhenSkipped="True" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="ATTACKING" StateName="STATE_Selected" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_ATKA" AnimationMode="MANUAL" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDust_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TreadDirt_Light" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="SELECTED" StateName="STATE_Selected" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_AIDA" AnimationMode="LOOP" Distance="0" AnimationBlendTime="15" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <Script> Prev = CurDrawablePrevAnimationState(); if Prev == "STATE_Idle" then CurDrawableSetTransitionAnimState("TRANS_IdleToSelected") end; </Script>
+          <FXEvent Frame="27" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="28" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="37" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="38" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="77" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="77" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="90" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="103" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_TRANSITION" StateName="TRANS_IdleToSelected" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_BATA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <FXEvent Frame="10" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="10" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="20" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="20" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="20" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="20" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTREAR" FireWhenSkipped="True" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_TRANSITION" StateName="TRANS_SelectedToIdle" Flags="START_FRAME_LAST" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_BATA" AnimationMode="ONCE_BACKWARDS" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+          <FXEvent Frame="0" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="0" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTMID" FireWhenSkipped="True" />
+          <FXEvent Frame="10" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="10" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_RIGHTREAR" FireWhenSkipped="True" />
+          <FXEvent Frame="10" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTFRONT" FireWhenSkipped="True" />
+          <FXEvent Frame="10" FrameStep="0" FrameStop="0" Effect="FX_AlienEradicatorFP" Bone="FX_FOOTPRINT_LEFTREAR" FireWhenSkipped="True" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_TRANSITION" StateName="TRANS_built" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="AUERADHEX_BLDA" AnimationMode="ONCE" Distance="0" AnimationBlendTime="0" AnimationSpeedFactorMin="0.85" AnimationSpeedFactorMax="0.85" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+      </ScriptedModelDraw>
+      <ScriptedModelDraw id="B6FCF8BD" InitialRecoilSpeed="2" MaxRecoilDistance="3" RecoilDamping="0.4" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" AttachToBoneInAnotherModule="TERROR_BONE" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="False" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXINVISBONE_FS" ExtraMesh="False" />
+        </ModelConditionState>
+        <AnimationState ParseCondStateType="PARSE_DEFAULT" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False" />
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DYING" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False" />
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="PARALYZED" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False" />
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_60 USER_3" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <ParticleSysBone BoneName="INVISBONE01" FXParticleSystemTemplate="NODTerrorDroneEatingAlienEradicatorBlue" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+        <AnimationState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_60" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <ParticleSysBone BoneName="INVISBONE01" FXParticleSystemTemplate="NODTerrorDroneEatingAlienEradicator" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </AnimationState>
+      </ScriptedModelDraw>
+      <ScriptedModelDraw id="D01B969B" InitialRecoilSpeed="2" MaxRecoilDistance="3" RecoilDamping="0.4" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="False" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False" />
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="COMBINED_PARENT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="AUBuzzerCombine" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="AUBuzzerCombineGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+      </ScriptedModelDraw>
+      <ScriptedModelDraw id="E100F908" InitialRecoilSpeed="2" MaxRecoilDistance="3" RecoilDamping="0.4" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="True" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False" />
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DYING" PortraitImage="" ButtonImage="" RetainSubObjects="False" />
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_19" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXSHLDERADHEX" ExtraMesh="False" />
+        </ModelConditionState>
+      </ScriptedModelDraw>
+      <ScriptedModelDraw id="41BFE84B" InitialRecoilSpeed="2" MaxRecoilDistance="3" RecoilDamping="0.4" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" AttachToBoneInAnotherModule="RAGE_BONE" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="True" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False" />
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DYING" PortraitImage="" ButtonImage="" RetainSubObjects="False" />
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="INSIDE_GARRISON" PortraitImage="" ButtonImage="" RetainSubObjects="False" />
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="PASSENGER" PortraitImage="" ButtonImage="" RetainSubObjects="False" />
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_50 USER_27" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXRAGEDSLOWED" ExtraMesh="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_27" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DMesh:FXRAGEDSLOWED.FXSLOWED" ExtraMesh="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_50" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DMesh:FXRAGEDSUPPRESSED.FXRAGED" ExtraMesh="False" />
+        </ModelConditionState>
+      </ScriptedModelDraw>
+      <ScriptedModelDraw id="A26DDE11" InitialRecoilSpeed="2" MaxRecoilDistance="3" RecoilDamping="0.4" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" AttachToBoneInAnotherModule="RAGE_BONE" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="True" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False" />
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="DYING" PortraitImage="" ButtonImage="" RetainSubObjects="False" />
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="INSIDE_GARRISON" PortraitImage="" ButtonImage="" RetainSubObjects="False" />
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21 USER_22 USER_23 USER_25 USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR_SPEED_FIREPOWER_FIRERATE_ATTACKRANGE" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_22 USER_23 USER_25 USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDSPEED_FIREPOWER_FIRERATE_ATTACKRANGE" ExtraMesh="False" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21 USER_23 USER_25 USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR_FIREPOWER_FIRERATE_ATTACKRANGE" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21 USER_22 USER_25 USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR_SPEED_FIRERATE_ATTACKRANGE" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21 USER_22 USER_23 USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR_SPEED_FIREPOWER_ATTACKRANGE" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21 USER_22 USER_23 USER_25" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR_SPEED_FIREPOWER_FIRERATE" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_23 USER_25 USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDFIREPOWER_FIRERATE_ATTACKRANGE" ExtraMesh="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_22 USER_25 USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDSPEED_FIRERATE_ATTACKRANGE" ExtraMesh="False" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_22 USER_23 USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDSPEED_FIREPOWER_ATTACKRANGE" ExtraMesh="False" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_22 USER_23 USER_25" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDSPEED_FIREPOWER_FIRERATE" ExtraMesh="False" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21 USER_25 USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR_FIRERATE_ATTACKRANGE" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21 USER_23 USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR_FIREPOWER_ATTACKRANGE" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21 USER_23 USER_25" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR_FIREPOWER_FIRERATE" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21 USER_22 USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR_SPEED_ATTACKRANGE" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21 USER_22 USER_25" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR_SPEED_FIRERATE" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21 USER_22 USER_23" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR_SPEED_FIREPOWER" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_25 USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDFIRERATE_ATTACKRANGE" ExtraMesh="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_23 USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDFIREPOWER_ATTACKRANGE" ExtraMesh="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_23 USER_25" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDFIREPOWER_FIRERATE" ExtraMesh="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_22 USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDSPEED_ATTACKRANGE" ExtraMesh="False" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_22 USER_25" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDSPEED_FIRERATE" ExtraMesh="False" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_22 USER_23" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDSPEED_FIREPOWER" ExtraMesh="False" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21 USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR_ATTACKRANGE" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21 USER_25" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR_FIRERATE" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21 USER_23" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR_FIREPOWER" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21 USER_22" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR_SPEED" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_26" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDATTACKRANGE" ExtraMesh="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_25" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDFIRERATE" ExtraMesh="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_23" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDFIREPOWER" ExtraMesh="False" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_22" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDSPEED" ExtraMesh="False" />
+          <Texture Original="FXSpeedUpgradeSignInfantry" New="FXSpeedUpgradeSignVehicle" />
+        </ModelConditionState>
+        <ModelConditionState ParseCondStateType="PARSE_NORMAL" ConditionsYes="USER_21" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXUNITUPGRADEDARMOR" ExtraMesh="False" />
+          <Texture Original="FXArmorUpgradeSignInfantry" New="FXArmorUpgradeSignVehicle" />
+        </ModelConditionState>
+      </ScriptedModelDraw>
+    </Draws>
+    <Behaviors>
+      <AttributeModifierPoolUpdate id="513BC476" />
+      <SquishCollide id="8CCB269A" CrushAnimTime="1s" CrushKillDelay="0s" UseDirectionCheck="True" />
+      <FireWeaponWhenDead id="DDED328F" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" DelayTime="0s" DeathWeapon="CatalystVehicleDeathWeapon" FocusFireKindOfFlag="" InitiallyActive="True" ActiveDuringConstruction="False" ContinueToBezierDestination="False">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="CATALYST" DeathTypesForbidden="" />
+      </FireWeaponWhenDead>
+      <AutoHealBehavior id="C07BF5C0" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" HealingAmount="100" HealingDelay="0.5s" StartHealingDelay="1s" Radius="0" KindOf="" HealFXList="" SpawnFXList="" RespawnMinimumDelay="0s" InitiallyActive="False" AffectsWholePlayer="False" AffectsContained="False" HealOnlyIfNotUnderAttack="False" HealOnlyIfNotInCombat="False" HealOnlyOthers="False" NonStackable="False" RespawnNearbyHordeMembers="False">
+        <TriggeredBy>Upgrade_Veterancy_HEROIC</TriggeredBy>
+      </AutoHealBehavior>
+      <StancesBehavior id="54CA416E" StanceTemplate="Generic" />
+      <LevelUpUpgrade id="A92BDFEA" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" LevelsToGain="1" LevelCap="4" DoFlash="True">
+        <TriggeredBy>Upgrade_ProductionVeterancy_VETERAN</TriggeredBy>
+      </LevelUpUpgrade>
+      <LevelUpUpgrade id="5C3F216A" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" LevelsToGain="2" LevelCap="4" DoFlash="True">
+        <TriggeredBy>Upgrade_ProductionVeterancy_ELITE</TriggeredBy>
+      </LevelUpUpgrade>
+      <LevelUpUpgrade id="379F3CE2" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" LevelsToGain="3" LevelCap="4" DoFlash="True">
+        <TriggeredBy>Upgrade_ProductionVeterancy_HEROIC</TriggeredBy>
+      </LevelUpUpgrade>
+      <InvisibilityUpdate id="3BD7F2F5" Options="" UpdatePeriod="0.1s" BroadcastRange="0" OpacityMin="40%" OpacityMax="100%">
+        <InvisibilityNugget ForbiddenConditions="PREATTACK_A FIRING_A FIRING_OR_PREATTACK_A RELOADING_A PREATTACK_B FIRING_B FIRING_OR_PREATTACK_B RELOADING_B PREATTACK_C FIRING_C FIRING_OR_PREATTACK_C RELOADING_C USING_WEAPON_A USING_WEAPON_B USING_WEAPON_C" ForbiddenConditionExceptions="" ForbiddenWeaponSets="" ForbiddenStatus="IS_FIRING_WEAPON USING_ABILITY IS_AIMING_WEAPON SPECIAL_ABILITY_PACKING_UNPACKING_OR_USING" CamouflageLevel="0" InvisibilityType="STEALTH" Options="" EnteringStealthFX="" LeavingStealthFX="" HintDetectableStates="IS_ATTACKING" NoStealthForAttackWindow="0s" />
+      </InvisibilityUpdate>
+      <StealthUpgrade id="F2B9DFBE" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True">
+        <TriggeredBy>Upgrade_CloakingFieldInvisibility</TriggeredBy>
+      </StealthUpgrade>
+      <RandomModelCondition id="BA254E5E" Conditions="USER_2" />
+      <Physics id="6D41764B" MaxXRotationVelocity="360" MaxYRotationVelocity="360" MaxZRotationVelocity="360" GravityMultiplier="1" ShockStunnedTimeLow="5" ShockStunnedTimeHigh="10" ShockStandingTime="5" FirstHeight="1.3" SecondHeight="1.3" FirstPercentIndent="33%" SecondPercentIndent="66%" BounceCount="2" BounceDistance="5" BounceFirstHeight="1.3" BounceSecondHeight="1.3" BounceFirstPercentIndent="33%" BounceSecondPercentIndent="66%" GroundHitFX="" GroundBounceFX="" FirstPercentHeight="33%" SecondPercentHeight="66%" CurveFlattenMinDist="0" TumbleRandomly="False" AllowBouncing="False" KillWhenRestingOnGround="False" OrientToFlightPath="False" IgnoreTerrainHeight="False" />
+      <ProductionUpdate id="ED4A53AD" MaxQueueEntries="99" NumDoorAnimations="0" DoorOpeningTime="0s" DoorWaitOpenTime="0s" DoorCloseTime="0s" ConstructionCompleteDuration="0" DisabledTypesToProcess="" UnitInvulnerableTime="0" SpecialPrepModelconditionTime="0" BonusForType="" SpeedBonusAudioLoop="" Type="INVALID" ProductionTimeDelayScalar="0s" GiveNoXP="True" VeteranUnitsFromVeteranFactory="False" SetBonusModelConditionOnSpeedBonus="False" SecondaryQueue="False" IgnorePreReqs="False" />
+      <SlowDeath id="73542D4A" SinkRate="2" ProbabilityModifier="10" ModifierBonusPerOverkillPercent="0%" SinkDelay="5s" SinkDelayVariance="0s" DestructionDelay="13s" DestructionDelayVariance="0s" DecayBeginTime="0s" FlingForce="0" FlingForceVariance="0" FlingPitch="0d" FlingPitchVariance="0d" DeathFlags="" FadeTime="0s" FadeDelay="0s" DeathTypes="" DeathObjectStatusBits="" ShadowWhenDead="False" Fade="False">
+        <OCL Type="INITIAL">
+          <OCL>OCL_ALIENEradicatorDebris</OCL>
+        </OCL>
+        <Sound Type="INITIAL" List="ALI_DevourerTank_Die" />
+        <DieMuxData ExemptStatus="WEAPON_UPGRADED_01" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="" />
+      </SlowDeath>
+      <SlowDeath id="276CFCAF" SinkRate="2" ProbabilityModifier="10" ModifierBonusPerOverkillPercent="0%" SinkDelay="5s" SinkDelayVariance="0s" DestructionDelay="13s" DestructionDelayVariance="0s" DecayBeginTime="0s" FlingForce="0" FlingForceVariance="0" FlingPitch="0d" FlingPitchVariance="0d" DeathFlags="" FadeTime="0s" FadeDelay="0s" DeathTypes="" DeathObjectStatusBits="" ShadowWhenDead="False" Fade="False">
+        <OCL Type="INITIAL">
+          <OCL>OCL_ALIENEradicatorDebrisBlueIchor</OCL>
+        </OCL>
+        <Sound Type="INITIAL" List="ALI_DevourerTank_Die" />
+        <DieMuxData ExemptStatus="" RequiredStatus="WEAPON_UPGRADED_01" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="" />
+      </SlowDeath>
+      <FXListBehavior id="C74C39D8">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="" />
+        <Event Index="onDeath" FX="FX_ALI_Eradicator_Explode" MinThreshold="0" MaxThreshold="0" Direction="Default" OrientToObject="True" ForceUseDoFXObj="False" />
+      </FXListBehavior>
+      <WeaponSetUpdate id="720F4A50">
+        <WeaponSlotTurret ID="1" InterleavedStyle="INTERLEAVE_RANDOM" WeaponChoiceCriteria="PREFER_MOST_DAMAGE" AllowInterleavedFiring="True">
+          <Weapon Ordering="PRIMARY_WEAPON" Template="AlienEradicatorPlasmaDiskBattery" Upgrade="" ObjectStatus="" IsPlayerUpgradePermanent="False" />
+          <Weapon Ordering="PRIMARY_WEAPON" Template="AlienEradicatorPlasmaDiskBattery_BlueIchor" Upgrade="" ObjectStatus="WEAPON_UPGRADED_01" IsPlayerUpgradePermanent="False" />
+          <TurretSettings TurretTurnRate="100" TurretPitchRate="0" MinimumPitch="0d" PitchHeight="50%" ControlledWeaponSlots="" MinIdleScanTime="1s" MaxIdleScanTime="5s" MinIdleScanAngle="0" MaxIdleScanAngle="45" MaxDeflectionClockwise="180d" MaxDeflectionAntiClockwise="180d" NaturalTurretAngle="0d" AllowsPitch="False" RecenterWhenOutOfTurnRange="True">
+            <TurretAITargetChooserData IdleScanDelay="0.8s" ReacquireDelay="5s" StartupDelay="0s" SympathyRange="25" CheckVisionRange="False" CanPickDynamicTargets="True" RotateToTargetWhenAiming="True" CanAutoAcquireNonAutoAcquirable="False" TargetingCompareList="CompleteTurretTargetingCompareList" ActiveWhenPerformingSpecialAbility="False" CanAcquireDynamicIfAssignedOutOfRange="True" CanPickTargetsOutOfTurretAngle="False" />
+          </TurretSettings>
+        </WeaponSlotTurret>
+      </WeaponSetUpdate>
+      <SpawnBehavior id="EB2D043D" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" SpawnNumberData="1" SpawnReplaceDelayData="0.1s" InitialBurst="1" DamageTypesToPropagateToSlaves="ALL" FadeInTime="0s" InitialDelay="0s" IsOneShotData="False" CanReclaimOrphans="False" AggregateHealth="False" ExitByBudding="False" SpawnedRequireSpawner="True" RespectCommandLimit="False" KillSpawnBasedOnModelConditionState="False" ShareUpgrades="False" SpawnInsideBuilding="True" CombineOnCreate="False" KillSpawnsOnDisabled="True" PassExperienceToSpawned="True" KillSpawnsOnCaptured="True">
+        <Die ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="" />
+        <SpawnTemplate>Asset not found in stream: [982AEB03]</SpawnTemplate>
+      </SpawnBehavior>
+      <SpecialPower id="03429543" SpecialPowerTemplate="SpecialPower_UseEradicatorBlinkPack" AntiCategory="" AntiFX="" AttributeModifier="" AttributeModifierRange="0" AttributeModifierFX="FX_AlienInfantryHitFX" WeatherDuration="0" InitiateFX="" TriggerFX="" SetModelCondition="TOPPLED" SetModelConditionTime="0s" GiveLevels="0" ChangeWeather="NORMAL" OnTriggerRechargeSpecialPower="" BurnDecayModifier="0" MaxDistanceFromCommandCenter="0" UpdateModuleStartsAttack="True" StartsPaused="False" ReEnableAntiCategory="False" AttributeModifierAffectsSelf="False" AttributeModifierWeatherBased="False" TargetEnemy="False" TargetAllSides="False" DisableDuringAnimDuration="False" IdleWhenStartingPower="False" AffectGood="False" AffectEvil="False" AffectAllies="True" AvailableAtStart="True" AdjustVictim="False" UseDistanceFromCommandCenter="False" ChildModuleHandlesFX="False">
+        <AttributeModifierAffects Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+        <RequirementsFilterMP Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+        <RequirementsFilterStrategic Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+      </SpecialPower>
+      <TeleportSpecialAbilityUpdate id="6E468FA8" GrabPassengerHealGain="0%" SpecialPowerTemplate="SpecialPower_UseEradicatorBlinkPack" StartAbilityRange="750" AbilityAbortRange="1E+07" PreparationTime="0s" PersistentPrepTime="0s" PersistentCount="-1" PackTime="0.75s" UnpackTime="1s" PreTriggerUnstealthTime="0s" Options="" PackUnpackVariationFactor="0" ParalyzeDurationWhenCompleted="0s" ParalyzeDurationWhenAborted="0s" SpecialObject="" MaxSpecialObjects="1" EffectDuration="0s" EffectValue="1" EffectRange="0" FleeRangeAfterCompletion="0" DisableFXParticleSystem="" PackSound="" UnpackSound="" PrepSoundLoop="" TriggerSound="" ActiveLoopSound="" AwardXPForTriggering="0" SkillPointsForTriggering="-1" UnpackingVariation="1" FreezeAfterTriggerDuration="0s" RequiredConditions="" RejectedConditions="" SetObjectStatusOnTrigger="" ClearObjectStatusOnExit="" TriggerAttributeModifier="" AttributeModifierDuration="0s" ChainedButton="" RequireAndSpendTiberiumOnCaster="0" DisabledTypesToProcess="HELD" DisabledTypesToContinueSoundsFor="HELD" StartRechargeOnExit="False" GoIdleInStartPreparation="True" FaceTarget="True" BusyDuration="1s" DestinationWeapon="AlienEradicatorBlinkWeapon" SourceWeapon="AlienEradicatorBlinkWeapon" MaxDistance="0" HeightToTeleportTo="0" FadeInTime="2s" />
+      <UncombineSpecialPower id="5AEEEB46" SpecialPowerTemplate="SpecialPowerUncombineWithUnit" AntiCategory="" AntiFX="" AttributeModifier="" AttributeModifierRange="0" AttributeModifierFX="" WeatherDuration="0" InitiateFX="" TriggerFX="" SetModelCondition="TOPPLED" SetModelConditionTime="0s" GiveLevels="0" ChangeWeather="NORMAL" OnTriggerRechargeSpecialPower="" BurnDecayModifier="0" MaxDistanceFromCommandCenter="0" UpdateModuleStartsAttack="False" StartsPaused="False" ReEnableAntiCategory="False" AttributeModifierAffectsSelf="False" AttributeModifierWeatherBased="False" TargetEnemy="False" TargetAllSides="False" DisableDuringAnimDuration="False" IdleWhenStartingPower="False" AffectGood="False" AffectEvil="False" AffectAllies="True" AvailableAtStart="True" AdjustVictim="False" UseDistanceFromCommandCenter="False" ChildModuleHandlesFX="False">
+        <AttributeModifierAffects Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+        <RequirementsFilterMP Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+        <RequirementsFilterStrategic Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+      </UncombineSpecialPower>
+      <SpecialPower id="3A60150D" SpecialPowerTemplate="SpecialPower_AlienEradicatorManipulateObject" AntiCategory="" AntiFX="" AttributeModifier="" AttributeModifierRange="0" AttributeModifierFX="" WeatherDuration="0" InitiateFX="" TriggerFX="" SetModelCondition="TOPPLED" SetModelConditionTime="0s" GiveLevels="0" ChangeWeather="NORMAL" OnTriggerRechargeSpecialPower="" BurnDecayModifier="0" MaxDistanceFromCommandCenter="0" UpdateModuleStartsAttack="True" StartsPaused="False" ReEnableAntiCategory="False" AttributeModifierAffectsSelf="False" AttributeModifierWeatherBased="False" TargetEnemy="False" TargetAllSides="False" DisableDuringAnimDuration="False" IdleWhenStartingPower="False" AffectGood="False" AffectEvil="False" AffectAllies="True" AvailableAtStart="True" AdjustVictim="False" UseDistanceFromCommandCenter="False" ChildModuleHandlesFX="False">
+        <AttributeModifierAffects Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+        <RequirementsFilterMP Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+        <RequirementsFilterStrategic Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+      </SpecialPower>
+      <ActivateModuleSpecialPower id="E5550C5E" GrabPassengerHealGain="0%" SpecialPowerTemplate="SpecialPower_AlienEradicatorManipulateObject" StartAbilityRange="300" AbilityAbortRange="1E+07" PreparationTime="0s" PersistentPrepTime="0s" PersistentCount="-1" PackTime="0s" UnpackTime="0s" PreTriggerUnstealthTime="0s" Options="CHECK_SPECIALPOWER_REQUIREMENTS_DURING_UPDATE" PackUnpackVariationFactor="0" ParalyzeDurationWhenCompleted="0s" ParalyzeDurationWhenAborted="0s" SpecialObject="" MaxSpecialObjects="1" EffectDuration="0s" EffectValue="1" EffectRange="0" FleeRangeAfterCompletion="0" DisableFXParticleSystem="" PackSound="" UnpackSound="" PrepSoundLoop="" TriggerSound="" ActiveLoopSound="" AwardXPForTriggering="0" SkillPointsForTriggering="-1" UnpackingVariation="0" FreezeAfterTriggerDuration="0s" RequiredConditions="" RejectedConditions="" SetObjectStatusOnTrigger="" ClearObjectStatusOnExit="" TriggerAttributeModifier="" AttributeModifierDuration="0s" ChainedButton="" RequireAndSpendTiberiumOnCaster="0" DisabledTypesToProcess="HELD" DisabledTypesToContinueSoundsFor="HELD" StartRechargeOnExit="False" GoIdleInStartPreparation="True" FaceTarget="True">
+        <SpecialPowerModules ModuleId="B465A870" TriggerType="TARGET_OBJECT" TriggerAtTargetPosition="True" />
+      </ActivateModuleSpecialPower>
+      <TemporaryOwnerSpecialPower id="B465A870" SpecialPowerTemplate="SpecialPowerDummyTriggered3" AntiCategory="" AntiFX="" AttributeModifier="" AttributeModifierRange="0" AttributeModifierFX="" WeatherDuration="0" InitiateFX="" TriggerFX="" SetModelCondition="TOPPLED" SetModelConditionTime="0s" GiveLevels="0" ChangeWeather="NORMAL" OnTriggerRechargeSpecialPower="" BurnDecayModifier="0" MaxDistanceFromCommandCenter="0" UpdateModuleStartsAttack="False" StartsPaused="False" ReEnableAntiCategory="False" AttributeModifierAffectsSelf="False" AttributeModifierWeatherBased="False" TargetEnemy="False" TargetAllSides="False" DisableDuringAnimDuration="False" IdleWhenStartingPower="False" AffectGood="False" AffectEvil="False" AffectAllies="True" AvailableAtStart="True" AdjustVictim="False" UseDistanceFromCommandCenter="False" ChildModuleHandlesFX="False">
+        <AttributeModifierAffects Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+        <RequirementsFilterMP Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+        <RequirementsFilterStrategic Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+      </TemporaryOwnerSpecialPower>
+      <PassiveAreaEffectBehavior id="6E37141F" EffectRadius="150" MaxBeneficiaries="0" HealingPercentPerSecond="2%" HealingPointsPerSecond="0" SurveyDelayFrames="15" UpgradeRequired="" AntiCategoryMask="" AntiFX="" HealFX="FX_Tiberium_Heal_Vehicle_Green" NonStackable="False" AffectAttached="False" AffectWoundedOnly="False" AffectUnderAttack="False">
+        <AllowFilter Rule="NONE" Relationship="" Alignment="NONE" Include="VEHICLE HEALED_BY_TIBERIUM" Exclude="HUGE_VEHICLE">
+          <ExcludeThing>AlienHarvester</ExcludeThing>
+          <ExcludeThing>AlienAnnihilatorTripod</ExcludeThing>
+        </AllowFilter>
+      </PassiveAreaEffectBehavior>
+      <PassiveAreaEffectBehavior id="DE56ADFE" EffectRadius="150" MaxBeneficiaries="0" HealingPercentPerSecond="2%" HealingPointsPerSecond="0" SurveyDelayFrames="15" UpgradeRequired="" AntiCategoryMask="" AntiFX="" HealFX="FX_Tiberium_Heal_Harvester_Green" NonStackable="False" AffectAttached="False" AffectWoundedOnly="False" AffectUnderAttack="False">
+        <AllowFilter Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="">
+          <IncludeThing>AlienHarvester</IncludeThing>
+        </AllowFilter>
+      </PassiveAreaEffectBehavior>
+      <PassiveAreaEffectBehavior id="3BC97C50" EffectRadius="150" MaxBeneficiaries="0" HealingPercentPerSecond="2%" HealingPointsPerSecond="0" SurveyDelayFrames="15" UpgradeRequired="" AntiCategoryMask="" AntiFX="" HealFX="FX_Tiberium_Heal_Tripod_Green" NonStackable="False" AffectAttached="False" AffectWoundedOnly="False" AffectUnderAttack="False">
+        <AllowFilter Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="">
+          <IncludeThing>AlienAnnihilatorTripod</IncludeThing>
+        </AllowFilter>
+      </PassiveAreaEffectBehavior>
+      <PassiveAreaEffectBehavior id="B812BC3F" EffectRadius="150" MaxBeneficiaries="0" HealingPercentPerSecond="2%" HealingPointsPerSecond="0" SurveyDelayFrames="15" UpgradeRequired="" AntiCategoryMask="" AntiFX="" HealFX="FX_Tiberium_Heal_Epic_Vehicle_Green" NonStackable="False" AffectAttached="False" AffectWoundedOnly="False" AffectUnderAttack="False">
+        <AllowFilter Rule="NONE" Relationship="" Alignment="NONE" Include="HUGE_VEHICLE VEHICLE HEALED_BY_TIBERIUM" Exclude="" />
+      </PassiveAreaEffectBehavior>
+      <PassiveAreaEffectBehavior id="C74FB94E" EffectRadius="150" MaxBeneficiaries="0" HealingPercentPerSecond="2%" HealingPointsPerSecond="0" SurveyDelayFrames="15" UpgradeRequired="" AntiCategoryMask="" AntiFX="" HealFX="" NonStackable="False" AffectAttached="False" AffectWoundedOnly="False" AffectUnderAttack="False">
+        <AllowFilter Rule="NONE" Relationship="" Alignment="NONE" Include="STRUCTURE HEALED_BY_TIBERIUM" Exclude="" />
+      </PassiveAreaEffectBehavior>
+      <PassiveAreaEffectBehavior id="AC008933" EffectRadius="150" MaxBeneficiaries="0" HealingPercentPerSecond="4%" HealingPointsPerSecond="0" SurveyDelayFrames="15" UpgradeRequired="" AntiCategoryMask="" AntiFX="" HealFX="FX_Tiberium_Heal_Infantry_Green" NonStackable="False" AffectAttached="False" AffectWoundedOnly="False" AffectUnderAttack="False">
+        <AllowFilter Rule="NONE" Relationship="" Alignment="NONE" Include="INFANTRY HEALED_BY_TIBERIUM" Exclude="">
+          <ExcludeThing>AlienHiveStalker</ExcludeThing>
+        </AllowFilter>
+      </PassiveAreaEffectBehavior>
+      <StatusBitsUpgrade id="86B1C68D" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" StatusToSet="WEAPON_UPGRADED_01" StatusToClear="">
+        <TriggeredBy>Upgrade_BlueIchorInfusion</TriggeredBy>
+      </StatusBitsUpgrade>
+      <ModelConditionUpgrade id="9DDF5625" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" AddConditionFlags="USER_3" RemoveConditionFlags="" AddTempConditionFlag="TOPPLED" TempConditionTime="0s">
+        <TriggeredBy>Upgrade_BlueIchorInfusion</TriggeredBy>
+      </ModelConditionUpgrade>
+      <AudioLoopUpgrade id="1EAF2F2A" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" SoundToPlay="ALI_BlueIchorInfusion_Upgrade" KillAfterMS="0" KillOnDeath="False">
+        <TriggeredBy>Upgrade_BlueIchorInfusion</TriggeredBy>
+      </AudioLoopUpgrade>
+      <SubObjectsUpgrade id="177EB6BE" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" ShowSubObjects="AUTELEPORT_RR FX_HEALTHRINGS_RR AUTELEPORT_RM FX_HEALTHRINGS_RM AUTELEPORT_RF FX_HEALTHRINGS_RF AUTELEPORT_LF FX_HEALTHRINGS_LF AUTELEPORT_LM FX_HEALTHRINGS_LM AUTELEPORT_LR FX_HEALTHRINGS_LR" FadeTimeInSeconds="0.5" WaitBeforeFadeInSeconds="0" RecolorHouse="False" SkipFadeOnCreate="False" HideSubObjectsOnRemove="False" UnHideSubObjectsOnRemove="False">
+        <TriggeredBy>Upgrade_AlienShockTrooperBlinkPack</TriggeredBy>
+      </SubObjectsUpgrade>
+      <AudioLoopUpgrade id="99C90C46" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" SoundToPlay="ALI_BlinkPacks_Upgrade" KillAfterMS="0" KillOnDeath="False">
+        <TriggeredBy>Upgrade_AlienShockTrooperBlinkPack</TriggeredBy>
+      </AudioLoopUpgrade>
+      <StatusBitsUpgrade id="15143B0D" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" StatusToSet="SHIELDBODY_ENABLED" StatusToClear="">
+        <TriggeredBy>Upgrade_AlienReactorForcefieldGenerator</TriggeredBy>
+      </StatusBitsUpgrade>
+      <ShieldBodyUpdate id="477C6A8E" />
+      <AudioLoopUpgrade id="11CB1C4D" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" SoundToPlay="ALI_ForcefieldGenerator_Upgrade" KillAfterMS="0" KillOnDeath="False">
+        <TriggeredBy>Upgrade_AlienReactorForcefieldGenerator</TriggeredBy>
+      </AudioLoopUpgrade>
+    </Behaviors>
+    <AI>
+      <AIUpdate id="12FA48BA" AutoAcquireEnemiesWhenIdle="YES" StopChaseDistance="500" HoldGroundCloseRangeDistance="0" AILuaEventsList="AlienEradicatorHexapodFunctions" MinCowerTime="0s" MaxCowerTime="0s" RampageTime="0s" BurningDeathTime="0s" TimeToEjectPassengersOnRampage="0" ComboLocomotorSet="NORMAL" ComboLocoAttackDistance="80" IdleTargetTime="0s" MaxCombineChildren="1" SpawnOffsetRadius="0" StandGround="False" CanAttackWhileContained="False" RampageRequiresAflame="False" FadeOnPortals="False">
+        <UnitAITargetChooserData IdleScanDelay="0.8s" ReacquireDelay="5s" StartupDelay="0s" SympathyRange="25" CheckVisionRange="False" CanPickDynamicTargets="False" RotateToTargetWhenAiming="True" CanAutoAcquireNonAutoAcquirable="False" TargetingCompareList="CompleteUnitTargetingCompareList" />
+      </AIUpdate>
+    </AI>
+    <Body>
+      <ShieldBody id="B313F576" MaxHealth="15000" MaxHealthDamaged="0" MaxHealthReallyDamaged="0" InitialHealth="-1" RecoveryTime="0" DodgePercent="0" EnteringDamagedTransitionTime="0s" EnteringReallyDamagedTransitionTime="0s" GrabFX="" GrabDamage="200" HealingBuffFX="" DamagedAttributeModifier="" ReallyDamagedAttributeModifier="" CheerRadius="200" BurningDeathFX="" UseDefaultDamageSettings="True" RemoveUpgradesOnDeath="False" BurningDeathBehavior="False" ShieldEnabledFX="FX_AlienShieldEnabled" ShieldDepleteFX="FX_AlienShieldDeplete" ShieldRechargeEndFX="" ShieldTakeDamageFX="FX_AlienShieldHit" ShieldAmount="3000" ShieldArmor="ForcefieldFilterDamageArmor" ShieldRechargeIdleTime="105s" ShieldActiveModelCondition="USER_19" />
+    </Body>
+    <ClientBehaviors>
+      <ModelConditionAudioLoopClientBehavior id="06910D3F">
+        <ModelConditionSound Sound="NOD_TerrorDrone_WeaponGrinder" RequiredFlags="USER_60" ExcludedFlags="DYING PARALYZED" />
+        <ModelConditionSound Sound="ALI_SeekerTank_IdleLoop" RequiredFlags="USER_19" ExcludedFlags="DYING" />
+      </ModelConditionAudioLoopClientBehavior>
+      <AnimationSoundClientBehavior id="7A2074AA" MaxUpdateRangeCap="0">
+        <Sound Sound="ALI_Eradicator_Footstep" Animation="AUERADHEX_BIDZ" Frame="102 105" />
+        <Sound Sound="ALI_Eradicator_SoundAmbientMS" Animation="AUERADHEX_BIDZ" Frame="30" />
+        <Sound Sound="ALI_Eradicator_BodyfallMS" Animation="AUERADHEX_DIEA" Frame="59" />
+        <Sound Sound="ALI_Eradicator_Footstep" Animation="AUERADHEX_BIDB" Frame="30 93 120" />
+      </AnimationSoundClientBehavior>
+    </ClientBehaviors>
+    <Geometry IsSmall="False">
+      <Shape Type="BOX" ContactPointGeneration="VEHICLE" MajorRadius="10.99" MinorRadius="14.2673" Height="50.1434" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="27.3347" y="0" z="40" />
+      </Shape>
+      <Shape Type="BOX" ContactPointGeneration="VEHICLE" MajorRadius="17.4869" MinorRadius="14.2673" Height="25.0585" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="-1.4961" y="0" z="40" />
+      </Shape>
+      <Shape Type="BOX" ContactPointGeneration="VEHICLE" MajorRadius="8" MinorRadius="8" Height="71" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="-21" y="30" z="0" />
+      </Shape>
+      <Shape Type="BOX" ContactPointGeneration="VEHICLE" MajorRadius="9" MinorRadius="9" Height="75" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="7" y="32" z="0" />
+      </Shape>
+      <Shape Type="BOX" ContactPointGeneration="VEHICLE" MajorRadius="8" MinorRadius="8" Height="71" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="35" y="32" z="0" />
+      </Shape>
+      <Shape Type="BOX" ContactPointGeneration="VEHICLE" MajorRadius="8" MinorRadius="8" Height="71" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="-21" y="-30" z="0" />
+      </Shape>
+      <Shape Type="BOX" ContactPointGeneration="VEHICLE" MajorRadius="9" MinorRadius="9" Height="75" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="7" y="-32" z="0" />
+      </Shape>
+      <Shape Type="BOX" ContactPointGeneration="VEHICLE" MajorRadius="8" MinorRadius="8" Height="71" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="35" y="-32" z="0" />
+      </Shape>
+    </Geometry>
+    <AudioArrayVoice>
+      <AudioEntry Sound="Multisound:ALI_Eradicator_SoundAttackMS" AudioType="voiceAttack" />
+      <AudioEntry Sound="Multisound:ALI_Eradicator_SoundCreateMS" AudioType="voiceCreated" />
+      <AudioEntry Sound="Multisound:ALI_Eradicator_SoundMoveMS" AudioType="voiceMove" />
+      <AudioEntry Sound="Multisound:ALI_Eradicator_SoundSelectMS" AudioType="voiceSelect" />
+    </AudioArrayVoice>
+    <EvaEvents EvaEventDieOwner="UnitLost" EvaEventDamagedOwner="UnitUnderAttack" EvaEventDamagedFromShroudedSourceOwner="UnitUnderAttackFromShroudedUnit" EvaEventDamagedByFireOwner="GenericUnitBeingBurned" EvaEventSecondDamageFarFromFirstScanRange="600" EvaEventSecondDamageFarFromFirstTimeoutMS="155" EvaEventAmbushed="UnitAmbushed" EvaEnemyObjectSightedEvent="GenericEnemyUnitSighted" EvaEventDetectedEnemy="EnemyStealthUnitDiscovered" EvaEventAvailableForProduction="NewConstructionOptions" EvaEventProductionStarted="UnitConstructionStarted" EvaEventBuildOnHold="BuildOnHold" EvaEventBuildCancelled="BuildCancelled" EvaEventPromotedOwner="UnitPromoted" />
+    <ShadowInfo Type="VOLUME" Texture="" AdditionalTexture="" SizeX="0" SizeY="0" OffsetX="0" OffsetY="0" OpacityStart="0" OpacityFadeInTime="0s" OpacityPeak="1" OpacityFadeOutTime="0s" OpacityEnd="0" MaxHeight="20" SunAngle="0" OverrideLODVisibility="False" UseHouseColor="False" IsRotatingWithObject="True" LocalPlayerOnly="False" />
+    <VisionInfo VisionRange="400" ShroudClearingRange="400" VisionSide="100%" VisionRear="100%" VisionBonusTestRadius="100" VisionBonusTestSegments="8" VisionBonusPercentPerFoot="0%" MaxVisionBonusPercent="50%" MinVisionBonusPercent="-50%" />
+    <CrusherInfo CrushKnockback="0" CrushZFactor="1" MinCrushVelocityPercent="1%" CrushDecelerationPercent="40%" CrushWeapon="" CrushRevengeWeapon="" CrusherLevel="4" CrushableLevel="4" MountedCrusherLevel="255" MountedCrushableLevel="255" CrushEqualLevelProps="False" UseCrushAttack="True" CrushOnlyWhileCharging="False" CrushAllies="False" />
+    <DisplayUpgrade>Upgrade_AlienReactorForcefieldGenerator</DisplayUpgrade>
+    <DisplayUpgrade>Upgrade_BlueIchorInfusion</DisplayUpgrade>
+  </GameObject>
+</AssetDeclaration>

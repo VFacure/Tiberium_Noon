@@ -1,0 +1,498 @@
+{
+ "purpose": "C-36: KW port of the TW 0.1.4 (B-07) tech-text fixes; every edit checked against the KW data by tools/author_tech_text_c36.py. build_kw_localization.py asserts each label's before text and sets the after text.",
+ "edits": [
+  {
+   "key": "Desc:FSC_Unit_GDIMammothTank_EP1",
+   "kind": "up",
+   "tech": "Upgrade_GDIArmoryRailgunTech",
+   "added": "Rail Guns (Tech Center)",
+   "objects": [
+    "FSC_GDIMammothTank_EP1"
+   ]
+  },
+  {
+   "key": "Desc:FSC_Unit_GDISheppardTank",
+   "kind": "up",
+   "tech": "Upgrade_GDIArmoryRailgunTech",
+   "added": "Rail Guns (Tech Center)",
+   "objects": [
+    "FSC_GDISheppardTank"
+   ]
+  },
+  {
+   "key": "Desc:GDIColossus",
+   "kind": "up",
+   "tech": "Upgrade_GDIArmoryRailgunTech",
+   "added": "Rail Guns (Tech Center)",
+   "objects": [
+    "GDIColossus"
+   ]
+  },
+  {
+   "key": "Desc:GDIGolumCannon",
+   "kind": "up",
+   "tech": "Upgrade_GDIArmoryRailgunTech",
+   "added": "Rail Guns (Tech Center)",
+   "objects": [
+    "GDIGolumCannon"
+   ]
+  },
+  {
+   "key": "Desc:GDIMammothTank",
+   "kind": "up",
+   "tech": "Upgrade_GDIArmoryRailgunTech",
+   "added": "Rail Guns (Tech Center)",
+   "objects": [
+    "GDIMammoth"
+   ]
+  },
+  {
+   "key": "Desc:GDIPaladinTank",
+   "kind": "up",
+   "tech": "Upgrade_GDIArmoryRailgunTech",
+   "added": "Rail Guns (Tech Center)",
+   "objects": [
+    "GDIPaladinTank"
+   ]
+  },
+  {
+   "key": "Desc:GDIPredatorTank",
+   "kind": "up",
+   "tech": "Upgrade_GDIArmoryRailgunTech",
+   "added": "Rail Guns (Tech Center)",
+   "objects": [
+    "GDIPredator"
+   ]
+  },
+  {
+   "key": "Desc:GDITitan",
+   "kind": "up",
+   "tech": "Upgrade_GDIArmoryRailgunTech",
+   "added": "Rail Guns (Tech Center)",
+   "objects": [
+    "GDITitan"
+   ]
+  },
+  {
+   "key": "Desc:NODBlackHand",
+   "kind": "up",
+   "tech": "Upgrade_TiberiumInfusion",
+   "added": "Tiberium Infusion (Secret Shrine)",
+   "objects": [
+    "NODBlackHand",
+    "NODBlackHandSquad",
+    "NODBlackHandSquad_Veteran",
+    "NODBlackTemplar"
+   ]
+  },
+  {
+   "key": "Desc:NODCommando",
+   "kind": "up",
+   "tech": "Upgrade_TiberiumInfusion",
+   "added": "Tiberium Infusion (Secret Shrine)",
+   "objects": [
+    "NODCommando"
+   ]
+  },
+  {
+   "key": "Desc:NODConfessorSquad",
+   "kind": "up",
+   "tech": "Upgrade_TiberiumInfusion",
+   "added": "Tiberium Infusion (Secret Shrine)",
+   "objects": [
+    "NODConfessor",
+    "NODConfessorSquad"
+   ]
+  },
+  {
+   "key": "Desc:NODFanatic",
+   "kind": "up",
+   "tech": "Upgrade_TiberiumInfusion",
+   "added": "Tiberium Infusion (Secret Shrine)",
+   "objects": [
+    "NODFanatic",
+    "NODFanaticSquad"
+   ]
+  },
+  {
+   "key": "Desc:NODMilitantRocket",
+   "kind": "up",
+   "tech": "Upgrade_TiberiumInfusion",
+   "added": "Tiberium Infusion (Secret Shrine)",
+   "objects": [
+    "NODMilitantRocket",
+    "NODMilitantRocketSquad"
+   ]
+  },
+  {
+   "key": "Desc:NODMilitantRifle",
+   "kind": "up",
+   "tech": "Upgrade_TiberiumInfusion",
+   "added": "Tiberium Infusion (Secret Shrine)",
+   "objects": [
+    "NODMilitant",
+    "NODMilitantSquad"
+   ]
+  },
+  {
+   "key": "Desc:NODSaboteur",
+   "kind": "up",
+   "tech": "Upgrade_TiberiumInfusion",
+   "added": "Tiberium Infusion (Secret Shrine)",
+   "objects": [
+    "NODSaboteur"
+   ]
+  },
+  {
+   "key": "Desc:NODShadow",
+   "kind": "up",
+   "tech": "Upgrade_TiberiumInfusion",
+   "added": "Tiberium Infusion (Secret Shrine)",
+   "objects": [
+    "NODShadow",
+    "NODShadowSquad",
+    "NODShadowSquad_Veteran"
+   ]
+  },
+  {
+   "key": "Desc:NODTiberiumTrooper",
+   "kind": "up",
+   "tech": "Upgrade_TiberiumInfusion",
+   "added": "Tiberium Infusion (Secret Shrine)",
+   "objects": [
+    "NODTiberiumTrooper",
+    "NODTiberiumTrooperSquad"
+   ]
+  },
+  {
+   "key": "Desc:NODScorpionTank",
+   "kind": "up",
+   "tech": "Upgrade_NODDozerBlades",
+   "added": "Dozer Blade (Operations Center)",
+   "objects": [
+    "NODRaiderTank"
+   ]
+  },
+  {
+   "key": "Desc:NODReckoner",
+   "kind": "up",
+   "tech": "Upgrade_NODDozerBlades",
+   "added": "Dozer Blade (Operations Center)",
+   "objects": [
+    "NODReckoner"
+   ]
+  },
+  {
+   "key": "Desc:GDITechCenter",
+   "kind": "res",
+   "tech": "Upgrade_GDIArmoryRailgunTech",
+   "added": "Rail Guns",
+   "researched_by": [
+    "GDIArmory"
+   ]
+  },
+  {
+   "key": "Desc:GDIAirfield",
+   "kind": "res",
+   "tech": "Upgrade_FirehawkStratofighterBooster",
+   "added": "Stratofighter Booster",
+   "researched_by": [
+    "GDIAirTower"
+   ]
+  },
+  {
+   "key": "Desc:NODOperationsCenter",
+   "kind": "res",
+   "tech": "Upgrade_NODDozerBlades",
+   "added": "Dozer Blade",
+   "researched_by": [
+    "NODOperationsCenter"
+   ]
+  },
+  {
+   "key": "Desc:NODOperationsCenter",
+   "kind": "res",
+   "tech": "Upgrade_NODEmpBurst",
+   "added": "EMP Retrofitting",
+   "researched_by": [
+    "NODOperationsCenter"
+   ]
+  },
+  {
+   "key": "Desc:NODSecretShrine",
+   "kind": "res",
+   "tech": "Upgrade_TiberiumInfusion",
+   "added": "Tiberium Infusion",
+   "researched_by": [
+    "NODSecretShrine"
+   ]
+  }
+ ],
+ "tank_armory_to_tech_center": {
+  "Thermobaric Missiles (Tank Armory)": 20,
+  "Ceramic Plating (Tank Armory)": 5,
+  "Sonic Repulsion Field (Tank Armory)": 17
+ },
+ "skipped": [
+  {
+   "key": "Desc:NODConfessorSquad",
+   "kind": "up",
+   "tech": "Upgrade_BlackHandBlackTemplarsUpgrade",
+   "reason": "KW data: ['NODConfessor'] do not get it"
+  },
+  {
+   "key": "Desc:NODMilitantRifle",
+   "kind": "up",
+   "tech": "Upgrade_BlackHandBlackTemplarsUpgrade",
+   "reason": "KW data: ['NODMilitant'] do not get it"
+  },
+  {
+   "key": "Desc:NODMilitantRocket",
+   "kind": "up",
+   "tech": "Upgrade_BlackHandBlackTemplarsUpgrade",
+   "reason": "KW data: ['NODMilitantRocket'] do not get it"
+  },
+  {
+   "key": "Desc:GDIMRT",
+   "kind": "up",
+   "tech": "Upgrade_GDIHEAmmo",
+   "reason": "KW data: ['GDIMRT'] do not get it"
+  },
+  {
+   "key": "Desc:GDIOrcaRig",
+   "kind": "up",
+   "tech": "Upgrade_ThermobaricMissiles",
+   "reason": "KW data: ['GDIOrcaBattleFortress', 'GDIOrcaBattleFortressUnpacking', 'GDIOrcaBattleFortressUnpacking_Elite', 'GDIOrcaBattleFortressUnpacking_Heroic', 'GDIOrcaBattleFortressUnpacking_Veteran', 'GDIOrcaBattleFortress_Elite', 'GDIOrcaBattleFortress_Heroic', 'GDIOrcaBattleFortress_Veteran'] do not get it"
+  }
+ ],
+ "set": {
+  "Desc:FSC_Unit_GDIMammothTank_EP1": {
+   "before": "Abilities:\n     » None\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Overkill (Advanced Battle Lab)\n     » Rail Accelerators (Advanced Battle Lab)",
+   "after": "Abilities:\n     » None\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Overkill (Advanced Battle Lab)\n     » Rail Guns (Tech Center)\n     » Rail Accelerators (Advanced Battle Lab)"
+  },
+  "Desc:FSC_Unit_GDISheppardTank": {
+   "before": "Abilities:\n     » Detects Stealth\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Accelerators (Advanced Battle Lab)",
+   "after": "Abilities:\n     » Detects Stealth\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Guns (Tech Center)\n     » Rail Accelerators (Advanced Battle Lab)"
+  },
+  "Desc:GDIColossus": {
+   "before": "Abilities:\n     » Select Loadout\nUpgrades:\n     » HE Ammo (Tank Armory)\n     » Laser Range-Finder (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Accelerators (Advanced Battle Lab)",
+   "after": "Abilities:\n     » Select Loadout\nUpgrades:\n     » HE Ammo (Tank Armory)\n     » Laser Range-Finder (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tech Center)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Guns (Tech Center)\n     » Rail Accelerators (Advanced Battle Lab)"
+  },
+  "Desc:GDIGolumCannon": {
+   "before": "Built at: Construction Yard, Crane\nPower: -10\nRequires: Barracks\nProduces:\n     » None\nResearches:\n     » Rail Gun Loadout\n     » Sonic Cannon Loadout\nUnlocks:\n     » None\nAbilities:\n     » Select Loadout\n     » Detects Stealth\nUpgrades:\n     » Rail Accelerators (Advanced Battle Lab)\n     » Sonic Weaponry (Space Command Uplink)",
+   "after": "Built at: Construction Yard, Crane\nPower: -10\nRequires: Barracks\nProduces:\n     » None\nResearches:\n     » Rail Gun Loadout\n     » Sonic Cannon Loadout\nUnlocks:\n     » None\nAbilities:\n     » Select Loadout\n     » Detects Stealth\nUpgrades:\n     » Rail Guns (Tech Center)\n     » Rail Accelerators (Advanced Battle Lab)\n     » Sonic Weaponry (Space Command Uplink)"
+  },
+  "Desc:GDIMammothTank": {
+   "before": "Abilities:\n     » Select Loadout\nUpgrades:\n     » Laser Range-Finder (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Accelerators (Advanced Battle Lab)",
+   "after": "Abilities:\n     » Select Loadout\nUpgrades:\n     » Laser Range-Finder (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tech Center)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Guns (Tech Center)\n     » Rail Accelerators (Advanced Battle Lab)"
+  },
+  "Desc:GDIPaladinTank": {
+   "before": "Abilities:\n     » Select Loadout\n     » Call for Transport (Airfield)\nUpgrades:\n     » HE Ammo (Tank Armory)\n     » Laser Range-Finder (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Accelerators (Advanced Battle Lab)",
+   "after": "Abilities:\n     » Select Loadout\n     » Call for Transport (Airfield)\nUpgrades:\n     » HE Ammo (Tank Armory)\n     » Laser Range-Finder (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Guns (Tech Center)\n     » Rail Accelerators (Advanced Battle Lab)"
+  },
+  "Desc:GDIPredatorTank": {
+   "before": "Abilities:\n     » Select Loadout\n     » Call for Transport (Airfield)\nUpgrades:\n     » Laser Range-Finder (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Accelerators (Advanced Battle Lab)",
+   "after": "Abilities:\n     » Select Loadout\n     » Call for Transport (Airfield)\nUpgrades:\n     » Laser Range-Finder (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tech Center)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Guns (Tech Center)\n     » Rail Accelerators (Advanced Battle Lab)"
+  },
+  "Desc:GDITitan": {
+   "before": "Abilities:\n     » Select Loadout\nUpgrades:\n     » Laser Range-Finder (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Accelerators (Advanced Battle Lab)",
+   "after": "Abilities:\n     » Select Loadout\nUpgrades:\n     » Laser Range-Finder (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Guns (Tech Center)\n     » Rail Accelerators (Advanced Battle Lab)"
+  },
+  "Desc:NODBlackHand": {
+   "before": "Abilities:\n     » Can clear garrisoned Structures\n     » Call for Transport (Air Tower)\n     » Heals and empowers nearby allied Infantry\nUpgrades:\n     » Purifying Flame (Secret Shrine)\n     » Cybernetic Augmentation (Hand of Nod)",
+   "after": "Abilities:\n     » Can clear garrisoned Structures\n     » Call for Transport (Air Tower)\n     » Heals and empowers nearby allied Infantry\nUpgrades:\n     » Purifying Flame (Secret Shrine)\n     » Cybernetic Augmentation (Hand of Nod)\n     » Tiberium Infusion (Secret Shrine)"
+  },
+  "Desc:NODCommando": {
+   "before": "Abilities:\n     » Deploy Artillery Beacon\n     » Stealthed\n     » Immune to Mind Control\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Blue Tiberium Core (Chemical Plant)\n     » Liquefied Contamination Mix (Chemical Plant)\n     » Cybernetic Augmentation (Hand of Nod)",
+   "after": "Abilities:\n     » Deploy Artillery Beacon\n     » Stealthed\n     » Immune to Mind Control\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Blue Tiberium Core (Chemical Plant)\n     » Liquefied Contamination Mix (Chemical Plant)\n     » Cybernetic Augmentation (Hand of Nod)\n     » Tiberium Infusion (Secret Shrine)"
+  },
+  "Desc:NODConfessorSquad": {
+   "before": "Abilities:\n     » Hallucinogenic Grenades\n     » Heals and empowers nearby allied Infantry\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Cybernetic Augmentation (Hand of Nod)",
+   "after": "Abilities:\n     » Hallucinogenic Grenades\n     » Heals and empowers nearby allied Infantry\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Cybernetic Augmentation (Hand of Nod)\n     » Tiberium Infusion (Secret Shrine)"
+  },
+  "Desc:NODFanatic": {
+   "before": "Abilities:\n     » Immune to Suppression\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Cybernetic Augmentation (Hand of Nod)",
+   "after": "Abilities:\n     » Immune to Suppression\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Cybernetic Augmentation (Hand of Nod)\n     » Tiberium Infusion (Secret Shrine)"
+  },
+  "Desc:NODMilitantRocket": {
+   "before": "Abilities:\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Tiberium Core Missiles (Tech Lab)\n     » Blue Tiberium Catalyst (Chemical Plant)\n     » Cybernetic Augmentation (Hand of Nod)",
+   "after": "Abilities:\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Tiberium Core Missiles (Tech Lab)\n     » Blue Tiberium Catalyst (Chemical Plant)\n     » Cybernetic Augmentation (Hand of Nod)\n     » Tiberium Infusion (Secret Shrine)"
+  },
+  "Desc:NODMilitantRifle": {
+   "before": "Abilities:\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Cybernetic Augmentation (Hand of Nod)",
+   "after": "Abilities:\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Cybernetic Augmentation (Hand of Nod)\n     » Tiberium Infusion (Secret Shrine)"
+  },
+  "Desc:NODSaboteur": {
+   "before": "Abilities:\n     » Place Booby Trap\n     » Repair Bridge\n     » Capture Walker Husk\n     » Capture or Repair Structure\n     » Repairs nearby Vehicles and Structures\n     » Stealthed while standing still\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Blue Tiberium Core (Chemical Plant)\n     » Cybernetic Augmentation (Hand of Nod)",
+   "after": "Abilities:\n     » Place Booby Trap\n     » Repair Bridge\n     » Capture Walker Husk\n     » Capture or Repair Structure\n     » Repairs nearby Vehicles and Structures\n     » Stealthed while standing still\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Blue Tiberium Core (Chemical Plant)\n     » Cybernetic Augmentation (Hand of Nod)\n     » Tiberium Infusion (Secret Shrine)"
+  },
+  "Desc:NODShadow": {
+   "before": "Abilities:\n     » Stealthed\n     » Glider Pack\n     » Detects Stealth\n     » Explosive Charge\n     » Deploy Artillery Beacon\nUpgrades:\n     » Purifying Laser (Temple of Redemption)\n     » Cybernetic Augmentation (Hand of Nod)",
+   "after": "Abilities:\n     » Stealthed\n     » Glider Pack\n     » Detects Stealth\n     » Explosive Charge\n     » Deploy Artillery Beacon\nUpgrades:\n     » Purifying Laser (Temple of Redemption)\n     » Cybernetic Augmentation (Hand of Nod)\n     » Tiberium Infusion (Secret Shrine)"
+  },
+  "Desc:NODTiberiumTrooper": {
+   "before": "Abilities:\n     » Immune to Tiberium Radiation\n     » Can clear garrisoned Structures\n     » Weapon can spawn Visceroids\n     » Weapon slows enemy Treaded Vehicles, Walkers\n     » Weapon heals Tiberium-Based allies\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Blue Tiberium Core (Chemical Plant)\n     » Liquefied Contamination Mix (Chemical Plant)\n     » Cybernetic Augmentation (Hand of Nod)",
+   "after": "Abilities:\n     » Immune to Tiberium Radiation\n     » Can clear garrisoned Structures\n     » Weapon can spawn Visceroids\n     » Weapon slows enemy Treaded Vehicles, Walkers\n     » Weapon heals Tiberium-Based allies\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Blue Tiberium Core (Chemical Plant)\n     » Liquefied Contamination Mix (Chemical Plant)\n     » Cybernetic Augmentation (Hand of Nod)\n     » Tiberium Infusion (Secret Shrine)"
+  },
+  "Desc:NODScorpionTank": {
+   "before": "Abilities:\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Purifying Laser (Temple of Redemption)\n     » Firestorm Ignition (Tech Lab)",
+   "after": "Abilities:\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Purifying Laser (Temple of Redemption)\n     » Firestorm Ignition (Tech Lab)\n     » Dozer Blade (Operations Center)"
+  },
+  "Desc:NODReckoner": {
+   "before": "Abilities:\n     » Deploy Reckoner\n     » Garrison Infantry\n     » Can heal garrisoned Infantry\n     » Deploy into a permanent Bunker\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Propaganda Speakers (Operations Center)",
+   "after": "Abilities:\n     » Deploy Reckoner\n     » Garrison Infantry\n     » Can heal garrisoned Infantry\n     » Deploy into a permanent Bunker\n     » Call for Transport (Air Tower)\nUpgrades:\n     » Propaganda Speakers (Operations Center)\n     » Dozer Blade (Operations Center)"
+  },
+  "Desc:GDITechCenter": {
+   "before": "Built at: Construction Yard, Crane\nPower: -12\nRequires: Command Post\nProduces:\n     » None\nResearches:\n     » Ceramic Plating\n     » Sonic Repulsion Field\n     » Thermobaric Missiles\nUnlocks:\n     » Advanced Battle Lab\n     » Behemoth Walker\n     » Colossus Walker\n     » Firehawk\n     » Ion Cannon Control Center\n     » MARV\n     » Mammoth Tank\n     » Mobile EMP Cannon\n     » and 6 more\nAbilities:\n     » Support Power: Colossus Strike Team\n     » Only one may be built at a time\nUpgrades:\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard, Crane\nPower: -12\nRequires: Command Post\nProduces:\n     » None\nResearches:\n     » Ceramic Plating\n     » Rail Guns\n     » Sonic Repulsion Field\n     » Thermobaric Missiles\nUnlocks:\n     » Advanced Battle Lab\n     » Behemoth Walker\n     » Colossus Walker\n     » Firehawk\n     » Ion Cannon Control Center\n     » MARV\n     » Mammoth Tank\n     » Mobile EMP Cannon\n     » and 6 more\nAbilities:\n     » Support Power: Colossus Strike Team\n     » Only one may be built at a time\nUpgrades:\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDIAirfield": {
+   "before": "Built at: Construction Yard, Crane\nPower: -8\nRequires: Command Post\nProduces:\n     » Arcus\n     » Firehawk\n     » Hammerhead Gunship\n     » Hammerhead MK.II\n     » Hurricane\n     » Orca Fighter\n     » Orca MK.IV\n     » Paladin\nResearches:\n     » Air Supremacy\nUnlocks:\n     » None\nAbilities:\n     » Repairs nearby Aircraft\n     » Support Power: Bloodhounds\n     » Support Power: GDI Airborne\n     » Enables Call for Transport\nUpgrades:\n     » Battle Drones (Command Post)\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard, Crane\nPower: -8\nRequires: Command Post\nProduces:\n     » Arcus\n     » Firehawk\n     » Hammerhead Gunship\n     » Hammerhead MK.II\n     » Hurricane\n     » Orca Fighter\n     » Orca MK.IV\n     » Paladin\nResearches:\n     » Air Supremacy\n     » Stratofighter Booster\nUnlocks:\n     » None\nAbilities:\n     » Repairs nearby Aircraft\n     » Support Power: Bloodhounds\n     » Support Power: GDI Airborne\n     » Enables Call for Transport\nUpgrades:\n     » Battle Drones (Command Post)\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:NODOperationsCenter": {
+   "before": "Built at: None\nPower: -10\nRequires: Power Plant, Tiberium Refinery\nProduces:\n     » None\nResearches:\n     » Propaganda Speakers\n     » Quad Turrets\nUnlocks:\n     » Air Tower\n     » Beam Cannon\n     » Black Hand Squad\n     » Deployed Reckoner\n     » Fanatics\n     » Flame Tank\n     » Phantom\n     » Reckoner\n     » and 3 more\nAbilities:\n     » Enables Radar\nUpgrades:\n     » Quad Turrets (Operations Center)\n     » Propaganda Speakers (Operations Center)\n     » Laser Fencing (Tech Lab)",
+   "after": "Built at: None\nPower: -10\nRequires: Power Plant, Tiberium Refinery\nProduces:\n     » None\nResearches:\n     » Dozer Blade\n     » EMP Retrofitting\n     » Propaganda Speakers\n     » Quad Turrets\nUnlocks:\n     » Air Tower\n     » Beam Cannon\n     » Black Hand Squad\n     » Deployed Reckoner\n     » Fanatics\n     » Flame Tank\n     » Phantom\n     » Reckoner\n     » and 3 more\nAbilities:\n     » Enables Radar\nUpgrades:\n     » Quad Turrets (Operations Center)\n     » Propaganda Speakers (Operations Center)\n     » Laser Fencing (Tech Lab)"
+  },
+  "Desc:NODSecretShrine": {
+   "before": "Built at: None\nPower: -8\nRequires: Hand of Nod\nProduces:\n     » Cyborg Commando\n     » Cyborg Gunners\n     » Cyborg Pummelers\n     » Cyborg Reaper\n     » Tiberium Troopers\nResearches:\n     » Black Templars\n     » Charged Particle Beams\n     » Purifying Flame\nUnlocks:\n     » Cobra Commando\n     » Phantom\n     » Shadow Team\n     » Voice of Kane\nAbilities:\n     » Replenishes Infantry Squads\nUpgrades:\n     » Charged Particle Beams (Secret Shrine)\n     » Black Templars (Secret Shrine)\n     » Purifying Flame (Secret Shrine)\n     » Blue Tiberium Core (Chemical Plant)\n     » Laser Fencing (Tech Lab)",
+   "after": "Built at: None\nPower: -8\nRequires: Hand of Nod\nProduces:\n     » Cyborg Commando\n     » Cyborg Gunners\n     » Cyborg Pummelers\n     » Cyborg Reaper\n     » Tiberium Troopers\nResearches:\n     » Black Templars\n     » Charged Particle Beams\n     » Purifying Flame\n     » Tiberium Infusion\nUnlocks:\n     » Cobra Commando\n     » Phantom\n     » Shadow Team\n     » Voice of Kane\nAbilities:\n     » Replenishes Infantry Squads\nUpgrades:\n     » Charged Particle Beams (Secret Shrine)\n     » Black Templars (Secret Shrine)\n     » Purifying Flame (Secret Shrine)\n     » Blue Tiberium Core (Chemical Plant)\n     » Laser Fencing (Tech Lab)"
+  },
+  "Desc:FSC_CallinUnit_FSC_GDIColossus": {
+   "before": "Abilities:\n     » None\nUpgrades:\n     » HE Ammo (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Accelerators (Advanced Battle Lab)",
+   "after": "Abilities:\n     » None\nUpgrades:\n     » HE Ammo (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tech Center)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Accelerators (Advanced Battle Lab)"
+  },
+  "Desc:FSC_GDIThunderhead": {
+   "before": "Abilities:\n     » Deploys to engage aircraft\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)",
+   "after": "Abilities:\n     » Deploys to engage aircraft\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tech Center)\n     » Adaptive Armor (Advanced Battle Lab)"
+  },
+  "Desc:FSC_GDIThunderhead_Deployed": {
+   "before": "Built at: None\nPower: None\nRequires: None\nProduces:\n     » None\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » None\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)",
+   "after": "Built at: None\nPower: None\nRequires: None\nProduces:\n     » None\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » None\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tech Center)\n     » Adaptive Armor (Advanced Battle Lab)"
+  },
+  "Desc:GDIFalcon": {
+   "before": "Abilities:\n     » Toggle Amphibious Mode\n     » Detects Stealth\n     » Immune to Tiberium slow-down effects\n     » Call for Transport (Airfield)\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)",
+   "after": "Abilities:\n     » Toggle Amphibious Mode\n     » Detects Stealth\n     » Immune to Tiberium slow-down effects\n     » Call for Transport (Airfield)\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tech Center)\n     » Adaptive Armor (Advanced Battle Lab)"
+  },
+  "Desc:GDIFirehawk": {
+   "before": "Abilities:\n     » Select Loadout\n     » Stratofighter\nUpgrades:\n     » Ceramic Plating (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)\n     » Air Supremacy (Airfield)",
+   "after": "Abilities:\n     » Select Loadout\n     » Stratofighter\nUpgrades:\n     » Ceramic Plating (Tech Center)\n     » Thermobaric Missiles (Tech Center)\n     » Air Supremacy (Airfield)"
+  },
+  "Desc:GDIForwardBattleBase": {
+   "before": "Built at: None\nPower: None\nRequires: None\nProduces:\n     » None\nResearches:\n     » Rail Gun Loadout\n     » Sonic Cannon Loadout\nUnlocks:\n     » None\nAbilities:\n     » Select Loadout\n     » Detects Stealth\n     » Repairs nearby Vehicles and Aircraft\n     » Can pack up into a Rig\nUpgrades:\n     » Battle Drones (Command Post)\n     » HE Ammo (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Accelerators (Advanced Battle Lab)",
+   "after": "Built at: None\nPower: None\nRequires: None\nProduces:\n     » None\nResearches:\n     » Rail Gun Loadout\n     » Sonic Cannon Loadout\nUnlocks:\n     » None\nAbilities:\n     » Select Loadout\n     » Detects Stealth\n     » Repairs nearby Vehicles and Aircraft\n     » Can pack up into a Rig\nUpgrades:\n     » Battle Drones (Command Post)\n     » HE Ammo (Tank Armory)\n     » Thermobaric Missiles (Tech Center)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Accelerators (Advanced Battle Lab)"
+  },
+  "Desc:GDIJuggernaught": {
+   "before": "Abilities:\n     » Select Upgrade Modules\n     » Bombard Spotted Target\nUpgrades:\n     » Composite Packs (Command Post)\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Overkill (Advanced Battle Lab)",
+   "after": "Abilities:\n     » Select Upgrade Modules\n     » Bombard Spotted Target\nUpgrades:\n     » Composite Packs (Command Post)\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tech Center)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Overkill (Advanced Battle Lab)"
+  },
+  "Desc:GDIMammothMK2": {
+   "before": "Abilities:\n     » None\nUpgrades:\n     » HE Ammo (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Accelerators (Advanced Battle Lab)",
+   "after": "Abilities:\n     » None\nUpgrades:\n     » HE Ammo (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tech Center)\n     » Adaptive Armor (Advanced Battle Lab)\n     » Rail Accelerators (Advanced Battle Lab)"
+  },
+  "Desc:GDIMARV": {
+   "before": "Abilities:\n     » Immune to Tiberium slow-down effects\n     » Harvests Tiberium Crystals when driving over them\nUpgrades:\n     » Laser Range-Finder (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)",
+   "after": "Abilities:\n     » Immune to Tiberium slow-down effects\n     » Harvests Tiberium Crystals when driving over them\nUpgrades:\n     » Laser Range-Finder (Tank Armory)\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tech Center)\n     » Adaptive Armor (Advanced Battle Lab)"
+  },
+  "Desc:GDIMissileBattery": {
+   "before": "Built at: Construction Yard, Crane\nPower: -8\nRequires: Command Post\nProduces:\n     » None\nResearches:\n     » Missile Storm Loadout\n     » Sonic Hailstorm Loadout\nUnlocks:\n     » None\nAbilities:\n     » Select Loadout\n     » Detects Stealth\nUpgrades:\n     » Thermobaric Missiles (Tank Armory)",
+   "after": "Built at: Construction Yard, Crane\nPower: -8\nRequires: Command Post\nProduces:\n     » None\nResearches:\n     » Missile Storm Loadout\n     » Sonic Hailstorm Loadout\nUnlocks:\n     » None\nAbilities:\n     » Select Loadout\n     » Detects Stealth\nUpgrades:\n     » Thermobaric Missiles (Tech Center)"
+  },
+  "Desc:GDIMissileSquad": {
+   "before": "Abilities:\n     » Dig In\n     » Call for Transport (Airfield)\nUpgrades:\n     » Tiberium Field Suits (Command Post)\n     » Thermobaric Missiles (Tank Armory)",
+   "after": "Abilities:\n     » Dig In\n     » Call for Transport (Airfield)\nUpgrades:\n     » Tiberium Field Suits (Command Post)\n     » Thermobaric Missiles (Tech Center)"
+  },
+  "Desc:GDIOrca": {
+   "before": "Abilities:\n     » Pulse Scan\n     » Deploy Sensor Pod\nUpgrades:\n     » Ceramic Plating (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)\n     » Air Supremacy (Airfield)",
+   "after": "Abilities:\n     » Pulse Scan\n     » Deploy Sensor Pod\nUpgrades:\n     » Ceramic Plating (Tech Center)\n     » Thermobaric Missiles (Tech Center)\n     » Air Supremacy (Airfield)"
+  },
+  "Desc:GDIOrcaBattleFortressDeployed": {
+   "before": "Abilities:\n     » Detects Stealth\n     » Repairs nearby Vehicles\n     » Can Pack up into an Orca Rig\nUpgrades:\n     » Battle Drones (Command Post)\n     » Ceramic Plating (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)",
+   "after": "Abilities:\n     » Detects Stealth\n     » Repairs nearby Vehicles\n     » Can Pack up into an Orca Rig\nUpgrades:\n     » Battle Drones (Command Post)\n     » Ceramic Plating (Tech Center)\n     » Thermobaric Missiles (Tech Center)"
+  },
+  "DESC:GDIPitbull": {
+   "before": "Abilities:\n     » Detects Stealth\n     » Call for Transport (Airfield)\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)",
+   "after": "Abilities:\n     » Detects Stealth\n     » Call for Transport (Airfield)\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tech Center)\n     » Adaptive Armor (Advanced Battle Lab)"
+  },
+  "Desc:GDIRippleRocketBattery": {
+   "before": "Built at: Construction Yard, Crane\nPower: -20\nRequires: Space Command Uplink\nProduces:\n     » None\nResearches:\n     » Missile Storm Loadout\n     » Sonic Hailstorm Loadout\nUnlocks:\n     » None\nAbilities:\n     » Select Loadout\n     » Detects Stealth\n     » Only one may be built at a time\nUpgrades:\n     » Thermobaric Missiles (Tank Armory)\n     » Sonic Weaponry (Space Command Uplink)",
+   "after": "Built at: Construction Yard, Crane\nPower: -20\nRequires: Space Command Uplink\nProduces:\n     » None\nResearches:\n     » Missile Storm Loadout\n     » Sonic Hailstorm Loadout\nUnlocks:\n     » None\nAbilities:\n     » Select Loadout\n     » Detects Stealth\n     » Only one may be built at a time\nUpgrades:\n     » Thermobaric Missiles (Tech Center)\n     » Sonic Weaponry (Space Command Uplink)"
+  },
+  "Desc:GDISandstorm": {
+   "before": "Abilities:\n     » Toggle Amphibious Mode\n     » Immune to Tiberium slow-down effects\n     » Call for Transport (Airfield)\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tank Armory)\n     » Adaptive Armor (Advanced Battle Lab)",
+   "after": "Abilities:\n     » Toggle Amphibious Mode\n     » Immune to Tiberium slow-down effects\n     » Call for Transport (Airfield)\nUpgrades:\n     » Nano-Repair Systems (Tank Armory)\n     » Thermobaric Missiles (Tech Center)\n     » Adaptive Armor (Advanced Battle Lab)"
+  },
+  "Desc:GDIZoneRaider": {
+   "before": "Abilities:\n     » Jump Jets\n     » Immune to Suppression\n     » Immune to Tiberium Radiation\n     » Call for Transport (Airfield)\n     » Spots targets for Behemoth, Specter, Devastator\nUpgrades:\n     » Composite Packs (Command Post)\n     » Thermobaric Missiles (Tank Armory)\n     » Resonance Amplifiers (Space Command Uplink)",
+   "after": "Abilities:\n     » Jump Jets\n     » Immune to Suppression\n     » Immune to Tiberium Radiation\n     » Call for Transport (Airfield)\n     » Spots targets for Behemoth, Specter, Devastator\nUpgrades:\n     » Composite Packs (Command Post)\n     » Thermobaric Missiles (Tech Center)\n     » Resonance Amplifiers (Space Command Uplink)"
+  },
+  "Desc:GDIHammerhead": {
+   "before": "Abilities:\n     » Garrison Infantry\n     » Can heal garrisoned Infantry\nUpgrades:\n     » Ceramic Plating (Tank Armory)\n     » HE Ammo (Tank Armory)\n     » Air Supremacy (Airfield)",
+   "after": "Abilities:\n     » Garrison Infantry\n     » Can heal garrisoned Infantry\nUpgrades:\n     » Ceramic Plating (Tech Center)\n     » HE Ammo (Tank Armory)\n     » Air Supremacy (Airfield)"
+  },
+  "Desc:GDIOrcaRig": {
+   "before": "Abilities:\n     » Repairs nearby Aircraft\n     » Deploy into a Battle Fortress\nUpgrades:\n     » Ceramic Plating (Tank Armory)",
+   "after": "Abilities:\n     » Repairs nearby Aircraft\n     » Deploy into a Battle Fortress\nUpgrades:\n     » Ceramic Plating (Tech Center)"
+  },
+  "Desc:GDI_ASATDefense": {
+   "before": "Built at: Construction Yard, Crane\nPower: -40\nRequires: Space Command Uplink\nProduces:\n     » None\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Global Stealth Scan\n     » Reveals the whole map\n     » Only one may be built at a time\nUpgrades:\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard, Crane\nPower: -40\nRequires: Space Command Uplink\nProduces:\n     » None\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Global Stealth Scan\n     » Reveals the whole map\n     » Only one may be built at a time\nUpgrades:\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDIAdvancedLab": {
+   "before": "Built at: Construction Yard, Crane\nPower: -15\nRequires: Tech Center\nProduces:\n     » None\nResearches:\n     » Adaptive Armor\n     » Overkill\n     » Rail Accelerators\nUnlocks:\n     » Mammoth Walker MK.II\nAbilities:\n     » Support Power: Supersonic Air Attack\n     » Support Power: Orbital Bombardment\n     » Only one may be built at a time\nUpgrades:\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard, Crane\nPower: -15\nRequires: Tech Center\nProduces:\n     » None\nResearches:\n     » Adaptive Armor\n     » Overkill\n     » Rail Accelerators\nUnlocks:\n     » Mammoth Walker MK.II\nAbilities:\n     » Support Power: Supersonic Air Attack\n     » Support Power: Orbital Bombardment\n     » Only one may be built at a time\nUpgrades:\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDIArmory": {
+   "before": "Built at: Construction Yard, Crane\nPower: -8\nRequires: War Factory\nProduces:\n     » None\nResearches:\n     » HE Ammo\n     » Laser Range-Finder\n     » Nano-Repair Systems\nUnlocks:\n     » Mobile EMP Cannon\n     » Rig\n     » Sniper Team\nAbilities:\n     » Repairs nearby Vehicles\n     » Support Power: Sharpshooter Team\n     » Support Power: Medic Support Team\nUpgrades:\n     » Battle Drones (Command Post)\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard, Crane\nPower: -8\nRequires: War Factory\nProduces:\n     » None\nResearches:\n     » HE Ammo\n     » Laser Range-Finder\n     » Nano-Repair Systems\nUnlocks:\n     » Mobile EMP Cannon\n     » Rig\n     » Sniper Team\nAbilities:\n     » Repairs nearby Vehicles\n     » Support Power: Sharpshooter Team\n     » Support Power: Medic Support Team\nUpgrades:\n     » Battle Drones (Command Post)\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDIBarracks": {
+   "before": "Built at: Construction Yard, Crane\nPower: -7\nRequires: Power Plant\nProduces:\n     » Combat Engineer\n     » Combat Medic Team\n     » Falcon Commando\n     » Grenadier Squad\n     » Missile Squad\n     » Rifleman Squad\n     » Sniper Team\n     » Zone Commando\n     » and 5 more\nResearches:\n     » None\nUnlocks:\n     » Guardian Cannon\nAbilities:\n     » Replenishes Infantry Squads\nUpgrades:\n     » Tiberium Field Suits (Command Post)\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard, Crane\nPower: -7\nRequires: Power Plant\nProduces:\n     » Combat Engineer\n     » Combat Medic Team\n     » Falcon Commando\n     » Grenadier Squad\n     » Missile Squad\n     » Rifleman Squad\n     » Sniper Team\n     » Zone Commando\n     » and 5 more\nResearches:\n     » None\nUnlocks:\n     » Guardian Cannon\nAbilities:\n     » Replenishes Infantry Squads\nUpgrades:\n     » Tiberium Field Suits (Command Post)\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDICommandPost": {
+   "before": "Built at: Construction Yard, Crane\nPower: -10\nRequires: Power Plant, Tiberium Refinery\nProduces:\n     » None\nResearches:\n     » Battle Drones\n     » Composite Packs\n     » EMP Grenades\n     » Tiberium Field Suits\nUnlocks:\n     » AA Battery\n     » Airfield\n     » Combat Medic Team\n     » Deployed Armadillo APC\n     » Grenadier Squad\n     » Missile Battery\n     » Sandstorm\n     » Slingshot\n     » and 3 more\nAbilities:\n     » Enables Radar\n     » Support Power: Satellite Recon\n     » Support Power: Orca Strike\nUpgrades:\n     » Composite Packs (Command Post)\n     » EMP Grenades (Command Post)\n     » Tiberium Field Suits (Command Post)\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard, Crane\nPower: -10\nRequires: Power Plant, Tiberium Refinery\nProduces:\n     » None\nResearches:\n     » Battle Drones\n     » Composite Packs\n     » EMP Grenades\n     » Tiberium Field Suits\nUnlocks:\n     » AA Battery\n     » Airfield\n     » Combat Medic Team\n     » Deployed Armadillo APC\n     » Grenadier Squad\n     » Missile Battery\n     » Sandstorm\n     » Slingshot\n     » and 3 more\nAbilities:\n     » Enables Radar\n     » Support Power: Satellite Recon\n     » Support Power: Orca Strike\nUpgrades:\n     » Composite Packs (Command Post)\n     » EMP Grenades (Command Post)\n     » Tiberium Field Suits (Command Post)\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDIConstructionYard": {
+   "before": "Built at: None\nPower: +15\nRequires: None\nProduces:\n     » Advanced Battle Lab\n     » Arbalest\n     » Arbiter\n     » Avalanche\n     » Colossus Walker\n     » Guardian Cannon\n     » Missile Battery\n     » Reclamator Hub\n     » and 6 more\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Enables Radar\nUpgrades:\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: None\nPower: +15\nRequires: None\nProduces:\n     » Advanced Battle Lab\n     » Arbalest\n     » Arbiter\n     » Avalanche\n     » Colossus Walker\n     » Guardian Cannon\n     » Missile Battery\n     » Reclamator Hub\n     » and 6 more\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Enables Radar\nUpgrades:\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDICrane": {
+   "before": "Built at: Construction Yard\nPower: -10\nRequires: None\nProduces:\n     » Advanced Battle Lab\n     » Arbalest\n     » Arbiter\n     » Avalanche\n     » Guardian Cannon\n     » Missile Battery\n     » Money Crate\n     » Reclamator Hub\n     » and 3 more\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Adds a structure production queue\nUpgrades:\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard\nPower: -10\nRequires: None\nProduces:\n     » Advanced Battle Lab\n     » Arbalest\n     » Arbiter\n     » Avalanche\n     » Guardian Cannon\n     » Missile Battery\n     » Money Crate\n     » Reclamator Hub\n     » and 3 more\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Adds a structure production queue\nUpgrades:\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDIIonCannon": {
+   "before": "Built at: Construction Yard, Crane\nPower: -20\nRequires: Tech Center\nProduces:\n     » None\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Charges the Ion Cannon superweapon\n     » Only one may be built at a time\nUpgrades:\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard, Crane\nPower: -20\nRequires: Tech Center\nProduces:\n     » None\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Charges the Ion Cannon superweapon\n     » Only one may be built at a time\nUpgrades:\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDIPowerPlant": {
+   "before": "Built at: Construction Yard, Crane\nPower: +20\nRequires: None\nProduces:\n     » None\nResearches:\n     » None\nUnlocks:\n     » Barracks\n     » Command Post\n     » War Factory\n     » Watchtower\nAbilities:\n     » None\nUpgrades:\n     » Advanced Turbines (Command Post)\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard, Crane\nPower: +20\nRequires: None\nProduces:\n     » None\nResearches:\n     » None\nUnlocks:\n     » Barracks\n     » Command Post\n     » War Factory\n     » Watchtower\nAbilities:\n     » None\nUpgrades:\n     » Advanced Turbines (Command Post)\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDIPowerPlantPVEGameMode": {
+   "before": "Built at: Construction Yard\nPower: +30\nRequires: None\nProduces:\n     » None\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » None\nUpgrades:\n     » Advanced Turbines (Command Post)\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard\nPower: +30\nRequires: None\nProduces:\n     » None\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » None\nUpgrades:\n     » Advanced Turbines (Command Post)\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDIReclamatorHub": {
+   "before": "Built at: Construction Yard, Crane\nPower: -10\nRequires: Tech Center\nProduces:\n     » Behemoth Walker\n     » Bulldog\n     » Falcon\n     » Guardian MRT\n     » Heavy Harvester\n     » Hunter Tank\n     » MARV\n     » MCV\n     » and 13 more\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Repairs nearby Vehicles\n     » Only one may be built at a time\nUpgrades:\n     » Battle Drones (Command Post)\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard, Crane\nPower: -10\nRequires: Tech Center\nProduces:\n     » Behemoth Walker\n     » Bulldog\n     » Falcon\n     » Guardian MRT\n     » Heavy Harvester\n     » Hunter Tank\n     » MARV\n     » MCV\n     » and 13 more\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Repairs nearby Vehicles\n     » Only one may be built at a time\nUpgrades:\n     » Battle Drones (Command Post)\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDIRefinery": {
+   "before": "Built at: Construction Yard, Crane\nPower: -15\nRequires: None\nProduces:\n     » None\nResearches:\n     » None\nUnlocks:\n     » Command Post\n     » Heavy Harvester\n     » War Factory\nAbilities:\n     » Comes with a Heavy Harvester\n     » Processes Tiberium\n     » Stores 3000 Tiberium\nUpgrades:\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard, Crane\nPower: -15\nRequires: None\nProduces:\n     » None\nResearches:\n     » None\nUnlocks:\n     » Command Post\n     » Heavy Harvester\n     » War Factory\nAbilities:\n     » Comes with a Heavy Harvester\n     » Processes Tiberium\n     » Stores 3000 Tiberium\nUpgrades:\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDISpaceCommandUplink": {
+   "before": "Built at: Construction Yard, Crane\nPower: -15\nRequires: Tech Center\nProduces:\n     » None\nResearches:\n     » Resonance Amplifiers\n     » Sonic Weaponry\nUnlocks:\n     » Arbalest\n     » Arbiter\n     » Avalanche\n     » Kodiak Battlecruiser\n     » Ripple Rocket Battery\n     » Spy Satellite\n     » Zone Commando\n     » Zone Raiders\nAbilities:\n     » Support Power: Zone Trooper Drop Pod\n     » Support Power: Shockwave Artillery\n     » Support Power: Call In Kodiak\n     » Only one may be built at a time\nUpgrades:\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard, Crane\nPower: -15\nRequires: Tech Center\nProduces:\n     » None\nResearches:\n     » Resonance Amplifiers\n     » Sonic Weaponry\nUnlocks:\n     » Arbalest\n     » Arbiter\n     » Avalanche\n     » Kodiak Battlecruiser\n     » Ripple Rocket Battery\n     » Spy Satellite\n     » Zone Commando\n     » Zone Raiders\nAbilities:\n     » Support Power: Zone Trooper Drop Pod\n     » Support Power: Shockwave Artillery\n     » Support Power: Call In Kodiak\n     » Only one may be built at a time\nUpgrades:\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDITiberiumProcessingPlant": {
+   "before": "Built at: Construction Yard, Crane\nPower: -15\nRequires: Tech Center\nProduces:\n     » None\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Increases all income by 10%\n     » Stores 30000 Tiberium\n     » Only one may be built at a time\nUpgrades:\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard, Crane\nPower: -15\nRequires: Tech Center\nProduces:\n     » None\nResearches:\n     » None\nUnlocks:\n     » None\nAbilities:\n     » Increases all income by 10%\n     » Stores 30000 Tiberium\n     » Only one may be built at a time\nUpgrades:\n     » Sonic Repulsion Field (Tech Center)"
+  },
+  "Desc:GDIWarFactory": {
+   "before": "Built at: Construction Yard, Crane\nPower: -8\nRequires: Power Plant, Tiberium Refinery\nProduces:\n     » Behemoth Walker\n     » Bulldog\n     » Falcon\n     » Guardian MRT\n     » Heavy Harvester\n     » Hunter Tank\n     » MCV\n     » Mammoth Tank\n     » and 11 more\nResearches:\n     » None\nUnlocks:\n     » Tank Armory\nAbilities:\n     » Repairs nearby Vehicles\nUpgrades:\n     » Battle Drones (Command Post)\n     » Sonic Repulsion Field (Tank Armory)",
+   "after": "Built at: Construction Yard, Crane\nPower: -8\nRequires: Power Plant, Tiberium Refinery\nProduces:\n     » Behemoth Walker\n     » Bulldog\n     » Falcon\n     » Guardian MRT\n     » Heavy Harvester\n     » Hunter Tank\n     » MCV\n     » Mammoth Tank\n     » and 11 more\nResearches:\n     » None\nUnlocks:\n     » Tank Armory\nAbilities:\n     » Repairs nearby Vehicles\nUpgrades:\n     » Battle Drones (Command Post)\n     » Sonic Repulsion Field (Tech Center)"
+  }
+ }
+}

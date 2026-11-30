@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="GDI_Wolverine_AmbientSelect"
+		Volume="40%"
+		VolumeShift="-9.999999%"
+		PerFileVolumeShift="0%"
+		MinVolume="40%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD PLAYER"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-10"
+			High="10" />
+		<Sound
+			Weight="1000">GUWolve_ambiSelea</Sound>
+		<Sound
+			Weight="1000">GUWolve_ambiSeleb</Sound>
+		<Sound
+			Weight="1000">GUWolve_ambiSelec</Sound>
+		<Sound
+			Weight="1000">GUWolve_ambiSeled</Sound>
+		<Sound
+			Weight="1000">GUWolve_ambiSelee</Sound>
+		<Sound
+			Weight="1000">GUWolve_ambiSelef</Sound>
+	</AudioEvent>
+</AssetDeclaration>

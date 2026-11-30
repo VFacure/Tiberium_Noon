@@ -1,0 +1,160 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "the stream holds the same assets as 076",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "every asset but the 17 changed ones is byte-identical to 076",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "the stream has no forward reference",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "SpecialPowerTemplate:SpecialPower_FSC_FreeAlienMobilePortals: only the campaign AI blocker is no longer forbidden",
+      "passed": true,
+      "detail": "['-\\t\\t\\t<ForbiddenUpgrade>Upgrade_FR_CampaignAIBlocked</ForbiddenUpgrade>']"
+    },
+    {
+      "check": "SpecialPowerTemplate:SpecialPower_FSC_FreeGDIDefensiveCrawler: only the campaign AI blocker is no longer forbidden",
+      "passed": true,
+      "detail": "['-\\t\\t\\t<ForbiddenUpgrade>Upgrade_FR_CampaignAIBlocked</ForbiddenUpgrade>']"
+    },
+    {
+      "check": "SpecialPowerTemplate:SpecialPower_FSC_FreeGDIOffensiveCrawler: only the campaign AI blocker is no longer forbidden",
+      "passed": true,
+      "detail": "['-\\t\\t\\t<ForbiddenUpgrade>Upgrade_FR_CampaignAIBlocked</ForbiddenUpgrade>']"
+    },
+    {
+      "check": "SpecialPowerTemplate:SpecialPower_FSC_FreeGDISupportCrawler: only the campaign AI blocker is no longer forbidden",
+      "passed": true,
+      "detail": "['-\\t\\t\\t<ForbiddenUpgrade>Upgrade_FR_CampaignAIBlocked</ForbiddenUpgrade>']"
+    },
+    {
+      "check": "SpecialPowerTemplate:SpecialPower_FSC_FreeNODDefensiveCrawler: only the campaign AI blocker is no longer forbidden",
+      "passed": true,
+      "detail": "['-\\t\\t\\t<ForbiddenUpgrade>Upgrade_FR_CampaignAIBlocked</ForbiddenUpgrade>']"
+    },
+    {
+      "check": "SpecialPowerTemplate:SpecialPower_FSC_FreeNODOffensiveCrawler: only the campaign AI blocker is no longer forbidden",
+      "passed": true,
+      "detail": "['-\\t\\t\\t<ForbiddenUpgrade>Upgrade_FR_CampaignAIBlocked</ForbiddenUpgrade>']"
+    },
+    {
+      "check": "SpecialPowerTemplate:SpecialPower_FSC_FreeNODSupportCrawler: only the campaign AI blocker is no longer forbidden",
+      "passed": true,
+      "detail": "['-\\t\\t\\t<ForbiddenUpgrade>Upgrade_FR_CampaignAIBlocked</ForbiddenUpgrade>']"
+    },
+    {
+      "check": "W3DMesh:FSC_Fix069_NUM_VEHICLEE_FP.NUM_VEHICLEE: only the UVs (and the formation texture name) changed",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "W3DMesh:FSC_Fix069_NUM_VEHICLEE_FP.NUM_VEHICLEE: FXFormation, channel 0 in the tint swatch, channel 1 the planar mask map, 1618 vertices",
+      "passed": true,
+      "detail": "({'0': 'FXFormation', '1': 'FXInterlacedMask2'}, 2, True, True)"
+    },
+    {
+      "check": "W3DMesh:FSC_Fix069_NUM_VEHICLEE_FP.TREADSSTOP: only the UVs (and the formation texture name) changed",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "W3DMesh:FSC_Fix069_NUM_VEHICLEE_FP.TREADSSTOP: FXFormation, channel 0 in the tint swatch, channel 1 the planar mask map, 220 vertices",
+      "passed": true,
+      "detail": "({'0': 'FXFormation', '1': 'FXInterlacedMask2'}, 2, True, True)"
+    },
+    {
+      "check": "W3DMesh:FSC_GUTITAN_FP.GUTITAN: only the UVs (and the formation texture name) changed",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "W3DMesh:FSC_GUTITAN_FP.GUTITAN: FXFormation, channel 0 in the tint swatch, channel 1 the planar mask map, 3968 vertices",
+      "passed": true,
+      "detail": "({'0': 'FXFormation', '1': 'FXInterlacedMask2'}, 2, True, True)"
+    },
+    {
+      "check": "W3DMesh:FSC_NUARTY_FP: only the UVs (and the formation texture name) changed",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "W3DMesh:FSC_NUARTY_FP: FXFormation, channel 0 in the tint swatch, channel 1 the planar mask map, 1179 vertices",
+      "passed": true,
+      "detail": "({'0': 'FXFormation', '1': 'FXInterlacedMask2'}, 2, True, True)"
+    },
+    {
+      "check": "W3DMesh:FSC_NUDEVIL_FP.NUDEVIL_FP: only the UVs (and the formation texture name) changed",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "W3DMesh:FSC_NUDEVIL_FP.NUDEVIL_FP: FXFormation, channel 0 in the tint swatch, channel 1 the planar mask map, 2062 vertices",
+      "passed": true,
+      "detail": "({'0': 'FXFormation', '1': 'FXInterlacedMask2'}, 2, True, True)"
+    },
+    {
+      "check": "W3DMesh:FSC_NUSCORPTANK_FP: only the UVs (and the formation texture name) changed",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "W3DMesh:FSC_NUSCORPTANK_FP: FXFormation, channel 0 in the tint swatch, channel 1 the planar mask map, 932 vertices",
+      "passed": true,
+      "detail": "({'0': 'FXFormation', '1': 'FXInterlacedMask2'}, 2, True, True)"
+    },
+    {
+      "check": "W3DMesh:FSC_Wolf_FormationPreview: only the UVs (and the formation texture name) changed",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "W3DMesh:FSC_Wolf_FormationPreview: FXFormation, channel 0 in the tint swatch, channel 1 the planar mask map, 2551 vertices",
+      "passed": true,
+      "detail": "({'0': 'FXFormation', '1': 'FXInterlacedMask2'}, 2, True, True)"
+    },
+    {
+      "check": "W3DMesh:FXIMPCYBORG_FP: only the UVs (and the formation texture name) changed",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "W3DMesh:FXIMPCYBORG_FP: FXFormation, channel 0 in the tint swatch, channel 1 the planar mask map, 8 vertices",
+      "passed": true,
+      "detail": "({'0': 'FXFormation', '1': 'FXFormation'}, 2, True, True)"
+    },
+    {
+      "check": "W3DMesh:NUPURIFIER_FP.S_GENERATOR: only the UVs (and the formation texture name) changed",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "W3DMesh:NUPURIFIER_FP.S_GENERATOR: FXFormation, channel 0 in the tint swatch, channel 1 the planar mask map, 79 vertices",
+      "passed": true,
+      "detail": "({'0': 'FXFormation', '1': 'FXInterlacedMask2'}, 2, True, True)"
+    },
+    {
+      "check": "W3DMesh:NUTERRORDRONE_FP.NUTERRORDRONE_FP: only the UVs (and the formation texture name) changed",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "W3DMesh:NUTERRORDRONE_FP.NUTERRORDRONE_FP: FXFormation, channel 0 in the tint swatch, channel 1 the planar mask map, 2710 vertices",
+      "passed": true,
+      "detail": "({'0': 'FXFormation', '1': 'FXInterlacedMask2'}, 2, True, True)"
+    },
+    {
+      "check": "the archive holds the same entries as 076 and only data/mod.* and data/mod_l.* changed",
+      "passed": true,
+      "detail": "['data/mod.bin', 'data/mod.imp', 'data/mod.manifest', 'data/mod.relo', 'data/mod_l.manifest']"
+    }
+  ]
+}

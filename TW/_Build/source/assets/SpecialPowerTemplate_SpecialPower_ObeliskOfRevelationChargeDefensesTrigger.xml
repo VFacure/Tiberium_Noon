@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="FSC_SpecialPower_ObeliskOfRevelationChargeDefensesTrigger" TargetType="OBJECT" Flags="NEEDS_OBJECT_FILTER" ReloadTime="30s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="0" PreventConditions="OUT_OF_PHASE" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="0" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="0" MetaGameOperation="INVALID" ActiveMetaGamePhases="" StrikeForceRejectStatus="" WaypointModeTerminal="True" StrikeForceRejectMatchAll="False">
+    <ObjectFilter Rule="NONE" Relationship="ALLIES" Alignment="NONE" Include="" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="">
+      <IncludeThing>FSC_NODObeliskOfRevelation</IncludeThing>
+    </ObjectFilter>
+    <ForbiddenObjectFilter id="A4B9D9BD" Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+  </SpecialPowerTemplate>
+</AssetDeclaration>

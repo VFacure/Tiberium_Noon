@@ -1,0 +1,107 @@
+{
+ "task": "M-32",
+ "build": "compile-112-070",
+ "passed": true,
+ "checks": [
+  {
+   "check": "070 has the same entry names as 069 in the same order",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "only data/mod.str changed size",
+   "passed": true,
+   "detail": "['data/mod.str']"
+  },
+  {
+   "check": "the build recorded exactly data/mod.str as changed and every other entry byte-identical",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/mod.manifest byte-identical to 069",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/mod_l.manifest byte-identical to 069",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/mod.bin byte-identical to 069",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/mod_l.bin byte-identical to 069",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/mod.imp byte-identical to 069",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/mod_l.imp byte-identical to 069",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/mod.relo byte-identical to 069",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/mod_l.relo byte-identical to 069",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/mod.version byte-identical to 069",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/mod_l.version byte-identical to 069",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "same number of entries, same labels in the same order",
+   "passed": true,
+   "detail": "1965"
+  },
+  {
+   "check": "exactly the logged labels differ (64)",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "each differing entry equals the logged new text and the logged old text",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "every byte outside the changed texts is unchanged",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "no changed text names an individual structure or the Disruption Tower",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "every changed text keeps its Left-click line and its colour/format tokens",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs pin = build report = the archive",
+   "passed": true,
+   "detail": ""
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXList
+		id="FX_NOD_RedemptionDecal"
+		CullTracking="0s"
+		CullTrackingMin="0"
+		CullTrackingMax="0"
+		PlayEvenIfShrouded="False"
+		Tailorable="False">
+		<NuggetList>
+			<DynamicDecal
+				RequiredSecondaryModelConditions=""
+				ExcludedSecondaryModelConditions=""
+				RequiredSourceModelConditions=""
+				ExcludedSourceModelConditions=""
+				Weather="INVALID"
+				StopIfPlayed="False"
+				OnlyIfOnLand="False"
+				PlayIfSourceIsStealthed="True"
+				Decal="FXNODRedemptionDecal"
+				Shader="ALPHA"
+				Size="200"
+				OpacityStart="0"
+				OpacityPeak="1"
+				OpacityEnd="0"
+				OpacityFadeTimeOne="1s"
+				OpacityFadeTimeTwo="1.5s"
+				OpacityPeakTime="30s"
+				StartingDelay="0s"
+				Lifetime="32.5s"
+				OrientToObject="True">
+				<Color
+					R="0"
+					G="0"
+					B="0" />
+				<Offset
+					x="0"
+					y="0" />
+			</DynamicDecal>
+		</NuggetList>
+	</FXList>
+</AssetDeclaration>

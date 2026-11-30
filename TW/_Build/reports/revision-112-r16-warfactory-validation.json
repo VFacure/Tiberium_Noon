@@ -1,0 +1,218 @@
+{
+  "build": "compile-112-064",
+  "archive_sha256": "f3eef52958b9d034bc1ed0e120dca235e72590c73f494df0935f037517abbb33",
+  "passed": true,
+  "failed": [],
+  "checks": [
+    {
+      "check": "candidate archive hash equals the package record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exactly the 7 Nod yard/crane/consumed/FR_AI_ sets and the 14 Nod AI plans differ from 063",
+      "passed": true,
+      "detail": "['LogicCommandSet:FR_AI_NODConstructionYardCommandSet', 'LogicCommandSet:FR_AI_NODConstructionYardPVEGameModeCommandSet', 'LogicCommandSet:FSC_Consumed_NODConstructionYardCommandSet', 'LogicCommandSet:NODConstructionYardCommandSet', 'LogicCommandSet:NODConstructionYardPVEGameModeCommandSet', 'LogicCommandSet:NODCraneCommandSet', 'LogicCommandSet:NODCranePVEGameModeCommandSet', 'SkirmishOpeningMove:NODAvatarRushPVEGameMode_FS', 'SkirmishOpeningMove:NODAvatarRush_FS', 'SkirmishOpeningMove:NODBrutalCranePVEGameMode_FS', 'SkirmishOpeningMove:NODBrutalCrane_FS', 'SkirmishOpeningMove:NODBrutalOverlordPVEGameMode_FS', 'SkirmishOpeningMove:NODBrutalOverlord_FS', 'SkirmishOpeningMove:NODStandardCrane2PVEGameMode_FS', 'SkirmishOpeningMove:NODStandardCrane2_FS', 'SkirmishOpeningMove:NODStandardCranePVEGameMode_FS', 'SkirmishOpeningMove:NODStandardCrane_FS', 'SkirmishOpeningMove:NODVenomRushPVEGameMode_FS', 'SkirmishOpeningMove:NODVenomRush_FS', 'SkirmishOpeningMove:NOD_EASY_FS', 'SkirmishOpeningMove:NOD_EASY_PVEGameMode_FS']"
+    },
+    {
+      "check": "no asset added or removed versus 063",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "NODConstructionYardCommandSet: Nod War Factory (Command_NOD_BuildDropZone) in slot 4 right after Hand of Nod; every other entry as in 063",
+      "passed": true,
+      "detail": "['Command_NOD_BuildPowerPlant', 'Command_NOD_BuildRefinery', 'Command_NOD_BuildBarracks', 'Command_NOD_BuildDropZone', 'Command_NOD_BuildOperationsCenter', 'Command_NOD_BuildHangar']"
+    },
+    {
+      "check": "NODConstructionYardCommandSet: Warmech Facility still present once",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "NODConstructionYardPVEGameModeCommandSet: Nod War Factory (Command_NOD_BuildDropZonePVEGameMode) in slot 4 right after Hand of Nod; every other entry as in 063",
+      "passed": true,
+      "detail": "['Command_NOD_BuildPowerPlantPVEGameMode', 'Command_NOD_BuildRefineryPVEGameMode', 'Command_NOD_BuildBarracksPVEGameMode', 'Command_NOD_BuildDropZonePVEGameMode', 'Command_NOD_BuildOperationsCenter', 'Command_NOD_BuildHangar']"
+    },
+    {
+      "check": "NODConstructionYardPVEGameModeCommandSet: Warmech Facility still present once",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "FR_AI_NODConstructionYardCommandSet: Nod War Factory (Command_NOD_BuildDropZone) in slot 4 right after Hand of Nod; every other entry as in 063",
+      "passed": true,
+      "detail": "['Command_NOD_BuildPowerPlant', 'Command_NOD_BuildRefinery', 'Command_NOD_BuildBarracks', 'Command_NOD_BuildDropZone', 'Command_NOD_BuildOperationsCenter', 'Command_NOD_BuildHangar']"
+    },
+    {
+      "check": "FR_AI_NODConstructionYardCommandSet: Warmech Facility still present once",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "FR_AI_NODConstructionYardPVEGameModeCommandSet: Nod War Factory (Command_NOD_BuildDropZonePVEGameMode) in slot 4 right after Hand of Nod; every other entry as in 063",
+      "passed": true,
+      "detail": "['Command_NOD_BuildPowerPlantPVEGameMode', 'Command_NOD_BuildRefineryPVEGameMode', 'Command_NOD_BuildBarracksPVEGameMode', 'Command_NOD_BuildDropZonePVEGameMode', 'Command_NOD_BuildOperationsCenter', 'Command_NOD_BuildHangar']"
+    },
+    {
+      "check": "FR_AI_NODConstructionYardPVEGameModeCommandSet: Warmech Facility still present once",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "NODCraneCommandSet: Nod War Factory (Command_NOD_BuildDropZone) in slot 4 right after Hand of Nod; every other entry as in 063",
+      "passed": true,
+      "detail": "['Command_NOD_BuildPowerPlant', 'Command_NOD_BuildRefinery', 'Command_NOD_BuildBarracks', 'Command_NOD_BuildDropZone', 'Command_NOD_BuildOperationsCenter', 'Command_NOD_BuildHangar']"
+    },
+    {
+      "check": "NODCraneCommandSet: Warmech Facility still present once",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "NODCranePVEGameModeCommandSet: Nod War Factory (Command_NOD_BuildDropZonePVEGameMode) in slot 4 right after Hand of Nod; every other entry as in 063",
+      "passed": true,
+      "detail": "['Command_NOD_BuildPowerPlantPVEGameMode', 'Command_NOD_BuildRefineryPVEGameMode', 'Command_NOD_BuildBarracksPVEGameMode', 'Command_NOD_BuildDropZonePVEGameMode', 'Command_NOD_BuildOperationsCenter', 'Command_NOD_BuildHangar']"
+    },
+    {
+      "check": "NODCranePVEGameModeCommandSet: Warmech Facility still present once",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "FSC_Consumed_NODConstructionYardCommandSet: Nod War Factory (Command_NOD_BuildDropZone) in slot 4 right after Hand of Nod; every other entry as in 063",
+      "passed": true,
+      "detail": "['Command_NOD_BuildPowerPlant', 'Command_NOD_BuildRefinery', 'Command_NOD_BuildBarracks', 'Command_NOD_BuildDropZone', 'Command_NOD_BuildOperationsCenter', 'Command_NOD_BuildHangar']"
+    },
+    {
+      "check": "FSC_Consumed_NODConstructionYardCommandSet: Warmech Facility still present once",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "LogicCommand:Command_NOD_BuildDropZone resolves (stock or this stream) and, where defined here, builds GameObject:NODDropZone",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "LogicCommand:Command_NOD_BuildDropZonePVEGameMode resolves (stock or this stream) and, where defined here, builds GameObject:NODDropZonePVEGameMode",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C-30: only the four FR_AI_ yard sets hold the crawler dispatch (no human-visible set)",
+      "passed": true,
+      "detail": "['LogicCommandSet:FR_AI_GDIConstructionYardCommandSet', 'LogicCommandSet:FR_AI_GDIConstructionYardPVEGameModeCommandSet', 'LogicCommandSet:FR_AI_NODConstructionYardCommandSet', 'LogicCommandSet:FR_AI_NODConstructionYardPVEGameModeCommandSet']"
+    },
+    {
+      "check": "C-30: FR_AI_NODConstructionYardCommandSet keeps the dispatch last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C-30: FR_AI_NODConstructionYardPVEGameModeCommandSet keeps the dispatch last",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C-30: GameObject:NODConstructionYard (CommandSetUpgrade to FR_AI_) byte-identical to 063",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C-30: GameObject:NODConstructionYardPVEGameMode (CommandSetUpgrade to FR_AI_) byte-identical to 063",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C-30: GameObject:GDIConstructionYard (CommandSetUpgrade to FR_AI_) byte-identical to 063",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "C-30: GameObject:GDIConstructionYardPVEGameMode (CommandSetUpgrade to FR_AI_) byte-identical to 063",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "every Drop Zone / Dropship Bay asset in the stream (43) byte-identical to 063",
+      "passed": true,
+      "detail": "['AudioEvent:NeutralDropshipBay_Select', 'ExperienceLevelTemplate:NODDropZone_1', 'GameObject:NODDropZone', 'GameObject:NODDropZonePVEGameMode', 'GameObject:NODDropZonePVEGameModeDummySpawner', 'LogicCommand:Command_NOD_BuildDropZonePVEGameMode', 'LogicCommandSet:AlienDropshipBayCommandSet', 'LogicCommandSet:ForgottenDropshipBayCommandSet', 'LogicCommandSet:GDIDropshipBayCommandSet', 'LogicCommandSet:NODDropZoneCommandSet', 'LogicCommandSet:NODDropZonePVEGameModeCommandSet', 'LogicCommandSet:NODDropshipBayCommandSet', 'LogicCommandSet:NeutralDropshipBayCommandSet', 'ObjectCreationList:OCL_SummonNODDropZonePVEGameMode', 'PackedTextureImage:Portrait_NeutralDropshipBay', 'PackedTextureImage:Portrait_NeutralDropshipBayDestroyed', 'Texture:GBDropShipBay', 'Texture:GBDropShipBayD', 'Texture:GBDropShipBay_NRM', 'Texture:GBDropShipBay_SPM', 'Texture:HC_GBDropShipBay', 'Texture:NB_DropZone2', 'Texture:NB_DropZoneD2', 'Texture:NB_DropZoneSPM2', 'Texture:NeutralDropshipBay', 'Texture:NeutralDropshipBayDestroyed', 'W3DAnimation:GBDROPSHIPBAY_D3AN', 'W3DCollisionBox:GBDROPSHIPBAY_SKN.OBBOX', 'W3DCollisionBox:GBDROPSHIPBAY_SKN.OBBOX02', 'W3DCollisionBox:GBDROPSHIPBAY_SKN.OBBOX03', 'W3DCollisionBox:GBDROPSHIPBAY_SKN.OBBOX04', 'W3DContainer:GBDROPSHIPBAY_D3SN', 'W3DContainer:GBDROPSHIPBAY_RDR', 'W3DContainer:GBDROPSHIPBAY_SKN', 'W3DHierarchy:GBDROPSHIPBAY_D3SK', 'W3DHierarchy:GBDROPSHIPBAY_RDR', 'W3DHierarchy:GBDROPSHIPBAY_SKL', 'W3DMesh:GBDROPSHIPBAY_D3SN.REPBAY', 'W3DMesh:GBDROPSHIPBAY_D3S"
+    },
+    {
+      "check": "the NPC Dropship Bay is not buildable: no command set holds a command that builds it",
+      "passed": true,
+      "detail": "([], [])"
+    },
+    {
+      "check": "GameObject:NODWarmechFacility byte-identical to 063",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GameObject:NODWarmechFacilityPVEGameMode byte-identical to 063",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "LogicCommandSet:NODWarmechFacilityCommandSet byte-identical to 063",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GDI and Scrin command sets (111) byte-identical to 063",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GDI yard slot 4 is its War Factory (Command_ConstructGDIWarfactory)",
+      "passed": true,
+      "detail": "['Command_ConstructGDIPowerPlant', 'Command_ConstructGDIRefinery', 'Command_ConstructGDIBarracks', 'Command_ConstructGDIWarfactory', 'Command_ConstructGDICommandPost']"
+    },
+    {
+      "check": "the 14 changed Nod plans order the War Factory again (42 orders, each one a C-15 Warmech order reverted); no other plan changed",
+      "passed": true,
+      "detail": "(['SkirmishOpeningMove:NODAvatarRushPVEGameMode_FS', 'SkirmishOpeningMove:NODAvatarRush_FS', 'SkirmishOpeningMove:NODBrutalCranePVEGameMode_FS', 'SkirmishOpeningMove:NODBrutalCrane_FS', 'SkirmishOpeningMove:NODBrutalOverlordPVEGameMode_FS', 'SkirmishOpeningMove:NODBrutalOverlord_FS', 'SkirmishOpeningMove:NODStandardCrane2PVEGameMode_FS', 'SkirmishOpeningMove:NODStandardCrane2_FS', 'SkirmishOpeningMove:NODStandardCranePVEGameMode_FS', 'SkirmishOpeningMove:NODStandardCrane_FS', 'SkirmishOpeningMove:NODVenomRushPVEGameMode_FS', 'SkirmishOpeningMove:NODVenomRush_FS', 'SkirmishOpeningMove:NOD_EASY_FS', 'SkirmishOpeningMove:NOD_EASY_PVEGameMode_FS'], 42)"
+    },
+    {
+      "check": "32 opening plans still order the crawler dispatch (16 GDI, 16 Nod)",
+      "passed": true,
+      "detail": "32"
+    },
+    {
+      "check": "NODSuperweaponAndMegaUnitRush_FS unchanged (it never ordered the War Factory)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "NODSuperweaponAndMegaUnitRushPVEGameMode_FS unchanged (it never ordered the War Factory)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "AI can build what its plans order: FR_AI_NODConstructionYardCommandSet holds Command_NOD_BuildDropZone",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "AI can build what its plans order: FR_AI_NODConstructionYardPVEGameModeCommandSet holds Command_NOD_BuildDropZonePVEGameMode",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mod.str byte-identical to 063",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "archive entry list identical to 063; other entries byte-identical (checked at packaging)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "verify_gameplay.py passes",
+      "passed": true,
+      "detail": "Gameplay source checks passed: 6 crawlers, 34 buildables, 0 defenses\n"
+    }
+  ]
+}

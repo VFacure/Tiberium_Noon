@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="GDI_PaladinTank_VoiceMove"
+		Volume="110%"
+		VolumeShift="0%"
+		PerFileVolumeShift="0%"
+		MinVolume="105%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="HIGH"
+		Type="WORLD VOICE PLAYER"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="VOICE">
+		<PitchShift
+			Low="-1"
+			High="1" />
+		<Sound
+			Weight="1000">GUPala_voiMovea</Sound>
+		<Sound
+			Weight="1000">GUPala_voiMoveb</Sound>
+		<Sound
+			Weight="1000">GUPala_voiMovec</Sound>
+		<Sound
+			Weight="1000">GUPala_voiMoved</Sound>
+		<Sound
+			Weight="1000">GUPala_voiMovee</Sound>
+		<Sound
+			Weight="1000">GUPala_voiMovef</Sound>
+		<Sound
+			Weight="1000">GUPala_voiMoveg</Sound>
+		<Sound
+			Weight="1000">GUPala_voiMoveh</Sound>
+		<Sound
+			Weight="1000">GUPala_voiMovei</Sound>
+		<Sound
+			Weight="1000">GUPala_voiMovej</Sound>
+	</AudioEvent>
+</AssetDeclaration>

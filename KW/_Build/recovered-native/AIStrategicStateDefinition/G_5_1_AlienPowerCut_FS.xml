@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="G_5_1_AlienPowerCut_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<PathToTargetHeuristic
+				PathExists="True" />
+			<OpponentPowerThresholdHeuristic />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="PowerKillHeuristic"
+			WeightMultiplier="1"
+			TargetType="PrimaryTarget" />
+		<Tactic
+			Tactic="DefenseAvoidanceAttack"
+			TargetType="PrimaryTarget"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="9"
+				MaxUnits="11"
+				IncludeKindOf="CAN_ATTACK"
+				ExcludeKindOf=""
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="125%"
+			UnitPreferenceDefensiveModifier="100%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="AlienHiveStalkerSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="125%"
+			UnitPreferenceDefensiveModifier="100%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="AlienWraith" />
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

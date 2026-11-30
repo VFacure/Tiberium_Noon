@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="GDIOverrunMiddle_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<PathToTargetHeuristic
+				PathExists="True" />
+			<OverrunMiddleHeuristic>
+				<MiddleGameHeuristic />
+				<LateGameHeuristic />
+			</OverrunMiddleHeuristic>
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="ClosestStructureHeuristic"
+			WeightMultiplier="1"
+			TargetType="PrimaryTarget" />
+		<Tactic
+			Tactic="SimpleAttack"
+			TargetType="PrimaryTarget"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="25"
+				MaxUnits="25"
+				IncludeKindOf="CAN_ATTACK"
+				ExcludeKindOf=""
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="50%"
+			UnitPreferenceDefensiveModifier="50%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIGrenadeSoldierSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="300%"
+			UnitPreferenceDefensiveModifier="200%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDISonicTank" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="300%"
+			UnitPreferenceDefensiveModifier="200%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDISandstorm" />
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

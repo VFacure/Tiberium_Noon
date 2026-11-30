@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <ExperienceLevelTemplate id="FSC_GDIMastodonExperienceLevel_4" Rank="4" RequiredExperience="31500" ExperienceAward="7000" ExperienceAwardOwnGuysDie="0" Prerequisite="FSC_GDIMastodonExperienceLevel_3" ModelConditionState="SPECIAL_CHEERING" LevelUpTintPreColorTime="0s" LevelUpTintPostColorTime="0s" LevelUpTintSustainColorTime="0s" LevelUpTintFrequency="0" LevelUpTintAmplitude="0" InformUpdateModule="False" SinglePlayerOnly="False" MultiPlayerOnly="False" ShowLevelUpTint="False">
+    <LevelUpTintColor r="1" g="1" b="1" a="0" />
+    <Upgrade>Upgrade_Veterancy_HEROIC</Upgrade>
+    <LevelUpFxList FxList="FX_GDILevelUp_03" />
+    <Target>FSC_GDIMastodon</Target>
+    <AttributeModifier>Unit_Heroic</AttributeModifier>
+    <Decal Texture="decal_G_level1" Texture2="decal_GDI_S_CO" Style="MERGE_DECAL" OpacityMin="79.99999%" OpacityMax="100%" OpacityThrobTime="1000" RotationsPerMinute="0" MaxRadius="200" MinRadius="150" MaxSelectedUnits="40" SpiralAcceleration="0" OnlyVisibleToOwningPlayer="False">
+      <Color B="0" G="0" R="0" A="0" />
+    </Decal>
+  </ExperienceLevelTemplate>
+</AssetDeclaration>

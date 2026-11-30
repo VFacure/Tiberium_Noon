@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<StaticGameLOD
+		id="StaticLODHigh_FS"
+		Level="MEDIUM"
+		ModelLOD="HIGH"
+		EffectsLOD="HIGH"
+		MaxParticleCount="3000"
+		ShadowLOD="HIGH"
+		TerrainLOD="HIGH"
+		WaterLOD="HIGH"
+		MaxTankTrackEdges="100"
+		MaxTankTrackOpaqueEdges="35"
+		MaxTankTrackFadeDelay="60000"
+		TextureReductionFactor="0"
+		AnimationLOD="HIGH"
+		ShaderLOD="HIGH"
+		DecalLOD="HIGH"
+		MinParticlePriority="HIGH_OR_ABOVE"
+		MinParticleSkipPriority="ALWAYS_RENDER"
+		AntiAliasingQuality="1"
+		UseShadowDecals="False"
+		UseShadowMapping="True"
+		UseTerrainNormalMap="True"
+		UseDistanceDependantTerrainTextures="True"
+		ShowProps="True"
+		UseHeatEffects="True" />
+</AssetDeclaration>

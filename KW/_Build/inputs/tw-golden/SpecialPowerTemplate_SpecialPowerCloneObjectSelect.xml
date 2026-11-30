@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPowerCloneObjectSelect" TargetType="LOCATION" Flags="NEEDS_OBJECT_FILTER TARGET_NEEDS_OBJECT_STATUS IGNORE_MAP_EXTENTS" ReloadTime="0s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="100" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="IN_STASIS CLONED" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="0" EvaEventToPlayWhenSelectingTarget="SelectUnit" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="True">
+    <ObjectFilter Rule="ANY" Relationship="ALLIES" Alignment="NONE" Include="INFANTRY VEHICLE" Exclude="">
+      <ExcludeThing>Viceroid</ExcludeThing>
+      <ExcludeThing>GDIJetpackTrooper</ExcludeThing>
+      <ExcludeThing>GDIArmadilloDeployed</ExcludeThing>
+      <ExcludeThing>GDIOrcaBattleFortressDeployed</ExcludeThing>
+      <ExcludeThing>NODPhantomDeployed</ExcludeThing>
+      <ExcludeThing>NODReckonerDeployed</ExcludeThing>
+      <ExcludeThing>AlienBuzzers_Slaved</ExcludeThing>
+    </ObjectFilter>
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+  </SpecialPowerTemplate>
+</AssetDeclaration>

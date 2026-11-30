@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <UpgradeTemplate id="Upgrade_ActivateVenomStealth" DisplayName="Name:StealthGenAbility" Type="OBJECT" BuildTime="5s" BuildCost="100" ResearchSound="NOD_StealthGenerators_Upgrade" ResearchCompleteEvaEvent="UpgradeComplete" UnitSpecificSound="" UpgradeFX="" LocalPlayerProductionStartedEvaEvent="None" LocalPlayerBuildOnHoldEvaEvent="BuildOnHold" LocalPlayerBuildCancelledEvaEvent="BuildCancelled" UseObjectTemplateForCostDiscount="" GroupOrder="0" SkirmishAIHeuristic="IGNORE" Options="DO_NOT_TRANSFER" WaypointQueueable="False">
+    <GameDependency RequiredModelConditionsAny="" ForbiddenModelConditions="" RequiredObjectStatusAny="">
+      <NeededUpgrade>Upgrade_NODStealthGenerator</NeededUpgrade>
+    </GameDependency>
+  </UpgradeTemplate>
+</AssetDeclaration>

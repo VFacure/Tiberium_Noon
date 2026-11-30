@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="G_4_3_AlienAirStrike_Easy_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<ConstantHeuristic
+				Weight="0.2" />
+			<TimerHeuristic
+				StartTime="600s"
+				EndTime="-1s" />
+			<IntervalHeuristic
+				IntervalTime="360s"
+				ActiveTime="30s" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="SafestToAirStructureHeuristic"
+			WeightMultiplier="1"
+			TargetType="PrimaryTarget" />
+		<Tactic
+			Tactic="FlankAttack"
+			TargetType="PrimaryTarget"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="1"
+				MaxUnits="2"
+				IncludeKindOf="CAN_ATTACK AIRCRAFT"
+				ExcludeKindOf=""
+				AlwaysRecruit="True"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

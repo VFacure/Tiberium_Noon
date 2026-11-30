@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="NOD_Redeemer_MoveStart"
+		Volume="50%"
+		VolumeShift="-15%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-40"
+			High="-21" />
+		<Delay
+			Low="0"
+			High="400" />
+		<Sound
+			Weight="1000">NUAvata_moveStara</Sound>
+		<Sound
+			Weight="1000">NUAvata_moveStarb</Sound>
+		<Sound
+			Weight="1000">NUAvata_moveStarc</Sound>
+		<Sound
+			Weight="1000">NUAvata_moveStard</Sound>
+		<Sound
+			Weight="1000">NUAvata_moveStare</Sound>
+		<Sound
+			Weight="1000">NUAvata_moveStarf</Sound>
+	</AudioEvent>
+</AssetDeclaration>

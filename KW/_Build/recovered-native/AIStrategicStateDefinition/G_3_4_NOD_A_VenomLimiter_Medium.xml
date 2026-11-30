@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="G_3_4_NOD_A_VenomLimiter_Medium"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<ScriptedFlagHeuristic
+				FlagName="NA1_Flag_ActivateVenomLimiterHeuristic" />
+			<ConstantHeuristic
+				Weight="1" />
+		</Heuristic>
+		<UnitOverride
+			UnitName="NODVenom"
+			Percentage="-1%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

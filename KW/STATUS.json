@@ -1,0 +1,87 @@
+{
+ "edition": "Kane's Wrath 1.2",
+ "version": "1.0",
+ "stage": "C-110: Tiberium Noon 1.0 stable (KW). Same gameplay as 0.1.13 (stream 45368/45368 assets equal); version label only. Built, validated, deployed; release copies in build/release/",
+ "updated_at": "2026-11-30",
+ "current_build": {
+  "name": "compile-noon-016",
+  "file": "build/Tiberium_Noon.big (copy of _Build/ai-candidates/compile-noon-016.big); release copies build/release/Tiberium_Noon_KW.big and .skudef",
+  "sha256": "588ca01dc170981124253432b0e651cf2ce21e45a67c2fbc463724335d22fb12",
+  "bytes": 1415660486,
+  "entries": 6060,
+  "skudef_sha256": "2d2c692991db8eb80c699c86c970ad8fa32570d4722fd7464293b3b474874cc8"
+ },
+ "rollback_build": {
+  "name": "compile-noon-015 (0.1.13, C-109)",
+  "file": "deployed copy Mods/Tiberium_Noon/Tiberium_Noon.big.rollback",
+  "sha256": "675b4dff9ca9b3927b1c69eb5314d5e06696b20abe288b288ea38ef3201eb0b1"
+ },
+ "validators": {
+  "command_queues": "227 queues, 0 differences (C-43 overrides: reports/command-queue-overrides-c43.json, 39 queues)",
+  "gameplay_source_parity": "5572 assets, 0 unexplained changes (C-43 fields: reports/c43-approved-fields.json)",
+  "campaigns": "all differential, ownership, dependency and pointer checks passed (13 missions + tutorial)",
+  "presentation": "117 normal units, 0 missing labels, 0 missing images",
+  "byte_colours": "30 checked, 0 failures",
+  "subfactions": "reports/subfaction-validation.json (noon-006 vs stage A): templates, side_list, aliases (119), resolve, ai, campaign passed; isolation lists the accumulated C-35/C-36/C-37 intended changes",
+  "c36": "reports/c36-validation.json (noon-005 vs noon-004): stream, queues, proxies, silos, deploy, icons, centurion, entries all passed; stream 45404 equal, 27 changed, 37 added, 0 removed; CSF: version label + 57 reviewed tech labels; 5919 cdata renamed byte-identical",
+  "c37": "reports/c37-validation.json (noon-006 vs noon-005): stream, removed, queues, weapons, entries ALL PASS; 61 stream assets changed (edited objects + their subfaction aliases + 2 queues), 3 added, 4 removed (Air Supremacy research, command, button); CSF: version label + 43 reviewed labels; 5919 cdata renamed byte-identical",
+  "tech_coverage": "reports/tech-coverage-c37-KW.json: every proposal unit at >= 2 (Scrin MCV stays at 1 by the recommendation)",
+  "tech_audit": "docs/TECH_AUDIT.md (reports/tech-audit-c37.json): no open owner decision",
+  "c38": "reports/c38-validation.json (noon-007 vs noon-006): stream, queues, draws, atlas, entries ALL PASS; 4 stream assets changed (FSC_GDIZoneLancer, FSC_GDIZoneEnforcer, their two squad command sets), 45463 equal, none added/removed; CSF: version label only; aptui: standardcommandbutton atlas only (0 pixels less opaque than stock KW, was 3204)",
+  "ai_roster": "reports/ai-roster-c38.json: 46 uplink roster units reachable by the AI as in TW; 5 unused in both editions",
+  "c39": "reports/c39-validation.json (noon-009 vs noon-008): research, jump, ai, stream, entries ALL PASS; 19 objects changed by one field each (research queue Type 5 -> -1); Lancer/Enforcer jump states before the stunned/transition states; 5 jump particle templates; 50 vanilla personalities, 120 Firestorm skirmish personalities and 48 of their opening moves removed; 45223 assets equal; CSF version label only",
+  "c40": "reports/c40-validation.json (noon-010 vs noon-009): personalities, states, openings, stream, entries ALL PASS; 45 family personalities changed, 5 Random unchanged, 20 added (8 _TN epic states, 3 TN_*LateEpic, 9 mega-rush openings without epic orders), 6 removed (old mega-rush subfaction clones), 45248 equal; CSF version label only",
+  "c40_engine": "reports/c40-engine-analysis.json (tools/analyze_unit_builder_c40.py, read-only on cnc3ep1.dat 1.2 vs cnc3game.dat 1.9): ALL PASS",
+  "c40_ai_build": "reports/ai-build-c40.json (tools/dump_ai_build_c40.py): 50 personalities, before/after per difficulty and phase",
+  "queue_order": "tools/validate_queue_order.py (pipeline): 58 queues, 0 violations",
+  "c42": "tools/validate_c42.py --single PASS on noon-013 (field located by its surrounding bytes, reports/c42-fieldctx.json, since C-46 added modules to the crawlers)",
+  "c43": "reports/c43-validation.json (noon-011 vs noon-012): queues, order, removed, added, diff, strings ALL PASS; 95 stream assets changed, 2 added, 6 removed (aerial Mantis)",
+  "c46": "reports/c46-validation.json (tools/validate_c46.py, in the pipeline): upgrades, effects, commands, crawlers, ai, units, names ALL PASS; 46 unit modules, 14 new command sets",
+  "c109": "reports/c109-validation.json (tools/validate_c109.py, in the pipeline): source, 14 campaign maps, formation previews ALL PASS"
+ },
+ "stage_b_vs_stage_a": "119 subfaction alias objects changed (stream and one mission-local copy); 45144 other stream assets byte-identical; cnc3.csf differs only in the version label; playertemplate.ini differs only in the six subfaction Side/PlayableSide lines and its comment",
+ "stage_a_vs_predecessor": "gameplay stream 45263/45263, cdata 5922/5922, streams 26/26 payload-identical; only branding differs (reports/stage-a-vs-072-explained.json)",
+ "deployed": {
+  "to": "Documents/Command & Conquer 3 Kane's Wrath/Mods/Tiberium_Noon",
+  "at": "2026-11-22",
+  "record": "reports/deployment-0.1.11.json",
+  "rollback": "rename Tiberium_Noon.big.rollback and Tiberium_Noon.skudef.rollback back (restores compile-noon-012, 0.1.10)"
+ },
+ "live_tested": {
+  "by": "nobody yet for noon-007, noon-006 or noon-005 (owner on the PC; Star runs the live checks after PC FREE)",
+  "pending": [
+   "C-46 docs/SUBFACTION_UPGRADES.md: each side shows and gets only its own themed uplink on every crawler (Scrin family: Signal Transmitter); $0, 1 s; +10% ROF and health to the listed units; AI has it",
+   "C-45 _shared/docs/SPELL_PARITY.md: Seed Tiberium, Tiberium Vein Detonation, Ichor Seed, Cloaking Field, Reconstruction Drones on the sidebar and structure buttons; Nod Venom Signature Generator (research at the Tech Assembly Plant)",
+   "C-44 docs/RESEARCH_OVERLAY.md (KWEngine 1.1.0 ResearchClock): research at the Hand of Nod, Secret Shrine and each deployed crawler, with a unit in production: clock sweeps and the icon stays dark until done; KWEngine.log shows \"ResearchClock: installed\"",
+   "C-42 docs/CRASH_C42.md: KW skirmish 5+ min vs Hard/Brutal Nod and GDI AIs, past the second harvester and the first crawler: no crash",
+   "C-43 docs/BALANCE_0.1.10.md owner test list (damage types and Lancer/Defender parity, Dropship Bay = Defensive Crawler, AI opening silos, crawler radius, walls, combat support airfields, powers for Mammoth MK.II / Eiffel, epics at hubs, Rhino/Thunderhead at the hub, Scrin carrier/warship and 10,000 requisition, ground Mantis)",
+   "C-43 docs/QUEUE_ORDER.md: button order in every factory and crawler",
+   "C-40 docs/AI_PERSONALITIES.md: Hard/Brutal AI (GDI, Nod, Scrin, one subfaction) builds a mix of core and its crawler roster units; no epic before 15:00, at most one of each after",
+   "C-39 docs/RESEARCH_OVERLAY.md: clock and grey-out on Hand of Nod, Secret Shrine, every deployed crawler; crawler packed mid-research not blocked",
+   "C-39 docs/JUMP_JET_FUMES.md: fumes for the whole flight on Zone Trooper/Defender/Raider/Lancer/Enforcer; no disc under the Lancer",
+   "C-38 docs/JUMP_JET_FUMES.md: Lancer/Enforcer Jump Jets button, jump, fumes trail",
+   "C-38 docs/RESEARCH_OVERLAY.md: research clock visible; crawler packed mid-research not blocked",
+   "C-38 docs/AI_ROSTER.md: which crawler each AI rolls and whether it builds that roster",
+   "C-37 list in docs/TECH_COVERAGE_IMPLEMENTED.md (PENDING LIVE TEST): Lancer/Enforcer Jump Jets, Phantom plating and stealth, Support Crawler rockets with/without Thermobaric, Paladin Overkill, Zone Trooper Rail Accelerators, Ion Atmosphere storms on seven Scrin structures, no Air Supremacy button",
+   "GDI Support Crawler vehicle tab order; MRT and Heavy Harvester buildable (docs/CRAWLER_QUEUES_C36.md)",
+   "GDI and Nod Defensive Crawler: pool first in War Factory order",
+   "AI (Hard/Brutal: GDI, Nod, Scrin, one subfaction) deploys its crawler and builds crawler units (docs/AI_CRAWLERS.md)",
+   "two free silos next to the AI first crawler; income +80 each",
+   "Centurion tech row (CPB + EM Plating); Rail Guns icon; Mammoth texts (docs/TECH_AUDIT.md)",
+   "C-39 docs/AI_PERSONALITIES.md: five personalities per faction"
+  ],
+  "earlier_evidence": "reports/live-c35/, reports/live-c36/ (noon-004, the faults before the fix)"
+ },
+ "github_release": false,
+ "next": "owner test of noon-010 (C-40 AI mix and epic gate first); then a GitHub release",
+ "noon_003_vs_noon_002": "45263 stream assets equal, 0 changed, 168 added (72 subfaction-side skirmish personalities, 96 opening moves); playertemplate.ini: six subfaction Side lines back to native; reports/noon-003-vs-noon-002.json",
+ "noon_004_vs_noon_003": "45422 stream assets equal, 9 changed (the 3 objects and their 6 subfaction aliases, only the field bytes of this change); cnc3.csf (3 income lines, version label); mission maps re-linked with identical asset payloads; reports/noon-004-vs-noon-003.json",
+ "noon_005_vs_noon_004": "see validators.c36",
+ "m32": "reports/m32-validation.json (noon-008 vs noon-007): stream (only InGameUISettings_FS), tints, csf (62 tech labels + version), atlas, menus, entries ALL PASS. Docs: docs/UI_PALETTE.md. OWNER TESTS: tooltips; subfaction tints; command-bar/button colours; radar frames (not changed).",
+ "engine": {
+  "package": "KWEngine 1.1.0 (CNC3-KW_Engine_Improvements, commit c818b94; shared source fe60a6d)",
+  "installed": "2026-11-22, RetailExe/1.2, d3d9.dll sha256 e13edd8073b1e998ffe6e0215dfb1e248beaa485b04fa4a692070329050e873a, KWD3D12 1.0.0 chained",
+  "research_clock": "[Engine] ResearchClock=1 fixes the research clock/grey-out on the Hand of Nod, Secret Shrine and crawlers in the command-bar reader 0x9B4B0C (docs/RESEARCH_OVERLAY.md); no data change, research queues stay UPGRADE (validate_c42 --single PASS)",
+  "rollback": "[Engine] ResearchClock=0, or reinstall KWEngine 1.0.0 (CNC3-KW_Engine_Improvements/docs/PRODUCTION_1_1_0.md)"
+ }
+}

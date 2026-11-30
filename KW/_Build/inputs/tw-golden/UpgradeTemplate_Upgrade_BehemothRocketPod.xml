@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <UpgradeTemplate id="Upgrade_BehemothRocketPod" DisplayName="Name:BehemothPurchaseRocketPod" Type="OBJECT" BuildTime="10s" BuildCost="400" ResearchSound="" ResearchCompleteEvaEvent="UpgradeComplete" UnitSpecificSound="" UpgradeFX="" LocalPlayerProductionStartedEvaEvent="None" LocalPlayerBuildOnHoldEvaEvent="BuildOnHold" LocalPlayerBuildCancelledEvaEvent="BuildCancelled" UseObjectTemplateForCostDiscount="" GroupOrder="0" SkirmishAIHeuristic="IMPORTANT" Options="DO_NOT_TRANSFER" WaypointQueueable="False">
+    <GameDependency RequiredModelConditionsAny="" ForbiddenModelConditions="" RequiredObjectStatusAny="">
+      <ForbiddenUpgrade>Upgrade_BehemothGrenadeLauncher</ForbiddenUpgrade>
+      <ForbiddenUpgrade>Upgrade_BehemothRailguns</ForbiddenUpgrade>
+    </GameDependency>
+  </UpgradeTemplate>
+</AssetDeclaration>

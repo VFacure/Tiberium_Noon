@@ -1,0 +1,483 @@
+{
+  "build": "compile-112-072",
+  "task": "B-12",
+  "method": "incremental merge into the shipped 071 stream (new vs control compile; changed assets and overrides replace their shipped copy; new assets appended; the aerial Mantis assets removed), strings in data/mod.str, alias regenerated; the touched set equals the author log",
+  "changed_assets": [
+    "GameObject:AlienSporePod",
+    "GameObject:FR_AI_FSC_GDIDefensiveCrawler_Deployed",
+    "GameObject:FR_AI_FSC_GDIOffensiveCrawler_Deployed",
+    "GameObject:FR_AI_FSC_GDISupportCrawler_StructureAircraft",
+    "GameObject:FR_AI_FSC_NODDefensiveCrawler_Deployed",
+    "GameObject:FR_AI_FSC_NODOffensiveCrawler_Deployed",
+    "GameObject:FR_AI_FSC_NODSupportCrawler_StructureAircraft",
+    "GameObject:FSC_GDIDefensiveCrawler_Deployed",
+    "GameObject:FSC_GDIMammothTank_EP1",
+    "GameObject:FSC_GDIOffensiveCrawler_Deployed",
+    "GameObject:FSC_GDIRhino",
+    "GameObject:FSC_GDIRhino_Elite",
+    "GameObject:FSC_GDIRhino_Heroic",
+    "GameObject:FSC_GDIRhino_Veteran",
+    "GameObject:FSC_GDISupportCrawler_StructureAircraft",
+    "GameObject:FSC_GDIThunderhead",
+    "GameObject:FSC_GDIThunderhead_Elite",
+    "GameObject:FSC_GDIThunderhead_Heroic",
+    "GameObject:FSC_GDIThunderhead_Veteran",
+    "GameObject:FSC_NODDefensiveCrawler_Deployed",
+    "GameObject:FSC_NODEiffel",
+    "GameObject:FSC_NODMantis",
+    "GameObject:FSC_NODOffensiveCrawler_Deployed",
+    "GameObject:FSC_NODSupportCrawler_StructureAircraft",
+    "GameObject:FSC_NODWidow",
+    "GameObject:GDIArmadillo",
+    "GameObject:GDITiberiumSilo",
+    "GameObject:GDIZoneDefenderSquad",
+    "GameObject:NODTiberiumSilo",
+    "LogicCommandSet:AlienGatewayCommandSet",
+    "LogicCommandSet:AlienGatewayPVEGameModeCommandSet",
+    "LogicCommandSet:AlienMobileWarpBeaconCommandSet",
+    "LogicCommandSet:AlienMobileWarpBeaconPVEGameModeCommandSet",
+    "LogicCommandSet:AlienWarpBeaconCommandSet",
+    "LogicCommandSet:AlienWarpBeaconPVEGameModeCommandSet",
+    "LogicCommandSet:AlienWarpChasmCommandSet",
+    "LogicCommandSet:AlienWarpChasmPVEGameModeCommandSet",
+    "LogicCommandSet:AllUnitsConstruct_CommandSet",
+    "LogicCommandSet:FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FR_AI_FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "LogicCommandSet:FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FR_AI_FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "LogicCommandSet:FSC_Consumed_GDIConstructionYardCommandSet",
+    "LogicCommandSet:FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "LogicCommandSet:FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "LogicCommandSet:FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "LogicCommandSet:GDIAirTowerCommandSet",
+    "LogicCommandSet:GDIBarracksCommandSet",
+    "LogicCommandSet:GDIBarracksPVEGameModeCommandSet",
+    "LogicCommandSet:GDIDropshipBayCommandSet",
+    "LogicCommandSet:GDIReclamatorHubCommandSet",
+    "LogicCommandSet:GDIReclamatorHubPVEGameModeCommandSet",
+    "LogicCommandSet:GDIWarFactoryCommandSet",
+    "LogicCommandSet:GDIWarFactoryPVEGameModeCommandSet",
+    "LogicCommandSet:NODDropZoneCommandSet",
+    "LogicCommandSet:NODDropZonePVEGameModeCommandSet",
+    "LogicCommandSet:NODDropshipBayCommandSet",
+    "LogicCommandSet:NODHandOfNODCommandSet",
+    "LogicCommandSet:NODHandOfNODPVEGameModeCommandSet",
+    "LogicCommandSet:NODWarmechFacilityCommandSet",
+    "LogicCommandSet:NODWarmechFacilityPVEGameModeCommandSet",
+    "ObjectCreationList:OCL_FSC_EmergencyRequisitionsAlien",
+    "WeaponTemplate:FSC_GDIThunderhead_LaserResonatorWeapon",
+    "WeaponTemplate:FSC_GDIThunderhead_LaserResonatorWeapon_Deployed",
+    "WeaponTemplate:FSC_GDIZoneLancerLaserRefractor"
+  ],
+  "override_assets": [
+    "AIStrategicStateDefinition:NODIsolation_FS",
+    "GameObject:GDIArmadilloDeployed",
+    "LogicCommandSet:AlienPortalCommandSet",
+    "LogicCommandSet:AlienPortalPVEGameModeCommandSet",
+    "LogicCommandSet:NeutralDropshipBayCommandSet",
+    "WeaponTemplate:GDIFalconRocketWeapon",
+    "WeaponTemplate:GDIFalconThermobaricRocketWeapon",
+    "WeaponTemplate:GDIZoneDefenderSonicCannonWarhead"
+  ],
+  "new_assets": [
+    "GameObject:FSC_SupplyClickMoneyAlien",
+    "LogicCommand:Command_FSC_Construct_NODMantis"
+  ],
+  "removed_assets": [
+    "ExperienceLevelTemplate:NODMantisExperienceLevel_1",
+    "ExperienceLevelTemplate:NODMantisExperienceLevel_2",
+    "ExperienceLevelTemplate:NODMantisExperienceLevel_3",
+    "ExperienceLevelTemplate:NODMantisExperienceLevel_4",
+    "GameObject:NODMantis",
+    "LogicCommand:Command_ConstructNODMantis"
+  ],
+  "assets_total": 26288,
+  "untouched_assets_byte_identical": 26208,
+  "alias_assets": 26288,
+  "reference_type_fixed": {
+    "AIStrategicStateDefinition:NODIsolation_FS": [
+      [
+        "0c8e0d1d:54505be3",
+        "373e10fa:54505be3"
+      ]
+    ]
+  },
+  "text_edits": [
+    {
+      "key": "Desc:FSC_EmergencyRequisitionsAlien",
+      "copies": 1
+    },
+    {
+      "key": "Desc:FSC_GDIDefensiveCrawler_Deployed",
+      "copies": 1
+    },
+    {
+      "key": "Desc:FSC_GDIOffensiveCrawler_Deployed",
+      "copies": 1
+    },
+    {
+      "key": "Desc:FSC_GDISupportCrawler_StructureAircraft",
+      "copies": 1
+    },
+    {
+      "key": "Desc:FSC_NODDefensiveCrawler_Deployed",
+      "copies": 1
+    },
+    {
+      "key": "Desc:FSC_NODOffensiveCrawler_Deployed",
+      "copies": 1
+    },
+    {
+      "key": "Desc:FSC_NODSupportCrawler_StructureAircraft",
+      "copies": 1
+    },
+    {
+      "key": "Desc:GDIAdvancedLab",
+      "copies": 1
+    },
+    {
+      "key": "Desc:GDIReclamatorHub",
+      "copies": 1
+    },
+    {
+      "key": "Desc:NODDropZone",
+      "copies": 2
+    },
+    {
+      "key": "Desc:NODWarmechFacility",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_Alien_1_1_London",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_Alien_1_2_Munich",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_Alien_1_3_Croatia",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_Alien_1_5_Italy",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_0_1_Prologue",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_1_1_Pentagon",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_1_2_Langley",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_1_3_Hampton",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_1_4_White_House",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_2_1_Weapons_Factory",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_2_2_NOD_Port",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_2_4_Nuke_Facility",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_3_1_Albania",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_3_3_Croatia",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_3_4_Sarajevo",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_4_1_Munich_Outskirts",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_4_2_Stuttgart",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_4_3_Cologne",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_4_4_Berne",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_5_1_Tower",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_GDI_5_2_Relay_Node",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_0_1_Prologue",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_1_1_White_House",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_1_2_Andrews_AFB",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_1_3_Hampton",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_1_4_DCCity",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_2_1_BrazilianJungle",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_2_3_Coastal_Brazil",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_3_1_Slovenia",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_3_2_Sarajevo",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_4_1_Broken_Hill",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_4_2_Sydney_West",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_4_4_Sydney_Interior",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_4_5_Ayers_Rock",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_5_1_Nuke_Recovery",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_5_2_Mapkey",
+      "copies": 1
+    },
+    {
+      "key": "MAP:MAP_SP_NOD_5_5_The_Tower",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:ALIEN_1_1",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:ALIEN_1_2",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:ALIEN_1_3",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:ALIEN_1_4",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_1_1",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_1_2",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_1_3",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_1_4",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_2_1",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_2_2",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_2_3",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_3_1",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_3_2",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_3_3",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_4_1",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_4_2",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_4_3",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_4_4",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_5_1",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_5_2",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:GDI_Prologue",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_1_1",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_1_2",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_1_3",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_1_4",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_2_1",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_2_2",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_3_1",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_3_2",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_4_1",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_4_2",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_4_3",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_4_5",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_5_1",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_5_2",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_5_4",
+      "copies": 1
+    },
+    {
+      "key": "MissionName:NOD_Prologue",
+      "copies": 1
+    },
+    {
+      "key": "Name:NODMantis"
+    },
+    {
+      "key": "Desc:NODMantis"
+    },
+    {
+      "key": "Type:NODMantis"
+    }
+  ],
+  "archive": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\ai-candidates\\compile-112-072.big",
+  "bytes": 2044256163,
+  "sha256": "433211cb79a3281ed6291a7b1f945a55b15e575d84880e6511912b96312c729c",
+  "entries": 2566,
+  "entries_changed": [
+    "data/mod.bin",
+    "data/mod.imp",
+    "data/mod.manifest",
+    "data/mod.relo",
+    "data/mod.str",
+    "data/mod.version",
+    "data/mod_l.bin",
+    "data/mod_l.imp",
+    "data/mod_l.manifest",
+    "data/mod_l.relo",
+    "data/mod_l.version"
+  ],
+  "other_entries_byte_identical": 2555,
+  "previous_build": "compile-112-071",
+  "previous_sha256": "136bdd7a39483e00e12df583881ccd7319754ed11b682cecd54a41faddd22306",
+  "created_at": "2026-11-21T17:07:05.830310-03:00",
+  "passed": true
+}

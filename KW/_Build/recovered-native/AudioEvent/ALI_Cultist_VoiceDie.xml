@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="ALI_Cultist_VoiceDie"
+		Volume="70%"
+		VolumeShift="-20%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED VOICE EVERYONE"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="VOICE">
+		<PitchShift
+			Low="-20"
+			High="20" />
+		<Sound
+			Weight="1000">AUCulti_voiDiea</Sound>
+		<Sound
+			Weight="1000">AUCulti_voiDieb</Sound>
+		<Sound
+			Weight="1000">AUCulti_voiDiec</Sound>
+		<Sound
+			Weight="1000">AUCulti_voiDied</Sound>
+		<Sound
+			Weight="1000">AUCulti_voiDiee</Sound>
+		<Sound
+			Weight="1000">AUCulti_voiDief</Sound>
+		<Sound
+			Weight="1000">AUCulti_voiDieg</Sound>
+		<Sound
+			Weight="1000">AUCulti_voiDieh</Sound>
+		<Sound
+			Weight="1000">AUCulti_voiDiei</Sound>
+		<Sound
+			Weight="1000">AUCulti_voiDiej</Sound>
+		<Sound
+			Weight="1000">AUCulti_voiDiek</Sound>
+	</AudioEvent>
+</AssetDeclaration>

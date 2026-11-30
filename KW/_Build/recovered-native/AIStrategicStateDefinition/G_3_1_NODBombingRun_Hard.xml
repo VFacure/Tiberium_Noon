@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="G_3_1_NODBombingRun_Hard"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<IntervalHeuristic
+				IntervalTime="240s"
+				ActiveTime="30s" />
+			<ConstantHeuristic
+				Weight="1" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="SafestToAirStructureHeuristic"
+			WeightMultiplier="1"
+			TargetType="BombingAirstrike" />
+		<Tactic
+			Tactic="DefenseAvoidanceAttack"
+			TargetType="BombingAirstrike"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="1"
+				MaxUnits="1"
+				IncludeKindOf="CAN_ATTACK AIRCRAFT BOMBER_AIRCRAFT"
+				ExcludeKindOf="ASSAULT_AIRCRAFT"
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False">
+				<CreateUnits
+					MinUnits="1"
+					MaxUnits="1"
+					UnitName="NODVertigo"
+					ExperienceLevel="1" />
+			</TeamTemplate>
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

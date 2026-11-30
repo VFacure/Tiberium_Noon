@@ -1,0 +1,52 @@
+{
+ "build": "compile-112-066",
+ "passed": true,
+ "failed": [],
+ "checks": [
+  {
+   "check": "same asset count and order in the 065 and 066 streams",
+   "passed": true,
+   "detail": "(26293, 26293)"
+  },
+  {
+   "check": "exactly the three GameObjects differ",
+   "passed": true,
+   "detail": "['GameObject:GDITiberiumSilo', 'GameObject:NODTiberiumSilo', 'GameObject:AlienSporePod']"
+  },
+  {
+   "check": "the three assets keep imp, relo, references, ids and size; only value bytes changed",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "decompiled GameObject:GDITiberiumSilo: the XML differs from 065 only by 5 attribute(s): BuildCost=\"500\" -> BuildCost=\"1000\", BuildTime=\"5\" -> BuildTime=\"10\", MaxSimultaneousOfType=\"8\" -> MaxSimultaneousOfType=\"2\", MaxHealth=\"3000\" -> MaxHealth=\"6000\", DepositAmount=\"40\" -> DepositAmount=\"80\"",
+   "passed": true,
+   "detail": "{'minus': ['BuildCost=\"500\"', 'BuildTime=\"5\"', 'DepositAmount=\"40\"', 'MaxHealth=\"3000\"', 'MaxSimultaneousOfType=\"8\"'], 'plus': ['BuildCost=\"1000\"', 'BuildTime=\"10\"', 'DepositAmount=\"80\"', 'MaxHealth=\"6000\"', 'MaxSimultaneousOfType=\"2\"']}"
+  },
+  {
+   "check": "decompiled GameObject:NODTiberiumSilo: the XML differs from 065 only by 5 attribute(s): BuildCost=\"500\" -> BuildCost=\"1000\", BuildTime=\"5\" -> BuildTime=\"10\", MaxSimultaneousOfType=\"8\" -> MaxSimultaneousOfType=\"2\", MaxHealth=\"3000\" -> MaxHealth=\"6000\", DepositAmount=\"40\" -> DepositAmount=\"80\"",
+   "passed": true,
+   "detail": "{'minus': ['BuildCost=\"500\"', 'BuildTime=\"5\"', 'DepositAmount=\"40\"', 'MaxHealth=\"3000\"', 'MaxSimultaneousOfType=\"8\"'], 'plus': ['BuildCost=\"1000\"', 'BuildTime=\"10\"', 'DepositAmount=\"80\"', 'MaxHealth=\"6000\"', 'MaxSimultaneousOfType=\"2\"']}"
+  },
+  {
+   "check": "decompiled GameObject:AlienSporePod: the XML differs from 065 only by 1 attribute(s): DepositAmount=\"80\" -> DepositAmount=\"40\"",
+   "passed": true,
+   "detail": "{'minus': ['DepositAmount=\"80\"'], 'plus': ['DepositAmount=\"40\"']}"
+  },
+  {
+   "check": "data/mod.str: same keys, exactly the three income descriptions differ",
+   "passed": true,
+   "detail": "['Desc:FSC_AlienSporePodIncome', 'Desc:FSC_GDITiberiumSiloIncome', 'Desc:FSC_NODTiberiumSiloIncome']"
+  },
+  {
+   "check": "each description differs only by its number text",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "archive: only data/mod.* and data/mod_l.* entries differ from 065",
+   "passed": true,
+   "detail": ""
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <ExperienceLevelTemplate id="FSC_GenericCrawlerExperienceLevel_1" Rank="1" RequiredExperience="1" ExperienceAward="4500" ExperienceAwardOwnGuysDie="0" ModelConditionState="" LevelUpTintPreColorTime="0s" LevelUpTintPostColorTime="0s" LevelUpTintSustainColorTime="0s" LevelUpTintFrequency="0" LevelUpTintAmplitude="0" InformUpdateModule="False" SinglePlayerOnly="False" MultiPlayerOnly="False" ShowLevelUpTint="False">
+    <LevelUpTintColor r="1" g="1" b="1" a="0" />
+    <Target>FSC_GDIOffensiveCrawler</Target>
+    <Target>FSC_GDIOffensiveCrawler_Deployed</Target>
+    <Target>FSC_GDIDefensiveCrawler</Target>
+    <Target>FSC_GDIDefensiveCrawler_Deployed</Target>
+    <Target>FSC_GDISupportCrawler</Target>
+    <Target>FSC_GDISupportCrawler_StructureAircraft</Target>
+    <Target>FSC_NODOffensiveCrawler</Target>
+    <Target>FSC_NODOffensiveCrawler_Deployed</Target>
+    <Target>FSC_NODDefensiveCrawler</Target>
+    <Target>FSC_NODDefensiveCrawler_Deployed</Target>
+    <Target>FSC_NODSupportCrawler</Target>
+    <Target>FSC_NODSupportCrawler_StructureAircraft</Target>
+    <Decal Texture="Decal_S_Level1" Texture2="Decal_Struct_CO" Style="MERGE_DECAL" OpacityMin="79.99999%" OpacityMax="100%" OpacityThrobTime="1000" RotationsPerMinute="0" MaxRadius="250" MinRadius="150" MaxSelectedUnits="40" SpiralAcceleration="0" OnlyVisibleToOwningPlayer="False">
+      <Color B="0" G="0" R="0" A="0" />
+    </Decal>
+  </ExperienceLevelTemplate>
+</AssetDeclaration>

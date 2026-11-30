@@ -1,0 +1,349 @@
+{
+  "archive": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\build\\Tiberium_Noon.big",
+  "passed": true,
+  "checks": [
+    {
+      "check": "each free power template forbids exactly Upgrade_FSC_FreeCrawlerChosen",
+      "passed": true,
+      "detail": {
+        "SpecialPower_FSC_FreeGDIOffensiveCrawler": [
+          "Upgrade_FSC_FreeCrawlerChosen"
+        ],
+        "SpecialPower_FSC_FreeGDIDefensiveCrawler": [
+          "Upgrade_FSC_FreeCrawlerChosen"
+        ],
+        "SpecialPower_FSC_FreeGDISupportCrawler": [
+          "Upgrade_FSC_FreeCrawlerChosen"
+        ],
+        "SpecialPower_FSC_FreeNODOffensiveCrawler": [
+          "Upgrade_FSC_FreeCrawlerChosen"
+        ],
+        "SpecialPower_FSC_FreeNODDefensiveCrawler": [
+          "Upgrade_FSC_FreeCrawlerChosen"
+        ],
+        "SpecialPower_FSC_FreeNODSupportCrawler": [
+          "Upgrade_FSC_FreeCrawlerChosen"
+        ],
+        "SpecialPower_FSC_FreeAlienMobilePortals": [
+          "Upgrade_FSC_FreeCrawlerChosen"
+        ]
+      }
+    },
+    {
+      "check": "43 campaign maps are shipped",
+      "passed": true,
+      "detail": 43
+    },
+    {
+      "check": "every map gives each human player one free provider on its default team, and no script can disable or revoke the free powers",
+      "passed": true,
+      "detail": {}
+    }
+  ],
+  "templates": {
+    "SpecialPower_FSC_FreeGDIOffensiveCrawler": [
+      "Upgrade_FSC_FreeCrawlerChosen"
+    ],
+    "SpecialPower_FSC_FreeGDIDefensiveCrawler": [
+      "Upgrade_FSC_FreeCrawlerChosen"
+    ],
+    "SpecialPower_FSC_FreeGDISupportCrawler": [
+      "Upgrade_FSC_FreeCrawlerChosen"
+    ],
+    "SpecialPower_FSC_FreeNODOffensiveCrawler": [
+      "Upgrade_FSC_FreeCrawlerChosen"
+    ],
+    "SpecialPower_FSC_FreeNODDefensiveCrawler": [
+      "Upgrade_FSC_FreeCrawlerChosen"
+    ],
+    "SpecialPower_FSC_FreeNODSupportCrawler": [
+      "Upgrade_FSC_FreeCrawlerChosen"
+    ],
+    "SpecialPower_FSC_FreeAlienMobilePortals": [
+      "Upgrade_FSC_FreeCrawlerChosen"
+    ]
+  },
+  "maps": {
+    "map_sp_alien_1_1_london.map": {
+      "humans": [
+        "Plyr_Alien_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_alien_1_2_munich.map": {
+      "humans": [
+        "Plyr_Alien_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_alien_1_3_croatia.map": {
+      "humans": [
+        "Plyr_Alien_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_alien_1_5_italy.map": {
+      "humans": [
+        "Plyr_Alien_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_aliens_1_1_london.map": {
+      "humans": [
+        "Plyr_Alien_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_aliens_1_2_munich.map": {
+      "humans": [
+        "Plyr_Alien_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_aliens_1_3_croatia.map": {
+      "humans": [
+        "Plyr_Alien_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_aliens_1_5_italy.map": {
+      "humans": [
+        "Plyr_Alien_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_0_1_prologue.map": {
+      "humans": [
+        "GDI_a"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_1_1_pentagon.map": {
+      "humans": [
+        "Plyr_GDI_a"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_1_2_langley.map": {
+      "humans": [
+        "Plyr_Gdi_a"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_1_3_hampton.map": {
+      "humans": [
+        "Plyr_GDI_a"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_1_4_white_house.map": {
+      "humans": [
+        "Plyr_GDI_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_2_1_weapons_factory.map": {
+      "humans": [
+        "Player_GDI"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_2_2_nod_port.map": {
+      "humans": [
+        "PlyrGDI_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_2_4_nuke_facility.map": {
+      "humans": [
+        "Plyrfactiongdi"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_3_1_albania.map": {
+      "humans": [
+        "PlyrGDI_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_3_3_croatia.map": {
+      "humans": [
+        "PlyrGDI_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_3_4_sarajevo.map": {
+      "humans": [
+        "PlyrGDI_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_4_1_munich_outskirts.map": {
+      "humans": [
+        "PlyrGDI_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_4_2_stuttgart.map": {
+      "humans": [
+        "PlyrGDI_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_4_3_cologne.map": {
+      "humans": [
+        "PlyrGDI_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_4_4_berne.map": {
+      "humans": [
+        "PlyrGDI_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_5_1_tower.map": {
+      "humans": [
+        "PlyrGDI_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_gdi_5_2_relay_node.map": {
+      "humans": [
+        "PlyrGDI_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_0_1_prologue.map": {
+      "humans": [
+        "Nod_a"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_1_1_white_house.map": {
+      "humans": [
+        "Plyr_NOD_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_1_2_andrews_afb.map": {
+      "humans": [
+        "NOD_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_1_3_hampton.map": {
+      "humans": [
+        "Plyr_Nod_a"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_1_4_dccity.map": {
+      "humans": [
+        "Plyr_N_a"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_2_1_brazilianjungle.map": {
+      "humans": [
+        "Nod_a"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_2_3_coastal_brazil.map": {
+      "humans": [
+        "Nod_a"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_3_1_slovenia.map": {
+      "humans": [
+        "PlyrNOD_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_3_2_sarajevo.map": {
+      "humans": [
+        "PlyrNOD_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_4_1_broken_hill.map": {
+      "humans": [
+        "PlyrNOD_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_4_2_sydney_west.map": {
+      "humans": [
+        "NOD_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_4_4_sydney_interior.map": {
+      "humans": [
+        "NOD_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_4_5_ayers_rock.map": {
+      "humans": [
+        "NOD_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_5_1_nuke_recovery.map": {
+      "humans": [
+        "Plyrfactionnod"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_5_2_mapkey.map": {
+      "humans": [
+        "Plyr_Nod_a"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_5_4_operation_stiletto.map": {
+      "humans": [
+        "PlyrNOD_A"
+      ],
+      "providers": 1
+    },
+    "map_sp_nod_5_5_the_tower.map": {
+      "humans": [
+        "Plyr_N_a"
+      ],
+      "providers": 1
+    },
+    "map_sp_tutorial_pc.map": {
+      "humans": [
+        "PlyrGDI_Blue"
+      ],
+      "providers": 1
+    }
+  },
+  "blocker_handovers_to_the_human": {
+    "map_sp_gdi_1_1_pentagon.map": [
+      "G_A_Act I/G_a_ACTI_Pentagon Transfer: PLAYER_TRANSFER_OWNERSHIP_PLAYER ['Plyr_GDI_b', 'Plyr_GDI_a']"
+    ],
+    "map_sp_gdi_1_2_langley.map": [
+      "G_a_ACTI/G_A_ACTI_rest of base: PLAYER_TRANSFER_OWNERSHIP_PLAYER ['Plyr_GDI_c', 'Plyr_Gdi_a']"
+    ],
+    "map_sp_nod_3_2_sarajevo.map": [
+      "NA1 - Transfer Control Scripts/NB1 - Transfer Control of PlyrNOD_C to PlyrNOD_A: PLAYER_TRANSFER_OWNERSHIP_PLAYER ['PlyrNOD_C', 'PlyrNOD_A']",
+      "NA1 - Transfer Control Scripts/NB1 - Transfer Control of PlyrNOD_C to PlyrNOD_A: TEAM_TRANSFER_TO_PLAYER ['PlyrNOD_C/teamPlyrNOD_C', 'PlyrNOD_A']",
+      "NA1 - Transfer Control Scripts/NB1 - Transfer Control of PlyrNOD_B to PlyrNOD_A: PLAYER_TRANSFER_OWNERSHIP_PLAYER ['PlyrNOD_B', 'PlyrNOD_A']",
+      "NA1 - Transfer Control Scripts/NB1 - Transfer Control of PlyrNOD_B to PlyrNOD_A: TEAM_TRANSFER_TO_PLAYER ['PlyrNOD_B/teamPlyrNOD_B', 'PlyrNOD_A']"
+    ],
+    "map_sp_nod_4_5_ayers_rock.map": [
+      "_Objectives/Objective 1 - Southern Base/_Objective 1 - Transfer: PLAYER_TRANSFER_OWNERSHIP_PLAYER ['NOD_D', 'NOD_A']",
+      "_Objectives/Objective 2 - Northern Base/_Objective 2 - Transfer: PLAYER_TRANSFER_OWNERSHIP_PLAYER ['NOD_C', 'NOD_A']",
+      "_Objectives/Objective 2 - Northern Base/_Objective 2 - Transfer: PLAYER_TRANSFER_OWNERSHIP_PLAYER ['NOD_E', 'NOD_A']",
+      "_Objectives/Objective 2 - Northern Base/_Objective 2 - Transfer: PLAYER_TRANSFER_OWNERSHIP_PLAYER ['NOD_F', 'NOD_A']",
+      "_Objectives/Objective 2 - Northern Base/_Objective 2 - Transfer: TEAM_TRANSFER_TO_PLAYER ['NOD_C/teamNOD_C', 'NOD_A']",
+      "_Objectives/Objective 2 - Northern Base/_Objective 2 - Transfer: TEAM_TRANSFER_TO_PLAYER ['NOD_E/teamNOD_E', 'NOD_A']",
+      "_Objectives/Objective 2 - Northern Base/_Objective 2 - Transfer: TEAM_TRANSFER_TO_PLAYER ['NOD_F/teamNOD_F', 'NOD_A']"
+    ]
+  }
+}

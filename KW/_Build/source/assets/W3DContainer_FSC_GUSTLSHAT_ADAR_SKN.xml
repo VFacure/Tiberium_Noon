@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_GUSTLSHAT_ADAR_SKN" Hierarchy="GUSTLSHAT_SKL">
+    <SubObject BoneIndex="0" SubObjectID="SHATTERER_BODY">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUSTLSHAT_ADAR_SKN.SHATTERER_BODY</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="STEELSHATTERER_CANNON1">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUSTLSHAT_ADAR_SKN.STEELSHATTERER_CANNON1</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_GUSTLSHAT_ADAR_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

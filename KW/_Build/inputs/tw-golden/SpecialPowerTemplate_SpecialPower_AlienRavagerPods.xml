@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_AlienRavagerPods" TargetType="LOCATION" Flags="NEEDS_OBJECT_FILTER NO_FORBIDDEN_OBJECTS PATHABLE_ONLY NOT_CLIFF_CELL SHARED_SYNC IS_PLAYER_POWER" ReloadTime="120s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="60" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="IN_STASIS" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="60" EvaEventToPlayWhenSelectingTarget="SelectLocation" RestrictionType="UNRESTRICTED" Money="-2700" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="True">
+    <ObjectFilter Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="">
+      <IncludeThing>TiberiumCrystal</IncludeThing>
+      <IncludeThing>TiberiumCrystalBlue</IncludeThing>
+      <IncludeThing>TiberiumCrystalRed</IncludeThing>
+    </ObjectFilter>
+    <ForbiddenObjectFilter Rule="ANY" Relationship="ENEMIES" Alignment="NONE" Include="STRUCTURE VEHICLE" Exclude="" />
+  </SpecialPowerTemplate>
+</AssetDeclaration>

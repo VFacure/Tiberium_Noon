@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <AIStrategicStateDefinition id="FSC_NODBasilisk" UnitUpgradeMultiplier="0">
+    <Heuristic>
+      <PathToTargetHeuristic PathExists="True" />
+      <LateGameHeuristic />
+      <SiegeThresholdHeuristic Threshold="2" SiegeMode="True" />
+    </Heuristic>
+    <TargetHeuristic TargetHeuristic="SafestToGroundStructureHeuristic" WeightMultiplier="1" TargetType="SpreadTarget" />
+    <Tactic Tactic="DefenseAvoidanceAttack" TargetType="SpreadTarget" Difficulty="EASY MEDIUM HARD BRUTAL">
+      <TeamTemplate MinUnits="2" MaxUnits="3" IncludeKindOf="CAN_ATTACK AIRCRAFT" ExcludeKindOf="" AlwaysRecruit="False" AlwaysRelease="False" AutoReinforce="False">
+        <CreateUnits MinUnits="1" MaxUnits="1" UnitName="FSC_NODBasilisk" ExperienceLevel="1" />
+        <CreateUnits MinUnits="1" MaxUnits="1" UnitName="FSC_NODBasilisk" ExperienceLevel="1" />
+        <CreateUnits MinUnits="1" MaxUnits="1" UnitName="FSC_NODBasilisk" ExperienceLevel="1" />
+      </TeamTemplate>
+    </Tactic>
+  </AIStrategicStateDefinition>
+</AssetDeclaration>

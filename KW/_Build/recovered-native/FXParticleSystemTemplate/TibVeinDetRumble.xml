@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXParticleSystemTemplate
+		id="TibVeinDetRumble"
+		Priority="ALWAYS_RENDER"
+		Shader="ALPHA"
+		Type="GPU_PARTICLE"
+		ParticleTexture="FX_Debris01"
+		Drawable=""
+		SlaveSystem=""
+		PerParticleAttachedSystem=""
+		SystemLifetime="60"
+		SortLevel="0"
+		EmitterSound=""
+		IsOneShot="False"
+		IsGroundAligned="True"
+		IsEmitAboveGroundOnly="False"
+		IsParticleUpTowardsEmitter="True"
+		UseMaximumHeight="False">
+		<SlavePosOffset
+			x="0"
+			y="0"
+			z="0" />
+		<Lifetime
+			Type="UNIFORM"
+			Low="75"
+			High="75" />
+		<Size
+			Type="UNIFORM"
+			Low="0"
+			High="80" />
+		<StartSizeRate
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<BurstDelay
+			Type="UNIFORM"
+			Low="2"
+			High="3" />
+		<BurstCount
+			Type="UNIFORM"
+			Low="2"
+			High="5" />
+		<InitialDelay
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<Alphas>
+			<Alpha
+				Type="UNIFORM"
+				Low="1"
+				High="1"
+				RelativeAge="14%"
+				Frame="2" />
+			<Alpha
+				Type="UNIFORM"
+				Low="1"
+				High="1"
+				RelativeAge="19%"
+				Frame="3" />
+			<Alpha
+				Type="UNIFORM"
+				Low="0"
+				High="0"
+				RelativeAge="100%"
+				Frame="4" />
+		</Alphas>
+		<Colors
+			HouseColorSaturation="1"
+			UseHouseColor="False">
+			<Color
+				RelativeAge="0%"
+				Frame="1">
+				<Color
+					r="0.819608"
+					g="0.780392"
+					b="0.729412" />
+			</Color>
+			<Color
+				RelativeAge="15%"
+				Frame="2">
+				<Color
+					r="0.819608"
+					g="0.780392"
+					b="0.729412" />
+			</Color>
+			<Color
+				RelativeAge="100%"
+				Frame="3">
+				<Color
+					r="0.819608"
+					g="0.780392"
+					b="0.729412" />
+			</Color>
+			<ColorScale
+				Type="CONSTANT"
+				Low="0"
+				High="0" />
+		</Colors>
+		<Physics>
+			<Default
+				Gravity="0"
+				Swirly="True"
+				ParticlesAttachToBone="False">
+				<VelocityDamping
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+				<DriftVelocity
+					x="0.01"
+					y="0.01"
+					z="-0.01" />
+			</Default>
+		</Physics>
+		<Draw>
+			<Gpu
+				Shader="GPUParticleLit.fx"
+				FramesPerRow="1"
+				TotalFrames="1"
+				DetailTexture=""
+				SpeedMultiplier="1"
+				GeometryType="CENTERED_QUAD"
+				SortParticles="False" />
+		</Draw>
+		<Volume>
+			<Cylinder
+				IsHollow="False"
+				Radius="0"
+				RadiusRate="3"
+				Length="0">
+				<Offset
+					x="0"
+					y="0"
+					z="-5" />
+			</Cylinder>
+		</Volume>
+		<Velocity>
+			<Outward>
+				<Speed
+					Type="UNIFORM"
+					Low="0"
+					High="0.01" />
+				<OtherSpeed
+					Type="UNIFORM"
+					Low="0"
+					High="0.01" />
+			</Outward>
+		</Velocity>
+		<Event />
+		<Update>
+			<Default
+				Rotation="ROTATE_Z">
+				<SizeRate
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<SizeRateDamping
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+				<AngleZ
+					Type="UNIFORM"
+					Low="-3"
+					High="10" />
+				<AngularRateZ
+					Type="UNIFORM"
+					Low="-0.006"
+					High="0.006" />
+				<AngularDamping
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+				<AngleXY
+					Type="UNIFORM"
+					Low="1"
+					High="180" />
+				<AngularRateXY
+					Type="UNIFORM"
+					Low="1"
+					High="5" />
+				<AngularDampingXY
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

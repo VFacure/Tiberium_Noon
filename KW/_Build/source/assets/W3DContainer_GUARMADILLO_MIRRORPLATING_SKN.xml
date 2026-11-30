@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_GUARMADILLO_MIRRORPLATING_SKN" Hierarchy="GUARMADILLO_SKL">
+    <SubObject BoneIndex="12" SubObjectID="LASER">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUARMADILLO_SKN.LASER</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="11" SubObjectID="FX_WEAPON_03">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUARMADILLO_SKN.FX_WEAPON</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="10" SubObjectID="FX_WEAPON_02">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUARMADILLO_SKN.FX_WEAPON</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="9" SubObjectID="FX_WEAPON_01">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUARMADILLO_SKN.FX_WEAPON</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="TREADSSTOP">
+      <RenderObject>
+        <Mesh>W3DMesh:GUARMADILLO_SKN.TREADSSTOP</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="TREADSMOVE">
+      <RenderObject>
+        <Mesh>W3DMesh:GUARMADILLO_SKN.TREADSMOVE</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="TREADSBACK">
+      <RenderObject>
+        <Mesh>W3DMesh:GUARMADILLO_SKN.TREADSBACK</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="GUARMADILLO">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUARMADILLO_MIRRORPLATING_SKN.GUARMADILLO</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:GUARMADILLO_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

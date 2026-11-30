@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="GDI_MobileEMP_VoiceMove"
+		Volume="110%"
+		VolumeShift="0%"
+		PerFileVolumeShift="0%"
+		MinVolume="105%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="HIGH"
+		Type="WORLD VOICE PLAYER"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="VOICE">
+		<PitchShift
+			Low="-1"
+			High="1" />
+		<Sound
+			Weight="1000">GUMobileEMP_voiMovea</Sound>
+		<Sound
+			Weight="1000">GUMobileEMP_voiMoveb</Sound>
+		<Sound
+			Weight="1000">GUMobileEMP_voiMovec</Sound>
+		<Sound
+			Weight="1000">GUMobileEMP_voiMoved</Sound>
+		<Sound
+			Weight="1000">GUMobileEMP_voiMovee</Sound>
+		<Sound
+			Weight="1000">GUMobileEMP_voiMovef</Sound>
+		<Sound
+			Weight="1000">GUMobileEMP_voiMoveg</Sound>
+		<Sound
+			Weight="1000">GUMobileEMP_voiMoveh</Sound>
+		<Sound
+			Weight="1000">GUMobileEMP_voiMovei</Sound>
+		<Sound
+			Weight="1000">GUMobileEMP_voiMovej</Sound>
+		<Sound
+			Weight="1000">GUMobileEMP_voiMovek</Sound>
+	</AudioEvent>
+</AssetDeclaration>

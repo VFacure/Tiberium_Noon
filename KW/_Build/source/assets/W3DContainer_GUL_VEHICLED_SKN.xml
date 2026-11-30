@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_GUL_VEHICLED_SKN" Hierarchy="FSC_GUL_VEHICLED_SKL">
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_GUL_VEHICLED_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="GUL_VEHICLED_UPG">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUL_VEHICLED_SKN.GUL_VEHICLED_UPG</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="TREADSBACK">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUL_VEHICLED_SKN.TREADSBACK</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="GUL_VEHICLED">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUL_VEHICLED_SKN.GUL_VEHICLED</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="TREADSMOVE">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUL_VEHICLED_SKN.TREADSMOVE</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="TREADSSTOP">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUL_VEHICLED_SKN.TREADSSTOP</Mesh>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

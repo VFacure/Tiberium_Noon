@@ -1,0 +1,28 @@
+{
+  "build": "compile-112-069",
+  "task": "B-09",
+  "method": "incremental merge into the shipped 068 stream (new vs control compile, control equal to shipped); the two changed assets replace their shipped copies; alias regenerated; text and scripts unchanged",
+  "changed_assets": [
+    "GameObject:FSC_GDIZoneEnforcer",
+    "GameObject:FSC_GDIZoneLancer"
+  ],
+  "assets_total": 26292,
+  "untouched_assets_byte_identical": 26290,
+  "alias_assets": 26292,
+  "archive": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\ai-candidates\\compile-112-069.big",
+  "bytes": 2044407547,
+  "sha256": "f9b9fd40cdcc7cbce6132d7180fba416625e0bd4e274691549488788957b2eff",
+  "entries": 2566,
+  "entries_changed": [
+    "data/mod.bin",
+    "data/mod.imp",
+    "data/mod.manifest",
+    "data/mod.relo",
+    "data/mod_l.manifest"
+  ],
+  "other_entries_byte_identical": 2561,
+  "previous_build": "compile-112-068",
+  "previous_sha256": "14d1edfdf64dccb16a656eb6be13b682702dc3628fab4cc87f0d0e157de55b3c",
+  "created_at": "2026-11-20T00:50:10.536705-03:00",
+  "passed": true
+}

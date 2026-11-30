@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_UseEradicatorBlinkPack" TargetType="LOCATION" Flags="NO_FORBIDDEN_OBJECTS PATHABLE_ONLY NOT_CLIFF_CELL FOGGED_SHROUDED_CELLS_OK" ReloadTime="60s" InitiateSound="ALI_Eradicator_TeleportEradicatorMS" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="16" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="750" ForbiddenObjectRange="16" NameOfVoiceNameToUseAsInitiateIntendToDoVoice="AF16ECF6" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="False">
+    <ObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <ForbiddenObjectFilter Rule="ANY" Relationship="" Alignment="NONE" Include="STRUCTURE VEHICLE CRUSHABLE_OBSTACLE" Exclude="" />
+    <GameDependency RequiredModelConditionsAny="" ForbiddenModelConditions="" RequiredObjectStatusAny="">
+      <NeededUpgrade>Upgrade_AlienShockTrooperBlinkPack</NeededUpgrade>
+    </GameDependency>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

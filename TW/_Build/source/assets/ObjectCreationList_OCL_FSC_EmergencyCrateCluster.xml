@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <ObjectCreationList id="OCL_FSC_EmergencyCrateCluster">
+    <CreateObject Count="1" Disposition="ON_GROUND_ALIGNED" Options="IGNORE_COMMANDPOINT_LIMIT">
+      <Offset x="-75" y="-45" z="0" />
+      <CreateObject>FSC_SupplyRequisitionCrate</CreateObject>
+    </CreateObject>
+    <CreateObject Count="1" Disposition="ON_GROUND_ALIGNED" Options="IGNORE_COMMANDPOINT_LIMIT">
+      <Offset x="0" y="-45" z="0" />
+      <CreateObject>FSC_SupplyRequisitionCrate</CreateObject>
+    </CreateObject>
+    <CreateObject Count="1" Disposition="ON_GROUND_ALIGNED" Options="IGNORE_COMMANDPOINT_LIMIT">
+      <Offset x="75" y="-45" z="0" />
+      <CreateObject>FSC_SupplyRequisitionCrate</CreateObject>
+    </CreateObject>
+    <CreateObject Count="1" Disposition="ON_GROUND_ALIGNED" Options="IGNORE_COMMANDPOINT_LIMIT">
+      <Offset x="-75" y="45" z="0" />
+      <CreateObject>FSC_SupplyRequisitionCrate</CreateObject>
+    </CreateObject>
+    <CreateObject Count="1" Disposition="ON_GROUND_ALIGNED" Options="IGNORE_COMMANDPOINT_LIMIT">
+      <Offset x="0" y="45" z="0" />
+      <CreateObject>FSC_SupplyRequisitionCrate</CreateObject>
+    </CreateObject>
+    <CreateObject Count="1" Disposition="ON_GROUND_ALIGNED" Options="IGNORE_COMMANDPOINT_LIMIT">
+      <Offset x="75" y="45" z="0" />
+      <CreateObject>FSC_SupplyRequisitionCrate</CreateObject>
+    </CreateObject>
+  </ObjectCreationList>
+</AssetDeclaration>

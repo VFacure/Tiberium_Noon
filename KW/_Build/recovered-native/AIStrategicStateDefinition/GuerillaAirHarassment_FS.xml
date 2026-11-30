@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="GuerillaAirHarassment_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<ConstantHeuristic
+				Weight="1" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="SafestToAirUnitHeuristic"
+			WeightMultiplier="1"
+			TargetType="AssaultAirstrike" />
+		<TargetHeuristic
+			TargetHeuristic="SafestToAirPowerPlantHeuristic"
+			WeightMultiplier="1"
+			TargetType="AssaultAirstrike" />
+		<Tactic
+			Tactic="DefenseAvoidanceAttack"
+			TargetType="AssaultAirstrike"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="6"
+				IncludeKindOf="CAN_ATTACK AIRCRAFT"
+				ExcludeKindOf=""
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

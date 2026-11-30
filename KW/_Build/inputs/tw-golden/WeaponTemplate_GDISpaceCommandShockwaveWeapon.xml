@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <WeaponTemplate id="GDISpaceCommandShockwaveWeapon" Name="GDISpaceCommandShockwaveWeapon" AttackRange="50000" MinimumAttackRange="0" RangeBonusMinHeight="0" RangeBonus="0" RangeBonusPerFoot="0" RequestAssistRange="0" AcceptableAimDelta="0d" AimDirection="0d" ScatterRadius="0" ScatterLength="0" ScatterTargetScalar="0" WeaponSpeed="99999" MinWeaponSpeed="99999" MaxWeaponSpeed="99999" IdleAfterFiringDelaySeconds="-1s" HoldAfterFiringDelaySeconds="0s" WeaponRecoil="0d" MinTargetPitch="-180d" MaxTargetPitch="180d" FireFX="" FireVeteranFX="" FireFlankFX="" PreAttackFX="" ClipSize="0" ContinuousFireOne="99999" ContinuousFireTwo="99999" ContinuousFireCoastSeconds="0s" AutoReloadWhenIdleSeconds="0s" ShotsPerBarrel="0" RequiredFiringObjectStatus="" ForbiddenFiringObjectStatus="" ContinueAttackRange="0" SuspendFXDelaySeconds="0s" HitPercentage="100%" HitPassengerPercentage="100%" HealthProportionalResolution="0" MaxAttackPassengers="0" RestrictedHeightRange="0" Flags="NONE" PreAttackType="PER_SHOT" ReAcquireDetailType="PER_SHOT" AutoReloadsClip="AUTO" SingleAmmoReloadedNotFullSound="" ClipReloadedSound="" RadiusDamageAffects="ALLIES ENEMIES NEUTRALS" ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS" AntiMask="ANTI_GROUND" ProjectileStreamName="" ScatterIndependently="False" DisableScatterForTargetsOnWall="False" ScaleWeaponSpeed="False" CanBeDodged="False" HoldDuringReload="False" CanFireWhileMoving="False" CanFireWhileCharging="False" FiringLoopSoundContinuesDuringReload="True" DamageDealtAtSelfPosition="False" CheckStatusFlagsInRangeChecks="True" ProjectileSelf="False" MeleeWeapon="False" ChaseWeapon="False" LeechRangeWeapon="False" HitStoredTarget="False" CapableOfFollowingWaypoints="False" ShowsAmmoPips="False" AllowAttackGarrisonedBldgs="False" PlayFXWhenStealthed="False" IgnoreLinearFirstTarget="False" ForceDisplayPercentReady="False" IsAimingWeapon="False" NoVictimNeeded="False" RotatingTurret="False" PassengerProportionalAttack="False" FinishAttackOnceStarted="True" CannotTargetCastleVictims="False" RequireFollowThru="False" ShareTimers="False" ShouldPlayUnderAttackEvaEvent="True" InstantLoadClipOnActivate="False" LockWhenUsing="False" BombardType="False" UseInnateAttributes="False" StopFiringOnCanBeInvisible="False" ContactWeapon="False">
+    <Nuggets>
+      <DamageNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="" Damage="400" DamageTaperOff="-1" Radius="50" MinRadius="0" DamageArc="360d" DamageMaxHeight="-1" DamageMaxHeightAboveTerrain="-1" FlankingBonus="0" FlankedScalar="1" DelayTimeSeconds="0s" DamageType="GRENADE" DeathType="EXPLODED" DamageFXType="ALIEN_PLASMADISK" DamageSubType="NORMAL" DrainLifeMultiplier="1" DamageSpeed="0" VictimShroudRevealer="" DamageArcInverted="False" AcceptDamageAdd="True" OnlyKillOwnerWhenTriggered="False" DrainLife="False" CylinderAOE="False">
+        <DamageScalarDetails Scalar="25%">
+          <Filter Rule="NONE" Relationship="" Alignment="NONE" Include="STRUCTURE" Exclude="" />
+        </DamageScalarDetails>
+        <DamageScalarDetails Scalar="85%">
+          <Filter Rule="ANY" Relationship="" Alignment="NONE" Include="AIRCRAFT VEHICLE" Exclude="" />
+        </DamageScalarDetails>
+      </DamageNugget>
+      <ParalyzeNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="AIRBORNE_TARGET IN_STASIS" ForbiddenTargetModelCondition="TAKING_OFF LANDING" Radius="50" EffectArc="360d" DurationSeconds="10s" ParalyzeType="EMP" RemoveParalyzeType="NONE" ParalyzeFX="FX_EMPEE">
+        <SpecialObjectFilter Rule="ALL" Relationship="" Alignment="NONE" Include="" Exclude="INFANTRY UNATTACKABLE TIBERIUM_FIELD CIVILIAN_BUILDING TIBERIUM" />
+      </ParalyzeNugget>
+      <ParalyzeNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="IN_STASIS" ForbiddenTargetModelCondition="" Radius="50" EffectArc="360d" DurationSeconds="10s" ParalyzeType="EMP" RemoveParalyzeType="NONE" ParalyzeFX="FX_EMPEE_Sm">
+        <SpecialObjectFilter Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="">
+          <IncludeThing>NODCyborgInfantry</IncludeThing>
+          <IncludeThing>NODCyborgInfantrySquad</IncludeThing>
+          <IncludeThing>NODPummeler</IncludeThing>
+          <IncludeThing>NODPummelerSquad</IncludeThing>
+          <IncludeThing>NODPummelerSquad_Veteran</IncludeThing>
+          <IncludeThing>NODReaper</IncludeThing>
+          <IncludeThing>NODCyborgCommando</IncludeThing>
+          <IncludeThing>NODDecimator</IncludeThing>
+          <IncludeThing>NODDecimatorSquad</IncludeThing>
+          <IncludeThing>NODObliterator</IncludeThing>
+        </SpecialObjectFilter>
+      </ParalyzeNugget>
+      <AttributeModifierNugget PartitionFilterTestType="CIRCLE" ForbiddenTargetObjectStatus="AIRBORNE_TARGET IN_STASIS" ForbiddenTargetModelCondition="USER_19 TAKING_OFF LANDING" AttributeModifierName="AttributeModifier_PreventCrush" AttributeModifierOwnerName="" DamageFXType="GDI_CANNON" Radius="50" DamageArc="360d" AntiCategories="" AntiFX="">
+        <SpecialObjectFilter Rule="ALL" Relationship="" Alignment="NONE" Include="" Exclude="INFANTRY AIRCRAFT UNATTACKABLE TIBERIUM_FIELD CIVILIAN_BUILDING TIBERIUM" />
+      </AttributeModifierNugget>
+    </Nuggets>
+  </WeaponTemplate>
+</AssetDeclaration>

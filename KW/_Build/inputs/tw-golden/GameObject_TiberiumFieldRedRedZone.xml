@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <GameObject id="TiberiumFieldRedRedZone" KindOf="IMMOBILE CAN_CAST_REFLECTIONS STRUCTURE UNATTACKABLE CAN_SEE_THROUGH_STRUCTURE TIBERIUM_FIELD NOT_AUTOACQUIRABLE" RadarPriority="INVALID" BuildCompletion="INVALID" FenceWidth="0" FenceXOffset="0" RemoveTerrainRadius="0" EmotionRange="0" PlacementViewAngle="0d" BuildFadeInOnCreateTimeSeconds="0s" FactoryExitWidth="0" FactoryExtraBibWidth="0" Side="Neutral" EditorName="TiberiumFieldRedRedZone" EditorSorting="MISC_NATURAL" BountyValue="0" BuildTime="0" BuildFadeInOnCreateTime="0" EnergyProduction="0" EnergyBonus="0" CommandSet="" SelectPortrait="" ButtonImage="" VoicePriority="0" MinZIncreaseForVoiceMoveToHigherGround="-1" CrowdResponse="" CampnessValue="0" CampnessValueRadius="600" Scale="1" HealthBoxScale="1.5" HealthBoxHeightOffset="10" OcclusionDelay="0" LiveCameraPitch="0" FormationWidth="1" FormationDepth="1" InstanceScaleFuzziness="0" ThreatRadius="-1" RamPower="0" RamZMult="1" ShockwaveResistance="0" CommandPoints="0" CommandPointBonus="0" VoiceAttackChargeTimeout="0" MaxDistanceForEngaged="0" EngagedStateTimeout="0" ThreatLevel="1" SlopeLimitIndex="0" PathfindDiameter="-1" SupplyOverride="0" DisplayMeleeDamage="-1" DisplayRangedDamage="-1" HeroSortOrder="2147483647" FiringArc="360" CamouflageDetectionMultiplier="1" SelectionPriority="2147483647" ProductionQueueType="INVALID" BuildPlacementTypeFlag="INVALID" BuildOnRequiredObjectKindOf="" UnitCategory="NONE" WeaponCategory="NONE" HasFiredRecentlyTime="2s" UnitTypeIcon="" ReinvisibilityDelay="4s" BuildCost="0" RefundValue="0" ThreatValue="0" MaxSimultaneousOfType="0" TransportSlotCount="0" IsTrainable="True" IsForbidden="False" IsPrerequisite="False" IsGrabbable="False" IsHarvestable="False" StructureRubbleHeight="0" ForceLuaRegistration="False" ShowHealthInSelectionDecal="False" KeepSelectableWhenDead="False" IsAutoBuilt="False" CanPathThroughGates="True" ShouldClearShotsOnIdle="False" BuildInProximityToSamePlayerStucture="True">
+    <DisplayName>Red_Tiberium_Field_Red_Zone</DisplayName>
+    <ArmorSet Armor="NoArmor" DamageFX="" Conditions="" />
+    <Draws>
+      <ScriptedModelDraw id="50DF2C46" InitialRecoilSpeed="2" MaxRecoilDistance="3" RecoilDamping="0.4" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="False" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="REDTIBFIELDRDZ01" ExtraMesh="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TibTreeAuraRedRedZone" PersistID="0" id="TibTreeAura" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="TibTreeAuraLightningRedZoneRed" PersistID="0" id="TibTreeAuraLightning" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+      </ScriptedModelDraw>
+    </Draws>
+    <Behaviors>
+      <TiberiumField id="D32798E8" DamageUpdateFrequencySeconds="0.67s" HealUpdateFrequencySeconds="0.6s" Radius="200" DamageRadiusAdd="20" HealRadiusAdd="20" FieldResolution="40" MaxFieldMoney="35000" StartingFieldMoney="10000" ThingToSpawn="TiberiumCrystalRed" SpawnOffset="15" ClusterScaleFactor="1" ClusterPowerFactor="1" CrystalGrowthRate="30" LifetimeFieldMoney="0" KillWhenEmptyAndFinishedSpawning="False" AllowStartingFieldCrystalsToGrow="False">
+        <DamageFilter Rule="ANY" Relationship="" Alignment="NONE" Include="INFANTRY VEHICLE" Exclude="HORDE">
+          <ExcludeThing>Viceroid</ExcludeThing>
+          <ExcludeThing>MutantFiend</ExcludeThing>
+          <ExcludeThing>MutantFiendTamed</ExcludeThing>
+          <ExcludeThing>MutantFiendBlue</ExcludeThing>
+          <ExcludeThing>MutantFiendRed</ExcludeThing>
+          <ExcludeThing>MutantMarauder</ExcludeThing>
+          <ExcludeThing>MutantSalvager</ExcludeThing>
+          <ExcludeThing>MutantSkirmisher</ExcludeThing>
+          <ExcludeThing>MutantViceroid</ExcludeThing>
+          <ExcludeThing>MutantGhostStalker</ExcludeThing>
+          <ExcludeThing>GDIZoneTrooper</ExcludeThing>
+          <ExcludeThing>GDIZoneRaider</ExcludeThing>
+          <ExcludeThing>GDICommando</ExcludeThing>
+          <ExcludeThing>GDIZoneDefender</ExcludeThing>
+          <ExcludeThing>GDICommando_EA</ExcludeThing>
+          <ExcludeThing>NODCyborgInfantry</ExcludeThing>
+          <ExcludeThing>NODTiberiumTrooper</ExcludeThing>
+          <ExcludeThing>NODPummeler</ExcludeThing>
+          <ExcludeThing>NODReaper</ExcludeThing>
+          <ExcludeThing>NODCyborgCommando</ExcludeThing>
+          <ExcludeThing>NODDecimator</ExcludeThing>
+          <ExcludeThing>NODObliterator</ExcludeThing>
+          <ExcludeThing>AlienBuzzers</ExcludeThing>
+          <ExcludeThing>AlienBuzzers_Slaved</ExcludeThing>
+          <ExcludeThing>AlienRazorDrones</ExcludeThing>
+          <ExcludeThing>AlienAssimilator</ExcludeThing>
+          <ExcludeThing>AlienShockTrooper</ExcludeThing>
+          <ExcludeThing>AlienMastermind</ExcludeThing>
+          <ExcludeThing>AlienHunter</ExcludeThing>
+          <ExcludeThing>AlienHiveStalker</ExcludeThing>
+          <ExcludeThing>AlienCultist</ExcludeThing>
+          <ExcludeThing>AlienGroundShaker</ExcludeThing>
+        </DamageFilter>
+        <HealFilter Rule="NONE" Relationship="" Alignment="NONE" Include="HEALED_BY_TIBERIUM" Exclude="" />
+      </TiberiumField>
+      <PassiveAreaEffectBehavior id="6E37141F" EffectRadius="125" MaxBeneficiaries="0" HealingPercentPerSecond="4%" HealingPointsPerSecond="0" SurveyDelayFrames="15" UpgradeRequired="" AntiCategoryMask="" AntiFX="" HealFX="FX_Tiberium_Heal_Vehicle_Red" NonStackable="False" AffectAttached="False" AffectWoundedOnly="False" AffectUnderAttack="False">
+        <AllowFilter Rule="NONE" Relationship="" Alignment="NONE" Include="VEHICLE HEALED_BY_TIBERIUM" Exclude="HUGE_VEHICLE">
+          <ExcludeThing>AlienHarvester</ExcludeThing>
+          <ExcludeThing>AlienAnnihilatorTripod</ExcludeThing>
+        </AllowFilter>
+      </PassiveAreaEffectBehavior>
+      <PassiveAreaEffectBehavior id="DE56ADFE" EffectRadius="125" MaxBeneficiaries="0" HealingPercentPerSecond="4%" HealingPointsPerSecond="0" SurveyDelayFrames="15" UpgradeRequired="" AntiCategoryMask="" AntiFX="" HealFX="FX_Tiberium_Heal_Harvester_Red" NonStackable="False" AffectAttached="False" AffectWoundedOnly="False" AffectUnderAttack="False">
+        <AllowFilter Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="">
+          <IncludeThing>AlienHarvester</IncludeThing>
+        </AllowFilter>
+      </PassiveAreaEffectBehavior>
+      <PassiveAreaEffectBehavior id="3BC97C50" EffectRadius="125" MaxBeneficiaries="0" HealingPercentPerSecond="4%" HealingPointsPerSecond="0" SurveyDelayFrames="15" UpgradeRequired="" AntiCategoryMask="" AntiFX="" HealFX="FX_Tiberium_Heal_Tripod_Red" NonStackable="False" AffectAttached="False" AffectWoundedOnly="False" AffectUnderAttack="False">
+        <AllowFilter Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="">
+          <IncludeThing>AlienAnnihilatorTripod</IncludeThing>
+        </AllowFilter>
+      </PassiveAreaEffectBehavior>
+      <PassiveAreaEffectBehavior id="B812BC3F" EffectRadius="125" MaxBeneficiaries="0" HealingPercentPerSecond="4%" HealingPointsPerSecond="0" SurveyDelayFrames="15" UpgradeRequired="" AntiCategoryMask="" AntiFX="" HealFX="FX_Tiberium_Heal_Epic_Vehicle_Red" NonStackable="False" AffectAttached="False" AffectWoundedOnly="False" AffectUnderAttack="False">
+        <AllowFilter Rule="NONE" Relationship="" Alignment="NONE" Include="HUGE_VEHICLE VEHICLE HEALED_BY_TIBERIUM" Exclude="" />
+      </PassiveAreaEffectBehavior>
+      <PassiveAreaEffectBehavior id="C74FB94E" EffectRadius="125" MaxBeneficiaries="0" HealingPercentPerSecond="4%" HealingPointsPerSecond="0" SurveyDelayFrames="15" UpgradeRequired="" AntiCategoryMask="" AntiFX="" HealFX="" NonStackable="False" AffectAttached="False" AffectWoundedOnly="False" AffectUnderAttack="False">
+        <AllowFilter Rule="NONE" Relationship="" Alignment="NONE" Include="STRUCTURE HEALED_BY_TIBERIUM" Exclude="" />
+      </PassiveAreaEffectBehavior>
+      <PassiveAreaEffectBehavior id="AC008933" EffectRadius="125" MaxBeneficiaries="0" HealingPercentPerSecond="6%" HealingPointsPerSecond="0" SurveyDelayFrames="15" UpgradeRequired="" AntiCategoryMask="" AntiFX="" HealFX="FX_Tiberium_Heal_Infantry_Red" NonStackable="False" AffectAttached="False" AffectWoundedOnly="False" AffectUnderAttack="False">
+        <AllowFilter Rule="NONE" Relationship="" Alignment="NONE" Include="INFANTRY HEALED_BY_TIBERIUM" Exclude="">
+          <ExcludeThing>AlienHiveStalker</ExcludeThing>
+        </AllowFilter>
+      </PassiveAreaEffectBehavior>
+      <SpawnBehavior id="EB2D043D" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" SpawnNumberData="1" SpawnReplaceDelayData="0.1s" InitialBurst="1" DamageTypesToPropagateToSlaves="ALL" FadeInTime="0s" InitialDelay="0s" IsOneShotData="False" CanReclaimOrphans="False" AggregateHealth="False" ExitByBudding="False" SpawnedRequireSpawner="True" RespectCommandLimit="False" KillSpawnBasedOnModelConditionState="False" ShareUpgrades="False" SpawnInsideBuilding="False" CombineOnCreate="False" KillSpawnsOnDisabled="True" PassExperienceToSpawned="False" KillSpawnsOnCaptured="True">
+        <SpawnTemplate>TiberiumFieldIonStorm</SpawnTemplate>
+      </SpawnBehavior>
+      <FireWeaponUpdate id="955F8DC3" ActiveWhenDisabled="" HeroModeTrigger="False" ChargingModeTrigger="False" AliveOnly="False">
+        <FireWeaponNugget WeaponName="RedTiberiumFieldRedZoneWeapon" FireDelay="2.5s" FireInterval="0s" OneShot="False" />
+        <FireWeaponNugget WeaponName="TiberiumFieldRedZoneTerrorDroneKillerWeapon" FireDelay="0s" FireInterval="0s" OneShot="False" />
+      </FireWeaponUpdate>
+    </Behaviors>
+    <Body>
+      <ImmortalBody id="63378FF2" MaxHealth="1" MaxHealthDamaged="0" MaxHealthReallyDamaged="0" InitialHealth="-1" RecoveryTime="0" DodgePercent="0" EnteringDamagedTransitionTime="0s" EnteringReallyDamagedTransitionTime="0s" GrabFX="" GrabDamage="200" HealingBuffFX="" DamagedAttributeModifier="" ReallyDamagedAttributeModifier="" CheerRadius="200" BurningDeathFX="" UseDefaultDamageSettings="True" RemoveUpgradesOnDeath="False" BurningDeathBehavior="False" />
+    </Body>
+    <Geometry IsSmall="False">
+      <Shape Type="CYLINDER" ContactPointGeneration="NONE" MajorRadius="50.1246" MinorRadius="1" Height="13.4083" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="2.17306" y="18.797" z="0" />
+      </Shape>
+      <Shape Type="CYLINDER" ContactPointGeneration="NONE" MajorRadius="28.7957" MinorRadius="1" Height="12.7026" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="75.566" y="16.6799" z="0" />
+      </Shape>
+      <Shape Type="CYLINDER" ContactPointGeneration="NONE" MajorRadius="23.501" MinorRadius="1" Height="13.4083" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="-10.5293" y="83.7216" z="0" />
+      </Shape>
+      <Shape Type="CYLINDER" ContactPointGeneration="NONE" MajorRadius="26.8259" MinorRadius="1" Height="11.2912" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="-67.6908" y="-8.72514" z="0" />
+      </Shape>
+      <Shape Type="CYLINDER" ContactPointGeneration="NONE" MajorRadius="17.4723" MinorRadius="1" Height="14.114" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="115.086" y="4.68335" z="0" />
+      </Shape>
+      <Shape Type="CYLINDER" ContactPointGeneration="NONE" MajorRadius="16.7297" MinorRadius="1" Height="13.4083" FrontAngle="0d" Active="True" UsedForHealthBox="True">
+        <Offset x="0.762642" y="115.478" z="0" />
+      </Shape>
+    </Geometry>
+    <ProjectedBuildabilityInfo Radius="100" BuildPlacementTypes="TIBERIUM_FIELD" StatusToReject="HAS_TIBERIUM_GROWTH_MOD" ModelConditionsToReject="" />
+  </GameObject>
+</AssetDeclaration>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_AlienChargeDefensesGetInRange" TargetType="OBJECT" Flags="NEEDS_OBJECT_FILTER NO_FORBIDDEN_MODEL_STATES TARGET_NEEDS_OBJECT_STATUS" ReloadTime="0s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="0" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="IN_STASIS OUT_OF_PHASE" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="0" NameOfVoiceNameToUseAsInitiateIntendToDoVoice="E40215E3" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="True">
+    <ObjectFilter Rule="NONE" Relationship="ALLIES" Alignment="NONE" Include="" Exclude="">
+      <IncludeThing>AlienLightningSpike</IncludeThing>
+      <IncludeThing>AlienStormColumn</IncludeThing>
+    </ObjectFilter>
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <GameDependency RequiredModelConditionsAny="" ForbiddenModelConditions="" RequiredObjectStatusAny="">
+      <NeededUpgrade>Upgrade_AlienShockTrooperShockPods</NeededUpgrade>
+    </GameDependency>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

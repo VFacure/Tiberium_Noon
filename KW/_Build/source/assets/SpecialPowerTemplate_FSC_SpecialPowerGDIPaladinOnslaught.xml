@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="FSC_SpecialPowerGDIPaladinOnslaught" TargetType="LOCATION" Flags="NO_FORBIDDEN_OBJECTS NOT_CLIFF_CELL SHARED_SYNC IS_PLAYER_POWER" ReloadTime="480s" InitiateSound="" InitiateAtLocationSound="FSC_GDI_LaserPaladin_VoiceCreateL" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="150" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="150" EvaEventToPlayWhenSelectingTarget="SelectSpecialPowerTarget" RestrictionType="UNRESTRICTED" Money="-5500" TimerImage="" ReachableTargetsCircleDisplayRadius="0" MetaGameOperation="INVALID" ActiveMetaGamePhases="" StrikeForceRejectStatus="" WaypointModeTerminal="True" StrikeForceRejectMatchAll="False">
+    <ObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+    <ForbiddenObjectFilter Rule="ANY" Relationship="" Alignment="NONE" Include="STRUCTURE" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+  </SpecialPowerTemplate>
+</AssetDeclaration>

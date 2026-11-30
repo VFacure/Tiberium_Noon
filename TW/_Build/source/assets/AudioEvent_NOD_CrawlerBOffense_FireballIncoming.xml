@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <AudioEvent id="FSC_NOD_CrawlerBOffense_FireballIncoming" Volume="50%" VolumeShift="-40%" PerFileVolumeShift="0%" MinVolume="0%" PlayPercent="100%" Limit="1" Priority="LOW" Type="WORLD SHROUDED EVERYONE" Control="LOOP ALLOW_KILL_MID_FILE" MinRange="200" MaxRange="1000" LowPassCutoff="0%" ZoomedInOffscreenVolumePercent="50%" ZoomedInOffscreenMinVolumePercent="100%" ZoomedInOffscreenOcclusionPercent="20%" ReverbEffectLevel="100%" DryLevel="100%" SubmixSlider="SOUNDFX">
+    <PerFilePitchShift Low="-10" High="10" />
+    <Delay Low="100" High="800" />
+    <Sound Weight="1000">AudioFile:FSC_GUTrebu_whoos1a</Sound>
+    <Sound Weight="1000">AudioFile:FSC_GUTrebu_whoos1b</Sound>
+    <Sound Weight="1000">AudioFile:FSC_GUTrebu_whoos1c</Sound>
+  </AudioEvent>
+</AssetDeclaration>

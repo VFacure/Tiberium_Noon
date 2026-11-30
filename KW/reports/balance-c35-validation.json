@@ -1,0 +1,269 @@
+{
+ "source": {
+  "passed": true,
+  "prototypes": {
+   "GDITiberiumSilo": {
+    "BuildCost": "1000",
+    "BuildTime": "10",
+    "MaxSimultaneousOfType": "2",
+    "MaxHealth": [
+     "6000"
+    ],
+    "DepositAmount": [
+     "80"
+    ],
+    "UpgradeBonusScalar": [
+     "1"
+    ]
+   },
+   "NODTiberiumSilo": {
+    "BuildCost": "1000",
+    "BuildTime": "10",
+    "MaxSimultaneousOfType": "2",
+    "MaxHealth": [
+     "6000"
+    ],
+    "DepositAmount": [
+     "80"
+    ],
+    "UpgradeBonusScalar": [
+     "1"
+    ]
+   },
+   "AlienSporePod": {
+    "BuildCost": "1500",
+    "BuildTime": "15",
+    "MaxSimultaneousOfType": "4",
+    "MaxHealth": [
+     "3000"
+    ],
+    "DepositAmount": [
+     "40"
+    ],
+    "UpgradeBonusScalar": [
+     "2"
+    ]
+   }
+  }
+ },
+ "aliases": {
+  "passed": true,
+  "aliases": {
+   "BlackHandTiberiumSilo": "NODTiberiumSilo",
+   "MarkedOfKaneTiberiumSilo": "NODTiberiumSilo",
+   "Reaper17GrowthStimulator": "AlienSporePod",
+   "SteelTalonsTiberiumSilo": "GDITiberiumSilo",
+   "Traveler59SporePod": "AlienSporePod",
+   "ZOCOMTiberiumSilo": "GDITiberiumSilo"
+  }
+ },
+ "stream": {
+  "passed": true,
+  "changed": [
+   "GameObject:AlienSporePod",
+   "GameObject:BlackHandTiberiumSilo",
+   "GameObject:GDITiberiumSilo",
+   "GameObject:MarkedOfKaneTiberiumSilo",
+   "GameObject:NODTiberiumSilo",
+   "GameObject:Reaper17GrowthStimulator",
+   "GameObject:SteelTalonsTiberiumSilo",
+   "GameObject:Traveler59SporePod",
+   "GameObject:ZOCOMTiberiumSilo"
+  ],
+  "equal": 45422,
+  "added": [],
+  "removed": []
+ },
+ "bytes": {
+  "passed": true,
+  "assets": {
+   "GameObject:AlienSporePod": {
+    "bytes_changed": 1,
+    "fields_at_offsets": {
+     "DepositAmount": [
+      9188
+     ]
+    },
+    "passed": true
+   },
+   "GameObject:BlackHandTiberiumSilo": {
+    "bytes_changed": 7,
+    "fields_at_offsets": {
+     "BuildCost": [
+      580
+     ],
+     "BuildTime": [
+      152
+     ],
+     "MaxSimultaneousOfType": [
+      586
+     ],
+     "MaxHealth": [
+      9224
+     ],
+     "DepositAmount": [
+      9096
+     ]
+    },
+    "passed": true
+   },
+   "GameObject:GDITiberiumSilo": {
+    "bytes_changed": 7,
+    "fields_at_offsets": {
+     "BuildCost": [
+      580
+     ],
+     "BuildTime": [
+      152
+     ],
+     "MaxSimultaneousOfType": [
+      586
+     ],
+     "MaxHealth": [
+      13572
+     ],
+     "DepositAmount": [
+      13420
+     ]
+    },
+    "passed": true
+   },
+   "GameObject:MarkedOfKaneTiberiumSilo": {
+    "bytes_changed": 7,
+    "fields_at_offsets": {
+     "BuildCost": [
+      580
+     ],
+     "BuildTime": [
+      152
+     ],
+     "MaxSimultaneousOfType": [
+      586
+     ],
+     "MaxHealth": [
+      9224
+     ],
+     "DepositAmount": [
+      9096
+     ]
+    },
+    "passed": true
+   },
+   "GameObject:NODTiberiumSilo": {
+    "bytes_changed": 7,
+    "fields_at_offsets": {
+     "BuildCost": [
+      580
+     ],
+     "BuildTime": [
+      152
+     ],
+     "MaxSimultaneousOfType": [
+      586
+     ],
+     "MaxHealth": [
+      9220
+     ],
+     "DepositAmount": [
+      9092
+     ]
+    },
+    "passed": true
+   },
+   "GameObject:Reaper17GrowthStimulator": {
+    "bytes_changed": 1,
+    "fields_at_offsets": {
+     "DepositAmount": [
+      9192
+     ]
+    },
+    "passed": true
+   },
+   "GameObject:SteelTalonsTiberiumSilo": {
+    "bytes_changed": 7,
+    "fields_at_offsets": {
+     "BuildCost": [
+      580
+     ],
+     "BuildTime": [
+      152
+     ],
+     "MaxSimultaneousOfType": [
+      586
+     ],
+     "MaxHealth": [
+      13576
+     ],
+     "DepositAmount": [
+      13424
+     ]
+    },
+    "passed": true
+   },
+   "GameObject:Traveler59SporePod": {
+    "bytes_changed": 1,
+    "fields_at_offsets": {
+     "DepositAmount": [
+      9192
+     ]
+    },
+    "passed": true
+   },
+   "GameObject:ZOCOMTiberiumSilo": {
+    "bytes_changed": 7,
+    "fields_at_offsets": {
+     "BuildCost": [
+      580
+     ],
+     "BuildTime": [
+      152
+     ],
+     "MaxSimultaneousOfType": [
+      586
+     ],
+     "MaxHealth": [
+      13576
+     ],
+     "DepositAmount": [
+      13424
+     ]
+    },
+    "passed": true
+   }
+  }
+ },
+ "strings": {
+  "passed": true,
+  "texts": {
+   "Desc:FSC_GDITiberiumSiloIncome": "\u00bb Stores Tiberium\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00bb Generates $80 per second\nUpgrades:\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00bb None",
+   "Desc:FSC_NODTiberiumSiloIncome": "\u00bb Stores Tiberium\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00bb Generates $80 per second\nUpgrades:\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00bb None",
+   "Desc:FSC_AlienSporePodIncome": "\u00bb Accelerates Tiberium growth\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00bb Generates $40 per second ($80 with Blessing)\nUpgrades:\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00bb Overlord's Blessing (Signal Transmitter)"
+  }
+ },
+ "entries": {
+  "passed": true,
+  "changed": 11902,
+  "renamed_cdata_identical": 5919,
+  "relinked_asset_identical": [
+   "data/maps/official/cm_1_1_rio_insurrection/map_2",
+   "data/maps/official/cm_1_2_steel_talons/map_2",
+   "data/maps/official/cm_1_3_brother_marcion/map_2",
+   "data/maps/official/cm_1_4_tib_research/map_2",
+   "data/maps/official/cm_2_1_capture_tech/map",
+   "data/maps/official/cm_2_2_treasury_raid/map_2",
+   "data/maps/official/cm_2_3_capture_giraud/map_2",
+   "data/maps/official/cm_2_4_marv/map_2",
+   "data/maps/official/cm_2_5_temple_prime/map_2",
+   "data/maps/official/cm_2_6_traveler59/map_2",
+   "data/maps/official/cm_2_7_tacitus_a/map_2",
+   "data/maps/official/cm_3_1_marked_of_kane/map_2",
+   "data/maps/official/cm_3_2_tacitus_b/map_2",
+   "data/maps/official/map_sp_tutorial_pc/map_2",
+   "data/stringhashes"
+  ],
+  "unexplained": []
+ },
+ "previous": "_Build\\ai-candidates\\compile-noon-003.big",
+ "new": "_Build\\ai-candidates\\compile-noon-004.big",
+ "passed": true
+}

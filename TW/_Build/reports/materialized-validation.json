@@ -1,0 +1,596 @@
+{
+  "build": "compile-112-052",
+  "assets": 26283,
+  "original_assets": 19077,
+  "unchanged_original_payloads_and_references": 18923,
+  "modified_original_assets": [
+    "LogicCommandSet:GDIMCVCommandSet",
+    "LogicCommandSet:NODMCVCommandSet",
+    "LogicCommandSet:NODTempleOfNODCommandSet",
+    "ObjectCreationList:OCL_SummonAlienMCV",
+    "ObjectCreationList:OCL_SummonAlienMCVPVEGameMode",
+    "SpecialPowerTemplate:SpecialPower_CallSupportColossusStrike",
+    "SpecialPowerTemplate:SpecialPower_GrantPackUpgrade",
+    "SpecialPowerTemplate:SpecialPowerComputerCounterMeasures",
+    "SpecialPowerTemplate:SpecialPowerCallSupportBloodhound",
+    "WeaponTemplate:GDITitanForceFireDummyWeapon",
+    "UpgradeTemplate:Upgrade_PurifyingLaser",
+    "UpgradeTemplate:Upgrade_TiberiumInfusion",
+    "UpgradeTemplate:Upgrade_GDIArmorySonicWeaponry",
+    "UpgradeTemplate:Upgrade_GDIEnhancedResonanceTech",
+    "UpgradeTemplate:Upgrade_GDIArmoryRailgunTechAccelerator",
+    "UpgradeTemplate:Upgrade_GDIArmoryRailgunTech",
+    "LogicCommandSet:NODObeliskCommandSet",
+    "SpecialPowerTemplate:SpecialPower_SpectralScan",
+    "UpgradeTemplate:Upgrade_GDICompositePacks",
+    "UpgradeTemplate:Upgrade_GDIHEAmmo",
+    "UpgradeTemplate:Upgrade_CyberneticAugmentation",
+    "UpgradeTemplate:Upgrade_FirestormIgnition",
+    "UpgradeTemplate:Upgrade_NodTechCenterChargedParticleBeam",
+    "UpgradeTemplate:Upgrade_NODTechCenterTibCoreMissiles",
+    "UpgradeTemplate:Upgrade_AdaptiveArmor",
+    "UpgradeTemplate:Upgrade_GDIOverkill",
+    "UpgradeTemplate:Upgrade_BlueTiberiumCatalyst",
+    "UpgradeTemplate:Upgrade_SelfRepair",
+    "UpgradeTemplate:Upgrade_NODChemicalPlantBlueTibCore",
+    "LogicCommandSet:MultifunctionUpgradeCenterCommandSet",
+    "LogicCommandSet:GDIRippleRocketBatteryCommandSet",
+    "LogicCommandSet:AlienRiftGeneratorCommandSet",
+    "LogicCommandSet:GDIMissileBatteryCommandSet",
+    "LogicCommandSet:GDIGolumCannonCommandSet",
+    "UpgradeTemplate:Upgrade_BlackHandSecretShrinePurifyingFlame",
+    "GameObject:GDIDeploymentPodBeacon",
+    "GameObject:NODDeploymentPodBeacon",
+    "GameObject:AlienDeploymentMeteorBeacon",
+    "LogicCommandSet:GDIBattleBaseCommandSet",
+    "SpecialPowerTemplate:SpecialPower_SummonNODLeviathan",
+    "SpecialPowerTemplate:SpecialPower_SummonGDIKodiak",
+    "LogicCommandSet:NODOperationsCenterCommandSet",
+    "LogicCommandSet:AlienStatisChamberCommandSet",
+    "LogicCommandSet:GDICommandPostCommandSet",
+    "LogicCommandSet:GDIArmoryCommandSet",
+    "LogicCommandSet:GDISpaceCommandUplinkCommandSet",
+    "LogicCommandSet:AlienControlCenterCommandSet",
+    "WeaponTemplate:GDITitanRailCannonAccelerated_Dummy",
+    "WeaponTemplate:GDITitanRailCannonAccelerated",
+    "WeaponTemplate:GDITitanRailCannon_Dummy",
+    "WeaponTemplate:GDITitanRailCannon",
+    "LogicCommandSet:GDIMedicalBayCommandSet",
+    "LogicCommandSet:NODTechAssemblyPlantCommandSet",
+    "LogicCommandSet:AlienStormObeliskCommandSet",
+    "LogicCommandSet:NODTiberiumLiquidationFacilityCommandSet",
+    "LogicCommandSet:AlienSignalTransmitterCommandSet",
+    "LogicCommandSet:NODTempleCommandSet",
+    "LogicCommandSet:AlienReactorCommandSet",
+    "WeaponTemplate:GDITitanCannon",
+    "LogicCommandSet:GDIAdvLabCommandSet",
+    "GameObject:NODDeploymentBurrowPod",
+    "GameObject:NODDeploymentBurrowPodPVEGameMode",
+    "GameObject:GDIPowerStore",
+    "GameObject:GDIDeploymentDropPod",
+    "GameObject:GDIDeploymentDropPodPVEGameMode",
+    "WeaponTemplate:GDITitanSonicCannon_Dummy",
+    "WeaponTemplate:GDITitanSonicCannon",
+    "GameObject:TiberiumSilo",
+    "GameObject:TiberiumSiloPVEGameMode",
+    "GameObject:AlienDeploymentMeteor",
+    "GameObject:AlienDeploymentMeteorPVEGameMode",
+    "GameObject:GDITiberiumSilo",
+    "GameObject:NODTiberiumSilo",
+    "GameObject:NODDecimatorSquad",
+    "GameObject:GDIZoneDefenderSquad",
+    "LogicCommandSet:PlayerSpellBookCommandSet",
+    "GameObject:AlienMCV",
+    "GameObject:AlienMCVPVEGameMode",
+    "LogicCommandSet:NODHandOfNODCommandSet",
+    "GameObject:AlienDronePlatform",
+    "GameObject:AlienDronePlatformPVEGameMode",
+    "GameObject:PlayerSpellBook",
+    "UnitAbilityButtonTemplateStore:UnitAbilityButtonTemplateStore_FS",
+    "GameObject:GDIConstructionYardPVEGameMode",
+    "GameObject:GDIConstructionYard",
+    "GameObject:NODConstructionYardPVEGameMode",
+    "GameObject:NODConstructionYard",
+    "GameObject:GDISpaceCommandUplink",
+    "GameObject:NODMCVPVEGameMode",
+    "GameObject:NODMCV",
+    "GameObject:NODHandOfNOD",
+    "GameObject:NODHandOfNODPVEGameMode",
+    "GameObject:AlienSporePod",
+    "LogicCommandSet:GDIBarracksCommandSet",
+    "GameObject:GDIMCV",
+    "GameObject:GDIMCVPVEGameMode",
+    "GameObject:NODCDMTower",
+    "GameObject:GDICDMTower2",
+    "GameObject:NODCDMTower2",
+    "GameObject:GDICDMTower",
+    "PlayerPowerButtonTemplateStore:PlayerPowerButtonTemplateStore_FS",
+    "GameObject:GDIArmory",
+    "GameObject:NODTechAssemblyPlant",
+    "GameObject:GDIAdvancedLab",
+    "GameObject:NODTemple",
+    "GameObject:AlienMobileWarpBeacon",
+    "GameObject:NODTerrorDrone",
+    "GameObject:GDIOrcaBattleFortress",
+    "GameObject:GDIAirTower",
+    "GameObject:NODTiberiumLiquidationFacility",
+    "LogicCommandSet:AlienMobileWarpBeaconCommandSet",
+    "LogicCommandSet:AlienFoundryCommandSet",
+    "LogicCommandSet:AlienMobileWarpBeaconPVEGameModeCommandSet",
+    "GameObject:GDIArmadillo",
+    "GameObject:GDIJetpackTrooper",
+    "LogicCommandSet:NODHandOfNODPVEGameModeCommandSet",
+    "GameObject:GDICommando_EA",
+    "GameObject:NODMantis",
+    "GameObject:NODSpiderDrone",
+    "LogicCommandSet:GDICraneCommandSet",
+    "LogicCommandSet:NODHangarCommandSet",
+    "GameObject:NODAvengerTank",
+    "LogicCommandSet:AlienFoundryPVEGameModeCommandSet",
+    "GameObject:NODObliterator",
+    "GameObject:NODToxinTank",
+    "GameObject:GDIDisruptor",
+    "LogicCommandSet:AlienWarpBeaconCommandSet",
+    "LogicCommandSet:AlienWarpBeaconPVEGameModeCommandSet",
+    "LogicCommandSet:GDIAirTowerCommandSet",
+    "LogicCommandSet:GDIBarracksPVEGameModeCommandSet",
+    "LogicCommandSet:NODCraneCommandSet",
+    "GameObject:GDITitan",
+    "LogicCommandSet:NODConstructionYardCommandSet",
+    "LogicCommandSet:GDICranePVEGameModeCommandSet",
+    "LogicCommandSet:NODCranePVEGameModeCommandSet",
+    "LogicCommandSet:NODSecretShrineCommandSet",
+    "LogicCommandSet:GDIConstructionYardCommandSet",
+    "LogicCommandSet:AlienGatewayCommandSet",
+    "LogicCommandSet:AlienGatewayPVEGameModeCommandSet",
+    "LogicCommandSet:NODDropZoneCommandSet",
+    "LogicCommandSet:GDIConstructionYardPVEGameModeCommandSet",
+    "LogicCommandSet:NODConstructionYardPVEGameModeCommandSet",
+    "LogicCommandSet:NODDropZonePVEGameModeCommandSet",
+    "LogicCommandSet:AlienWarpChasmCommandSet",
+    "LogicCommandSet:GDIDropshipBayCommandSet",
+    "LogicCommandSet:NODDropshipBayCommandSet",
+    "LogicCommandSet:AlienWarpChasmPVEGameModeCommandSet",
+    "LogicCommandSet:GDIWarFactoryCommandSet",
+    "LogicCommandSet:GDIWarFactoryPVEGameModeCommandSet",
+    "LogicCommandSet:NODWarmechFacilityCommandSet",
+    "LogicCommandSet:NODWarmechFacilityPVEGameModeCommandSet",
+    "LogicCommandSet:GDIReclamatorHubCommandSet",
+    "LogicCommandSet:GDIReclamatorHubPVEGameModeCommandSet",
+    "LogicCommandSet:AllUnitsConstruct_CommandSet"
+  ],
+  "new_assets": 7206,
+  "compiled_assets": 7236,
+  "native_objects_preserved_except_permission_fields": [
+    {
+      "asset": "GameObject:GDIPowerStore",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 8420
+    },
+    {
+      "asset": "GameObject:TiberiumSilo",
+      "attributes": [
+        "Description"
+      ],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 4708
+    },
+    {
+      "asset": "GameObject:TiberiumSiloPVEGameMode",
+      "attributes": [
+        "Description"
+      ],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 4656
+    },
+    {
+      "asset": "GameObject:GDITiberiumSilo",
+      "attributes": [
+        "Description",
+        "MaxSimultaneousOfType"
+      ],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 14610
+    },
+    {
+      "asset": "GameObject:NODTiberiumSilo",
+      "attributes": [
+        "Description",
+        "MaxSimultaneousOfType"
+      ],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 10270
+    },
+    {
+      "asset": "GameObject:NODDecimatorSquad",
+      "attributes": [],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 12356
+    },
+    {
+      "asset": "GameObject:GDIZoneDefenderSquad",
+      "attributes": [],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 14148
+    },
+    {
+      "asset": "GameObject:AlienMCV",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 11192
+    },
+    {
+      "asset": "GameObject:AlienMCVPVEGameMode",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 11140
+    },
+    {
+      "asset": "GameObject:AlienDronePlatform",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 12796
+    },
+    {
+      "asset": "GameObject:AlienDronePlatformPVEGameMode",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 12748
+    },
+    {
+      "asset": "GameObject:PlayerSpellBook",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 2072
+    },
+    {
+      "asset": "GameObject:GDIConstructionYardPVEGameMode",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 15304
+    },
+    {
+      "asset": "GameObject:GDIConstructionYard",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 15352
+    },
+    {
+      "asset": "GameObject:NODConstructionYardPVEGameMode",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 12360
+    },
+    {
+      "asset": "GameObject:NODConstructionYard",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 12408
+    },
+    {
+      "asset": "GameObject:GDISpaceCommandUplink",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 20020
+    },
+    {
+      "asset": "GameObject:NODMCVPVEGameMode",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 16692
+    },
+    {
+      "asset": "GameObject:NODMCV",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 16740
+    },
+    {
+      "asset": "GameObject:NODHandOfNOD",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 10160
+    },
+    {
+      "asset": "GameObject:NODHandOfNODPVEGameMode",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 10108
+    },
+    {
+      "asset": "GameObject:AlienSporePod",
+      "attributes": [
+        "Description",
+        "MaxSimultaneousOfType"
+      ],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 12886
+    },
+    {
+      "asset": "GameObject:GDIMCV",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 16196
+    },
+    {
+      "asset": "GameObject:GDIMCVPVEGameMode",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 16148
+    },
+    {
+      "asset": "GameObject:NODCDMTower",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 13124
+    },
+    {
+      "asset": "GameObject:GDICDMTower2",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 13108
+    },
+    {
+      "asset": "GameObject:NODCDMTower2",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 13108
+    },
+    {
+      "asset": "GameObject:GDICDMTower",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 13124
+    },
+    {
+      "asset": "GameObject:GDIArmory",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 12668
+    },
+    {
+      "asset": "GameObject:NODTechAssemblyPlant",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 12884
+    },
+    {
+      "asset": "GameObject:GDIAdvancedLab",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 12760
+    },
+    {
+      "asset": "GameObject:NODTemple",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 12240
+    },
+    {
+      "asset": "GameObject:AlienMobileWarpBeacon",
+      "attributes": [
+        "MaxSimultaneousOfType"
+      ],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 27822
+    },
+    {
+      "asset": "GameObject:NODTerrorDrone",
+      "attributes": [],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 11712
+    },
+    {
+      "asset": "GameObject:GDIOrcaBattleFortress",
+      "attributes": [],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 19204
+    },
+    {
+      "asset": "GameObject:GDIAirTower",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 28948
+    },
+    {
+      "asset": "GameObject:NODTiberiumLiquidationFacility",
+      "attributes": [],
+      "children": [
+        "Behaviors"
+      ],
+      "preserved_native_bytes": 17984
+    },
+    {
+      "asset": "GameObject:GDIArmadillo",
+      "attributes": [],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 27056
+    },
+    {
+      "asset": "GameObject:GDIJetpackTrooper",
+      "attributes": [],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 16008
+    },
+    {
+      "asset": "GameObject:GDICommando_EA",
+      "attributes": [],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 31876
+    },
+    {
+      "asset": "GameObject:NODMantis",
+      "attributes": [],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 14564
+    },
+    {
+      "asset": "GameObject:NODSpiderDrone",
+      "attributes": [],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 31832
+    },
+    {
+      "asset": "GameObject:NODAvengerTank",
+      "attributes": [],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 26396
+    },
+    {
+      "asset": "GameObject:NODObliterator",
+      "attributes": [],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 18552
+    },
+    {
+      "asset": "GameObject:NODToxinTank",
+      "attributes": [],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 30344
+    },
+    {
+      "asset": "GameObject:GDIDisruptor",
+      "attributes": [],
+      "children": [
+        "Behaviors",
+        "GameDependency"
+      ],
+      "preserved_native_bytes": 23556
+    },
+    {
+      "asset": "GameObject:GDITitan",
+      "attributes": [
+        "BuildCost"
+      ],
+      "children": [
+        "Behaviors",
+        "Body",
+        "GameDependency",
+        "LocomotorSet"
+      ],
+      "preserved_native_bytes": 31274
+    }
+  ],
+  "compatible_stock_assets": 115,
+  "legacy_effect_dependency_closure": [
+    "FXParticleSystemTemplate:BulletHitLargeGDIDustHeroic",
+    "FXParticleSystemTemplate:FlameTankPurifyingAdd",
+    "FXParticleSystemTemplate:FlameTankPurifyingAdd02",
+    "FXParticleSystemTemplate:FlameTankPurifyingFire",
+    "FXParticleSystemTemplate:FlameTankPurifyingStart",
+    "FXParticleSystemTemplate:FlameTankPurifyingGround",
+    "FXList:FX_NODFlameTankPurifyingFire",
+    "FXParticleSystemTemplate:FlameTankPurifyingHitFire",
+    "FXParticleSystemTemplate:FlameTankPurifyingHitAdd"
+  ],
+  "lossless_resonance_hierarchies": 109,
+  "new_cdata_files": 2337,
+  "unresolved_new_references": [],
+  "dependencies_sorted": true,
+  "base_big_untouched": true,
+  "loader": "complete global definition stream in separate addon BIG; native archive supplies unchanged external resources"
+}

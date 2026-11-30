@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="GDI_CombatEngineer_VoiceSuppress"
+		Volume="55%"
+		VolumeShift="0%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="50%"
+		Limit="1"
+		Priority="HIGH"
+		Type="WORLD SHROUDED VOICE EVERYONE"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="VOICE">
+		<PitchShift
+			Low="-1"
+			High="1" />
+		<Sound
+			Weight="1000">GUComEn_voicSuppa</Sound>
+		<Sound
+			Weight="1000">GUComEn_voicSuppb</Sound>
+		<Sound
+			Weight="1000">GUComEn_voicSuppc</Sound>
+		<Sound
+			Weight="1000">GUComEn_voicSuppd</Sound>
+		<Sound
+			Weight="1000">GUComEn_voicSuppe</Sound>
+	</AudioEvent>
+</AssetDeclaration>

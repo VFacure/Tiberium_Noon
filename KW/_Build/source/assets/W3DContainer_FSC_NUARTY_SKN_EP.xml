@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_NUARTY_SKN_EP" Hierarchy="FSC_NUARTY_SKN">
+    <SubObject BoneIndex="0" SubObjectID="STGEN">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUARTY_SKN.STGEN</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="BODY1">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUARTY_SKN_EP.BODY1</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="BODY2">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUARTY_SKN_EP.BODY2</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="16" SubObjectID="FXMUZZLEFLASH">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUARTY_SKN.FXMUZZLEFLASH</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="12" SubObjectID="TREADSSTOP">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUARTY_SKN.TREADSSTOP</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="11" SubObjectID="TREADSMOVE">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUARTY_SKN.TREADSMOVE</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="10" SubObjectID="TREADSLEFT">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUARTY_SKN.TREADSLEFT</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="9" SubObjectID="TREADSRIGHT">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUARTY_SKN.TREADSRIGHT</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="1" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_NUARTY_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

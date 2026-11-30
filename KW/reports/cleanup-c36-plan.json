@@ -1,0 +1,45 @@
+{
+ "item": "C-36",
+ "written_at": "2026-11-19T15:51:02.821623-03:00",
+ "kept": [
+  "_Build/ai-candidates/compile-noon-005.big (current, deployed)",
+  "_Build/ai-candidates/compile-noon-004.big (rollback; deployed copy Tiberium_Noon.big.rollback)",
+  "_Build/ai-candidates/compile-noon-000.big (stage A baseline read by validate_subfactions.py)",
+  "compile-noon-005-core/-modes (current build inputs)"
+ ],
+ "plan": [
+  {
+   "path": "_Build/ai-candidates/compile-noon-003.big",
+   "bytes": 1415807434,
+   "why": "superseded 0.1.1 build; rollback is now noon-004"
+  },
+  {
+   "path": "_Build/compile-noon-004-core",
+   "bytes": 1127268468,
+   "why": "intermediate compile output of noon-004; its packaged big is kept as the rollback"
+  },
+  {
+   "path": "_Build/compile-noon-004-modes",
+   "bytes": 11987169,
+   "why": "intermediate mode compile output of noon-004"
+  }
+ ],
+ "deleted": [
+  {
+   "path": "_Build/ai-candidates/compile-noon-003.big",
+   "bytes": 1415807434,
+   "at": "2026-11-19T15:51:02.836064-03:00"
+  },
+  {
+   "path": "_Build/compile-noon-004-core",
+   "bytes": 1127268468,
+   "at": "2026-11-19T15:51:04.910753-03:00"
+  },
+  {
+   "path": "_Build/compile-noon-004-modes",
+   "bytes": 11987169,
+   "at": "2026-11-19T15:51:04.915692-03:00"
+  }
+ ],
+ "freed_bytes": 2555063071
+}

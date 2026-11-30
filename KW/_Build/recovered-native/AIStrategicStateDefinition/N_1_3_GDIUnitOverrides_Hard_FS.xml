@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="N_1_3_GDIUnitOverrides_Hard_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<ConstantHeuristic
+				Weight="2" />
+		</Heuristic>
+		<UnitOverride
+			UnitName="GDIRifleSoldierSquad"
+			Percentage="50%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="GDIMissileSoldierSquad"
+			Percentage="25%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="GDIGrenadeSoldierSquad"
+			Percentage="25%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="GDISniperSquad"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="GDIMedicSquad"
+			Percentage="-1%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="GDIZoneTrooperSquad"
+			Percentage="-1%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="GDIZoneRaiderSquad"
+			Percentage="-1%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="GDICommando"
+			Percentage="-1%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="GDIFalcon"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="GDIPredator"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="GDIWolverine"
+			Percentage="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="GDISonicTank"
+			Percentage="-1%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="GDISandstorm"
+			Percentage="-1%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="GDIMammoth"
+			Percentage="-1%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+		<UnitOverride
+			UnitName="GDIJuggernaught"
+			Percentage="-1%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

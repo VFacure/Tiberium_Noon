@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<FXParticleSystemTemplate
+		id="RailgunLightningParticleThread"
+		Priority="MEDIUM_OR_ABOVE"
+		Shader="ADDITIVE"
+		Type="STREAK"
+		ParticleTexture="FXObeliskLaserHeroic"
+		Drawable=""
+		SlaveSystem=""
+		PerParticleAttachedSystem=""
+		SystemLifetime="1"
+		SortLevel="2"
+		EmitterSound=""
+		IsOneShot="False"
+		IsGroundAligned="False"
+		IsEmitAboveGroundOnly="False"
+		IsParticleUpTowardsEmitter="False"
+		UseMaximumHeight="False">
+		<SlavePosOffset
+			x="0"
+			y="0"
+			z="0" />
+		<Lifetime
+			Type="UNIFORM"
+			Low="30"
+			High="30" />
+		<Size
+			Type="UNIFORM"
+			Low="1"
+			High="2" />
+		<StartSizeRate
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<BurstDelay
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<BurstCount
+			Type="UNIFORM"
+			Low="10"
+			High="10" />
+		<InitialDelay
+			Type="CONSTANT"
+			Low="0"
+			High="0" />
+		<Colors
+			HouseColorSaturation="1"
+			UseHouseColor="False">
+			<Color
+				RelativeAge="0%"
+				Frame="1">
+				<Color
+					r="1"
+					g="1"
+					b="1" />
+			</Color>
+			<Color
+				RelativeAge="25%"
+				Frame="2">
+				<Color
+					r="1"
+					g="1"
+					b="0.807843" />
+			</Color>
+			<Color
+				RelativeAge="50%"
+				Frame="3">
+				<Color
+					r="0.239216"
+					g="0.223529"
+					b="0.27451" />
+			</Color>
+			<Color
+				RelativeAge="90%"
+				Frame="4">
+				<Color
+					r="0"
+					g="0"
+					b="0" />
+			</Color>
+			<Color
+				RelativeAge="100%"
+				Frame="5">
+				<Color
+					r="0"
+					g="0"
+					b="0" />
+			</Color>
+			<ColorScale
+				Type="CONSTANT"
+				Low="0"
+				High="0" />
+		</Colors>
+		<Draw>
+			<Lightning>
+				<StartPoint
+					x="100"
+					y="100"
+					z="0" />
+				<EndPoint
+					x="110"
+					y="110"
+					z="200" />
+				<RandomSet>
+					<StartAmplitude
+						Type="CONSTANT"
+						Low="0"
+						High="0" />
+					<EndAmplitude
+						Type="UNIFORM"
+						Low="5"
+						High="10" />
+					<StartFrequency
+						Type="UNIFORM"
+						Low="25"
+						High="37" />
+					<EndFrequency
+						Type="UNIFORM"
+						Low="5"
+						High="17" />
+					<StartPhase
+						Type="CONSTANT"
+						Low="0"
+						High="0" />
+					<EndPhase
+						Type="UNIFORM"
+						Low="1"
+						High="1" />
+				</RandomSet>
+				<RandomSet>
+					<StartAmplitude
+						Type="CONSTANT"
+						Low="0"
+						High="0" />
+					<EndAmplitude
+						Type="UNIFORM"
+						Low="-3"
+						High="15" />
+					<StartFrequency
+						Type="CONSTANT"
+						Low="0"
+						High="0" />
+					<EndFrequency
+						Type="CONSTANT"
+						Low="0"
+						High="0" />
+					<StartPhase
+						Type="CONSTANT"
+						Low="0"
+						High="0" />
+					<EndPhase
+						Type="CONSTANT"
+						Low="0"
+						High="0" />
+				</RandomSet>
+			</Lightning>
+		</Draw>
+		<Volume>
+			<Lightning
+				IsHollow="False" />
+		</Volume>
+		<Event />
+		<Update>
+			<Default
+				Rotation="ROTATION_OFF">
+				<SizeRate
+					Type="UNIFORM"
+					Low="0.08"
+					High="0.08" />
+				<SizeRateDamping
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+				<AngleZ
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularRateZ
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDamping
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngleXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularRateXY
+					Type="CONSTANT"
+					Low="0"
+					High="0" />
+				<AngularDampingXY
+					Type="UNIFORM"
+					Low="1"
+					High="1" />
+			</Default>
+		</Update>
+	</FXParticleSystemTemplate>
+</AssetDeclaration>

@@ -1,0 +1,46 @@
+{
+  "build": "compile-112-071",
+  "task": "B-10",
+  "method": "incremental merge into the shipped 070 stream (new vs control compile, control equal to shipped); the five changed assets replace their shipped copies; alias regenerated; text and scripts unchanged",
+  "changed_assets": [
+    "FXParticleSystemTemplate:GDIZTFireDist",
+    "FXParticleSystemTemplate:GDIZTFireDust",
+    "FXParticleSystemTemplate:GDIZTFireFire",
+    "FXParticleSystemTemplate:GDIZTJumpTrailFire",
+    "FXParticleSystemTemplate:GDIZTJumpTrailSmoke"
+  ],
+  "float_ulp_bytes_restored": {
+    "FXParticleSystemTemplate:GDIZTFireDist": [
+      388
+    ],
+    "FXParticleSystemTemplate:GDIZTFireDust": [
+      348
+    ],
+    "FXParticleSystemTemplate:GDIZTFireFire": [
+      204,
+      280
+    ],
+    "FXParticleSystemTemplate:GDIZTJumpTrailFire": [],
+    "FXParticleSystemTemplate:GDIZTJumpTrailSmoke": [
+      272,
+      348
+    ]
+  },
+  "assets_total": 26292,
+  "untouched_assets_byte_identical": 26287,
+  "alias_assets": 26292,
+  "archive": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\ai-candidates\\compile-112-071.big",
+  "bytes": 2044408251,
+  "sha256": "136bdd7a39483e00e12df583881ccd7319754ed11b682cecd54a41faddd22306",
+  "entries": 2566,
+  "entries_changed": [
+    "data/mod.bin",
+    "data/mod.manifest",
+    "data/mod_l.manifest"
+  ],
+  "other_entries_byte_identical": 2563,
+  "previous_build": "compile-112-070",
+  "previous_sha256": "a7e333b74654c3e6c6f1e7281c8ee8d2f47e347b6e595d8f110217dadb2330fb",
+  "created_at": "2026-11-20T17:08:46.095446-03:00",
+  "passed": true
+}

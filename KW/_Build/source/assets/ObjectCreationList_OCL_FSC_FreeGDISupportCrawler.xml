@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <ObjectCreationList id="OCL_FSC_FreeGDISupportCrawler">
+    <CreateObject Count="1" Options="IGNORE_COMMANDPOINT_LIMIT" Disposition="LIKE_EXISTING">
+      <CreateObject>FSC_FreeCrawlerChoiceToken</CreateObject>
+    </CreateObject>
+    <CreateObject Count="1" Options="IGNORE_COMMANDPOINT_LIMIT" Disposition="LIKE_EXISTING">
+      <CreateObject>FSC_Delivery_GDISupportCrawler</CreateObject>
+    </CreateObject>
+  </ObjectCreationList>
+</AssetDeclaration>

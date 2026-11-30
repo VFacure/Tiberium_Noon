@@ -1,0 +1,186 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:AssetDefinition xmlns:ns0="uri:thundermods.net:SAGE:WrathEdXML:AssetDefinition">
+
+
+	<ns0:Asset id="AudioFileRef">
+		<ns0:EntryReference id="AudioFile" AssetType="AudioFile" />
+	</ns0:Asset>
+
+	<ns0:Asset id="AudioFileMP3Passthrough">
+		<ns0:EntryInheritance id="base" AssetType="BaseAssetType" />
+		<ns0:EntryReference id="File" AssetType="FileReference" IsAttribute="true" IsRequired="true" />
+		<ns0:EntryRelocation id="SubtitleStringName" AssetType="String" IsAttribute="true" />
+		<ns0:Entry id="IsStreamed" AssetType="SageBool" IsAttribute="true" Default="true" />
+		<ns0:Entry id="fill" AssetType="Byte" IsVoid="true" />
+	</ns0:Asset>
+
+	<ns0:Asset id="AudioFileMP3PassthroughRuntime">
+		<ns0:EntryInheritance id="base" AssetType="BaseAssetType" />
+		<ns0:Entry id="SubtitleStringName" AssetType="String" IsAttribute="true" IsRequired="true" />
+		<ns0:Entry id="IsStreamed" AssetType="SageBool" IsAttribute="true" Default="true" />
+		<ns0:Entry id="fill" AssetType="Byte" IsVoid="true" />
+	</ns0:Asset>
+
+	<ns0:Asset id="AudioFileMP3PassthroughRef">
+		<ns0:EntryReference id="AudioFileMP3Passthrough" AssetType="AudioFileMP3Passthrough" />
+	</ns0:Asset>
+
+	<ns0:EnumAsset id="AudioPriority">
+		<ns0:Entry>LOWEST</ns0:Entry>
+		<ns0:Entry>LOW</ns0:Entry>
+		<ns0:Entry>NORMAL</ns0:Entry>
+		<ns0:Entry>HIGH</ns0:Entry>
+		<ns0:Entry>HIGHEST</ns0:Entry>
+		<ns0:Entry>CRITICAL</ns0:Entry>
+	</ns0:EnumAsset>
+
+	<ns0:EnumAsset id="AudioVolumeSlider">
+		<ns0:Entry>SOUNDFX</ns0:Entry>
+		<ns0:Entry>VOICE</ns0:Entry>
+		<ns0:Entry>MUSIC</ns0:Entry>
+		<ns0:Entry>AMBIENT</ns0:Entry>
+		<ns0:Entry>MOVIE</ns0:Entry>
+		<ns0:Entry>NONE</ns0:Entry>
+	</ns0:EnumAsset>
+
+	<ns0:Asset id="AudioVolumeSliderMultiplier">
+		<ns0:Entry id="Slider" AssetType="AudioVolumeSlider" IsAttribute="true" IsRequired="true" />
+		<ns0:Entry id="Multiplier" AssetType="SageReal" IsAttribute="true" IsRequired="true" />
+	</ns0:Asset>
+
+	<ns0:EnumAsset id="AudioTypeFlag">
+		<ns0:Entry>UI</ns0:Entry>
+		<ns0:Entry>WORLD</ns0:Entry>
+		<ns0:Entry>SHROUDED</ns0:Entry>
+		<ns0:Entry>VOICE</ns0:Entry>
+		<ns0:Entry>PLAYER</ns0:Entry>
+		<ns0:Entry>ALLIES</ns0:Entry>
+		<ns0:Entry>ENEMIES</ns0:Entry>
+		<ns0:Entry>EVERYONE</ns0:Entry>
+	</ns0:EnumAsset>
+
+	<ns0:FlagsAsset id="AudioTypeFlags" BaseEnum="AudioTypeFlag" />
+
+	<ns0:EnumAsset id="AudioControlFlag">
+		<ns0:Entry>LOOP</ns0:Entry>
+		<ns0:Entry>SEQUENTIAL</ns0:Entry>
+		<ns0:Entry>RANDOMSTART</ns0:Entry>
+		<ns0:Entry>INTERRUPT</ns0:Entry>
+		<ns0:Entry>FADE_ON_KILL</ns0:Entry>
+		<ns0:Entry>FADE_ON_START</ns0:Entry>
+		<ns0:Entry>ALLOW_KILL_MID_FILE</ns0:Entry>
+	</ns0:EnumAsset>
+
+	<ns0:FlagsAsset id="AudioControlFlags" BaseEnum="AudioControlFlag" />
+
+	<ns0:Asset id="MP3MusicTrack">
+		<ns0:EntryInheritance id="base" AssetType="BaseSingleSound" />
+		<ns0:EntryRelocation id="Filename" AssetType="AudioFileMP3PassthroughRef" />
+	</ns0:Asset>
+
+	<ns0:Asset id="AudioFileRefWithWeight">
+		<ns0:EntryReference id="AudioFile" AssetType="AudioFile" />
+		<ns0:EntryInheritance id="base" AssetType="AudioFileRef" />
+		<ns0:Entry id="Weight" AssetType="SageUnsignedInt" IsAttribute="true" Default="1000" />
+	</ns0:Asset>
+
+	<ns0:Asset id="MultisoundSubsoundRef">
+		<ns0:EntryReference id="BaseAudioEventInfo" AssetType="BaseAudioEventInfo" />
+		<ns0:EntryInheritance id="base" AssetType="AudioEventInfoRef" />
+		<ns0:Entry id="Weight" AssetType="SageUnsignedInt" IsAttribute="true" Default="1000" />
+	</ns0:Asset>
+
+	<ns0:Asset id="MP3DialogEvent">
+		<ns0:EntryInheritance id="base" AssetType="BaseSingleSound" />
+		<ns0:EntryRelocation id="Filename" AssetType="AudioFileMP3PassthroughRef" />
+	</ns0:Asset>
+
+	<ns0:Asset id="MP3AmbientStream">
+		<ns0:EntryInheritance id="base" AssetType="BaseSingleSound" />
+		<ns0:EntryRelocation id="Filename" AssetType="AudioFileMP3PassthroughRef" />
+	</ns0:Asset>
+
+	<ns0:EnumAsset id="MultisoundControlFlag">
+		<ns0:Entry>LOOP</ns0:Entry>
+		<ns0:Entry>PLAY_ONE</ns0:Entry>
+	</ns0:EnumAsset>
+
+	<ns0:FlagsAsset id="MultisoundControlFlags" BaseEnum="MultisoundControlFlag" />
+
+	<ns0:EnumAsset id="PCAudioCompressionSetting">
+		<ns0:Entry>NONE</ns0:Entry>
+		<ns0:Entry>XAS</ns0:Entry>
+		<ns0:Entry>EALAYER3</ns0:Entry>
+	</ns0:EnumAsset>
+
+	<ns0:EnumAsset id="XenonAudioCompressionSetting">
+		<ns0:Entry>NONE</ns0:Entry>
+		<ns0:Entry>XMA</ns0:Entry>
+		<ns0:Entry>EALAYER3</ns0:Entry>
+	</ns0:EnumAsset>
+
+	<ns0:Asset id="AudioFileRuntime">
+		<ns0:EntryInheritance id="base" AssetType="BaseAssetType" />
+		<ns0:Entry id="SubtitleStringName" AssetType="String" IsAttribute="true" IsRequired="true" />
+		<ns0:Entry id="NumberOfSamples" AssetType="SageInt" IsAttribute="true" IsRequired="true" />
+		<ns0:Entry id="SampleRate" AssetType="SageInt" IsAttribute="true" IsRequired="true" />
+		<ns0:Entry id="HeaderData" AssetType="SageInt" IsAttribute="true" IsRequired="true" />
+		<ns0:Entry id="HeaderDataSize" AssetType="SageInt" IsAttribute="true" IsRequired="true" />
+		<ns0:Entry id="NumberOfChannels" AssetType="Byte" IsAttribute="true" IsRequired="true" />
+	</ns0:Asset>
+
+	<ns0:GameAsset id="AudioFile" TypeHash="1178668919" HasSpecialCompileHandling="true">
+    <ns0:EntryInheritance id="base" AssetType="BaseAssetType" />
+    <ns0:EntryFile id="File" AssetType="wav" IsRequired="true" IsAttribute="true" />
+    <ns0:EntryRelocation id="PCSampleRate" AssetType="SageInt" IsAttribute="true" />
+    <ns0:EntryRelocation id="PCCompression" AssetType="PCAudioCompressionSetting" IsAttribute="true" />
+    <ns0:Entry id="PCQuality" AssetType="SageInt" Default="75" IsAttribute="true" />
+    <ns0:EntryRelocation id="XenonSampleRate" AssetType="SageInt" IsAttribute="true" />
+    <ns0:EntryRelocation id="XenonCompression" AssetType="XenonAudioCompressionSetting" IsAttribute="true" />
+    <ns0:Entry id="XenonQuality" AssetType="SageInt" Default="75" IsAttribute="true" />
+    <ns0:EntryRelocation id="SubtitleStringName" AssetType="String" IsAttribute="true" />
+    <ns0:EntryRelocation id="GUIPreset" AssetType="String" IsAttribute="true" />
+    <ns0:EntryRelocation id="IsStreamedOnPC" AssetType="SageBool" IsAttribute="true" />
+    <ns0:EntryRelocation id="IsStreamedOnXenon" AssetType="SageBool" IsAttribute="true" />
+    <ns0:Runtime>
+      <ns0:Entry id="SubtitleStringName" AssetType="String" IsRequired="true" IsAttribute="true" />
+      <ns0:Entry id="NumberOfSamples" AssetType="SageInt" IsRequired="true" IsAttribute="true" />
+      <ns0:Entry id="SampleRate" AssetType="SageInt" IsRequired="true" IsAttribute="true" />
+      <ns0:EntryRelocation id="HeaderData" AssetType="SageInt" IsRequired="true" IsAttribute="true" />
+      <ns0:EntryRelocation id="HeaderDataSize" AssetType="SageInt" IsRequired="true" IsAttribute="true" />
+      <ns0:Entry id="NumberOfChannels" AssetType="Byte" IsRequired="true" IsAttribute="true" />
+      <ns0:Entry id="fill" AssetType="Byte" IsVoid="true" />
+      <ns0:CData>
+        <ns0:EntryFile id="File" IsAttribute="true" IsRequired="true" />
+      </ns0:CData>
+    </ns0:Runtime>
+  </ns0:GameAsset>
+  <ns0:Asset id="BaseAudioEventInfo">
+		<ns0:EntryInheritance id="base" AssetType="BaseInheritableAsset" />
+	</ns0:Asset>
+
+	<ns0:Asset id="BaseSingleSound">
+		<ns0:EntryInheritance id="base" AssetType="BaseAudioEventInfo" />
+	</ns0:Asset>
+
+	<ns0:GameAsset id="AudioEvent" TypeHash="461922377">
+		<ns0:EntryInheritance id="base" AssetType="BaseSingleSound" />
+	</ns0:GameAsset>
+
+	<ns0:GameAsset id="MusicTrack" TypeHash="342447242">
+		<ns0:EntryInheritance id="base" AssetType="BaseSingleSound" />
+	</ns0:GameAsset>
+
+	<ns0:GameAsset id="DialogEvent" TypeHash="2253770164">
+		<ns0:EntryInheritance id="base" AssetType="BaseSingleSound" />
+	</ns0:GameAsset>
+
+	<ns0:GameAsset id="AmbientStream" TypeHash="3669695563">
+		<ns0:EntryInheritance id="base" AssetType="BaseSingleSound" />
+	</ns0:GameAsset>
+
+	<ns0:GameAsset id="Multisound" TypeHash="1313640572">
+		<ns0:EntryInheritance id="base" AssetType="BaseAudioEventInfo" />
+	</ns0:GameAsset>
+
+</ns0:AssetDefinition>

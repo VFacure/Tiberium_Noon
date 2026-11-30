@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <GameObject id="FSC_EmergencyRequisitionsRetireToken" KindOf="IMMOBILE INERT UNATTACKABLE NO_COLLIDE NOT_AUTOACQUIRABLE IGNORE_FOR_VICTORY" Side="Neutral" EditorSorting="SYSTEM" CommandPoints="0">
+    <Behaviors>
+      <GrantUpgradeCreate id="ModuleTag_Retire" UpgradeToGrant="Upgrade_FSC_EmergencyRequisitionsRetire" GiveOnBuildComplete="False" />
+      <LifetimeUpdate id="ModuleTag_Lifetime" MinLifetime="1s" MaxLifetime="1s" />
+      <DestroyDie id="ModuleTag_Destroy" />
+    </Behaviors>
+    <Body>
+      <ActiveBody id="ModuleTag_Body" MaxHealth="1" />
+    </Body>
+  </GameObject>
+</AssetDeclaration>

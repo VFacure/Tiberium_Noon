@@ -1,0 +1,10 @@
+{
+  "fields": [
+    "BonusForType",
+    "SpeedBonusAudioLoop"
+  ],
+  "old": "0",
+  "new": "",
+  "reason": "Optional weak/strong references must default to null. Otherwise the SDK hashes the digit zero as a real object/audio name. ABI unchanged.",
+  "evidence": "kw-reference-diagnostic/GameObject/FSC_GDIOffensiveCrawler_Deployed.xml"
+}

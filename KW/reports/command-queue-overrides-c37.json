@@ -1,0 +1,71 @@
+{
+ "purpose": "Reviewed C-37 queue changes: Air Supremacy research removed from the Airfield; Jump Jets on the Zone Lancer squad. Chained after command-queue-overrides-c36.json by the queue validators.",
+ "overrides": [
+  {
+   "queue": "GDIAirTowerCommandSet",
+   "file": "_Build\\source\\assets\\LogicCommandSet_GDIAirTowerCommandSet.xml",
+   "before_commands": [
+    "Command_PurchaseUpgradeGDIAirSupremacy",
+    "Command_PurchaseUpgradeStratofighterBooster",
+    "Command_StanceDrillDown",
+    "Command_ConstructGDIOrca",
+    "Command_ConstructGDIHammerhead",
+    "Command_ConstructGDIFireHawk",
+    "Command_GDIRecallAllAircraft",
+    "Command_RepairAircraft",
+    "Command_TogglePower",
+    "Command_SelfRepair",
+    "Command_Sell",
+    "Command_SetDefaultBuilding",
+    "Command_SetRallyPoint_GDIAircraft",
+    "Command_FSC_Construct_GDIArcus",
+    "Command_FSC_Construct_GDIHammerhead_EP1",
+    "Command_FSC_Construct_GDIHurricane",
+    "Command_FSC_Construct_GDIOrca_EP1",
+    "Command_FSC_Construct_GDIPaladin"
+   ],
+   "after_commands": [
+    "Command_PurchaseUpgradeStratofighterBooster",
+    "Command_StanceDrillDown",
+    "Command_ConstructGDIOrca",
+    "Command_ConstructGDIHammerhead",
+    "Command_ConstructGDIFireHawk",
+    "Command_GDIRecallAllAircraft",
+    "Command_RepairAircraft",
+    "Command_TogglePower",
+    "Command_SelfRepair",
+    "Command_Sell",
+    "Command_SetDefaultBuilding",
+    "Command_SetRallyPoint_GDIAircraft",
+    "Command_FSC_Construct_GDIArcus",
+    "Command_FSC_Construct_GDIHammerhead_EP1",
+    "Command_FSC_Construct_GDIHurricane",
+    "Command_FSC_Construct_GDIOrca_EP1",
+    "Command_FSC_Construct_GDIPaladin"
+   ],
+   "removed_commands": [
+    "Command_PurchaseUpgradeGDIAirSupremacy"
+   ],
+   "added_commands": []
+  },
+  {
+   "queue": "FSC_GDIZoneLancerSquadCommandSet",
+   "file": "_Build\\source\\assets\\LogicCommandSet_GDIZoneLancerSquadCommandSet.xml",
+   "before_commands": [
+    "Command_GDICallForTransportInfantry",
+    "Command_Stop",
+    "Command_AttackMove"
+   ],
+   "after_commands": [
+    "Command_GDICallForTransportInfantry",
+    "Command_Stop",
+    "Command_AttackMove",
+    "Command_ZoneTrooperSquadFireJumpJets"
+   ],
+   "removed_commands": [],
+   "added_commands": [
+    "Command_ZoneTrooperSquadFireJumpJets"
+   ]
+  }
+ ]
+}

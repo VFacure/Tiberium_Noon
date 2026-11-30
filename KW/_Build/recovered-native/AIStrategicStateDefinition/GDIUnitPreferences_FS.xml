@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="GDIUnitPreferences_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<ConstantHeuristic
+				Weight="999" />
+		</Heuristic>
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="125%"
+			UnitPreferenceDefensiveModifier="100%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIJetpackTrooper" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="300%"
+			UnitPreferenceDefensiveModifier="300%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIZoneDefenderSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="300%"
+			UnitPreferenceDefensiveModifier="300%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIZoneTrooperSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="400%"
+			UnitPreferenceDefensiveModifier="300%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIZoneRaiderSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="175%"
+			UnitPreferenceDefensiveModifier="100%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIFalcon" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="200%"
+			UnitPreferenceDefensiveModifier="150%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIPredator" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="175%"
+			UnitPreferenceDefensiveModifier="100%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIWolverine" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="300%"
+			UnitPreferenceDefensiveModifier="200%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDISonicTank" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="300%"
+			UnitPreferenceDefensiveModifier="200%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDISandstorm" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="500%"
+			UnitPreferenceDefensiveModifier="400%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIMobileEMP" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="600%"
+			UnitPreferenceDefensiveModifier="600%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIMammoth" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="700%"
+			UnitPreferenceDefensiveModifier="700%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIJuggernaught" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="200%"
+			UnitPreferenceDefensiveModifier="150%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDITitan" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="600%"
+			UnitPreferenceDefensiveModifier="600%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIDisruptor" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="100%"
+			UnitPreferenceDefensiveModifier="50%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIWatchTower" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="150%"
+			UnitPreferenceDefensiveModifier="100%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIGolumCannon" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="100%"
+			UnitPreferenceDefensiveModifier="50%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIMissileBattery" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="200%"
+			UnitPreferenceDefensiveModifier="100%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDITerraformingStation" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="300%"
+			UnitPreferenceDefensiveModifier="100%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="GDIRippleRocketBattery" />
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <FXParticleSystemTemplate id="FSC_NOD_Burrowing_Large_DustA" Priority="VERY_LOW_OR_ABOVE" Shader="ALPHA" Type="GPU_PARTICLE" ParticleTexture="FXCloud4x" Drawable="" SlaveSystem="" PerParticleAttachedSystem="" SystemLifetime="5" SortLevel="0" EmitterSound="" IsOneShot="False" IsGroundAligned="False" IsEmitAboveGroundOnly="False" IsParticleUpTowardsEmitter="False" UseMaximumHeight="False">
+    <SlavePosOffset x="0" y="0" z="0" />
+    <Lifetime Type="UNIFORM" Low="30" High="30" />
+    <Size Type="UNIFORM" Low="35" High="45" />
+    <StartSizeRate Type="CONSTANT" Low="0" High="0" />
+    <BurstDelay Type="UNIFORM" Low="1" High="1" />
+    <BurstCount Type="UNIFORM" Low="15" High="15" />
+    <InitialDelay Type="CONSTANT" Low="0" High="0" />
+    <Alphas>
+      <Alpha Type="UNIFORM" Low="0.5" High="0.5" RelativeAge="9%" Frame="2" />
+      <Alpha Type="UNIFORM" Low="0" High="0" RelativeAge="100%" Frame="3" />
+    </Alphas>
+    <Colors HouseColorSaturation="1" UseHouseColor="False">
+      <Color RelativeAge="0%" Frame="1">
+        <Color r="0.188235" g="0.145098" b="0.121569" />
+      </Color>
+      <Color RelativeAge="11%" Frame="2">
+        <Color r="0.380392" g="0.294118" b="0.247059" />
+      </Color>
+      <Color RelativeAge="100%" Frame="3">
+        <Color r="0.509804" g="0.372549" b="0.333333" />
+      </Color>
+      <ColorScale Type="UNIFORM" Low="1.5" High="1.5" />
+    </Colors>
+    <Physics>
+      <Default Gravity="0" Swirly="False" ParticlesAttachToBone="False">
+        <VelocityDamping Type="UNIFORM" Low="0.8" High="0.85" />
+        <DriftVelocity x="0" y="0" z="0" />
+      </Default>
+    </Physics>
+    <Draw>
+      <Gpu Shader="GPUParticle.fx" FramesPerRow="4" TotalFrames="16" DetailTexture="FXCloud4xNRM" SpeedMultiplier="0.001" GeometryType="TWO_CONCENTRIC_QUADS" SortParticles="True" />
+    </Draw>
+    <Volume>
+      <Cylinder IsHollow="False" Radius="0" RadiusRate="0" Length="0">
+        <Offset x="0" y="0" z="-15" />
+      </Cylinder>
+    </Volume>
+    <Velocity>
+      <Outward>
+        <Speed Type="UNIFORM" Low="0" High="20" />
+        <OtherSpeed Type="UNIFORM" Low="2" High="5" />
+      </Outward>
+    </Velocity>
+    <Event />
+    <Update>
+      <Default Rotation="ROTATION_OFF">
+        <SizeRate Type="UNIFORM" Low="5" High="7" />
+        <SizeRateDamping Type="UNIFORM" Low="0.95" High="0.99" />
+        <AngleZ Type="UNIFORM" Low="-1" High="1" />
+        <AngularRateZ Type="UNIFORM" Low="-0.1" High="0.1" />
+        <AngularDamping Type="UNIFORM" Low="0.9" High="0.95" />
+        <AngleXY Type="UNIFORM" Low="0" High="0" />
+        <AngularRateXY Type="UNIFORM" Low="0" High="0" />
+        <AngularDampingXY Type="UNIFORM" Low="1" High="1" />
+      </Default>
+    </Update>
+  </FXParticleSystemTemplate>
+</AssetDeclaration>

@@ -1,0 +1,4130 @@
+{
+ "techs": {
+  "Upgrade_ActivateVenomStealth": {
+   "type": "OBJECT",
+   "cost": 100,
+   "time": "5s",
+   "name": "Name:StealthGenAbility",
+   "hosts": [
+    "NODVenom"
+   ],
+   "kind": [
+    "OBJECT_UPGRADE"
+   ]
+  },
+  "Upgrade_AdaptiveArmor": {
+   "type": "PLAYER",
+   "cost": 3500,
+   "time": "105s",
+   "name": "UPGRADE:AdaptiveArmor",
+   "hosts": [
+    "GDIAdvancedLab"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_AdvancedProduction": {
+   "type": "PLAYER",
+   "cost": 3000,
+   "time": "90s",
+   "name": "UpgradeName:AdvancedProduction",
+   "hosts": [
+    "AlienSignalTransmitter"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_AlienAdvancedArticulators": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:AlienAdvancedArticulators",
+   "hosts": [
+    "AlienStatisChamber"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_AlienIonAtmosphere": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "60s",
+   "name": "UpgradeName:AlienIonAtmosphere",
+   "hosts": [
+    "AlienStormObelisk"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_AlienMinorForcefieldGenerator": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:AlienMinorForcefieldGenerators",
+   "hosts": [
+    "AlienControlCenter"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_AlienReactorForcefieldGenerator": {
+   "type": "PLAYER",
+   "cost": 3000,
+   "time": "90s",
+   "name": "UpgradeName:ALIENForcefieldGenerators",
+   "hosts": [
+    "AlienReactor"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_AlienShockTrooperBlinkPack": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:AlienBlinkPack",
+   "hosts": [
+    "AlienStatisChamber"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_AlienShockTrooperShockPods": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:ShockPods",
+   "hosts": [
+    "AlienControlCenter"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_AvatarBeamCannon": {
+   "type": "OBJECT",
+   "cost": 1400,
+   "time": "10s",
+   "name": "Name:AvatarPurchaseSecondaryLaser",
+   "hosts": [
+    "NODAvatar"
+   ],
+   "kind": [
+    "OBJECT_UPGRADE"
+   ]
+  },
+  "Upgrade_AvatarCommandeer": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "60s",
+   "name": "UpgradeName:AvatarCommandeer",
+   "hosts": [
+    "NODTemple"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_AvatarEnergyShield": {
+   "type": "OBJECT",
+   "cost": 1200,
+   "time": "10s",
+   "name": "Name:AvatarPurchaseEnergyShield",
+   "hosts": [
+    "NODAvatar"
+   ],
+   "kind": [
+    "OBJECT_UPGRADE"
+   ]
+  },
+  "Upgrade_AvatarInvisibility": {
+   "type": "OBJECT",
+   "cost": 800,
+   "time": "10s",
+   "name": "Name:AvatarPurchaseInvisibility",
+   "hosts": [
+    "NODAvatar"
+   ],
+   "kind": [
+    "OBJECT_UPGRADE"
+   ]
+  },
+  "Upgrade_AvatarWebLauncher": {
+   "type": "OBJECT",
+   "cost": 1000,
+   "time": "10s",
+   "name": "Name:AvatarPurchaseWebLauncher",
+   "hosts": [
+    "NODAvatar"
+   ],
+   "kind": [
+    "OBJECT_UPGRADE"
+   ]
+  },
+  "Upgrade_BehemothGrenadeLauncher": {
+   "type": "OBJECT",
+   "cost": 900,
+   "time": "10s",
+   "name": "Name:BehemothPurchaseGrenadeLauncher",
+   "hosts": [
+    "GDIJuggernaught"
+   ],
+   "kind": [
+    "OBJECT_UPGRADE"
+   ]
+  },
+  "Upgrade_BehemothRailguns": {
+   "type": "OBJECT",
+   "cost": 1300,
+   "time": "10s",
+   "name": "Name:BehemothPurchaseRailguns",
+   "hosts": [
+    "GDIJuggernaught"
+   ],
+   "kind": [
+    "OBJECT_UPGRADE"
+   ]
+  },
+  "Upgrade_BehemothRocketPod": {
+   "type": "OBJECT",
+   "cost": 400,
+   "time": "10s",
+   "name": "Name:BehemothPurchaseRocketPod",
+   "hosts": [
+    "GDIJuggernaught"
+   ],
+   "kind": [
+    "OBJECT_UPGRADE"
+   ]
+  },
+  "Upgrade_BlackHandBlackTemplarsUpgrade": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:BlackHandBlackTemplars",
+   "hosts": [
+    "NODSecretShrine"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_BlackHandSecretShrinePurifyingFlame": {
+   "type": "PLAYER",
+   "cost": 2500,
+   "time": "75s",
+   "name": "UpgradeName:BlackHandPurifyingFlame",
+   "hosts": [
+    "NODSecretShrine"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_BlueIchorInfusion": {
+   "type": "PLAYER",
+   "cost": 4000,
+   "time": "120s",
+   "name": "UpgradeName:BlueIchorInfusion",
+   "hosts": [
+    "AlienReactor"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_BlueTiberiumCatalyst": {
+   "type": "PLAYER",
+   "cost": 2500,
+   "time": "75s",
+   "name": "UpgradeName:BlueTibCatalyst",
+   "hosts": [
+    "NODTiberiumLiquidationFacility"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_CeramicArmor": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:CeramicArmor",
+   "hosts": [
+    "GDIArmory"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_ChannelingNetwork": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:ChannelingNetwork",
+   "hosts": [
+    "AlienControlCenter"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_ContaminationField": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "60s",
+   "name": "UpgradeName:NODContaminationField",
+   "hosts": [
+    "NODTiberiumLiquidationFacility"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_CorrosiveIchor": {
+   "type": "PLAYER",
+   "cost": 3000,
+   "time": "90s",
+   "name": "UpgradeName:CorrosiveIchor",
+   "hosts": [
+    "AlienReactor"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_CyberneticAugmentation": {
+   "type": "PLAYER",
+   "cost": 3000,
+   "time": "90s",
+   "name": "UpgradeName:CyberneticAugmentation",
+   "hosts": [
+    "NODHandOfNOD",
+    "NODHandOfNODPVEGameMode"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_EMPGrenades": {
+   "type": "PLAYER",
+   "cost": 1000,
+   "time": "30s",
+   "name": "UpgradeName:EMPGrenades",
+   "hosts": [
+    "GDICommandPost"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "5s",
+   "name": "UpgradeName:FSC_GDIAircraftUplink",
+   "hosts": [
+    "FSC_GDISupportCrawler_StructureAircraft"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "5s",
+   "name": "UpgradeName:FSC_GDIInfantryUplink",
+   "hosts": [
+    "FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "5s",
+   "name": "UpgradeName:FSC_GDIVehicleUplink",
+   "hosts": [
+    "FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FSC_GDIWeaponizedDefensiveCrawlers": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "20s",
+   "name": "UpgradeName:FSC_WeaponizedDefensiveCrawlers",
+   "hosts": [
+    "FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FSC_GDIWeaponizedOffensiveCrawlers": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "20s",
+   "name": "UpgradeName:FSC_WeaponizedOffensiveCrawlers",
+   "hosts": [
+    "FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FSC_GDIWeaponizedSupportCrawlers": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "20s",
+   "name": "UpgradeName:FSC_WeaponizedSupportCrawlers",
+   "hosts": [
+    "FSC_GDISupportCrawler_StructureAircraft"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FSC_NODElectromagneticPlating": {
+   "type": "PLAYER",
+   "cost": 3000,
+   "time": "90s",
+   "name": "UpgradeName:Upgrade_FSC_NODElectromagneticPlating",
+   "hosts": [
+    "NODTemple"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FSC_NODRedTiberiumCore": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:Upgrade_FSC_NODRedTiberiumCore",
+   "hosts": [
+    "NODTiberiumLiquidationFacility"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "5s",
+   "name": "UpgradeName:FSC_NODAircraftUplink",
+   "hosts": [
+    "FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "5s",
+   "name": "UpgradeName:FSC_NODInfantryUplink",
+   "hosts": [
+    "FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "5s",
+   "name": "UpgradeName:FSC_NODVehicleUplink",
+   "hosts": [
+    "FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FSC_NODWeaponizedDefensiveCrawlers": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "20s",
+   "name": "UpgradeName:FSC_WeaponizedDefensiveCrawlers",
+   "hosts": [
+    "FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FSC_NODWeaponizedOffensiveCrawlers": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "20s",
+   "name": "UpgradeName:FSC_WeaponizedOffensiveCrawlers",
+   "hosts": [
+    "FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FSC_NODWeaponizedSupportCrawlers": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "20s",
+   "name": "UpgradeName:FSC_WeaponizedSupportCrawlers",
+   "hosts": [
+    "FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FirehawkStratofighterBooster": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:FirehawkStratofighterBooster",
+   "hosts": [
+    "GDIAirTower"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_FirestormIgnition": {
+   "type": "PLAYER",
+   "cost": 3500,
+   "time": "105s",
+   "name": "UpgradeName:FirestormIgnition",
+   "hosts": [
+    "NODTechAssemblyPlant"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_GDIArmoryRailgunTech": {
+   "type": "PLAYER",
+   "cost": 4000,
+   "time": "120s",
+   "name": "UpgradeName:GDIRailGuns",
+   "hosts": [
+    "GDIArmory"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_GDIArmoryRailgunTechAccelerator": {
+   "type": "PLAYER",
+   "cost": 2500,
+   "time": "75s",
+   "name": "UpgradeName:RailGunAccelerator",
+   "hosts": [
+    "GDIAdvancedLab"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_GDIArmorySonicWeaponry": {
+   "type": "PLAYER",
+   "cost": 3000,
+   "time": "90s",
+   "name": "UpgradeName:GDISonicWeaponry",
+   "hosts": [
+    "GDISpaceCommandUplink"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_GDIBattleDrone": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:GDIBattleDrone",
+   "hosts": [
+    "GDICommandPost"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_GDICompositePacks": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:GDIUpgradeCompositePacks",
+   "hosts": [
+    "GDICommandPost"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_GDIEnhancedResonanceTech": {
+   "type": "PLAYER",
+   "cost": 2500,
+   "time": "75s",
+   "name": "UpgradeName:GDIEnhancedResonanceTech",
+   "hosts": [
+    "GDISpaceCommandUplink"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_GDIFieldSuits": {
+   "type": "PLAYER",
+   "cost": 1000,
+   "time": "30s",
+   "name": "UpgradeName:GDIFieldSuits",
+   "hosts": [
+    "GDICommandPost"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_GDIHEAmmo": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "60s",
+   "name": "UpgradeName:GDIHEAmmo",
+   "hosts": [
+    "GDIMedicalBay"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_GDILaserRangeFinderUpgrade": {
+   "type": "PLAYER",
+   "cost": 2500,
+   "time": "75s",
+   "name": "UpgradeName:GDILaserRangeFinder",
+   "hosts": [
+    "GDIMedicalBay"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_GDIOverkill": {
+   "type": "PLAYER",
+   "cost": 2500,
+   "time": "35s",
+   "name": "UpgradeName:GDIOverkill",
+   "hosts": [
+    "GDIAdvancedLab"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_IchorPlating": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:AlienIchorPlating",
+   "hosts": [
+    "AlienStatisChamber"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_IonEMPStorm": {
+   "type": "PLAYER",
+   "cost": 1000,
+   "time": "30s",
+   "name": "UpgradeName:IonEMPStorm",
+   "hosts": [
+    "AlienStormObelisk"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_IonRetribution": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:IonRetribution",
+   "hosts": [
+    "AlienStormObelisk"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_IonShields": {
+   "type": "PLAYER",
+   "cost": 2500,
+   "time": "75s",
+   "name": "UpgradeName:IonShields",
+   "hosts": [
+    "AlienReactor"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_IonStormArmor": {
+   "type": "PLAYER",
+   "cost": 3000,
+   "time": "90s",
+   "name": "UpgradeName:IonStormArmor",
+   "hosts": [
+    "AlienStormObelisk"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_LaserFencing": {
+   "type": "PLAYER",
+   "cost": 2500,
+   "time": "75s",
+   "name": "UpgradeName:LaserFencing",
+   "hosts": [
+    "NODTechAssemblyPlant"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_NODBansheeExplosiveMixture": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "60s",
+   "name": "UpgradeName:NODBansheeExplosiveMixture",
+   "hosts": [
+    "NODHangar"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_NODChemicalPlantBlueTibCore": {
+   "type": "PLAYER",
+   "cost": 3500,
+   "time": "105s",
+   "name": "UpgradeName:BlueTibCore",
+   "hosts": [
+    "NODTiberiumLiquidationFacility"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_NODDisruptionModules": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:NODDisruptionModules",
+   "hosts": [
+    "NODTemple"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_NODDozerBlades": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "60s",
+   "name": "UpgradeName:ScorpionDozerBlades",
+   "hosts": [
+    "NODOperationsCenter"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_NODEmpBurst": {
+   "type": "PLAYER",
+   "cost": 1000,
+   "time": "30s",
+   "name": "UpgradeName:NODEMPBurst",
+   "hosts": [
+    "NODOperationsCenter"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_NODQuadTurrets": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "60s",
+   "name": "UpgradeName:NODQuadTurrets",
+   "hosts": [
+    "NODOperationsCenter"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_NODStealthGenerator": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:NODStealthGenerators",
+   "hosts": [
+    "NODHangar"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_NODTechCenterTibCoreMissiles": {
+   "type": "PLAYER",
+   "cost": 2500,
+   "time": "75s",
+   "name": "UpgradeName:NODTibCoreMissiles",
+   "hosts": [
+    "NODTechAssemblyPlant"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_NodTechCenterChargedParticleBeam": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:NodChargedParticleBeam",
+   "hosts": [
+    "NODSecretShrine"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_ObeliskDarkCrystal": {
+   "type": "OBJECT",
+   "cost": 300,
+   "time": "30s",
+   "name": "Name:ObeliskPurchaseDarkCrystal",
+   "hosts": [
+    "NODObelisk"
+   ],
+   "kind": [
+    "OBJECT_UPGRADE"
+   ]
+  },
+  "Upgrade_OverlordsBlessing": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "60s",
+   "name": "UpgradeName:OverlordsBlessing",
+   "hosts": [
+    "AlienSignalTransmitter"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_OverlordsCalling": {
+   "type": "PLAYER",
+   "cost": 3000,
+   "time": "90s",
+   "name": "UpgradeName:OverlordsCalling",
+   "hosts": [
+    "AlienStatisChamber"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_PlanetaryDevastation": {
+   "type": "PLAYER",
+   "cost": 4000,
+   "time": "120s",
+   "name": "UpgradeName:PlanetaryDevastation",
+   "hosts": [
+    "AlienSignalTransmitter"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_PropagandaBuff": {
+   "type": "PLAYER",
+   "cost": 1000,
+   "time": "30s",
+   "name": "UpgradeName:PropagandaBuff",
+   "hosts": [
+    "NODOperationsCenter"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_PurifyingLaser": {
+   "type": "PLAYER",
+   "cost": 2500,
+   "time": "35s",
+   "name": "UpgradeName:PurifyingLaser",
+   "hosts": [
+    "NODTemple"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_SelfRepair": {
+   "type": "PLAYER",
+   "cost": 2500,
+   "time": "75s",
+   "name": "UpgradeName:GDISelfRepair",
+   "hosts": [
+    "GDIMedicalBay"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_SonicRepulsionField": {
+   "type": "PLAYER",
+   "cost": 2500,
+   "time": "75s",
+   "name": "UpgradeName:SonicRepulsionField",
+   "hosts": [
+    "GDIArmory"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_ThermobaricMissiles": {
+   "type": "PLAYER",
+   "cost": 3500,
+   "time": "105s",
+   "name": "UpgradeName:ThermobaricMissiles",
+   "hosts": [
+    "GDIArmory"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_TiberiumInfusion": {
+   "type": "PLAYER",
+   "cost": 1500,
+   "time": "45s",
+   "name": "UpgradeName:NODTiberiumInfusion",
+   "hosts": [
+    "NODSecretShrine"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  },
+  "Upgrade_TravelerEngines": {
+   "type": "PLAYER",
+   "cost": 2000,
+   "time": "60s",
+   "name": "UpgradeName:TravelerEngines",
+   "hosts": [
+    "AlienWarpBeacon",
+    "AlienWarpBeaconPVEGameMode"
+   ],
+   "kind": [
+    "PLAYER_UPGRADE"
+   ]
+  }
+ },
+ "tech_fac": {
+  "Upgrade_ActivateVenomStealth": [
+   "NOD"
+  ],
+  "Upgrade_AdaptiveArmor": [
+   "GDI"
+  ],
+  "Upgrade_AdvancedProduction": [
+   "Scrin"
+  ],
+  "Upgrade_AlienAdvancedArticulators": [
+   "Scrin"
+  ],
+  "Upgrade_AlienIonAtmosphere": [
+   "Scrin"
+  ],
+  "Upgrade_AlienMinorForcefieldGenerator": [
+   "Scrin"
+  ],
+  "Upgrade_AlienReactorForcefieldGenerator": [
+   "Scrin"
+  ],
+  "Upgrade_AlienShockTrooperBlinkPack": [
+   "Scrin"
+  ],
+  "Upgrade_AlienShockTrooperShockPods": [
+   "Scrin"
+  ],
+  "Upgrade_AvatarBeamCannon": [
+   "NOD"
+  ],
+  "Upgrade_AvatarCommandeer": [
+   "NOD"
+  ],
+  "Upgrade_AvatarEnergyShield": [
+   "NOD"
+  ],
+  "Upgrade_AvatarInvisibility": [
+   "NOD"
+  ],
+  "Upgrade_AvatarWebLauncher": [
+   "NOD"
+  ],
+  "Upgrade_BehemothGrenadeLauncher": [
+   "GDI"
+  ],
+  "Upgrade_BehemothRailguns": [
+   "GDI"
+  ],
+  "Upgrade_BehemothRocketPod": [
+   "GDI"
+  ],
+  "Upgrade_BlackHandBlackTemplarsUpgrade": [
+   "NOD"
+  ],
+  "Upgrade_BlackHandSecretShrinePurifyingFlame": [
+   "NOD"
+  ],
+  "Upgrade_BlueIchorInfusion": [
+   "Scrin"
+  ],
+  "Upgrade_BlueTiberiumCatalyst": [
+   "NOD"
+  ],
+  "Upgrade_CeramicArmor": [
+   "GDI"
+  ],
+  "Upgrade_ChannelingNetwork": [
+   "Scrin"
+  ],
+  "Upgrade_ContaminationField": [
+   "NOD"
+  ],
+  "Upgrade_CorrosiveIchor": [
+   "Scrin"
+  ],
+  "Upgrade_CyberneticAugmentation": [
+   "NOD"
+  ],
+  "Upgrade_EMPGrenades": [
+   "GDI"
+  ],
+  "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft": [
+   "GDI"
+  ],
+  "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry": [
+   "GDI"
+  ],
+  "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle": [
+   "GDI"
+  ],
+  "Upgrade_FSC_GDIWeaponizedDefensiveCrawlers": [
+   "GDI"
+  ],
+  "Upgrade_FSC_GDIWeaponizedOffensiveCrawlers": [
+   "GDI"
+  ],
+  "Upgrade_FSC_GDIWeaponizedSupportCrawlers": [
+   "GDI"
+  ],
+  "Upgrade_FSC_NODElectromagneticPlating": [
+   "NOD"
+  ],
+  "Upgrade_FSC_NODRedTiberiumCore": [
+   "NOD"
+  ],
+  "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft": [
+   "NOD"
+  ],
+  "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry": [
+   "NOD"
+  ],
+  "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle": [
+   "NOD"
+  ],
+  "Upgrade_FSC_NODWeaponizedDefensiveCrawlers": [
+   "NOD"
+  ],
+  "Upgrade_FSC_NODWeaponizedOffensiveCrawlers": [
+   "NOD"
+  ],
+  "Upgrade_FSC_NODWeaponizedSupportCrawlers": [
+   "NOD"
+  ],
+  "Upgrade_FirehawkStratofighterBooster": [
+   "GDI"
+  ],
+  "Upgrade_FirestormIgnition": [
+   "NOD"
+  ],
+  "Upgrade_GDIArmoryRailgunTech": [
+   "GDI"
+  ],
+  "Upgrade_GDIArmoryRailgunTechAccelerator": [
+   "GDI"
+  ],
+  "Upgrade_GDIArmorySonicWeaponry": [
+   "GDI"
+  ],
+  "Upgrade_GDIBattleDrone": [
+   "GDI"
+  ],
+  "Upgrade_GDICompositePacks": [
+   "GDI"
+  ],
+  "Upgrade_GDIEnhancedResonanceTech": [
+   "GDI"
+  ],
+  "Upgrade_GDIFieldSuits": [
+   "GDI"
+  ],
+  "Upgrade_GDIHEAmmo": [
+   "GDI"
+  ],
+  "Upgrade_GDILaserRangeFinderUpgrade": [
+   "GDI"
+  ],
+  "Upgrade_GDIOverkill": [
+   "GDI"
+  ],
+  "Upgrade_IchorPlating": [
+   "Scrin"
+  ],
+  "Upgrade_IonEMPStorm": [
+   "Scrin"
+  ],
+  "Upgrade_IonRetribution": [
+   "Scrin"
+  ],
+  "Upgrade_IonShields": [
+   "Scrin"
+  ],
+  "Upgrade_IonStormArmor": [
+   "Scrin"
+  ],
+  "Upgrade_LaserFencing": [
+   "NOD"
+  ],
+  "Upgrade_NODBansheeExplosiveMixture": [
+   "NOD"
+  ],
+  "Upgrade_NODChemicalPlantBlueTibCore": [
+   "NOD"
+  ],
+  "Upgrade_NODDisruptionModules": [
+   "NOD"
+  ],
+  "Upgrade_NODDozerBlades": [
+   "NOD"
+  ],
+  "Upgrade_NODEmpBurst": [
+   "NOD"
+  ],
+  "Upgrade_NODQuadTurrets": [
+   "NOD"
+  ],
+  "Upgrade_NODStealthGenerator": [
+   "NOD"
+  ],
+  "Upgrade_NODTechCenterTibCoreMissiles": [
+   "NOD"
+  ],
+  "Upgrade_NodTechCenterChargedParticleBeam": [
+   "NOD"
+  ],
+  "Upgrade_ObeliskDarkCrystal": [
+   "NOD"
+  ],
+  "Upgrade_OverlordsBlessing": [
+   "Scrin"
+  ],
+  "Upgrade_OverlordsCalling": [
+   "Scrin"
+  ],
+  "Upgrade_PlanetaryDevastation": [
+   "Scrin"
+  ],
+  "Upgrade_PropagandaBuff": [
+   "NOD"
+  ],
+  "Upgrade_PurifyingLaser": [
+   "NOD"
+  ],
+  "Upgrade_SelfRepair": [
+   "GDI"
+  ],
+  "Upgrade_SonicRepulsionField": [
+   "GDI"
+  ],
+  "Upgrade_ThermobaricMissiles": [
+   "GDI"
+  ],
+  "Upgrade_TiberiumInfusion": [
+   "NOD"
+  ],
+  "Upgrade_TravelerEngines": [
+   "Scrin"
+  ]
+ },
+ "units": {
+  "AlienAnnihilatorTripod": {
+   "faction": "Scrin",
+   "cost": "3000",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "AlienGateway",
+    "AlienWarpChasm"
+   ],
+   "counted": [
+    "Upgrade_AlienReactorForcefieldGenerator",
+    "Upgrade_BlueIchorInfusion"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "AlienAssimilator": {
+   "faction": "Scrin",
+   "cost": "500",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "AlienPortal"
+   ],
+   "counted": [
+    "Upgrade_AlienAdvancedArticulators",
+    "Upgrade_IchorPlating"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_BlueIchorInfusion"
+   ],
+   "foreign": [],
+   "n": 2
+  },
+  "AlienBuzzers": {
+   "faction": "Scrin",
+   "cost": "200",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "AlienPortal"
+   ],
+   "counted": [
+    "Upgrade_AlienAdvancedArticulators",
+    "Upgrade_IchorPlating"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_BlueIchorInfusion"
+   ],
+   "foreign": [],
+   "n": 2
+  },
+  "AlienConquerorBattleship": {
+   "faction": "Scrin",
+   "cost": "4000",
+   "kindof": [
+    "AIRCRAFT",
+    "HUGE_VEHICLE"
+   ],
+   "producers": [
+    "AlienWarpBeacon"
+   ],
+   "counted": [
+    "Upgrade_AlienReactorForcefieldGenerator",
+    "Upgrade_BlueIchorInfusion",
+    "Upgrade_IonStormArmor",
+    "Upgrade_PlanetaryDevastation",
+    "Upgrade_TravelerEngines"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 5
+  },
+  "AlienContaminator": {
+   "faction": "Scrin",
+   "cost": "1200",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "AlienGateway",
+    "AlienWarpChasm"
+   ],
+   "counted": [
+    "Upgrade_AlienMinorForcefieldGenerator",
+    "Upgrade_BlueIchorInfusion",
+    "Upgrade_CorrosiveIchor"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "AlienCorrupter": {
+   "faction": "Scrin",
+   "cost": "1000",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "AlienGateway",
+    "AlienWarpChasm"
+   ],
+   "counted": [
+    "Upgrade_AlienReactorForcefieldGenerator",
+    "Upgrade_BlueIchorInfusion",
+    "Upgrade_CorrosiveIchor"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "AlienDevastatorWarship": {
+   "faction": "Scrin",
+   "cost": "2500",
+   "kindof": [
+    "AIRCRAFT"
+   ],
+   "producers": [
+    "AlienWarpBeacon"
+   ],
+   "counted": [
+    "Upgrade_AlienReactorForcefieldGenerator",
+    "Upgrade_BlueIchorInfusion",
+    "Upgrade_IonStormArmor",
+    "Upgrade_PlanetaryDevastation",
+    "Upgrade_TravelerEngines"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 5
+  },
+  "AlienDevourerTank": {
+   "faction": "Scrin",
+   "cost": "1500",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "AlienGateway",
+    "AlienWarpChasm"
+   ],
+   "counted": [
+    "Upgrade_AlienReactorForcefieldGenerator",
+    "Upgrade_BlueIchorInfusion"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "AlienEradicatorHexapod": {
+   "faction": "Scrin",
+   "cost": "5000",
+   "kindof": [
+    "HUGE_VEHICLE",
+    "VEHICLE"
+   ],
+   "producers": [
+    "AlienWarpChasm"
+   ],
+   "counted": [
+    "Upgrade_AlienReactorForcefieldGenerator",
+    "Upgrade_BlueIchorInfusion"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_AlienShockTrooperBlinkPack"
+   ],
+   "foreign": [],
+   "n": 2
+  },
+  "AlienHarvester": {
+   "faction": "Scrin",
+   "cost": "1500",
+   "kindof": [
+    "HARVESTER",
+    "VEHICLE"
+   ],
+   "producers": [
+    "AlienGateway",
+    "AlienWarpChasm"
+   ],
+   "counted": [
+    "Upgrade_AlienMinorForcefieldGenerator",
+    "Upgrade_IonRetribution"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_BlueIchorInfusion"
+   ],
+   "foreign": [],
+   "n": 2
+  },
+  "AlienHiveStalkerSquad": {
+   "faction": "Scrin",
+   "cost": "600",
+   "kindof": [
+    "AIRCRAFT",
+    "INFANTRY"
+   ],
+   "producers": [
+    "AlienMobileWarpBeacon"
+   ],
+   "counted": [
+    "Upgrade_AlienMinorForcefieldGenerator",
+    "Upgrade_IonStormArmor"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "AlienMCV": {
+   "faction": "Scrin",
+   "cost": "5000",
+   "kindof": [
+    "AIRCRAFT",
+    "MCV"
+   ],
+   "producers": [
+    "AlienMobileWarpBeacon",
+    "AlienWarpBeacon"
+   ],
+   "counted": [
+    "Upgrade_IonShields"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 1
+  },
+  "AlienMastermind": {
+   "faction": "Scrin",
+   "cost": "2500",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "AlienPortal"
+   ],
+   "counted": [
+    "Upgrade_AlienAdvancedArticulators",
+    "Upgrade_IchorPlating"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_AlienShockTrooperBlinkPack",
+    "Upgrade_BlueIchorInfusion"
+   ],
+   "foreign": [],
+   "n": 2
+  },
+  "AlienMechapede": {
+   "faction": "Scrin",
+   "cost": "1800",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "AlienGateway",
+    "AlienWarpChasm"
+   ],
+   "counted": [
+    "Upgrade_AlienReactorForcefieldGenerator",
+    "Upgrade_IonStormArmor"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "AlienMobileWarpBeacon": {
+   "faction": "Scrin",
+   "cost": "2000",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "AlienGateway",
+    "AlienWarpChasm"
+   ],
+   "counted": [
+    "Upgrade_AlienReactorForcefieldGenerator",
+    "Upgrade_BlueIchorInfusion",
+    "Upgrade_IonStormArmor",
+    "Upgrade_PlanetaryDevastation"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_AdvancedProduction"
+   ],
+   "foreign": [],
+   "n": 4
+  },
+  "AlienPlanetaryAnnihilator": {
+   "faction": "Scrin",
+   "cost": "5000",
+   "kindof": [
+    "HUGE_VEHICLE",
+    "VEHICLE"
+   ],
+   "producers": [
+    "AlienWarpChasm"
+   ],
+   "counted": [
+    "Upgrade_AlienReactorForcefieldGenerator",
+    "Upgrade_BlueIchorInfusion"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "AlienPlanetaryAssaultCarrier": {
+   "faction": "Scrin",
+   "cost": "3000",
+   "kindof": [
+    "AIRCRAFT"
+   ],
+   "producers": [
+    "AlienWarpBeacon"
+   ],
+   "counted": [
+    "Upgrade_AlienReactorForcefieldGenerator",
+    "Upgrade_BlueIchorInfusion",
+    "Upgrade_IonStormArmor",
+    "Upgrade_PlanetaryDevastation",
+    "Upgrade_TravelerEngines"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 5
+  },
+  "AlienRavagerSquad": {
+   "faction": "Scrin",
+   "cost": "900",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "AlienPortal"
+   ],
+   "counted": [
+    "Upgrade_AlienAdvancedArticulators",
+    "Upgrade_BlueIchorInfusion",
+    "Upgrade_IchorPlating",
+    "Upgrade_OverlordsCalling"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 4
+  },
+  "AlienRazorDroneSquad": {
+   "faction": "Scrin",
+   "cost": "300",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "AlienPortal"
+   ],
+   "counted": [
+    "Upgrade_AlienAdvancedArticulators",
+    "Upgrade_BlueIchorInfusion",
+    "Upgrade_IchorPlating"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "AlienRazorback": {
+   "faction": "Scrin",
+   "cost": "900",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "AlienGateway",
+    "AlienWarpChasm"
+   ],
+   "counted": [
+    "Upgrade_AlienMinorForcefieldGenerator",
+    "Upgrade_BlueIchorInfusion",
+    "Upgrade_PlanetaryDevastation"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "AlienRazorbackDummySpawnerObject": {
+   "faction": "Scrin",
+   "cost": "900",
+   "kindof": [],
+   "producers": [
+    "AlienMobileWarpBeacon",
+    "AlienWarpBeacon"
+   ],
+   "counted": [
+    "Upgrade_AlienMinorForcefieldGenerator",
+    "Upgrade_BlueIchorInfusion",
+    "Upgrade_PlanetaryDevastation"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "AlienShockTrooperSquad": {
+   "faction": "Scrin",
+   "cost": "800",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "AlienPortal"
+   ],
+   "counted": [
+    "Upgrade_AlienAdvancedArticulators",
+    "Upgrade_AlienShockTrooperShockPods",
+    "Upgrade_IchorPlating",
+    "Upgrade_OverlordsCalling"
+   ],
+   "ability": [
+    "Upgrade_AlienShockTrooperBlinkPack"
+   ],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_BlueIchorInfusion"
+   ],
+   "foreign": [],
+   "n": 5
+  },
+  "AlienStingray": {
+   "faction": "Scrin",
+   "cost": "1200",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "AlienGateway",
+    "AlienWarpChasm"
+   ],
+   "counted": [
+    "Upgrade_AlienMinorForcefieldGenerator",
+    "Upgrade_IonRetribution"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "AlienStormrider": {
+   "faction": "Scrin",
+   "cost": "1500",
+   "kindof": [
+    "AIRCRAFT"
+   ],
+   "producers": [
+    "AlienWarpBeacon"
+   ],
+   "counted": [
+    "Upgrade_AlienMinorForcefieldGenerator",
+    "Upgrade_AlienShockTrooperShockPods",
+    "Upgrade_IonEMPStorm",
+    "Upgrade_IonRetribution",
+    "Upgrade_IonStormArmor"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 5
+  },
+  "AlienWraith": {
+   "faction": "Scrin",
+   "cost": "1500",
+   "kindof": [
+    "AIRCRAFT"
+   ],
+   "producers": [
+    "AlienMobileWarpBeacon"
+   ],
+   "counted": [
+    "Upgrade_AlienMinorForcefieldGenerator",
+    "Upgrade_BlueIchorInfusion",
+    "Upgrade_IonStormArmor"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "FSC_AlienPhantasm": {
+   "faction": "Scrin",
+   "cost": "2400",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "AlienGateway",
+    "AlienWarpChasm"
+   ],
+   "counted": [
+    "Upgrade_AlienReactorForcefieldGenerator",
+    "Upgrade_IonEMPStorm",
+    "Upgrade_PlanetaryDevastation"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "FSC_AlienShardWalker": {
+   "faction": "Scrin",
+   "cost": "900",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "AlienGateway",
+    "AlienWarpChasm"
+   ],
+   "counted": [
+    "Upgrade_AlienMinorForcefieldGenerator",
+    "Upgrade_BlueIchorInfusion"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_GDIArcus": {
+   "faction": "GDI",
+   "cost": "5000",
+   "kindof": [
+    "AIRCRAFT"
+   ],
+   "producers": [
+    "FSC_GDISupportCrawler_StructureAircraft",
+    "GDIAirTower"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIOverkill"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_GDIBulldog": {
+   "faction": "GDI",
+   "cost": "800",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIOverkill",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "FSC_GDIDefensiveCrawler": {
+   "faction": "GDI",
+   "cost": "4500",
+   "kindof": [
+    "MCV",
+    "VEHICLE"
+   ],
+   "producers": [
+    "(crawler delivery power)"
+   ],
+   "counted": [
+    "Upgrade_FSC_GDIWeaponizedDefensiveCrawlers",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_GDIHammerhead_EP1": {
+   "faction": "GDI",
+   "cost": "3000",
+   "kindof": [
+    "AIRCRAFT",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDISupportCrawler_StructureAircraft",
+    "GDIAirTower"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIHEAmmo",
+    "Upgrade_GDIOverkill"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "FSC_GDIHunterTank": {
+   "faction": "GDI",
+   "cost": "1300",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIOverkill",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "FSC_GDIHurricane": {
+   "faction": "GDI",
+   "cost": "1500",
+   "kindof": [
+    "AIRCRAFT",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDISupportCrawler_StructureAircraft",
+    "GDIAirTower"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIHEAmmo"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_GDIMammothTank_EP1": {
+   "faction": "GDI",
+   "cost": "3000",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIArmoryRailgunTech",
+    "Upgrade_GDIArmoryRailgunTechAccelerator",
+    "Upgrade_GDIOverkill",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 5
+  },
+  "FSC_GDIMastodon": {
+   "faction": "GDI",
+   "cost": "3500",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIEnhancedResonanceTech",
+    "Upgrade_GDIHEAmmo",
+    "Upgrade_GDIOverkill",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 5
+  },
+  "FSC_GDIOffensiveCrawler": {
+   "faction": "GDI",
+   "cost": "4500",
+   "kindof": [
+    "MCV",
+    "VEHICLE"
+   ],
+   "producers": [
+    "(crawler delivery power)"
+   ],
+   "counted": [
+    "Upgrade_FSC_GDIWeaponizedOffensiveCrawlers",
+    "Upgrade_GDIArmorySonicWeaponry",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "FSC_GDIOrca_EP1": {
+   "faction": "GDI",
+   "cost": "1300",
+   "kindof": [
+    "AIRCRAFT",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDISupportCrawler_StructureAircraft",
+    "GDIAirTower"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIOverkill"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_GDIPaladin": {
+   "faction": "GDI",
+   "cost": "1800",
+   "kindof": [
+    "AIRCRAFT",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDISupportCrawler_StructureAircraft",
+    "GDIAirTower"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIOverkill"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_GDIRhino": {
+   "faction": "GDI",
+   "cost": "3000",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIArmorySonicWeaponry",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "FSC_GDISheppardTank": {
+   "faction": "GDI",
+   "cost": "1300",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIArmoryRailgunTech",
+    "Upgrade_GDIArmoryRailgunTechAccelerator",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 4
+  },
+  "FSC_GDIShockwave": {
+   "faction": "GDI",
+   "cost": "1800",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIEnhancedResonanceTech",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "FSC_GDISupportCrawler": {
+   "faction": "GDI",
+   "cost": "4500",
+   "kindof": [
+    "AIRCRAFT",
+    "MCV",
+    "VEHICLE"
+   ],
+   "producers": [
+    "(crawler delivery power)"
+   ],
+   "counted": [
+    "Upgrade_FSC_GDIWeaponizedSupportCrawlers",
+    "Upgrade_SelfRepair",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "FSC_GDIThunderhead": {
+   "faction": "GDI",
+   "cost": "2200",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_SelfRepair",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "FSC_GDIWolf": {
+   "faction": "GDI",
+   "cost": "900",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIArmorySonicWeaponry",
+    "Upgrade_GDIHEAmmo",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 4
+  },
+  "FSC_GDIZoneEnforcerSquad": {
+   "faction": "GDI",
+   "cost": "900",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "GDIBarracks"
+   ],
+   "counted": [
+    "Upgrade_GDICompositePacks",
+    "Upgrade_GDIHEAmmo"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_GDIZoneLancerSquad": {
+   "faction": "GDI",
+   "cost": "1600",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "GDIBarracks"
+   ],
+   "counted": [
+    "Upgrade_GDICompositePacks",
+    "Upgrade_GDILaserRangeFinderUpgrade"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_NODBasilisk": {
+   "faction": "NOD",
+   "cost": "3300",
+   "kindof": [
+    "AIRCRAFT"
+   ],
+   "producers": [
+    "FSC_NODSupportCrawler_StructureAircraft",
+    "NODHangar"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_PurifyingLaser"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_NODCenturion": {
+   "faction": "NOD",
+   "cost": "2400",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_NodTechCenterChargedParticleBeam"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_NODCobra": {
+   "faction": "NOD",
+   "cost": "1600",
+   "kindof": [
+    "AIRCRAFT",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODSupportCrawler_StructureAircraft",
+    "NODHangar"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_FirestormIgnition"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_NODDefensiveCrawler": {
+   "faction": "NOD",
+   "cost": "4500",
+   "kindof": [
+    "MCV",
+    "VEHICLE"
+   ],
+   "producers": [
+    "(crawler delivery power)"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_FSC_NODWeaponizedDefensiveCrawlers"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_NODEiffel": {
+   "faction": "NOD",
+   "cost": "3000",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_BlueTiberiumCatalyst",
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_PurifyingLaser"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "FSC_NODFlameTank_EP1": {
+   "faction": "NOD",
+   "cost": "1600",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_BlackHandSecretShrinePurifyingFlame",
+    "Upgrade_FSC_NODElectromagneticPlating"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_NODHarpy": {
+   "faction": "NOD",
+   "cost": "1000",
+   "kindof": [
+    "AIRCRAFT",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODSupportCrawler_StructureAircraft",
+    "NODHangar"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_FSC_NODRedTiberiumCore",
+    "Upgrade_NODChemicalPlantBlueTibCore",
+    "Upgrade_NODTechCenterTibCoreMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "n": 4
+  },
+  "FSC_NODIndra": {
+   "faction": "NOD",
+   "cost": "3000",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_FirestormIgnition"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_NODMontauk": {
+   "faction": "NOD",
+   "cost": "5500",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_BlackHandSecretShrinePurifyingFlame",
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_PurifyingLaser"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "FSC_NODOffensiveCrawler": {
+   "faction": "NOD",
+   "cost": "4500",
+   "kindof": [
+    "MCV",
+    "VEHICLE"
+   ],
+   "producers": [
+    "(crawler delivery power)"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODWeaponizedOffensiveCrawlers",
+    "Upgrade_FirestormIgnition"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_NODSalamander": {
+   "faction": "NOD",
+   "cost": "3000",
+   "kindof": [
+    "AIRCRAFT",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODSupportCrawler_StructureAircraft",
+    "NODHangar"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_FSC_NODRedTiberiumCore",
+    "Upgrade_NODChemicalPlantBlueTibCore",
+    "Upgrade_NODTechCenterTibCoreMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "n": 4
+  },
+  "FSC_NODScorpionTank_EP1": {
+   "faction": "NOD",
+   "cost": "1200",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_PurifyingLaser"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_NODSiren": {
+   "faction": "NOD",
+   "cost": "1800",
+   "kindof": [
+    "AIRCRAFT",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODSupportCrawler_StructureAircraft",
+    "NODHangar"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_FSC_NODRedTiberiumCore",
+    "Upgrade_NODChemicalPlantBlueTibCore",
+    "Upgrade_NODTechCenterTibCoreMissiles",
+    "Upgrade_PurifyingLaser"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "n": 5
+  },
+  "FSC_NODStealthTank_EP1": {
+   "faction": "NOD",
+   "cost": "2200",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_FSC_NODRedTiberiumCore",
+    "Upgrade_NODChemicalPlantBlueTibCore",
+    "Upgrade_NODTechCenterTibCoreMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "n": 4
+  },
+  "FSC_NODSupportCrawler": {
+   "faction": "NOD",
+   "cost": "4500",
+   "kindof": [
+    "AIRCRAFT",
+    "MCV",
+    "VEHICLE"
+   ],
+   "producers": [
+    "(crawler delivery power)"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODRedTiberiumCore",
+    "Upgrade_FSC_NODWeaponizedSupportCrawlers",
+    "Upgrade_NODChemicalPlantBlueTibCore",
+    "Upgrade_NODTechCenterTibCoreMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 4
+  },
+  "FSC_NODTemplarSquad": {
+   "faction": "NOD",
+   "cost": "900",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed",
+    "NODHandOfNOD"
+   ],
+   "counted": [
+    "Upgrade_CyberneticAugmentation",
+    "Upgrade_PurifyingLaser"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "FSC_NODUnderminer": {
+   "faction": "NOD",
+   "cost": "2200",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_FSC_NODRedTiberiumCore",
+    "Upgrade_NODChemicalPlantBlueTibCore",
+    "Upgrade_NODTechCenterTibCoreMissiles",
+    "Upgrade_PurifyingLaser"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 5
+  },
+  "FSC_NODViper": {
+   "faction": "NOD",
+   "cost": "1300",
+   "kindof": [
+    "AIRCRAFT",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODSupportCrawler_StructureAircraft",
+    "NODHangar"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_FirestormIgnition",
+    "Upgrade_PurifyingLaser"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "FSC_NODWidow": {
+   "faction": "NOD",
+   "cost": "1800",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_PurifyingLaser"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "GDIArmadillo": {
+   "faction": "GDI",
+   "cost": "1100",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIHEAmmo",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "GDICommando": {
+   "faction": "GDI",
+   "cost": "2500",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "GDIBarracks"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDICompositePacks",
+    "Upgrade_GDIHEAmmo",
+    "Upgrade_GDILaserRangeFinderUpgrade",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [
+    "Upgrade_NODDozerBlades",
+    "Upgrade_PropagandaBuff"
+   ],
+   "n": 5
+  },
+  "GDICommando_EA": {
+   "faction": "GDI",
+   "cost": "2000",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "GDIBarracks"
+   ],
+   "counted": [
+    "Upgrade_GDICompositePacks",
+    "Upgrade_GDIHEAmmo"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "GDIDisruptor": {
+   "faction": "GDI",
+   "cost": "2200",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "GDIEngineer": {
+   "faction": "GDI",
+   "cost": "500",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "GDIBarracks"
+   ],
+   "counted": [
+    "Upgrade_GDIBattleDrone",
+    "Upgrade_GDIFieldSuits",
+    "Upgrade_GDIHEAmmo"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "GDIFalcon": {
+   "faction": "GDI",
+   "cost": "800",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "FSC_GDISupportCrawler_StructureAircraft",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_SelfRepair",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "GDIFireHawk": {
+   "faction": "GDI",
+   "cost": "1800",
+   "kindof": [
+    "AIRCRAFT"
+   ],
+   "producers": [
+    "FSC_GDISupportCrawler_StructureAircraft",
+    "GDIAirTower"
+   ],
+   "counted": [
+    "Upgrade_CeramicArmor",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "ability": [
+    "Upgrade_FirehawkStratofighterBooster"
+   ],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "GDIGrenadeSoldierSquad": {
+   "faction": "GDI",
+   "cost": "900",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "GDIBarracks"
+   ],
+   "counted": [
+    "Upgrade_GDIArmorySonicWeaponry",
+    "Upgrade_GDIFieldSuits"
+   ],
+   "ability": [
+    "Upgrade_EMPGrenades"
+   ],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "GDIHammerhead": {
+   "faction": "GDI",
+   "cost": "1500",
+   "kindof": [
+    "AIRCRAFT"
+   ],
+   "producers": [
+    "FSC_GDISupportCrawler_StructureAircraft",
+    "GDIAirTower"
+   ],
+   "counted": [
+    "Upgrade_CeramicArmor",
+    "Upgrade_GDIHEAmmo"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "GDIHarvester": {
+   "faction": "GDI",
+   "cost": "1500",
+   "kindof": [
+    "HARVESTER",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "FSC_GDISupportCrawler_StructureAircraft",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "GDIJetpackTrooper": {
+   "faction": "GDI",
+   "cost": "600",
+   "kindof": [
+    "AIRCRAFT",
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "counted": [
+    "Upgrade_GDICompositePacks",
+    "Upgrade_GDIFieldSuits",
+    "Upgrade_GDIHEAmmo"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "GDIJuggernaught": {
+   "faction": "GDI",
+   "cost": "2500",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDICompositePacks",
+    "Upgrade_GDIOverkill",
+    "Upgrade_SelfRepair",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "ability": [],
+   "own": [
+    "Upgrade_BehemothGrenadeLauncher",
+    "Upgrade_BehemothRailguns",
+    "Upgrade_BehemothRocketPod"
+   ],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 8
+  },
+  "GDIMARV": {
+   "faction": "GDI",
+   "cost": "5000",
+   "kindof": [
+    "HUGE_VEHICLE",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDILaserRangeFinderUpgrade",
+    "Upgrade_SelfRepair",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 4
+  },
+  "GDIMCV": {
+   "faction": "GDI",
+   "cost": "5000",
+   "kindof": [
+    "MCV",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "FSC_GDISupportCrawler_StructureAircraft",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_FSC_GDIWeaponizedDefensiveCrawlers",
+    "Upgrade_FSC_GDIWeaponizedOffensiveCrawlers",
+    "Upgrade_FSC_GDIWeaponizedSupportCrawlers",
+    "Upgrade_GDIArmorySonicWeaponry",
+    "Upgrade_SelfRepair",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 6
+  },
+  "GDIMRT": {
+   "faction": "GDI",
+   "cost": "800",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "FSC_GDISupportCrawler_StructureAircraft",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIBattleDrone",
+    "Upgrade_GDIHEAmmo",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 4
+  },
+  "GDIMammoth": {
+   "faction": "GDI",
+   "cost": "2700",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIArmoryRailgunTech",
+    "Upgrade_GDIArmoryRailgunTechAccelerator",
+    "Upgrade_GDILaserRangeFinderUpgrade",
+    "Upgrade_SelfRepair",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 6
+  },
+  "GDIMammothMK2": {
+   "faction": "GDI",
+   "cost": "5000",
+   "kindof": [
+    "HUGE_VEHICLE",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIArmoryRailgunTechAccelerator",
+    "Upgrade_GDIHEAmmo",
+    "Upgrade_SelfRepair",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 5
+  },
+  "GDIMedicSquad": {
+   "faction": "GDI",
+   "cost": "800",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "GDIBarracks"
+   ],
+   "counted": [
+    "Upgrade_GDIFieldSuits",
+    "Upgrade_GDIHEAmmo"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "GDIMissileSoldierSquad": {
+   "faction": "GDI",
+   "cost": "400",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "GDIBarracks"
+   ],
+   "counted": [
+    "Upgrade_GDIFieldSuits",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "GDIMobileEMP": {
+   "faction": "GDI",
+   "cost": "2000",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "GDIOrca": {
+   "faction": "GDI",
+   "cost": "1200",
+   "kindof": [
+    "AIRCRAFT"
+   ],
+   "producers": [
+    "FSC_GDISupportCrawler_StructureAircraft",
+    "GDIAirTower"
+   ],
+   "counted": [
+    "Upgrade_CeramicArmor",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "GDIOrcaBattleFortress": {
+   "faction": "GDI",
+   "cost": "2000",
+   "kindof": [
+    "AIRCRAFT"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "counted": [
+    "Upgrade_CeramicArmor",
+    "Upgrade_GDIBattleDrone",
+    "Upgrade_GDIHEAmmo",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 4
+  },
+  "GDIPredator": {
+   "faction": "GDI",
+   "cost": "1200",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "FSC_GDISupportCrawler_StructureAircraft",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIArmoryRailgunTech",
+    "Upgrade_GDIArmoryRailgunTechAccelerator",
+    "Upgrade_GDILaserRangeFinderUpgrade",
+    "Upgrade_SelfRepair",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 6
+  },
+  "GDIRifleSoldierSquad": {
+   "faction": "GDI",
+   "cost": "300",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "GDIBarracks"
+   ],
+   "counted": [
+    "Upgrade_GDIFieldSuits",
+    "Upgrade_GDIHEAmmo"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "GDIRig": {
+   "faction": "GDI",
+   "cost": "2000",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_GDIArmoryRailgunTech",
+    "Upgrade_GDIArmoryRailgunTechAccelerator",
+    "Upgrade_GDIHEAmmo",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "foreign": [],
+   "n": 2
+  },
+  "GDISandstorm": {
+   "faction": "GDI",
+   "cost": "1500",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_SelfRepair",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "GDISniperSquad": {
+   "faction": "GDI",
+   "cost": "1200",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "GDIBarracks"
+   ],
+   "counted": [
+    "Upgrade_GDIFieldSuits",
+    "Upgrade_GDIHEAmmo"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_GDIArmoryRailgunTech"
+   ],
+   "foreign": [],
+   "n": 2
+  },
+  "GDISonicTank": {
+   "faction": "GDI",
+   "cost": "1500",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIEnhancedResonanceTech",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "GDITitan": {
+   "faction": "GDI",
+   "cost": "1600",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIArmoryRailgunTech",
+    "Upgrade_GDIArmoryRailgunTechAccelerator",
+    "Upgrade_GDILaserRangeFinderUpgrade",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 5
+  },
+  "GDIWolverine": {
+   "faction": "GDI",
+   "cost": "800",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_GDIOffensiveCrawler_Deployed",
+    "GDIReclamatorHub",
+    "GDIWarFactory"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIHEAmmo",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "GDIZoneDefenderSquad": {
+   "faction": "GDI",
+   "cost": "1600",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "GDIBarracks"
+   ],
+   "counted": [
+    "Upgrade_GDICompositePacks",
+    "Upgrade_GDIEnhancedResonanceTech"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "GDIZoneRaiderSquad": {
+   "faction": "GDI",
+   "cost": "1500",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "GDIBarracks"
+   ],
+   "counted": [
+    "Upgrade_GDICompositePacks",
+    "Upgrade_GDIEnhancedResonanceTech",
+    "Upgrade_ThermobaricMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "GDIZoneTrooperSquad": {
+   "faction": "GDI",
+   "cost": "1300",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_GDIDefensiveCrawler_Deployed",
+    "GDIBarracks"
+   ],
+   "counted": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIArmoryRailgunTechAccelerator",
+    "Upgrade_GDICompositePacks",
+    "Upgrade_GDIHEAmmo",
+    "Upgrade_SelfRepair"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [
+    "Upgrade_NODDozerBlades",
+    "Upgrade_PropagandaBuff"
+   ],
+   "n": 5
+  },
+  "NODAttackBike": {
+   "faction": "NOD",
+   "cost": "600",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed",
+    "FSC_NODOffensiveCrawler_Deployed",
+    "FSC_NODSupportCrawler_StructureAircraft",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_BlueTiberiumCatalyst",
+    "Upgrade_NODTechCenterTibCoreMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODAvatar": {
+   "faction": "NOD",
+   "cost": "2500",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_BlackHandSecretShrinePurifyingFlame",
+    "Upgrade_PropagandaBuff",
+    "Upgrade_PurifyingLaser"
+   ],
+   "ability": [],
+   "own": [
+    "Upgrade_AvatarBeamCannon",
+    "Upgrade_AvatarEnergyShield",
+    "Upgrade_AvatarInvisibility",
+    "Upgrade_AvatarWebLauncher"
+   ],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 7
+  },
+  "NODAvengerTank": {
+   "faction": "NOD",
+   "cost": "1100",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_FirestormIgnition"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODBanshee": {
+   "faction": "NOD",
+   "cost": "2000",
+   "kindof": [
+    "AIRCRAFT"
+   ],
+   "producers": [
+    "FSC_NODSupportCrawler_StructureAircraft",
+    "NODHangar"
+   ],
+   "counted": [
+    "Upgrade_NODBansheeExplosiveMixture",
+    "Upgrade_NODChemicalPlantBlueTibCore"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODBeamCannon": {
+   "faction": "NOD",
+   "cost": "1200",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_PurifyingLaser"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODBlackHandSquad": {
+   "faction": "NOD",
+   "cost": "800",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed",
+    "NODHandOfNOD"
+   ],
+   "counted": [
+    "Upgrade_BlackHandSecretShrinePurifyingFlame",
+    "Upgrade_CyberneticAugmentation",
+    "Upgrade_TiberiumInfusion"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_NODChemicalPlantBlueTibCore"
+   ],
+   "foreign": [],
+   "n": 3
+  },
+  "NODCommando": {
+   "faction": "NOD",
+   "cost": "2000",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed",
+    "NODHandOfNOD"
+   ],
+   "counted": [
+    "Upgrade_ContaminationField",
+    "Upgrade_CyberneticAugmentation",
+    "Upgrade_NODChemicalPlantBlueTibCore",
+    "Upgrade_TiberiumInfusion"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 4
+  },
+  "NODCyborgCommando": {
+   "faction": "NOD",
+   "cost": "2700",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "NODSecretShrine"
+   ],
+   "counted": [
+    "Upgrade_BlackHandSecretShrinePurifyingFlame",
+    "Upgrade_NODChemicalPlantBlueTibCore"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_NODEmpBurst"
+   ],
+   "foreign": [],
+   "n": 2
+  },
+  "NODCyborgInfantrySquad": {
+   "faction": "NOD",
+   "cost": "700",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "NODSecretShrine"
+   ],
+   "counted": [
+    "Upgrade_CyberneticAugmentation",
+    "Upgrade_NODDozerBlades",
+    "Upgrade_NodTechCenterChargedParticleBeam",
+    "Upgrade_PropagandaBuff"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIHEAmmo",
+    "Upgrade_SelfRepair"
+   ],
+   "n": 4
+  },
+  "NODDarkTwilight": {
+   "faction": "NOD",
+   "cost": "5000",
+   "kindof": [
+    "HUGE_VEHICLE",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_NODChemicalPlantBlueTibCore",
+    "Upgrade_PropagandaBuff"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODDecimatorSquad": {
+   "faction": "NOD",
+   "cost": "1000",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed",
+    "NODHandOfNOD"
+   ],
+   "counted": [
+    "Upgrade_BlueTiberiumCatalyst",
+    "Upgrade_NODTechCenterTibCoreMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODFanaticSquad": {
+   "faction": "NOD",
+   "cost": "700",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed",
+    "NODHandOfNOD"
+   ],
+   "counted": [
+    "Upgrade_CyberneticAugmentation",
+    "Upgrade_TiberiumInfusion"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_NODChemicalPlantBlueTibCore"
+   ],
+   "foreign": [],
+   "n": 2
+  },
+  "NODFlameTank": {
+   "faction": "NOD",
+   "cost": "1200",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_BlackHandSecretShrinePurifyingFlame",
+    "Upgrade_FSC_NODElectromagneticPlating"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODHarvester": {
+   "faction": "NOD",
+   "cost": "1500",
+   "kindof": [
+    "HARVESTER",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed",
+    "FSC_NODOffensiveCrawler_Deployed",
+    "FSC_NODSupportCrawler_StructureAircraft",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating"
+   ],
+   "ability": [
+    "Upgrade_NODDisruptionModules"
+   ],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODMCV": {
+   "faction": "NOD",
+   "cost": "5000",
+   "kindof": [
+    "MCV",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed",
+    "FSC_NODOffensiveCrawler_Deployed",
+    "FSC_NODSupportCrawler_StructureAircraft",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_FSC_NODRedTiberiumCore",
+    "Upgrade_FSC_NODWeaponizedDefensiveCrawlers",
+    "Upgrade_FSC_NODWeaponizedOffensiveCrawlers",
+    "Upgrade_FSC_NODWeaponizedSupportCrawlers",
+    "Upgrade_FirestormIgnition",
+    "Upgrade_NODChemicalPlantBlueTibCore",
+    "Upgrade_NODTechCenterTibCoreMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 8
+  },
+  "NODMantis": {
+   "faction": "NOD",
+   "cost": "1500",
+   "kindof": [
+    "AIRCRAFT"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "counted": [
+    "Upgrade_BlueTiberiumCatalyst",
+    "Upgrade_NODTechCenterTibCoreMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODMilitantRocketSquad": {
+   "faction": "NOD",
+   "cost": "400",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed",
+    "NODHandOfNOD"
+   ],
+   "counted": [
+    "Upgrade_BlackHandBlackTemplarsUpgrade",
+    "Upgrade_BlackHandSecretShrinePurifyingFlame",
+    "Upgrade_BlueTiberiumCatalyst",
+    "Upgrade_CyberneticAugmentation",
+    "Upgrade_NODTechCenterTibCoreMissiles",
+    "Upgrade_TiberiumInfusion"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_NODChemicalPlantBlueTibCore"
+   ],
+   "foreign": [],
+   "n": 6
+  },
+  "NODMilitantSquad": {
+   "faction": "NOD",
+   "cost": "300",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed",
+    "NODHandOfNOD"
+   ],
+   "counted": [
+    "Upgrade_BlackHandBlackTemplarsUpgrade",
+    "Upgrade_BlackHandSecretShrinePurifyingFlame",
+    "Upgrade_CyberneticAugmentation",
+    "Upgrade_TiberiumInfusion"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_NODChemicalPlantBlueTibCore"
+   ],
+   "foreign": [],
+   "n": 4
+  },
+  "NODObliterator": {
+   "faction": "NOD",
+   "cost": "2000",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed",
+    "NODHandOfNOD"
+   ],
+   "counted": [
+    "Upgrade_CyberneticAugmentation",
+    "Upgrade_NODChemicalPlantBlueTibCore"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODPhantom": {
+   "faction": "NOD",
+   "cost": "1600",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_NODDisruptionModules"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODPummelerSquad": {
+   "faction": "NOD",
+   "cost": "1200",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "NODSecretShrine"
+   ],
+   "counted": [
+    "Upgrade_FirestormIgnition"
+   ],
+   "ability": [
+    "Upgrade_NODEmpBurst"
+   ],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODRaiderTank": {
+   "faction": "NOD",
+   "cost": "1000",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed",
+    "FSC_NODOffensiveCrawler_Deployed",
+    "FSC_NODSupportCrawler_StructureAircraft",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_FirestormIgnition",
+    "Upgrade_NODDozerBlades",
+    "Upgrade_PurifyingLaser"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 3
+  },
+  "NODReaper": {
+   "faction": "NOD",
+   "cost": "2200",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "NODSecretShrine"
+   ],
+   "counted": [
+    "Upgrade_CyberneticAugmentation",
+    "Upgrade_NODDozerBlades",
+    "Upgrade_PropagandaBuff",
+    "Upgrade_PurifyingLaser"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [
+    "Upgrade_AdaptiveArmor",
+    "Upgrade_GDIHEAmmo",
+    "Upgrade_SelfRepair"
+   ],
+   "n": 4
+  },
+  "NODReckoner": {
+   "faction": "NOD",
+   "cost": "900",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_NODDozerBlades",
+    "Upgrade_PropagandaBuff"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODRedeemer": {
+   "faction": "NOD",
+   "cost": "5000",
+   "kindof": [
+    "HUGE_VEHICLE",
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_BlackHandSecretShrinePurifyingFlame",
+    "Upgrade_BlueTiberiumCatalyst",
+    "Upgrade_NODTechCenterTibCoreMissiles",
+    "Upgrade_PurifyingLaser"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 4
+  },
+  "NODSaboteur": {
+   "faction": "NOD",
+   "cost": "500",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed",
+    "NODHandOfNOD"
+   ],
+   "counted": [
+    "Upgrade_CyberneticAugmentation",
+    "Upgrade_TiberiumInfusion"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_NODChemicalPlantBlueTibCore"
+   ],
+   "foreign": [],
+   "n": 2
+  },
+  "NODScorpionBuggy": {
+   "faction": "NOD",
+   "cost": "600",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed",
+    "FSC_NODOffensiveCrawler_Deployed",
+    "FSC_NODSupportCrawler_StructureAircraft",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_NodTechCenterChargedParticleBeam"
+   ],
+   "ability": [
+    "Upgrade_NODEmpBurst"
+   ],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODShadowSquad": {
+   "faction": "NOD",
+   "cost": "1000",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed",
+    "NODHandOfNOD"
+   ],
+   "counted": [
+    "Upgrade_CyberneticAugmentation",
+    "Upgrade_PurifyingLaser",
+    "Upgrade_TiberiumInfusion"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [
+    "Upgrade_NODChemicalPlantBlueTibCore"
+   ],
+   "foreign": [],
+   "n": 3
+  },
+  "NODSpecterArtillery": {
+   "faction": "NOD",
+   "cost": "1500",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_FirestormIgnition"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODSpiderDrone": {
+   "faction": "NOD",
+   "cost": "1800",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_PurifyingLaser"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODStealthTank": {
+   "faction": "NOD",
+   "cost": "1600",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODOffensiveCrawler_Deployed",
+    "NODDropZone",
+    "NODWarmechFacility"
+   ],
+   "counted": [
+    "Upgrade_BlueTiberiumCatalyst",
+    "Upgrade_NODTechCenterTibCoreMissiles"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODTerrorDrone": {
+   "faction": "NOD",
+   "cost": "500",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating"
+   ],
+   "ability": [
+    "Upgrade_NODDisruptionModules"
+   ],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODTiberiumTrooperSquad": {
+   "faction": "NOD",
+   "cost": "1000",
+   "kindof": [
+    "INFANTRY"
+   ],
+   "producers": [
+    "NODSecretShrine"
+   ],
+   "counted": [
+    "Upgrade_ContaminationField",
+    "Upgrade_CyberneticAugmentation",
+    "Upgrade_NODChemicalPlantBlueTibCore",
+    "Upgrade_TiberiumInfusion"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 4
+  },
+  "NODToxinTank": {
+   "faction": "NOD",
+   "cost": "1400",
+   "kindof": [
+    "VEHICLE"
+   ],
+   "producers": [
+    "FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "counted": [
+    "Upgrade_ContaminationField",
+    "Upgrade_NODChemicalPlantBlueTibCore"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  },
+  "NODVenom": {
+   "faction": "NOD",
+   "cost": "800",
+   "kindof": [
+    "AIRCRAFT"
+   ],
+   "producers": [
+    "FSC_NODSupportCrawler_StructureAircraft",
+    "NODHangar"
+   ],
+   "counted": [
+    "Upgrade_NodTechCenterChargedParticleBeam"
+   ],
+   "ability": [],
+   "own": [
+    "Upgrade_ActivateVenomStealth"
+   ],
+   "cosmetic": [
+    "Upgrade_NODStealthGenerator"
+   ],
+   "foreign": [],
+   "n": 2
+  },
+  "NODVertigo": {
+   "faction": "NOD",
+   "cost": "1600",
+   "kindof": [
+    "AIRCRAFT"
+   ],
+   "producers": [
+    "FSC_NODSupportCrawler_StructureAircraft",
+    "NODHangar"
+   ],
+   "counted": [
+    "Upgrade_FSC_NODElectromagneticPlating",
+    "Upgrade_FirestormIgnition"
+   ],
+   "ability": [],
+   "own": [],
+   "cosmetic": [],
+   "foreign": [],
+   "n": 2
+  }
+ }
+}

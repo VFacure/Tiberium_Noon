@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="Mutant_Skirmisher_VoiceAttack"
+		Volume="100%"
+		VolumeShift="0%"
+		PerFileVolumeShift="0%"
+		MinVolume="95%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="HIGH"
+		Type="WORLD VOICE PLAYER"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="VOICE">
+		<PitchShift
+			Low="-1"
+			High="1" />
+		<Sound
+			Weight="1000">MUSkirmish_VoiAttaa</Sound>
+		<Sound
+			Weight="1000">MUSkirmish_VoiAttab</Sound>
+		<Sound
+			Weight="1000">MUSkirmish_VoiAttac</Sound>
+		<Sound
+			Weight="1000">MUSkirmish_VoiAttad</Sound>
+		<Sound
+			Weight="1000">MUSkirmish_VoiAttae</Sound>
+		<Sound
+			Weight="1000">MUSkirmish_VoiAttaf</Sound>
+		<Sound
+			Weight="1000">MUSkirmish_VoiAttag</Sound>
+	</AudioEvent>
+</AssetDeclaration>

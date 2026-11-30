@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="NBObelisk_LaserFire"
+		Volume="75%"
+		VolumeShift="-15%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		MinRange="500"
+		MaxRange="1000"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-1"
+			High="1" />
+		<Sound
+			Weight="1000">NBObliskAtta1</Sound>
+	</AudioEvent>
+</AssetDeclaration>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="N_4_4_AlienAssault_Medium_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<IntervalHeuristic
+				IntervalTime="60s"
+				ActiveTime="30s" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="ClosestStructureHeuristic"
+			WeightMultiplier="1"
+			TargetType="Structure" />
+		<TargetHeuristic
+			TargetHeuristic="ClosestOffensiveUnitHeuristic"
+			WeightMultiplier="1"
+			TargetType="Unit" />
+		<Tactic
+			Tactic="DefenseAvoidanceAttack"
+			TargetType="Unit"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="4"
+				MaxUnits="6"
+				IncludeKindOf="CAN_ATTACK"
+				ExcludeKindOf=""
+				AlwaysRecruit="True"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+		<Tactic
+			Tactic="SimpleAttack"
+			TargetType="Structure"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="10"
+				MaxUnits="12"
+				IncludeKindOf="CAN_ATTACK"
+				ExcludeKindOf=""
+				AlwaysRecruit="True"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+		<Tactic
+			Tactic="Hunt"
+			TargetType="Targetless"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

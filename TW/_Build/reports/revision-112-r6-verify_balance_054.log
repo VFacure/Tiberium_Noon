@@ -1,0 +1,52 @@
+{
+  "build": "compile-112-005",
+  "weaponized_classes": 6,
+  "weaponized_cost": 2000,
+  "weaponized_seconds": 20,
+  "overkill_at": "GDI Advanced Battle Lab",
+  "purifying_laser_at": "Nod Temple of Redemption",
+  "cybernetics_at": "Hand of Nod; requires Temple of Redemption",
+  "temple_research_slots": 4,
+  "nod_tech_lab_research_slots": 3,
+  "war_factory_research_slots": 0,
+  "silos": {
+    "TiberiumSilo": {
+      "amount": 40,
+      "interval": "2s",
+      "initial_bonus": "1000"
+    },
+    "TiberiumSiloPVEGameMode": {
+      "amount": 100,
+      "interval": "2s",
+      "initial_bonus": "1500"
+    },
+    "GDITiberiumSilo": {
+      "amount": 40,
+      "interval": "1s",
+      "initial_bonus": "0"
+    },
+    "NODTiberiumSilo": {
+      "amount": 40,
+      "interval": "1s",
+      "initial_bonus": "0"
+    }
+  },
+  "growth_income_per_second": [
+    80,
+    160
+  ],
+  "dropship_rosters_restored": 3,
+  "retired_buildables": [
+    "FSC_NODCyborgCommando_EP1",
+    "FSC_NODEnlightenedSquad",
+    "FSC_NODHighConfessor",
+    "FSC_NODReaperSquad",
+    "FSC_GDIAAScout"
+  ],
+  "nod_imported_infantry": [
+    "Templar"
+  ],
+  "shard_walker_portrait_and_atlas_verified": true,
+  "runtime_tested": false,
+  "hand_of_nod_research_slots": 1
+}

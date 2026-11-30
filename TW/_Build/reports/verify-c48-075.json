@@ -1,0 +1,39 @@
+{
+ "diff": {
+  "passed": true,
+  "changed": [
+   "UnitAbilityButtonTemplateStore:UnitAbilityButtonTemplateStore_FS"
+  ],
+  "added": [
+   "LogicCommand:Command_BattleshipBombard",
+   "LogicCommandSet:GDIBattleshipCommandSet"
+  ],
+  "removed": [],
+  "untouched": 26608
+ },
+ "set": {
+  "passed": true,
+  "got": [
+   "Command_StanceDrillDown",
+   "Command_BattleshipBombard",
+   "Command_Stop",
+   "Command_AttackMove",
+   "Command_GDIBattleship_RemoveLocomotor",
+   "Command_BattleshipBombardFORINTRO"
+  ],
+  "want": [
+   "Command_StanceDrillDown",
+   "Command_BattleshipBombard",
+   "Command_Stop",
+   "Command_AttackMove",
+   "Command_GDIBattleship_RemoveLocomotor",
+   "Command_BattleshipBombardFORINTRO"
+  ]
+ },
+ "command": {
+  "passed": true,
+  "refs": [
+   "SpecialPowerTemplate:SpecialPower_BattleshipSpotTargetBombard"
+  ]
+ }
+}

@@ -1,0 +1,430 @@
+{
+ "research": {
+  "passed": true,
+  "GameObject:NODHandOfNOD": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 9540,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:NODHandOfNODPVEGameMode": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 9488,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:NODSecretShrine": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 11008,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:BlackHandHandOfNOD": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 9544,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:MarkedOfKaneHandOfNOD": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 9544,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:BlackHandSecretShrine": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 11012,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:MarkedOfKaneSecretShrine": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 11012,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:FSC_GDIDefensiveCrawler_Deployed": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 15068,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:FR_AI_FSC_GDIDefensiveCrawler_Deployed": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 15088,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:FSC_GDIOffensiveCrawler_Deployed": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 16364,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:FR_AI_FSC_GDIOffensiveCrawler_Deployed": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 16384,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:FSC_GDISupportCrawler_StructureAircraft": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 16084,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:FR_AI_FSC_GDISupportCrawler_StructureAircraft": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 16104,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:FSC_NODDefensiveCrawler_Deployed": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 20304,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:FR_AI_FSC_NODDefensiveCrawler_Deployed": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 20324,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:FSC_NODOffensiveCrawler_Deployed": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 20484,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:FR_AI_FSC_NODOffensiveCrawler_Deployed": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 20504,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:FSC_NODSupportCrawler_StructureAircraft": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 20752,
+    "before": 5,
+    "after": -1
+   }
+  },
+  "GameObject:FR_AI_FSC_NODSupportCrawler_StructureAircraft": {
+   "ok": true,
+   "bytes_differing": 4,
+   "field": {
+    "offset": 20772,
+    "before": 5,
+    "after": -1
+   }
+  }
+ },
+ "jump": {
+  "passed": true,
+  "FSC_GDIZoneLancer": {
+   "same_references": true,
+   "same_size": true,
+   "jump_state_before_stunned_now": true,
+   "jump_state_after_transitions_before": true,
+   "ok": true
+  },
+  "FSC_GDIZoneEnforcer": {
+   "same_references": true,
+   "same_size": true,
+   "jump_state_before_stunned_now": true,
+   "jump_state_after_transitions_before": true,
+   "ok": true
+  },
+  "FXParticleSystemTemplate:GDIZTJumpTrailFire": {
+   "bytes_differing": 2,
+   "words": [
+    {
+     "offset": 32,
+     "before": "0x2d",
+     "after": "0x10e"
+    }
+   ],
+   "ok": true
+  },
+  "FXParticleSystemTemplate:GDIZTJumpTrailSmoke": {
+   "bytes_differing": 2,
+   "words": [
+    {
+     "offset": 32,
+     "before": "0x2d",
+     "after": "0x10e"
+    }
+   ],
+   "ok": true
+  },
+  "FXParticleSystemTemplate:GDIZTFireDust": {
+   "bytes_differing": 4,
+   "words": [
+    {
+     "offset": 32,
+     "before": "0x1",
+     "after": "0x10e"
+    },
+    {
+     "offset": 96,
+     "before": "0x0",
+     "after": "0x41000000"
+    },
+    {
+     "offset": 100,
+     "before": "0x0",
+     "after": "0x41000000"
+    }
+   ],
+   "ok": true
+  },
+  "FXParticleSystemTemplate:GDIZTFireDist": {
+   "bytes_differing": 4,
+   "words": [
+    {
+     "offset": 32,
+     "before": "0x1",
+     "after": "0x10e"
+    },
+    {
+     "offset": 96,
+     "before": "0x0",
+     "after": "0x41000000"
+    },
+    {
+     "offset": 100,
+     "before": "0x0",
+     "after": "0x41000000"
+    }
+   ],
+   "ok": true
+  },
+  "FXParticleSystemTemplate:GDIZTFireFire": {
+   "bytes_differing": 4,
+   "words": [
+    {
+     "offset": 32,
+     "before": "0x1",
+     "after": "0x10e"
+    },
+    {
+     "offset": 96,
+     "before": "0x0",
+     "after": "0x41000000"
+    },
+    {
+     "offset": 100,
+     "before": "0x0",
+     "after": "0x41000000"
+    }
+   ],
+   "ok": true
+  }
+ },
+ "ai": {
+  "passed": true,
+  "vanilla_in_new_stream": 50,
+  "firestorm_removed": 120,
+  "firestorm_left": [],
+  "campaign_unchanged": 146
+ },
+ "stream": {
+  "passed": true,
+  "changed": 76,
+  "added": 0,
+  "removed": 168,
+  "equal": 45223,
+  "unexpected_changed": [],
+  "unexpected_added": [],
+  "unexpected_removed": [],
+  "opening_moves_removed": [
+   "SkirmishOpeningMove:AlienBrutalCranePVEGameMode_FS_Reaper17",
+   "SkirmishOpeningMove:AlienBrutalCranePVEGameMode_FS_Traveler59",
+   "SkirmishOpeningMove:AlienBrutalOverlordPVEGameMode_FS_Reaper17",
+   "SkirmishOpeningMove:AlienBrutalOverlordPVEGameMode_FS_Traveler59",
+   "SkirmishOpeningMove:AlienStandardCrane2PVEGameMode_FS_Reaper17",
+   "SkirmishOpeningMove:AlienStandardCrane2PVEGameMode_FS_Traveler59",
+   "SkirmishOpeningMove:AlienStandardCranePVEGameMode_FS_Reaper17",
+   "SkirmishOpeningMove:AlienStandardCranePVEGameMode_FS_Traveler59",
+   "SkirmishOpeningMove:AlienStormriderRushPVEGameMode_FS_Reaper17",
+   "SkirmishOpeningMove:AlienStormriderRushPVEGameMode_FS_Traveler59",
+   "SkirmishOpeningMove:AlienSuperweaponAndMegaUnitRushPVEGameMode_FS_Reaper17",
+   "SkirmishOpeningMove:AlienSuperweaponAndMegaUnitRushPVEGameMode_FS_Traveler59",
+   "SkirmishOpeningMove:AlienTripodRushPVEGameMode_FS_Reaper17",
+   "SkirmishOpeningMove:AlienTripodRushPVEGameMode_FS_Traveler59",
+   "SkirmishOpeningMove:Alien_EASY_PVEGameMode_FS_Reaper17",
+   "SkirmishOpeningMove:Alien_EASY_PVEGameMode_FS_Traveler59",
+   "SkirmishOpeningMove:GDIBrutalCranePVEGameMode_FS_SteelTalons",
+   "SkirmishOpeningMove:GDIBrutalCranePVEGameMode_FS_ZOCOM",
+   "SkirmishOpeningMove:GDIBrutalOverlordPVEGameMode_FS_SteelTalons",
+   "SkirmishOpeningMove:GDIBrutalOverlordPVEGameMode_FS_ZOCOM",
+   "SkirmishOpeningMove:GDIMammothRushPVEGameMode_FS_SteelTalons",
+   "SkirmishOpeningMove:GDIMammothRushPVEGameMode_FS_ZOCOM",
+   "SkirmishOpeningMove:GDIOrcaRushPVEGameMode_FS_SteelTalons",
+   "SkirmishOpeningMove:GDIOrcaRushPVEGameMode_FS_ZOCOM",
+   "SkirmishOpeningMove:GDIStandardCrane2PVEGameMode_FS_SteelTalons",
+   "SkirmishOpeningMove:GDIStandardCrane2PVEGameMode_FS_ZOCOM",
+   "SkirmishOpeningMove:GDIStandardCranePVEGameMode_FS_SteelTalons",
+   "SkirmishOpeningMove:GDIStandardCranePVEGameMode_FS_ZOCOM",
+   "SkirmishOpeningMove:GDISuperweaponAndMegaUnitRushPVEGameMode_FS_SteelTalons",
+   "SkirmishOpeningMove:GDISuperweaponAndMegaUnitRushPVEGameMode_FS_ZOCOM",
+   "SkirmishOpeningMove:GDI_EASY_PVEGameMode_FS_SteelTalons",
+   "SkirmishOpeningMove:GDI_EASY_PVEGameMode_FS_ZOCOM",
+   "SkirmishOpeningMove:NODAvatarRushPVEGameMode_FS_BlackHand",
+   "SkirmishOpeningMove:NODAvatarRushPVEGameMode_FS_MarkedOfKane",
+   "SkirmishOpeningMove:NODBrutalCranePVEGameMode_FS_BlackHand",
+   "SkirmishOpeningMove:NODBrutalCranePVEGameMode_FS_MarkedOfKane",
+   "SkirmishOpeningMove:NODBrutalOverlordPVEGameMode_FS_BlackHand",
+   "SkirmishOpeningMove:NODBrutalOverlordPVEGameMode_FS_MarkedOfKane",
+   "SkirmishOpeningMove:NODStandardCrane2PVEGameMode_FS_BlackHand",
+   "SkirmishOpeningMove:NODStandardCrane2PVEGameMode_FS_MarkedOfKane",
+   "SkirmishOpeningMove:NODStandardCranePVEGameMode_FS_BlackHand",
+   "SkirmishOpeningMove:NODStandardCranePVEGameMode_FS_MarkedOfKane",
+   "SkirmishOpeningMove:NODSuperweaponAndMegaUnitRushPVEGameMode_FS_BlackHand",
+   "SkirmishOpeningMove:NODSuperweaponAndMegaUnitRushPVEGameMode_FS_MarkedOfKane",
+   "SkirmishOpeningMove:NODVenomRushPVEGameMode_FS_BlackHand",
+   "SkirmishOpeningMove:NODVenomRushPVEGameMode_FS_MarkedOfKane",
+   "SkirmishOpeningMove:NOD_EASY_PVEGameMode_FS_BlackHand",
+   "SkirmishOpeningMove:NOD_EASY_PVEGameMode_FS_MarkedOfKane"
+  ],
+  "opening_moves_changed": [],
+  "not_changed": []
+ },
+ "entries": {
+  "passed": true,
+  "changed": [
+   "cnc3.csf",
+   "data/maps/official/cm_1_1_rio_insurrection/map_2.bin",
+   "data/maps/official/cm_1_1_rio_insurrection/map_2.imp",
+   "data/maps/official/cm_1_1_rio_insurrection/map_2.manifest",
+   "data/maps/official/cm_1_1_rio_insurrection/map_2.relo",
+   "data/maps/official/cm_1_2_steel_talons/map_2.bin",
+   "data/maps/official/cm_1_2_steel_talons/map_2.imp",
+   "data/maps/official/cm_1_2_steel_talons/map_2.manifest",
+   "data/maps/official/cm_1_2_steel_talons/map_2.relo",
+   "data/maps/official/cm_1_3_brother_marcion/map_2.bin",
+   "data/maps/official/cm_1_3_brother_marcion/map_2.imp",
+   "data/maps/official/cm_1_3_brother_marcion/map_2.manifest",
+   "data/maps/official/cm_1_3_brother_marcion/map_2.relo",
+   "data/maps/official/cm_1_4_tib_research/map_2.bin",
+   "data/maps/official/cm_1_4_tib_research/map_2.imp",
+   "data/maps/official/cm_1_4_tib_research/map_2.manifest",
+   "data/maps/official/cm_1_4_tib_research/map_2.relo",
+   "data/maps/official/cm_2_1_capture_tech/map.bin",
+   "data/maps/official/cm_2_1_capture_tech/map.imp",
+   "data/maps/official/cm_2_1_capture_tech/map.manifest",
+   "data/maps/official/cm_2_1_capture_tech/map.relo",
+   "data/maps/official/cm_2_2_treasury_raid/map_2.bin",
+   "data/maps/official/cm_2_2_treasury_raid/map_2.imp",
+   "data/maps/official/cm_2_2_treasury_raid/map_2.manifest",
+   "data/maps/official/cm_2_2_treasury_raid/map_2.relo",
+   "data/maps/official/cm_2_3_capture_giraud/map_2.bin",
+   "data/maps/official/cm_2_3_capture_giraud/map_2.imp",
+   "data/maps/official/cm_2_3_capture_giraud/map_2.manifest",
+   "data/maps/official/cm_2_3_capture_giraud/map_2.relo",
+   "data/maps/official/cm_2_4_marv/map_2.bin",
+   "data/maps/official/cm_2_4_marv/map_2.imp",
+   "data/maps/official/cm_2_4_marv/map_2.manifest",
+   "data/maps/official/cm_2_4_marv/map_2.relo",
+   "data/maps/official/cm_2_5_temple_prime/map_2.bin",
+   "data/maps/official/cm_2_5_temple_prime/map_2.imp",
+   "data/maps/official/cm_2_5_temple_prime/map_2.manifest",
+   "data/maps/official/cm_2_5_temple_prime/map_2.relo",
+   "data/maps/official/cm_2_6_traveler59/map_2.bin",
+   "data/maps/official/cm_2_6_traveler59/map_2.imp",
+   "data/maps/official/cm_2_6_traveler59/map_2.manifest",
+   "data/maps/official/cm_2_6_traveler59/map_2.relo",
+   "data/maps/official/cm_2_7_tacitus_a/map_2.bin",
+   "data/maps/official/cm_2_7_tacitus_a/map_2.imp",
+   "data/maps/official/cm_2_7_tacitus_a/map_2.manifest",
+   "data/maps/official/cm_2_7_tacitus_a/map_2.relo",
+   "data/maps/official/cm_3_1_marked_of_kane/map_2.bin",
+   "data/maps/official/cm_3_1_marked_of_kane/map_2.imp",
+   "data/maps/official/cm_3_1_marked_of_kane/map_2.manifest",
+   "data/maps/official/cm_3_1_marked_of_kane/map_2.relo",
+   "data/maps/official/cm_3_2_tacitus_b/map_2.bin",
+   "data/maps/official/cm_3_2_tacitus_b/map_2.imp",
+   "data/maps/official/cm_3_2_tacitus_b/map_2.manifest",
+   "data/maps/official/cm_3_2_tacitus_b/map_2.relo",
+   "data/maps/official/map_sp_tutorial_pc/map_2.bin",
+   "data/maps/official/map_sp_tutorial_pc/map_2.imp",
+   "data/maps/official/map_sp_tutorial_pc/map_2.manifest",
+   "data/maps/official/map_sp_tutorial_pc/map_2.relo",
+   "data/static_l_mod.bin",
+   "data/static_l_mod.imp",
+   "data/static_l_mod.manifest",
+   "data/static_l_mod.relo",
+   "data/static_mod.bin",
+   "data/static_mod.imp",
+   "data/static_mod.manifest",
+   "data/static_mod.relo",
+   "data/stringhashes.bin",
+   "data/stringhashes.imp",
+   "data/stringhashes.manifest",
+   "data/stringhashes.relo"
+  ],
+  "unexplained_changed": [],
+  "other_added_or_removed": [],
+  "cdata_renamed": 5919,
+  "cdata_renamed_byte_identical": 5919,
+  "csf_labels_changed": [
+   "version:format2"
+  ],
+  "version_label": " Tiberium Noon V0.1.7"
+ },
+ "passed": true
+}

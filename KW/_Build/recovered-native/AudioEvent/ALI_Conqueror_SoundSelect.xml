@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="ALI_Conqueror_SoundSelect"
+		Volume="115%"
+		VolumeShift="0%"
+		PerFileVolumeShift="0%"
+		MinVolume="100%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="HIGHEST"
+		Type="WORLD VOICE PLAYER"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="VOICE">
+		<PitchShift
+			Low="-30"
+			High="10" />
+		<Sound
+			Weight="1000">AUVeh_L_selecta</Sound>
+		<Sound
+			Weight="1000">AUVeh_L_selectb</Sound>
+		<Sound
+			Weight="1000">AUVeh_L_selectc</Sound>
+		<Sound
+			Weight="1000">AUVeh_L_selectd</Sound>
+		<Sound
+			Weight="1000">AUVeh_L_selecte</Sound>
+		<Sound
+			Weight="1000">AUVeh_L_selectf</Sound>
+		<Sound
+			Weight="1000">AUVeh_L_selectg</Sound>
+		<Sound
+			Weight="1000">AUVeh_L_selecth</Sound>
+	</AudioEvent>
+</AssetDeclaration>

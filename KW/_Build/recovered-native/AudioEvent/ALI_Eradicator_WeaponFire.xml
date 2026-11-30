@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="ALI_Eradicator_WeaponFire"
+		Volume="45%"
+		VolumeShift="-15%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="4"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-25"
+			High="-15" />
+		<Sound
+			Weight="1000">AUDevas_weaFira</Sound>
+		<Sound
+			Weight="1000">AUDevas_weaFirb</Sound>
+		<Sound
+			Weight="1000">AUDevas_weaFirc</Sound>
+		<Sound
+			Weight="1000">AUDevas_weaFird</Sound>
+	</AudioEvent>
+</AssetDeclaration>

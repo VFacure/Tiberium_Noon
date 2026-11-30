@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="ALI_Stalker_TiberiumAgitationFire1"
+		Volume="60%"
+		VolumeShift="-15%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-15"
+			High="-5" />
+		<Sound
+			Weight="1000">AUStalk_weapFire2a</Sound>
+		<Sound
+			Weight="1000">AUStalk_weapFire2b</Sound>
+		<Sound
+			Weight="1000">AUStalk_weapFire2c</Sound>
+		<Sound
+			Weight="1000">AUStalk_weapFire2d</Sound>
+		<Sound
+			Weight="1000">AUStalk_weapFire2e</Sound>
+		<Sound
+			Weight="1000">AUStalk_weapFire2f</Sound>
+		<Sound
+			Weight="1000">AUStalk_weapFire2g</Sound>
+		<Sound
+			Weight="1000">AUStalk_weapFire2h</Sound>
+		<Sound
+			Weight="1000">AUStalk_weapFire2i</Sound>
+	</AudioEvent>
+</AssetDeclaration>

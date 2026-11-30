@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <AttributeModifier id="AttributeModifier_AlienCrystalShield" Category="NONE" Duration="0.25s" StartFX="" EndFX="" ModelConditionsSet="INVULNERABLE" ModelConditionsClear="" ObjectStatusToSet="NO_ATTACK CANNOT_BE_SOLD IN_STASIS IMMOBILE UNATTACKABLE" StackingLimit="1" ReplaceInCategoryIfLongest="False" IgnoreIfAnticategoryActive="False">
+    <Modifier Type="DAMAGE_MULT" Value="0%" />
+    <Modifier Type="SPEED" Value="0%" />
+    <Modifier Type="INVULNERABLE" Value="100%" />
+    <Modifier Type="RESIST_EMP" Value="100%" />
+    <Modifier Type="CRUSHER_LEVEL" Value="-500%" />
+  </AttributeModifier>
+</AssetDeclaration>

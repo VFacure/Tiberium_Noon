@@ -1,0 +1,33 @@
+{
+  "build": "compile-112-064",
+  "method": "incremental merge into the deployed 063 stream (058 rule: new vs control compile, no drift)",
+  "taken_main": [
+    "LogicCommandSet:FR_AI_NODConstructionYardCommandSet",
+    "LogicCommandSet:FR_AI_NODConstructionYardPVEGameModeCommandSet",
+    "LogicCommandSet:FSC_Consumed_NODConstructionYardCommandSet",
+    "LogicCommandSet:NODConstructionYardCommandSet",
+    "LogicCommandSet:NODConstructionYardPVEGameModeCommandSet",
+    "LogicCommandSet:NODCraneCommandSet",
+    "LogicCommandSet:NODCranePVEGameModeCommandSet"
+  ],
+  "taken_opening_plans": [
+    "SkirmishOpeningMove:NODAvatarRushPVEGameMode_FS",
+    "SkirmishOpeningMove:NODAvatarRush_FS",
+    "SkirmishOpeningMove:NODBrutalCranePVEGameMode_FS",
+    "SkirmishOpeningMove:NODBrutalCrane_FS",
+    "SkirmishOpeningMove:NODBrutalOverlordPVEGameMode_FS",
+    "SkirmishOpeningMove:NODBrutalOverlord_FS",
+    "SkirmishOpeningMove:NODStandardCrane2PVEGameMode_FS",
+    "SkirmishOpeningMove:NODStandardCrane2_FS",
+    "SkirmishOpeningMove:NODStandardCranePVEGameMode_FS",
+    "SkirmishOpeningMove:NODStandardCrane_FS",
+    "SkirmishOpeningMove:NODVenomRushPVEGameMode_FS",
+    "SkirmishOpeningMove:NODVenomRush_FS",
+    "SkirmishOpeningMove:NOD_EASY_FS",
+    "SkirmishOpeningMove:NOD_EASY_PVEGameMode_FS"
+  ],
+  "assets_total": 26297,
+  "unchanged_063_assets_byte_identical": 26276,
+  "alias_assets": 26297,
+  "passed": true
+}

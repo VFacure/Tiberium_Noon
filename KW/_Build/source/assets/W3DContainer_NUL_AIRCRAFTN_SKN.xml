@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_NUL_AIRCRAFTN_SKN" Hierarchy="FSC_NUL_AIRCRAFTN_SKL">
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_NUL_AIRCRAFTN_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="UPGRADE">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUL_AIRCRAFTN_SKN.UPGRADE</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="SMALLGUNS">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUL_AIRCRAFTN_SKN.SMALLGUNS</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="NOD_BASILISK">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUL_AIRCRAFTN_SKN.NOD_BASILISK</Mesh>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

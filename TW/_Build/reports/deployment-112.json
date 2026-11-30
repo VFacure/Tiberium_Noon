@@ -1,0 +1,20 @@
+{
+  "version": "1.12",
+  "compiled_build": "compile-112-064",
+  "runtime_revision": 21,
+  "status": "c31_deployed_user_test_pending",
+  "canonical": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW",
+  "deployed": "C:\\Users\\Vinicius Facure\\Documents\\Command & Conquer 3 Tiberium Wars\\Mods\\Tiberium_Noon",
+  "deployed_at": "2026-11-17T19:34:54.523861-03:00",
+  "files_sha256": {
+    "Firestorm_1.12.big": "6eabbbff5c55234782da48841c301658609c091a98f617fe7409b6ab9faa2a11",
+    "Tiberium_Noon.big": "f3eef52958b9d034bc1ed0e120dca235e72590c73f494df0935f037517abbb33",
+    "Tiberium_Noon.skudef": "d18542d7841e07456dd70ff3d65c44d7230f0b248d52e4f152224dd51e696e3a"
+  },
+  "all_runtime_files_match": true,
+  "runtime_gameplay_verified": false,
+  "runtime_owner": "user",
+  "change": "C-31: the real Nod War Factory (EA id NODDropZone, \"War Factory\" in stock cnc3.csf; built by Command_NOD_BuildDropZone) is back in slot 4 after Hand of Nod in the Nod yard, PVE yard, crane, consumed and FR_AI_ sets; the 42 AI orders C-15 had turned into Warmech Facility orders order it again. Drop Zone/Dropship Bay assets, C-30 dispatch hide, GDI and Scrin unchanged versus 063; see _Balance/NOD_WAR_FACTORY.md.",
+  "installed_before_sha256": "85bbc721f3ceb55d5a90edd768f3118ef729956cced65f4d3922ede310bd06be",
+  "rollback": "copy _Build/ai-candidates/compile-112-063.big over the installed Tiberium_Noon.big (sha256 85bbc721f3ceb55d5a90edd768f3118ef729956cced65f4d3922ede310bd06be)"
+}

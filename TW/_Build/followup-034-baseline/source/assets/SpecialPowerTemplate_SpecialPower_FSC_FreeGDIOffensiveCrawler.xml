@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_FSC_FreeGDIOffensiveCrawler" TargetType="LOCATION" Flags="SHARED_SYNC IS_PLAYER_POWER" ReloadTime="120s" Money="0" RadiusCursorRadius="80">
+    <GameDependency>
+      <ForbiddenUpgrade>Upgrade_FSC_FreeCrawlerChosen</ForbiddenUpgrade>
+      <ForbiddenUpgrade>Upgrade_FR_CampaignAIBlocked</ForbiddenUpgrade>
+    </GameDependency>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

@@ -1,0 +1,2705 @@
+{
+ "purpose": "C-46: reviewed gameplay field changes (docs/SUBFACTION_UPGRADES.md)",
+ "fields": [
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[0]#",
+   "before": null,
+   "after": "Upgrade_SteelTalonsFaction"
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[1]#",
+   "before": null,
+   "after": "Upgrade_ZOCOMFaction"
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIOrca",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[0]#",
+   "before": null,
+   "after": "Upgrade_SteelTalonsFaction"
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[1]#",
+   "before": null,
+   "after": "Upgrade_ZOCOMFaction"
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIHammerhead",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[0]#",
+   "before": null,
+   "after": "Upgrade_SteelTalonsFaction"
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[1]#",
+   "before": null,
+   "after": "Upgrade_ZOCOMFaction"
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIFireHawk",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Veteran",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Veteran",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[0]#",
+   "before": null,
+   "after": "Upgrade_SteelTalonsFaction"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Veteran",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[1]#",
+   "before": null,
+   "after": "Upgrade_ZOCOMFaction"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Veteran",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Veteran",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Veteran",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Veteran",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Veteran",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Veteran",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Veteran",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Veteran",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Elite",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Elite",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[0]#",
+   "before": null,
+   "after": "Upgrade_SteelTalonsFaction"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Elite",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[1]#",
+   "before": null,
+   "after": "Upgrade_ZOCOMFaction"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Elite",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Elite",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Elite",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Elite",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Elite",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Elite",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Elite",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Elite",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Heroic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Heroic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[0]#",
+   "before": null,
+   "after": "Upgrade_SteelTalonsFaction"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Heroic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[1]#",
+   "before": null,
+   "after": "Upgrade_ZOCOMFaction"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Heroic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Heroic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Heroic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Heroic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Heroic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Heroic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Heroic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIOrcaBattleFortress_Heroic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C46_GDI"
+  },
+  {
+   "asset": "GameObject:GDIPredator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[3]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIPredator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[3]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_SteelTalons"
+  },
+  {
+   "asset": "GameObject:GDIPredator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[3]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_SteelTalonsFaction"
+  },
+  {
+   "asset": "GameObject:GDIPredator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[3]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_SteelTalons"
+  },
+  {
+   "asset": "GameObject:GDIPredator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[3]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIPredator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[3]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIPredator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[3]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIPredator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[3]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIPredator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[3]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIPredator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[3]@id",
+   "before": null,
+   "after": "ModuleTag_C46_SteelTalons"
+  },
+  {
+   "asset": "GameObject:GDIWolverine",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWolverine",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_SteelTalons"
+  },
+  {
+   "asset": "GameObject:GDIWolverine",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_SteelTalonsFaction"
+  },
+  {
+   "asset": "GameObject:GDIWolverine",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_SteelTalons"
+  },
+  {
+   "asset": "GameObject:GDIWolverine",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIWolverine",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIWolverine",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIWolverine",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIWolverine",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIWolverine",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@id",
+   "before": null,
+   "after": "ModuleTag_C46_SteelTalons"
+  },
+  {
+   "asset": "GameObject:GDIFalcon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIFalcon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_SteelTalons"
+  },
+  {
+   "asset": "GameObject:GDIFalcon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_SteelTalonsFaction"
+  },
+  {
+   "asset": "GameObject:GDIFalcon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_SteelTalons"
+  },
+  {
+   "asset": "GameObject:GDIFalcon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIFalcon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIFalcon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIFalcon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIFalcon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIFalcon",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_SteelTalons"
+  },
+  {
+   "asset": "GameObject:GDIZoneRaider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIZoneRaider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_ZOCOM"
+  },
+  {
+   "asset": "GameObject:GDIZoneRaider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_ZOCOMFaction"
+  },
+  {
+   "asset": "GameObject:GDIZoneRaider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_ZOCOM"
+  },
+  {
+   "asset": "GameObject:GDIZoneRaider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneRaider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneRaider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIZoneRaider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneRaider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIZoneRaider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_ZOCOM"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_ZOCOM"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_ZOCOMFaction"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_ZOCOM"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIZoneTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@id",
+   "before": null,
+   "after": "ModuleTag_C46_ZOCOM"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_ZOCOM"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_ZOCOMFaction"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_ZOCOM"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDIZoneDefender",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_ZOCOM"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_ZOCOM"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_ZOCOMFaction"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_ZOCOM"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:GDICommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_ZOCOM"
+  },
+  {
+   "asset": "GameObject:NODAttackBike",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODAttackBike",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[0]#",
+   "before": null,
+   "after": "Upgrade_BlackHandFaction"
+  },
+  {
+   "asset": "GameObject:NODAttackBike",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[1]#",
+   "before": null,
+   "after": "Upgrade_MarkedOfKaneFaction"
+  },
+  {
+   "asset": "GameObject:NODAttackBike",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_NOD"
+  },
+  {
+   "asset": "GameObject:NODAttackBike",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_NOD"
+  },
+  {
+   "asset": "GameObject:NODAttackBike",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODAttackBike",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODAttackBike",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODAttackBike",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODAttackBike",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODAttackBike",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C46_NOD"
+  },
+  {
+   "asset": "GameObject:NODScorpionBuggy",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODScorpionBuggy",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[0]#",
+   "before": null,
+   "after": "Upgrade_BlackHandFaction"
+  },
+  {
+   "asset": "GameObject:NODScorpionBuggy",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/ConflictsWith[1]#",
+   "before": null,
+   "after": "Upgrade_MarkedOfKaneFaction"
+  },
+  {
+   "asset": "GameObject:NODScorpionBuggy",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_NOD"
+  },
+  {
+   "asset": "GameObject:NODScorpionBuggy",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_NOD"
+  },
+  {
+   "asset": "GameObject:NODScorpionBuggy",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODScorpionBuggy",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODScorpionBuggy",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODScorpionBuggy",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODScorpionBuggy",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODScorpionBuggy",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C46_NOD"
+  },
+  {
+   "asset": "GameObject:NODRaiderTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODRaiderTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/ConflictsWith[0]#",
+   "before": null,
+   "after": "Upgrade_BlackHandFaction"
+  },
+  {
+   "asset": "GameObject:NODRaiderTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/ConflictsWith[1]#",
+   "before": null,
+   "after": "Upgrade_MarkedOfKaneFaction"
+  },
+  {
+   "asset": "GameObject:NODRaiderTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_NOD"
+  },
+  {
+   "asset": "GameObject:NODRaiderTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_NOD"
+  },
+  {
+   "asset": "GameObject:NODRaiderTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODRaiderTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODRaiderTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODRaiderTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODRaiderTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODRaiderTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@id",
+   "before": null,
+   "after": "ModuleTag_C46_NOD"
+  },
+  {
+   "asset": "GameObject:NODMilitant",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODMilitant",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODMilitant",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_BlackHandFaction"
+  },
+  {
+   "asset": "GameObject:NODMilitant",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODMilitant",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODMilitant",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODMilitant",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODMilitant",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODMilitant",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODMilitant",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODMilitantRocket",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODMilitantRocket",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODMilitantRocket",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_BlackHandFaction"
+  },
+  {
+   "asset": "GameObject:NODMilitantRocket",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODMilitantRocket",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODMilitantRocket",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODMilitantRocket",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODMilitantRocket",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODMilitantRocket",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODMilitantRocket",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODBlackHand",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODBlackHand",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODBlackHand",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_BlackHandFaction"
+  },
+  {
+   "asset": "GameObject:NODBlackHand",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODBlackHand",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODBlackHand",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODBlackHand",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODBlackHand",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODBlackHand",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODBlackHand",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODSaboteur",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODSaboteur",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODSaboteur",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_BlackHandFaction"
+  },
+  {
+   "asset": "GameObject:NODSaboteur",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODSaboteur",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODSaboteur",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODSaboteur",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODSaboteur",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODSaboteur",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODSaboteur",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODFanatic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODFanatic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODFanatic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_BlackHandFaction"
+  },
+  {
+   "asset": "GameObject:NODFanatic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODFanatic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODFanatic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODFanatic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODFanatic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODFanatic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODFanatic",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODShadow",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODShadow",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODShadow",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_BlackHandFaction"
+  },
+  {
+   "asset": "GameObject:NODShadow",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODShadow",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODShadow",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODShadow",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODShadow",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODShadow",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODShadow",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_BlackHandFaction"
+  },
+  {
+   "asset": "GameObject:NODCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_BlackHand"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_MarkedOfKaneFaction"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODCyborgInfantry",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@id",
+   "before": null,
+   "after": "ModuleTag_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODTiberiumTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODTiberiumTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODTiberiumTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_MarkedOfKaneFaction"
+  },
+  {
+   "asset": "GameObject:NODTiberiumTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODTiberiumTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODTiberiumTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODTiberiumTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODTiberiumTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODTiberiumTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODTiberiumTrooper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODPummeler",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPummeler",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODPummeler",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_MarkedOfKaneFaction"
+  },
+  {
+   "asset": "GameObject:NODPummeler",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODPummeler",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODPummeler",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODPummeler",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODPummeler",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODPummeler",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODPummeler",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_MarkedOfKaneFaction"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODReaper",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@id",
+   "before": null,
+   "after": "ModuleTag_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODCyborgCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCyborgCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODCyborgCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_MarkedOfKaneFaction"
+  },
+  {
+   "asset": "GameObject:NODCyborgCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODCyborgCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCyborgCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCyborgCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODCyborgCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODCyborgCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODCyborgCommando",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODDecimator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODDecimator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODDecimator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_MarkedOfKaneFaction"
+  },
+  {
+   "asset": "GameObject:NODDecimator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:NODDecimator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODDecimator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODDecimator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODDecimator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:NODDecimator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:NODDecimator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C46_MarkedOfKane"
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/Behaviors[0]/CommandSetUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/Behaviors[0]/CommandSetUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_Reaper17Faction"
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/Behaviors[0]/CommandSetUpgrade[0]@CommandSet",
+   "before": null,
+   "after": "FSC_C46_Reaper17_AlienSignalTransmitterCommandSet"
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/Behaviors[0]/CommandSetUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C46_CS_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/Behaviors[0]/CommandSetUpgrade[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/Behaviors[0]/CommandSetUpgrade[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_Traveler59Faction"
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/Behaviors[0]/CommandSetUpgrade[1]@CommandSet",
+   "before": null,
+   "after": "FSC_C46_Traveler59_AlienSignalTransmitterCommandSet"
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/Behaviors[0]/CommandSetUpgrade[1]@id",
+   "before": null,
+   "after": "ModuleTag_C46_CS_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienDevastatorWarship",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienDevastatorWarship",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/ConflictsWith[0]#",
+   "before": null,
+   "after": "Upgrade_Reaper17Faction"
+  },
+  {
+   "asset": "GameObject:AlienDevastatorWarship",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/ConflictsWith[1]#",
+   "before": null,
+   "after": "Upgrade_Traveler59Faction"
+  },
+  {
+   "asset": "GameObject:AlienDevastatorWarship",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_Alien"
+  },
+  {
+   "asset": "GameObject:AlienDevastatorWarship",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_Alien"
+  },
+  {
+   "asset": "GameObject:AlienDevastatorWarship",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienDevastatorWarship",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienDevastatorWarship",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienDevastatorWarship",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienDevastatorWarship",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienDevastatorWarship",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_Alien"
+  },
+  {
+   "asset": "GameObject:AlienPlanetaryAssaultCarrier",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPlanetaryAssaultCarrier",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/ConflictsWith[0]#",
+   "before": null,
+   "after": "Upgrade_Reaper17Faction"
+  },
+  {
+   "asset": "GameObject:AlienPlanetaryAssaultCarrier",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/ConflictsWith[1]#",
+   "before": null,
+   "after": "Upgrade_Traveler59Faction"
+  },
+  {
+   "asset": "GameObject:AlienPlanetaryAssaultCarrier",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_Alien"
+  },
+  {
+   "asset": "GameObject:AlienPlanetaryAssaultCarrier",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_Alien"
+  },
+  {
+   "asset": "GameObject:AlienPlanetaryAssaultCarrier",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPlanetaryAssaultCarrier",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPlanetaryAssaultCarrier",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPlanetaryAssaultCarrier",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienPlanetaryAssaultCarrier",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienPlanetaryAssaultCarrier",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_Alien"
+  },
+  {
+   "asset": "GameObject:AlienStormrider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienStormrider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/ConflictsWith[0]#",
+   "before": null,
+   "after": "Upgrade_Reaper17Faction"
+  },
+  {
+   "asset": "GameObject:AlienStormrider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/ConflictsWith[1]#",
+   "before": null,
+   "after": "Upgrade_Traveler59Faction"
+  },
+  {
+   "asset": "GameObject:AlienStormrider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_Alien"
+  },
+  {
+   "asset": "GameObject:AlienStormrider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_Alien"
+  },
+  {
+   "asset": "GameObject:AlienStormrider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienStormrider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienStormrider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienStormrider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienStormrider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienStormrider",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@id",
+   "before": null,
+   "after": "ModuleTag_C46_Alien"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_Reaper17Faction"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@id",
+   "before": null,
+   "after": "ModuleTag_C46_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_Traveler59Faction"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienSeekerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienGunWalker",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienGunWalker",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienGunWalker",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_Reaper17Faction"
+  },
+  {
+   "asset": "GameObject:AlienGunWalker",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienGunWalker",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienGunWalker",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienGunWalker",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienGunWalker",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienGunWalker",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienGunWalker",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C46_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienDevourerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienDevourerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienDevourerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_Reaper17Faction"
+  },
+  {
+   "asset": "GameObject:AlienDevourerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienDevourerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienDevourerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienDevourerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienDevourerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienDevourerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienDevourerTank",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienCorrupter",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienCorrupter",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienCorrupter",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_Reaper17Faction"
+  },
+  {
+   "asset": "GameObject:AlienCorrupter",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienCorrupter",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienCorrupter",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienCorrupter",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienCorrupter",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienCorrupter",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienCorrupter",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[0]@id",
+   "before": null,
+   "after": "ModuleTag_C46_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienAnnihilatorTripod",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienAnnihilatorTripod",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienAnnihilatorTripod",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_Reaper17Faction"
+  },
+  {
+   "asset": "GameObject:AlienAnnihilatorTripod",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienAnnihilatorTripod",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienAnnihilatorTripod",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienAnnihilatorTripod",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienAnnihilatorTripod",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienAnnihilatorTripod",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienAnnihilatorTripod",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@id",
+   "before": null,
+   "after": "ModuleTag_C46_Reaper17"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_Traveler59Faction"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienBuzzers",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienRazorDrones",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienRazorDrones",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienRazorDrones",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_Traveler59Faction"
+  },
+  {
+   "asset": "GameObject:AlienRazorDrones",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienRazorDrones",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienRazorDrones",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienRazorDrones",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienRazorDrones",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienRazorDrones",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienRazorDrones",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienAssimilator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienAssimilator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienAssimilator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_Traveler59Faction"
+  },
+  {
+   "asset": "GameObject:AlienAssimilator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienAssimilator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienAssimilator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienAssimilator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienAssimilator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienAssimilator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienAssimilator",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienCultist",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienCultist",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienCultist",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_Traveler59Faction"
+  },
+  {
+   "asset": "GameObject:AlienCultist",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienCultist",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienCultist",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienCultist",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienCultist",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienCultist",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienCultist",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[2]@id",
+   "before": null,
+   "after": "ModuleTag_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]#",
+   "before": null,
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[0]#",
+   "before": null,
+   "after": "Upgrade_FSC_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]/TriggeredBy[1]#",
+   "before": null,
+   "after": "Upgrade_Traveler59Faction"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@AttributeModifier",
+   "before": null,
+   "after": "FSC_AttributeModifier_C46_Traveler59"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@Permanent",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllConflictingTriggers",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@RequiresAllTriggers",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointMode",
+   "before": null,
+   "after": "False"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@WaypointModeTerminal",
+   "before": null,
+   "after": "True"
+  },
+  {
+   "asset": "GameObject:AlienMechapede",
+   "path": "/Behaviors[0]/AttributeModifierUpgrade[1]@id",
+   "before": null,
+   "after": "ModuleTag_C46_Traveler59"
+  }
+ ]
+}

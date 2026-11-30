@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="VolumeSampleVoice_FS"
+		Volume="110%"
+		VolumeShift="0%"
+		PerFileVolumeShift="0%"
+		MinVolume="90%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="HIGHEST"
+		Type="UI EVERYONE"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="VOICE">
+		<PitchShift
+			Low="-1"
+			High="1" />
+		<VolumeSliderMultiplier
+			Slider="NONE"
+			Multiplier="1" />
+		<Sound
+			Weight="1000">GUTitan_VoiAtta</Sound>
+		<Sound
+			Weight="1000">GUTitan_VoiAttb</Sound>
+		<Sound
+			Weight="1000">GUTitan_VoiAttc</Sound>
+		<Sound
+			Weight="1000">GUTitan_VoiAttd</Sound>
+		<Sound
+			Weight="1000">GUTitan_VoiAtte</Sound>
+		<Sound
+			Weight="1000">GUTitan_VoiAttf</Sound>
+		<Sound
+			Weight="1000">GUTitan_VoiAtth</Sound>
+		<Sound
+			Weight="1000">GUTitan_VoiAtti</Sound>
+	</AudioEvent>
+</AssetDeclaration>

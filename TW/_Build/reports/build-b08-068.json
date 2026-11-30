@@ -1,0 +1,396 @@
+{
+  "build": "compile-112-068",
+  "task": "B-08",
+  "method": "incremental merge into the shipped 067 stream (new vs control compile, control equal to shipped; stock overrides replace their shipped copy; new assets appended; Air Supremacy assets removed), strings in data/mod.str, scripts edited, alias regenerated",
+  "changed_assets": [
+    "GameObject:FR_AI_FSC_GDISupportCrawler_StructureAircraft",
+    "GameObject:FR_AI_FSC_NODDefensiveCrawler_Deployed",
+    "GameObject:FSC_GDIPaladin",
+    "GameObject:FSC_GDISupportCrawler",
+    "GameObject:FSC_GDISupportCrawler_StructureAircraft",
+    "GameObject:FSC_GDIZoneEnforcer",
+    "GameObject:FSC_GDIZoneEnforcerSquad",
+    "GameObject:FSC_GDIZoneLancer",
+    "GameObject:FSC_GDIZoneLancerSquad",
+    "GameObject:FSC_NODDefensiveCrawler",
+    "GameObject:FSC_NODDefensiveCrawler_Deployed",
+    "GameObject:FSC_NODTemplar",
+    "GameObject:FSC_NODTemplarSquad",
+    "GameObject:GDIAirTower",
+    "GameObject:GDIZoneDefenderSquad",
+    "GameObject:NODAvengerTank",
+    "GameObject:NODObliterator",
+    "GameObject:NODSpiderDrone",
+    "GameObject:NODTerrorDrone",
+    "LogicCommandSet:FSC_GDIZoneLancerSquadCommandSet",
+    "LogicCommandSet:GDIAirTowerCommandSet",
+    "UnitAbilityButtonTemplateStore:UnitAbilityButtonTemplateStore_FS"
+  ],
+  "override_assets": [
+    "GameObject:AlienBuzzers",
+    "GameObject:AlienMechapede",
+    "GameObject:GDICommando",
+    "GameObject:GDIFireHawk",
+    "GameObject:GDIHammerhead",
+    "GameObject:GDIOrca",
+    "GameObject:GDIZoneDefender",
+    "GameObject:GDIZoneTrooper",
+    "GameObject:GDIZoneTrooperSquad",
+    "GameObject:NODBeamCannon",
+    "GameObject:NODCyborgInfantry",
+    "GameObject:NODCyborgInfantrySquad",
+    "GameObject:NODFlameTank",
+    "GameObject:NODHarvester",
+    "GameObject:NODHarvesterPVEGameMode",
+    "GameObject:NODPhantom",
+    "GameObject:NODReaper",
+    "GameObject:NODSpecterArtillery",
+    "GameObject:NODVertigo"
+  ],
+  "new_assets": [
+    "LogicCommandSet:FSC_GDIZoneEnforcerSquadCommandSet",
+    "WeaponTemplate:FSC_GDIPaladinLaserEmitter_Overkill",
+    "WeaponTemplate:GDIZoneTrooperRailgunAccelerated"
+  ],
+  "removed_assets": [
+    "LogicCommand:Command_PurchaseUpgradeGDIAirSupremacy",
+    "UpgradeTemplate:Upgrade_AirSupremacyDummyUpgrade",
+    "UpgradeTemplate:Upgrade_AirSupremacyLevelup",
+    "UpgradeTemplate:Upgrade_GDIAirSupremacy"
+  ],
+  "assets_total": 26292,
+  "untouched_assets_byte_identical": 26248,
+  "alias_assets": 26292,
+  "text_edits": [
+    {
+      "key": "Desc:GDIZoneTrooper",
+      "kind": "up",
+      "payload": "Rail Accelerators (Advanced Battle Lab)"
+    },
+    {
+      "key": "Desc:GDIZoneDefender",
+      "kind": "up",
+      "payload": "Resonance Amplifiers (Space Command Uplink)"
+    },
+    {
+      "key": "Desc:FSC_Unit_GDIZoneLancerSquad",
+      "kind": "up",
+      "payload": "Laser Range-Finder (Tank Armory)"
+    },
+    {
+      "key": "Desc:GDIZoneCommando",
+      "kind": "up",
+      "payload": "Laser Range-Finder (Tank Armory)"
+    },
+    {
+      "key": "Desc:FSC_Unit_GDIPaladin",
+      "kind": "up",
+      "payload": "Overkill (Advanced Battle Lab)"
+    },
+    {
+      "key": "Desc:FSC_GDISupportCrawler",
+      "kind": "up",
+      "payload": "Thermobaric Missiles (Tech Center)"
+    },
+    {
+      "key": "Desc:FSC_GDISupportCrawler_StructureAircraft",
+      "kind": "up",
+      "payload": "Thermobaric Missiles (Tech Center)"
+    },
+    {
+      "key": "Desc:NODPhantom",
+      "kind": "up",
+      "payload": "Electromagnetic Plating (Temple of Redemption)"
+    },
+    {
+      "key": "Desc:NODPhantom",
+      "kind": "up",
+      "payload": "Disruption Modules (Temple of Redemption)"
+    },
+    {
+      "key": "Desc:AlienMechapede",
+      "kind": "up",
+      "payload": "Forcefield Generators (Technology Assembler)"
+    },
+    {
+      "key": "Desc:AlienMechapede",
+      "kind": "up",
+      "payload": "Ionizing Hulls (Storm Obelisk)"
+    },
+    {
+      "key": "Desc:NODAvengerTank",
+      "kind": "up",
+      "payload": "Electromagnetic Plating (Temple of Redemption)"
+    },
+    {
+      "key": "Desc:NODBeamCannon",
+      "kind": "up",
+      "payload": "Electromagnetic Plating (Temple of Redemption)"
+    },
+    {
+      "key": "Desc:NODFlameTank",
+      "kind": "up",
+      "payload": "Electromagnetic Plating (Temple of Redemption)"
+    },
+    {
+      "key": "Desc:NODSpecterArtillery",
+      "kind": "up",
+      "payload": "Electromagnetic Plating (Temple of Redemption)"
+    },
+    {
+      "key": "Desc:NODSpiderDrone",
+      "kind": "up",
+      "payload": "Electromagnetic Plating (Temple of Redemption)"
+    },
+    {
+      "key": "Desc:NODVertigo",
+      "kind": "up",
+      "payload": "Electromagnetic Plating (Temple of Redemption)"
+    },
+    {
+      "key": "Desc:NODHarvester",
+      "kind": "up",
+      "payload": "Electromagnetic Plating (Temple of Redemption)"
+    },
+    {
+      "key": "Desc:NODTerrorDrone",
+      "kind": "up",
+      "payload": "Electromagnetic Plating (Temple of Redemption)"
+    },
+    {
+      "key": "Desc:FSC_NODDefensiveCrawler",
+      "kind": "up",
+      "payload": "Electromagnetic Plating (Temple of Redemption)"
+    },
+    {
+      "key": "Desc:FSC_NODDefensiveCrawler_Deployed",
+      "kind": "up",
+      "payload": "Electromagnetic Plating (Temple of Redemption)"
+    },
+    {
+      "key": "Desc:NODCyborgInfantry",
+      "kind": "up",
+      "payload": "Cybernetic Augmentation (Hand of Nod)"
+    },
+    {
+      "key": "Desc:NODReaper",
+      "kind": "up",
+      "payload": "Cybernetic Augmentation (Hand of Nod)"
+    },
+    {
+      "key": "Desc:NODObliterator",
+      "kind": "up",
+      "payload": "Cybernetic Augmentation (Hand of Nod)"
+    },
+    {
+      "key": "Desc:FSC_Unit_NODTemplarSquad",
+      "kind": "up",
+      "payload": "Cybernetic Augmentation (Hand of Nod)"
+    },
+    {
+      "key": "Desc:FSC_Unit_GDIZoneLancerSquad",
+      "kind": "abil",
+      "payload": "Jump Jets"
+    },
+    {
+      "key": "Desc:FSC_Unit_GDIZoneEnforcerSquad",
+      "kind": "abil",
+      "payload": "Jump Jets"
+    },
+    {
+      "key": "Desc:NODTerrorDrone",
+      "kind": "abil2",
+      "payload": [
+        "Stealthed while stationary (with Disruption Modules)",
+        "Detects Stealth"
+      ]
+    },
+    {
+      "key": "Desc:NODPhantom",
+      "kind": "abil2",
+      "payload": [
+        "Stealthed while stationary (with Disruption Modules)",
+        null
+      ]
+    },
+    {
+      "key": "Desc:NODHarvester",
+      "kind": "swap",
+      "payload": [
+        "Stealthed\\n     » ",
+        "Stealthed (stays stealthed while docking with Disruption Modules)\\n     » "
+      ]
+    },
+    {
+      "key": "Desc:AlienBuzzers",
+      "kind": "set",
+      "payload": "Abilities:\\n     » Clear garrisoned structures\\n     » Combine with Alien vehicles\\nUpgrades:\\n     » Ichor Plating (Stasis Chamber)\\n     » Advanced Articulators (Stasis Chamber)"
+    },
+    {
+      "key": "Desc:AlienAdvancedArticulators",
+      "kind": "swap",
+      "payload": [
+        "Ravagers, and the Mastermind",
+        "Ravagers, Buzzers, and the Mastermind"
+      ]
+    },
+    {
+      "key": "Desc:UpgradeIonStormArmor",
+      "kind": "swap",
+      "payload": [
+        "Ichor Wraiths, ",
+        "Ichor Wraiths, Mechapedes, "
+      ]
+    },
+    {
+      "key": "Desc:NODDisruptionModules",
+      "kind": "swap",
+      "payload": [
+        "Upgrades all Disruption Towers, Deployed Phantoms, and Stealthed Harvesters",
+        "Upgrades all Phantoms, Terror Drones, and Stealthed Harvesters"
+      ]
+    },
+    {
+      "key": "Desc:GDILaserRangeFinder",
+      "kind": "set",
+      "payload": "Upgrades the targeting systems of all Colossus Walkers, Falcon Commandos, Mammoth Tanks, MARVs, Paladin Tanks, Predator Tanks, Titan Walkers and Zone Lancers with Laser Range-Finders\\nIncreases vision radius and attack range\\n\\nLeft-click to begin researching"
+    },
+    {
+      "key": "Desc:GDIZoneCommando",
+      "kind": "up",
+      "payload": "HE Ammo (Tank Armory)"
+    },
+    {
+      "key": "Desc:NODPowerPlant",
+      "kind": "drop",
+      "payload": "Blue Tiberium Core (Chemical Plant)"
+    },
+    {
+      "key": "Desc:NODSaboteur",
+      "kind": "drop",
+      "payload": "Blue Tiberium Core (Chemical Plant)"
+    },
+    {
+      "key": "Desc:GDIKodiak",
+      "kind": "drop",
+      "payload": "HE Ammo (Tank Armory)"
+    },
+    {
+      "key": "Desc:GDIGolumCannon",
+      "kind": "drop",
+      "payload": "Sonic Weaponry (Space Command Uplink)"
+    },
+    {
+      "key": "Desc:GDIOrca",
+      "kind": "drop",
+      "payload": "Air Supremacy (Airfield)"
+    },
+    {
+      "key": "Desc:GDIHammerhead",
+      "kind": "drop",
+      "payload": "Air Supremacy (Airfield)"
+    },
+    {
+      "key": "Desc:GDIFirehawk",
+      "kind": "drop",
+      "payload": "Air Supremacy (Airfield)"
+    },
+    {
+      "key": "Desc:GDIAirfield",
+      "kind": "drop",
+      "payload": "Air Supremacy"
+    },
+    {
+      "key": "Desc:NODPowerPlantPVEGameMode",
+      "kind": "drop",
+      "payload": "Blue Tiberium Core (Chemical Plant)"
+    },
+    {
+      "key": "Desc:GDIRippleRocketBattery",
+      "kind": "drop",
+      "payload": "Sonic Weaponry (Space Command Uplink)"
+    },
+    {
+      "key": "Desc:GDIBarracks",
+      "kind": "drop",
+      "payload": "Tiberium Field Suits (Command Post)"
+    },
+    {
+      "key": "Desc:NODDisruptionTower",
+      "kind": "drop",
+      "payload": "Disruption Modules (Temple of Redemption)"
+    },
+    {
+      "key": "Desc:GDIAirSupremacy",
+      "kind": "delete"
+    },
+    {
+      "key": "UpgradeName:GDIAirSupremacy",
+      "kind": "delete"
+    },
+    {
+      "key": "UpgradeDesc:GDIAirSupremacy",
+      "kind": "delete"
+    },
+    {
+      "key": "UpgradeType:GDIAirSupremacy",
+      "kind": "delete"
+    },
+    {
+      "key": "UpgradePrereq:GDIAirSupremacy",
+      "kind": "delete"
+    },
+    {
+      "key": "Name:GDIAirSupremacy",
+      "kind": "delete"
+    },
+    {
+      "key": "UpgradeDesc:FSC_FSC_NODElectromagneticPlating",
+      "kind": "tooltip"
+    },
+    {
+      "key": "UpgradeDesc:FSC_CyberneticAugmentation",
+      "kind": "tooltip"
+    },
+    {
+      "key": "UpgradeDesc:FSC_GDIArmoryRailgunTechAccelerator",
+      "kind": "tooltip"
+    },
+    {
+      "key": "UpgradeDesc:FSC_GDIEnhancedResonanceTech",
+      "kind": "tooltip"
+    },
+    {
+      "key": "UpgradeDesc:FSC_GDIOverkill",
+      "kind": "tooltip"
+    }
+  ],
+  "new_string_keys": {
+    "Desc:AlienBuzzers": "new",
+    "Desc:GDILaserRangeFinder": "new"
+  },
+  "archive": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\ai-candidates\\compile-112-068.big",
+  "bytes": 2044406411,
+  "sha256": "14d1edfdf64dccb16a656eb6be13b682702dc3628fab4cc87f0d0e157de55b3c",
+  "entries": 2566,
+  "entries_changed": [
+    "data/mod.bin",
+    "data/mod.imp",
+    "data/mod.manifest",
+    "data/mod.relo",
+    "data/mod.str",
+    "data/mod.version",
+    "data/mod_l.bin",
+    "data/mod_l.imp",
+    "data/mod_l.manifest",
+    "data/mod_l.relo",
+    "data/mod_l.version",
+    "data/scripts/scriptevents.xml",
+    "data/scripts/scripts.lua"
+  ],
+  "other_entries_byte_identical": 2553,
+  "previous_build": "compile-112-067",
+  "previous_sha256": "d655b680e965b2e285d6cae9b23eee4190b3f7d25d20799e9a83ecd779a5c824",
+  "created_at": "2026-11-19T20:25:24.466431-03:00",
+  "passed": true
+}

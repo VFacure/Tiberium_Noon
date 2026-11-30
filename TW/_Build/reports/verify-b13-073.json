@@ -1,0 +1,200 @@
+{
+ "checks": [
+  {
+   "check": "072 assets first, same order",
+   "passed": true,
+   "detail": "(26288, 26609)"
+  },
+  {
+   "check": "only the four Support Crawler command sets changed",
+   "passed": true,
+   "detail": "['LogicCommandSet:FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet', 'LogicCommandSet:FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet', 'LogicCommandSet:FSC_GDISupportCrawler_StructureAircraftCommandSet', 'LogicCommandSet:FSC_NODSupportCrawler_StructureAircraftCommandSet']"
+  },
+  {
+   "check": "the appended assets are exactly the port",
+   "passed": true,
+   "detail": "(321, 321)"
+  },
+  {
+   "check": "every KW-only asset of the closure is in the stream (the Nod KW select audio substituted)",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "the three KW portrait atlases are in under their KWAF_ names",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "every ported asset has the TW schema type hash of its type",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "the binary KW assets are byte copies",
+   "passed": true,
+   "detail": "66"
+  },
+  {
+   "check": "every reference of every ported asset resolves",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "FSC_GDISupportCrawler_StructureAircraftCommandSet: only Command_ConstructGDIAirSupport added",
+   "passed": true,
+   "detail": "[('insert', [], ['<Cmd>Command_ConstructGDIAirSupport</Cmd>'])]"
+  },
+  {
+   "check": "FSC_GDISupportCrawler_StructureAircraftCommandSet: silo, wall hub, airfield together",
+   "passed": true,
+   "detail": "['Command_ConstructGDIPredator', 'Command_ConstructGDIHarvester', 'Command_ConstructGDIMCV', 'Command_ConstructGDIOrca', 'Command_ConstructGDIFireHawk', 'Command_ConstructGDIFalcon', 'Command_ConstructGDIMRT', 'Command_ConstructGDIHammerhead', 'Command_FSC_Construct_GDIArcus', 'Command_FSC_Construct_GDIHammerhead_EP1', 'Command_FSC_Construct_GDIHurricane', 'Command_FSC_Construct_GDIOrca_EP1', 'Command_FSC_Construct_GDIPaladin', 'FSC_Command_PackUniCrawler', 'Command_FSC_GDIWeaponizedSupportCrawlers', 'Command_FSC_GDIOrbitalCommandUplink_Aircraft', 'Command_ConstructGDITiberiumSilo', 'Command_ConstructGDIWallHub', 'Command_ConstructGDIAirSupport']"
+  },
+  {
+   "check": "FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet: only Command_ConstructGDIAirSupport added",
+   "passed": true,
+   "detail": "[('insert', [], ['<Cmd>Command_ConstructGDIAirSupport</Cmd>'])]"
+  },
+  {
+   "check": "FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet: silo, wall hub, airfield together",
+   "passed": true,
+   "detail": "['Command_ConstructGDIPredator', 'Command_ConstructGDIHarvester', 'Command_ConstructGDIMCV', 'Command_ConstructGDIOrca', 'Command_ConstructGDIFireHawk', 'Command_ConstructGDIFalcon', 'Command_ConstructGDIMRT', 'Command_ConstructGDIHammerhead', 'Command_FSC_Construct_GDIArcus', 'Command_FSC_Construct_GDIHammerhead_EP1', 'Command_FSC_Construct_GDIHurricane', 'Command_FSC_Construct_GDIOrca_EP1', 'Command_FSC_Construct_GDIPaladin', 'FSC_Command_PackUniCrawler', 'Command_FSC_GDIOrbitalCommandUplink_Aircraft', 'Command_FSC_GDIWeaponizedSupportCrawlers', 'Command_ConstructGDITiberiumSilo', 'Command_ConstructGDIWallHub', 'Command_ConstructGDIAirSupport']"
+  },
+  {
+   "check": "FSC_NODSupportCrawler_StructureAircraftCommandSet: only Command_ConstructNODAirSupport added",
+   "passed": true,
+   "detail": "[('insert', [], ['<Cmd>Command_ConstructNODAirSupport</Cmd>'])]"
+  },
+  {
+   "check": "FSC_NODSupportCrawler_StructureAircraftCommandSet: silo, wall hub, airfield together",
+   "passed": true,
+   "detail": "['Command_ConstructNODAttackBike', 'Command_ConstructNODScorpionBuggy', 'Command_ConstructNODRaiderTank', 'Command_ConstructNODHarvester', 'Command_ConstructNODMCV', 'Command_ConstructNODVenom', 'Command_ConstructNODVertigo', 'Command_ConstructNODBanshee', 'Command_FSC_Construct_NODBasilisk', 'Command_FSC_Construct_NODCobra', 'Command_FSC_Construct_NODHarpy', 'Command_FSC_Construct_NODSalamander', 'Command_FSC_Construct_NODSiren', 'Command_FSC_Construct_NODViper', 'FSC_Command_PackUniCrawler', 'Command_FSC_NODWeaponizedSupportCrawlers', 'Command_FSC_NODSubterraneanOperationsUplink_Aircraft', 'Command_NOD_BuildTiberiumSilo', 'Command_NOD_BuildWallHub', 'Command_ConstructNODAirSupport']"
+  },
+  {
+   "check": "FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet: only Command_ConstructNODAirSupport added",
+   "passed": true,
+   "detail": "[('insert', [], ['<Cmd>Command_ConstructNODAirSupport</Cmd>'])]"
+  },
+  {
+   "check": "FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet: silo, wall hub, airfield together",
+   "passed": true,
+   "detail": "['Command_ConstructNODAttackBike', 'Command_ConstructNODScorpionBuggy', 'Command_ConstructNODRaiderTank', 'Command_ConstructNODHarvester', 'Command_ConstructNODMCV', 'Command_ConstructNODVenom', 'Command_ConstructNODVertigo', 'Command_ConstructNODBanshee', 'Command_FSC_Construct_NODBasilisk', 'Command_FSC_Construct_NODCobra', 'Command_FSC_Construct_NODHarpy', 'Command_FSC_Construct_NODSalamander', 'Command_FSC_Construct_NODSiren', 'Command_FSC_Construct_NODViper', 'FSC_Command_PackUniCrawler', 'Command_FSC_NODSubterraneanOperationsUplink_Aircraft', 'Command_FSC_NODWeaponizedSupportCrawlers', 'Command_NOD_BuildTiberiumSilo', 'Command_NOD_BuildWallHub', 'Command_ConstructNODAirSupport']"
+  },
+  {
+   "check": "GDIAirSupport decompiles from the TW stream with the TW schema",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GDIAirSupport: parking / repair / rearm pads (2 x 2)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GDIAirSupport: the vanilla prerequisite GDIAirTower",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GDIAirSupport: cost 500, command set GDIAirSupportCommandSet",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "GDIAirSupport: recall command",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Command_ConstructGDIAirSupport builds GDIAirSupport",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "NODAirSupport decompiles from the TW stream with the TW schema",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "NODAirSupport: parking / repair / rearm pads (2 x 2)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "NODAirSupport: the vanilla prerequisite NODHangar",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "NODAirSupport: cost 500, command set NODAirSupportCommandSet",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "NODAirSupport: recall command",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Command_ConstructNODAirSupport builds NODAirSupport",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "portraits use the ported atlases",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "the Air Support Tower selects with the TW Hangar sound",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "string Name:GDIAirSupport",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "string Type:GDIAirSupport",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "string Desc:GDIAirSupport",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "string Name:NODAirSupport",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "string Type:NODAirSupport",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "string Desc:NODAirSupport",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "validate_queue_order on the decompile of the new stream",
+   "passed": true,
+   "detail": "315 command sets, 48 build queues checked, 0 violations\n"
+  },
+  {
+   "check": "archive: same entries",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "archive: only data/mod.* and data/mod_l.* differ",
+   "passed": true,
+   "detail": "['data/mod.bin', 'data/mod.imp', 'data/mod.manifest', 'data/mod.relo', 'data/mod.str', 'data/mod.version', 'data/mod_l.bin', 'data/mod_l.imp', 'data/mod_l.manifest', 'data/mod_l.relo', 'data/mod_l.version']"
+  }
+ ],
+ "failed": []
+}

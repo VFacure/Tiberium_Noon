@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <FXParticleSystemTemplate id="SonicAirWarningBeacon" Priority="ALWAYS_RENDER" Shader="W3D_EMISSIVE" Type="DRAWABLE" ParticleTexture="" Drawable="W3DMesh:FXSONICSPHEREA" SlaveSystem="" PerParticleAttachedSystem="" SystemLifetime="0" SortLevel="0" EmitterSound="" IsOneShot="False" IsGroundAligned="False" IsEmitAboveGroundOnly="False" IsParticleUpTowardsEmitter="False" UseMaximumHeight="False">
+    <SlavePosOffset x="0" y="0" z="0" />
+    <Lifetime Type="UNIFORM" Low="18" High="18" />
+    <Size Type="UNIFORM" Low="0.5" High="0.5" />
+    <StartSizeRate Type="CONSTANT" Low="0" High="0" />
+    <BurstDelay Type="UNIFORM" Low="22" High="22" />
+    <BurstCount Type="UNIFORM" Low="4" High="4" />
+    <InitialDelay Type="CONSTANT" Low="0" High="0" />
+    <Alphas>
+      <Alpha Type="UNIFORM" Low="1" High="1" RelativeAge="0%" Frame="1" />
+      <Alpha Type="UNIFORM" Low="1" High="1" RelativeAge="39%" Frame="2" />
+      <Alpha Type="UNIFORM" Low="0" High="0" RelativeAge="100%" Frame="3" />
+    </Alphas>
+    <Colors HouseColorSaturation="1" UseHouseColor="True">
+      <Color RelativeAge="13%" Frame="2">
+        <Color r="0.12549" g="0.47451" b="1" />
+      </Color>
+      <Color RelativeAge="56%" Frame="3">
+        <Color r="1" g="0.823529" b="0.501961" />
+      </Color>
+      <Color RelativeAge="100%" Frame="4">
+        <Color r="0" g="0" b="0" />
+      </Color>
+      <ColorScale Type="CONSTANT" Low="0" High="0" />
+    </Colors>
+    <Physics>
+      <Default Gravity="0.02" Swirly="False" ParticlesAttachToBone="False">
+        <VelocityDamping Type="UNIFORM" Low="0.95" High="0.95" />
+        <DriftVelocity x="0" y="0" z="0" />
+      </Default>
+    </Physics>
+    <Draw>
+      <RenderObject SinkRate="0" MultiRenderObjects="False" SinkOnTerrainCollision="False">
+        <ObjectSet RenderGroup="" NumObjects="0" Percent="0%" Shader="W3D_ALPHA" />
+        <ObjectSet RenderGroup="" NumObjects="0" Percent="0%" Shader="W3D_DIFFUSE" />
+        <ObjectSet RenderGroup="" NumObjects="0" Percent="0%" Shader="W3D_DIFFUSE" />
+      </RenderObject>
+    </Draw>
+    <Volume>
+      <Cylinder IsHollow="False" Radius="0" RadiusRate="0" Length="0">
+        <Offset x="0" y="0" z="12" />
+      </Cylinder>
+    </Volume>
+    <Velocity>
+      <Ortho>
+        <Position>
+          <x Type="UNIFORM" Low="0" High="0" />
+          <y Type="UNIFORM" Low="0" High="0" />
+          <z Type="UNIFORM" Low="0" High="0" />
+        </Position>
+      </Ortho>
+    </Velocity>
+    <Event />
+    <Update>
+      <RenderObject Rotation="ROTATE_Z">
+        <AngleZ Type="CONSTANT" Low="0" High="0" />
+        <AngularRateZ Type="CONSTANT" Low="0" High="0" />
+        <AngularDamping Type="UNIFORM" Low="1" High="1" />
+        <StartSize>
+          <x Type="UNIFORM" Low="0.05" High="0.05" />
+          <y Type="UNIFORM" Low="0.05" High="0.05" />
+          <z Type="UNIFORM" Low="0.01" High="0.01" />
+        </StartSize>
+        <SizeRate>
+          <x Type="UNIFORM" Low="0.1" High="0.1" />
+          <y Type="UNIFORM" Low="0.1" High="0.1" />
+          <z Type="UNIFORM" Low="0.01" High="0.01" />
+        </SizeRate>
+        <SizeDamping>
+          <x Type="UNIFORM" Low="0.85" High="0.89" />
+          <y Type="UNIFORM" Low="0.85" High="0.89" />
+          <z Type="UNIFORM" Low="0.93" High="0.95" />
+        </SizeDamping>
+      </RenderObject>
+    </Update>
+  </FXParticleSystemTemplate>
+</AssetDeclaration>

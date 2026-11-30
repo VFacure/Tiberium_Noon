@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_TargetedRepairVehicleAndStructure" TargetType="OBJECT" Flags="NEEDS_OBJECT_FILTER LIMIT_DISTANCE" ReloadTime="0s" InitiateSound="" InitiateAtLocationSound="GuiCommandButtonClick" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="0" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="200" MinCastRange="0" ForbiddenObjectRange="0" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="True">
+    <ObjectFilter Rule="ANY" Relationship="" Alignment="NONE" Include="STRUCTURE VEHICLE" Exclude="">
+      <IncludeThing>NODCyborgInfantry</IncludeThing>
+      <IncludeThing>NODPummeler</IncludeThing>
+      <IncludeThing>NODReaper</IncludeThing>
+      <IncludeThing>NODCyborgCommando</IncludeThing>
+      <IncludeThing>NODDecimator</IncludeThing>
+      <IncludeThing>NODObliterator</IncludeThing>
+    </ObjectFilter>
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+  </SpecialPowerTemplate>
+</AssetDeclaration>

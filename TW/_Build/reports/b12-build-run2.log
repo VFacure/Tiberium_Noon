@@ -1,0 +1,9 @@
+compile ok in 70 s
+Traceback (most recent call last):
+  File "C:\Users\Vinicius Facure\Desktop\Projects\Tiberium_Noon\TW\_Build\tools\build_b12_072.py", line 222, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Vinicius Facure\Desktop\Projects\Tiberium_Noon\TW\_Build\tools\build_b12_072.py", line 140, in main
+    assert not missing, missing
+           ^^^^^^^^^^^
+AssertionError: [('AIStrategicStateDefinition:NODIsolation_FS', '0c8e0d1d:54505be3')]

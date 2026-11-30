@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <ObjectCreationList id="OCL_FSC_EmergencyRequisitionsNOD">
+    <CreateObject Count="1" Disposition="LIKE_EXISTING" Options="IGNORE_COMMANDPOINT_LIMIT">
+      <CreateObject>FSC_SupplyClickMoney</CreateObject>
+    </CreateObject>
+    <CreateObject Count="1" Disposition="LIKE_EXISTING" Options="IGNORE_COMMANDPOINT_LIMIT">
+      <CreateObject>FSC_StartingFundsUseToken</CreateObject>
+    </CreateObject>
+  </ObjectCreationList>
+</AssetDeclaration>

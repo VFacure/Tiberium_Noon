@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="ALI_Corrupter_BeamWeaponLoop2"
+		Volume="50%"
+		VolumeShift="-5%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="LOOP"
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-5"
+			High="5" />
+		<Attack
+			Weight="1000">AUCorru_weaFir1La</Attack>
+		<Sound
+			Weight="1000">AUCorru_weaFir2La</Sound>
+		<Sound
+			Weight="1000">AUCorru_weaFir2Lb</Sound>
+		<Sound
+			Weight="1000">AUCorru_weaFir2Lc</Sound>
+		<Decay
+			Weight="1000">AUCorru_weaFir3La</Decay>
+	</AudioEvent>
+</AssetDeclaration>

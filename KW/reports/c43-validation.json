@@ -1,0 +1,114 @@
+{
+ "old": "_Build\\ai-candidates\\compile-noon-011.big",
+ "new": "_Build\\ai-candidates\\compile-noon-012.big",
+ "results": {
+  "queues": {
+   "passed": true,
+   "changed": 39,
+   "problems": {}
+  },
+  "order": {
+   "passed": true,
+   "violations": []
+  },
+  "removed": {
+   "passed": true,
+   "gone": {
+    "GameObject:NODMantis": [
+     true,
+     true
+    ],
+    "LogicCommand:Command_ConstructNODMantis": [
+     true,
+     true
+    ],
+    "ExperienceLevelTemplate:NODMantisExperienceLevel_1": [
+     true,
+     true
+    ],
+    "ExperienceLevelTemplate:NODMantisExperienceLevel_2": [
+     true,
+     true
+    ],
+    "ExperienceLevelTemplate:NODMantisExperienceLevel_3": [
+     true,
+     true
+    ],
+    "ExperienceLevelTemplate:NODMantisExperienceLevel_4": [
+     true,
+     true
+    ]
+   },
+   "still_offered": {},
+   "rhino_thunderhead": {
+    "Command_FSC_Regular_GDIRhino": [
+     "GDIReclamatorHubCommandSet",
+     "GDIReclamatorHubPVEGameModeCommandSet"
+    ],
+    "Command_FSC_Regular_GDIThunderhead": [
+     "GDIReclamatorHubCommandSet",
+     "GDIReclamatorHubPVEGameModeCommandSet"
+    ]
+   }
+  },
+  "added": {
+   "passed": true
+  },
+  "diff": {
+   "passed": true,
+   "changed": 95,
+   "added": [
+    "GameObject:FSC_C43_SupplyClickMoneyAlien",
+    "LogicCommand:Command_C43_ConstructFSC_NODMantis"
+   ],
+   "removed": [
+    "ExperienceLevelTemplate:NODMantisExperienceLevel_1",
+    "ExperienceLevelTemplate:NODMantisExperienceLevel_2",
+    "ExperienceLevelTemplate:NODMantisExperienceLevel_3",
+    "ExperienceLevelTemplate:NODMantisExperienceLevel_4",
+    "GameObject:NODMantis",
+    "LogicCommand:Command_ConstructNODMantis"
+   ],
+   "unexpected": [],
+   "ai_or_recruitment_changed": [
+    "AIPersonalityDefinition:1BlackHandOptimal",
+    "AIPersonalityDefinition:1GDIOptimal",
+    "AIPersonalityDefinition:1MarkedOfKaneOptimal",
+    "AIPersonalityDefinition:1NODOptimal",
+    "AIPersonalityDefinition:1SteelTalonsOptimal",
+    "AIPersonalityDefinition:1ZOCOMOptimal",
+    "AIPersonalityDefinition:2BlackHandOffensive",
+    "AIPersonalityDefinition:2GDIOffensive",
+    "AIPersonalityDefinition:2MarkedOfKaneOffensive",
+    "AIPersonalityDefinition:2NODOffensive",
+    "AIPersonalityDefinition:2SteelTalonsOffensive",
+    "AIPersonalityDefinition:2ZOCOMOffensive",
+    "AIPersonalityDefinition:3BlackHandDefensive",
+    "AIPersonalityDefinition:3GDIDefensive",
+    "AIPersonalityDefinition:3MarkedOfKaneDefensive",
+    "AIPersonalityDefinition:3NODDefensive",
+    "AIPersonalityDefinition:3SteelTalonsDefensive",
+    "AIPersonalityDefinition:3ZOCOMDefensive",
+    "AIPersonalityDefinition:4BlackHandGuerilla",
+    "AIPersonalityDefinition:4GDIGuerilla",
+    "AIPersonalityDefinition:4MarkedOfKaneGuerilla",
+    "AIPersonalityDefinition:4NODGuerilla",
+    "AIPersonalityDefinition:4SteelTalonsGuerilla",
+    "AIPersonalityDefinition:4ZOCOMGuerilla",
+    "AIPersonalityDefinition:5BlackHandOverlord",
+    "AIPersonalityDefinition:5GDIOverlord",
+    "AIPersonalityDefinition:5MarkedOfKaneOverlord",
+    "AIPersonalityDefinition:5NODOverlord",
+    "AIPersonalityDefinition:5SteelTalonsOverlord",
+    "AIPersonalityDefinition:5ZOCOMOverlord",
+    "StrikeForceBuildTemplate:NOD_SFBuildTemplate"
+   ]
+  },
+  "strings": {
+   "passed": true,
+   "labels": 11,
+   "wrong": [],
+   "version": " Tiberium Noon V0.1.10"
+  }
+ }
+}

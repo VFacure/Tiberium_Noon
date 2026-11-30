@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_NUL_VEHICLEAC_DIEA_EP" Hierarchy="FSC_NUL_VEHICLEAC_SKL">
+    <SubObject BoneIndex="46" SubObjectID="OBBOX01">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_NUL_VEHICLEAC_DIEA.OBBOX01</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="45" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_NUL_VEHICLEAC_DIEA.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="NUL_VEHICLEAC_UPGRADE">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUL_VEHICLEAC_DIEA_EP.NUL_VEHICLEAC_UPGRADE</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="NUL_VEHICLEAC">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUL_VEHICLEAC_DIEA_EP.NUL_VEHICLEAC</Mesh>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

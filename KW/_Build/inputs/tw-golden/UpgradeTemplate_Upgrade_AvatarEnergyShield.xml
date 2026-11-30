@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <UpgradeTemplate id="Upgrade_AvatarEnergyShield" DisplayName="Name:AvatarPurchaseEnergyShield" Type="OBJECT" BuildTime="10s" BuildCost="1200" ResearchSound="" ResearchCompleteEvaEvent="UpgradeComplete" UnitSpecificSound="" UpgradeFX="" LocalPlayerProductionStartedEvaEvent="None" LocalPlayerBuildOnHoldEvaEvent="BuildOnHold" LocalPlayerBuildCancelledEvaEvent="BuildCancelled" UseObjectTemplateForCostDiscount="" GroupOrder="0" SkirmishAIHeuristic="IMPORTANT" Options="DO_NOT_TRANSFER" WaypointQueueable="False">
+    <GameDependency RequiredModelConditionsAny="" ForbiddenModelConditions="" RequiredObjectStatusAny="">
+      <NeededUpgrade>Upgrade_AvatarCommandeer</NeededUpgrade>
+    </GameDependency>
+  </UpgradeTemplate>
+</AssetDeclaration>

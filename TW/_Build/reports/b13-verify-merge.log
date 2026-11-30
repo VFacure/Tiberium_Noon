@@ -1,0 +1,45 @@
+PASS input compile-112-073.big matches its pinned sha256 
+PASS input Firestorm_1.12.big matches its pinned sha256 
+PASS archive below the 4 GiB BIG4 limit 
+PASS no duplicate path in the merged archive 
+PASS the 14 main menu and 6 loading screen entries of the base are the only paths not shipped (docs/MAIN_MENU_REVERT.md) 
+PASS no entry lost and none invented: merged paths == 064 paths + base paths - the 20 dropped entries 
+PASS stored path spellings kept as in their source archive 
+PASS every entry equals the entry the game read before (7312 compared), except the intended ones 
+PASS data/mod.str differs only by the version label (Firestorm V1.12 -> Tiberium Noon V0.1.10) 
+PASS data/ini/gamedata.ini differs only by the shell map lines (back to the stock Maps/ShellMap1 and Assault.map) 
+PASS data/ini/video.ini differs only by the main menu video (Filename = NONE -> MainMenu, as in the stock file) 
+PASS 209 base paths are shadowed by the 064 build (3 of them byte-identical) 
+PASS the compiled data stream (data/mod.* and data/mod_l.*) is byte-identical to the addon input (compile-112-073) 
+PASS the data stream holds the same 26,609 assets as the addon input, same names and hashes 
+PASS inputs/compile-112-064.big (the rollback input) matches its pinned sha256 
+PASS the addon input holds exactly the entries of 064, and only data/mod.*, data/mod_l.* and the two Lua script files differ 
+FAIL the addon stream is the 064 stream minus the four Firestorm main menu logo assets and the four Air Supremacy assets, plus the three earlier assets, every other asset with the same name and hashes (except the earlier assets) 26297
+PASS the 43 campaign maps of the 064 build are present, every entry of their folders as the game read it 
+PASS skudef loads only the merged archive with the TW 1.9 game version 
+PASS inputs/compile-112-065.big is the build recorded by build-menu-065.json 
+PASS inputs/compile-112-066.big is the build recorded by build-balance-066.json (previous build: 065) 
+PASS inputs/compile-112-067.big is the build recorded by build-b07-067.json (previous build: 066) 
+PASS inputs/compile-112-068.big is the build recorded by build-b08-068.json (previous build: 067) 
+PASS inputs/compile-112-069.big is the build recorded by build-b09-069.json (previous build: 068) 
+PASS inputs/compile-112-070.big is the build recorded by build-m32-070.json (previous build: 069) 
+PASS inputs/compile-112-071.big is the build recorded by build-b10-071.json (previous build: 070) 
+PASS inputs/compile-112-072.big is the build recorded by build-b12-072.json (previous build: 071) 
+PASS inputs/compile-112-073.big is the build recorded by build-b13-073.json (previous build: 072) 
+PASS inputs/compile-112-064.big is the build the 064 validators check 
+FAIL _Build/tools/verify_gameplay.py passes Traceback (most recent call last):
+  File "C:\Users\Vinicius Facure\Desktop\Projects\Tiberium_Noon\TW\_Build\tools\verify_gameplay.py", line 31, in <module>
+    assert set(cmds)==set(expected) and len(cmds)==len(expected),(owner,sorted(set(cmds)^set(expected)))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('GDISupportCrawler_StructureAircraft', ['Command_Constru
+PASS _Build/tools/verify_warfactory_064.py passes 
+PASS _Build/tools/verify_balance_066.py passes 
+PASS _Build/tools/verify_b07_067.py passes 
+PASS _Build/tools/verify_b08_068.py passes 
+PASS _Build/tools/verify_b09_069.py passes 
+PASS _Build/tools/verify_m32_070.py passes 
+PASS _Build/tools/verify_b10_071.py passes 
+PASS _Build/tools/verify_b12_072.py passes 
+PASS _Build/tools/verify_b13_073.py passes 
+PASS no file of the TW tree names a predecessor project 
+40 checks; FAILED: ['the addon stream is the 064 stream minus the four Firestorm main menu logo assets and the four Air Supremacy assets, plus the three earlier assets, every other asset with the same name and hashes (except the earlier assets)', '_Build/tools/verify_gameplay.py passes']

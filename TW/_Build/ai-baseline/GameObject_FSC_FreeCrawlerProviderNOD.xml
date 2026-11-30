@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <GameObject id="FSC_FreeCrawlerProviderNOD" KindOf="IMMOBILE UNATTACKABLE NO_COLLIDE NOT_AUTOACQUIRABLE IGNORE_FOR_VICTORY" Side="Neutral" EditorSorting="SYSTEM" CommandPoints="0">
+    <Behaviors>
+      <OCLSpecialPower id="ModuleTag_ProvideNODOffensiveCrawler" SpecialPowerTemplate="SpecialPower_FSC_FreeNODOffensiveCrawler" OCL="OCL_FSC_FreeNODOffensiveCrawler" CreateLocation="CREATE_AT_LOCATION" AvailableAtStart="True" />
+      <OCLSpecialPower id="ModuleTag_ProvideNODDefensiveCrawler" SpecialPowerTemplate="SpecialPower_FSC_FreeNODDefensiveCrawler" OCL="OCL_FSC_FreeNODDefensiveCrawler" CreateLocation="CREATE_AT_LOCATION" AvailableAtStart="True" />
+      <OCLSpecialPower id="ModuleTag_ProvideNODSupportCrawler" SpecialPowerTemplate="SpecialPower_FSC_FreeNODSupportCrawler" OCL="OCL_FSC_FreeNODSupportCrawler" CreateLocation="CREATE_AT_LOCATION" AvailableAtStart="True" />
+      <ReplaceSelfUpgrade id="ModuleTag_ConsumeChoice" NewObjectUnpackTime="0s" DisabledDuringUnpack="False">
+        <TriggeredBy>Upgrade_FSC_FreeCrawlerRetire</TriggeredBy>
+        <ReplacementTemplate>FSC_FreeCrawlerSpent</ReplacementTemplate>
+      </ReplaceSelfUpgrade>
+    </Behaviors>
+    <Body>
+      <HighlanderBody id="ModuleTag_Body" MaxHealth="1" />
+    </Body>
+    <AI>
+      <AIUpdate id="ModuleTag_AI" AutoAcquireEnemiesWhenIdle="NO" />
+    </AI>
+    <VisionInfo VisionRange="0" ShroudClearingRange="0" />
+  </GameObject>
+</AssetDeclaration>

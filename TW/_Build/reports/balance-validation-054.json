@@ -1,0 +1,442 @@
+{
+  "build": "compile-112-006",
+  "weaponized_classes": 6,
+  "weaponized_cost": 2000,
+  "weaponized_seconds": 20,
+  "overkill_at": "GDI Advanced Battle Lab",
+  "purifying_laser_at": "Nod Temple of Redemption",
+  "cybernetics_at": "Hand of Nod; requires Temple of Redemption",
+  "temple_research_slots": 4,
+  "nod_tech_lab_research_slots": 3,
+  "war_factory_research_slots": 0,
+  "silos": {
+    "TiberiumSilo": {
+      "amount": 40,
+      "interval": "2s",
+      "initial_bonus": "1000"
+    },
+    "TiberiumSiloPVEGameMode": {
+      "amount": 100,
+      "interval": "2s",
+      "initial_bonus": "1500"
+    },
+    "GDITiberiumSilo": {
+      "amount": 40,
+      "interval": "1s",
+      "initial_bonus": "0"
+    },
+    "NODTiberiumSilo": {
+      "amount": 40,
+      "interval": "1s",
+      "initial_bonus": "0"
+    }
+  },
+  "growth_income_per_second": [
+    80,
+    160
+  ],
+  "dropship_rosters_restored": 3,
+  "retired_buildables": [
+    "FSC_NODCyborgCommando_EP1",
+    "FSC_NODEnlightenedSquad",
+    "FSC_NODHighConfessor",
+    "FSC_NODReaperSquad",
+    "FSC_GDIAAScout"
+  ],
+  "nod_imported_infantry": [
+    "Templar"
+  ],
+  "shard_walker_portrait_and_atlas_verified": true,
+  "local_balance_patches": [
+    {
+      "map": "data/maps/official/map_sp_alien_1_1_london/map_sp_alien_1_1_london.map",
+      "asset": "GameObject:GDICDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_alien_1_1_london/map_sp_alien_1_1_london.map",
+      "asset": "GameObject:GDICDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_alien_1_3_croatia/map_sp_alien_1_3_croatia.map",
+      "asset": "GameObject:GDICDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_alien_1_3_croatia/map_sp_alien_1_3_croatia.map",
+      "asset": "GameObject:GDICDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_alien_1_3_croatia/map_sp_alien_1_3_croatia.map",
+      "asset": "GameObject:NODCDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_alien_1_3_croatia/map_sp_alien_1_3_croatia.map",
+      "asset": "GameObject:NODCDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_gdi_1_4_white_house/map_sp_gdi_1_4_white_house.map",
+      "asset": "GameObject:TiberiumSilo",
+      "kind": "double_silo_income",
+      "before": 20,
+      "after": 40,
+      "before_modules": 12,
+      "after_modules": 12
+    },
+    {
+      "map": "data/maps/official/map_sp_gdi_1_4_white_house/map_sp_gdi_1_4_white_house.map",
+      "asset": "GameObject:TiberiumSiloPVEGameMode",
+      "kind": "double_silo_income",
+      "before": 50,
+      "after": 100,
+      "before_modules": 11,
+      "after_modules": 11
+    },
+    {
+      "map": "data/maps/official/map_sp_gdi_2_2_nod_port/map_sp_gdi_2_2_nod_port.map",
+      "asset": "GameObject:GDICDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_gdi_2_2_nod_port/map_sp_gdi_2_2_nod_port.map",
+      "asset": "GameObject:GDICDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_gdi_2_2_nod_port/map_sp_gdi_2_2_nod_port.map",
+      "asset": "GameObject:NODCDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_gdi_2_2_nod_port/map_sp_gdi_2_2_nod_port.map",
+      "asset": "GameObject:NODCDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_gdi_2_4_nuke_facility/map_sp_gdi_2_4_nuke_facility.map",
+      "asset": "GameObject:GDICDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_gdi_2_4_nuke_facility/map_sp_gdi_2_4_nuke_facility.map",
+      "asset": "GameObject:GDICDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_gdi_2_4_nuke_facility/map_sp_gdi_2_4_nuke_facility.map",
+      "asset": "GameObject:NODCDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_gdi_2_4_nuke_facility/map_sp_gdi_2_4_nuke_facility.map",
+      "asset": "GameObject:NODCDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_gdi_3_4_sarajevo/map_sp_gdi_3_4_sarajevo.map",
+      "asset": "GameObject:GDICDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_gdi_3_4_sarajevo/map_sp_gdi_3_4_sarajevo.map",
+      "asset": "GameObject:GDICDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_gdi_3_4_sarajevo/map_sp_gdi_3_4_sarajevo.map",
+      "asset": "GameObject:NODCDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_gdi_3_4_sarajevo/map_sp_gdi_3_4_sarajevo.map",
+      "asset": "GameObject:NODCDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_1_1_white_house/map_sp_nod_1_1_white_house.map",
+      "asset": "GameObject:TiberiumSiloPVEGameMode",
+      "kind": "double_silo_income",
+      "before": 50,
+      "after": 100,
+      "before_modules": 11,
+      "after_modules": 11
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_1_4_dccity/map_sp_nod_1_4_dccity.map",
+      "asset": "GameObject:GDICDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_1_4_dccity/map_sp_nod_1_4_dccity.map",
+      "asset": "GameObject:GDICDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_1_4_dccity/map_sp_nod_1_4_dccity.map",
+      "asset": "GameObject:GDITiberiumSilo",
+      "kind": "add_silo_income",
+      "before": 0,
+      "after": 40,
+      "before_modules": 13,
+      "after_modules": 14
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_1_4_dccity/map_sp_nod_1_4_dccity.map",
+      "asset": "GameObject:NODCDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_1_4_dccity/map_sp_nod_1_4_dccity.map",
+      "asset": "GameObject:NODCDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_2_1_brazilianjungle/map_sp_nod_2_1_brazilianjungle.map",
+      "asset": "GameObject:GDICDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_2_1_brazilianjungle/map_sp_nod_2_1_brazilianjungle.map",
+      "asset": "GameObject:GDICDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_2_1_brazilianjungle/map_sp_nod_2_1_brazilianjungle.map",
+      "asset": "GameObject:NODCDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_2_1_brazilianjungle/map_sp_nod_2_1_brazilianjungle.map",
+      "asset": "GameObject:NODCDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_2_3_coastal_brazil/map_sp_nod_2_3_coastal_brazil.map",
+      "asset": "GameObject:GDICDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_2_3_coastal_brazil/map_sp_nod_2_3_coastal_brazil.map",
+      "asset": "GameObject:GDICDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_2_3_coastal_brazil/map_sp_nod_2_3_coastal_brazil.map",
+      "asset": "GameObject:NODCDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_2_3_coastal_brazil/map_sp_nod_2_3_coastal_brazil.map",
+      "asset": "GameObject:NODCDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_3_2_sarajevo/map_sp_nod_3_2_sarajevo.map",
+      "asset": "GameObject:GDICDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_3_2_sarajevo/map_sp_nod_3_2_sarajevo.map",
+      "asset": "GameObject:GDICDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_3_2_sarajevo/map_sp_nod_3_2_sarajevo.map",
+      "asset": "GameObject:NODCDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_3_2_sarajevo/map_sp_nod_3_2_sarajevo.map",
+      "asset": "GameObject:NODCDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_4_2_sydney_west/map_sp_nod_4_2_sydney_west.map",
+      "asset": "GameObject:GDICDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_4_2_sydney_west/map_sp_nod_4_2_sydney_west.map",
+      "asset": "GameObject:GDICDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_4_2_sydney_west/map_sp_nod_4_2_sydney_west.map",
+      "asset": "GameObject:NODCDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_4_2_sydney_west/map_sp_nod_4_2_sydney_west.map",
+      "asset": "GameObject:NODCDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_4_5_ayers_rock/map_sp_nod_4_5_ayers_rock.map",
+      "asset": "GameObject:GDICDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_4_5_ayers_rock/map_sp_nod_4_5_ayers_rock.map",
+      "asset": "GameObject:GDICDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_4_5_ayers_rock/map_sp_nod_4_5_ayers_rock.map",
+      "asset": "GameObject:NODCDMTower",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 21,
+      "after_modules": 22
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_4_5_ayers_rock/map_sp_nod_4_5_ayers_rock.map",
+      "asset": "GameObject:NODCDMTower2",
+      "kind": "add_dropship_infantry_queue",
+      "before_modules": 20,
+      "after_modules": 21
+    },
+    {
+      "map": "data/maps/official/map_sp_nod_4_5_ayers_rock/map_sp_nod_4_5_ayers_rock.map",
+      "asset": "GameObject:TiberiumSiloPVEGameMode",
+      "kind": "double_silo_income",
+      "before": 50,
+      "after": 100,
+      "before_modules": 11,
+      "after_modules": 11
+    }
+  ],
+  "all_building_research_slot_counts": {
+    "NODObeliskCommandSet": 1,
+    "MultifunctionUpgradeCenterCommandSet": 4,
+    "GDIRippleRocketBatteryCommandSet": 2,
+    "GDIMissileBatteryCommandSet": 2,
+    "GDIPaladinCommandSet": 2,
+    "GDITitanCommandSet": 2,
+    "GDIPredatorCommandSet": 2,
+    "GDIColossusCommandSet": 2,
+    "GDIGolumCannonCommandSet": 2,
+    "GDIMammothCommandSet": 2,
+    "NODVenomCommandSet": 1,
+    "GDISniperSquadCommandSet": 2,
+    "GDIBattleBaseCommandSet": 2,
+    "NODOperationsCenterCommandSet": 4,
+    "NODAvatarCommandSet": 4,
+    "AlienStatisChamberCommandSet": 4,
+    "GDIJuggernaughtCommandSet": 3,
+    "GDICommandPostCommandSet": 4,
+    "GDIArmoryCommandSet": 4,
+    "GDISpaceCommandUplinkCommandSet": 2,
+    "AlienControlCenterCommandSet": 3,
+    "GDIMedicalBayCommandSet": 3,
+    "NODTechAssemblyPlantCommandSet": 3,
+    "AlienStormObeliskCommandSet": 4,
+    "NODTiberiumLiquidationFacilityCommandSet": 4,
+    "AlienSignalTransmitterCommandSet": 3,
+    "NODTempleCommandSet": 4,
+    "AlienReactorCommandSet": 4,
+    "GDIAdvLabCommandSet": 3,
+    "NODHandOfNODCommandSet": 1,
+    "NODHandOfNODPVEGameModeCommandSet": 1,
+    "NODHangarCommandSet": 2,
+    "AlienWarpBeaconCommandSet": 1,
+    "AlienWarpBeaconPVEGameModeCommandSet": 1,
+    "GDIAirTowerCommandSet": 2,
+    "NODSecretShrineCommandSet": 4,
+    "FSC_GDIArbalestCommandSet": 4,
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet": 2,
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet": 2,
+    "FSC_GDISupportCrawler_StructureAircraftCommandSet": 2,
+    "FSC_GDISupportCrawler_StructureVehicleCommandSet": 2,
+    "FSC_GDIWolfCommandSet": 2,
+    "FSC_NODDefensiveCrawler_DeployedCommandSet": 2,
+    "FSC_NODOffensiveCrawler_DeployedCommandSet": 2,
+    "FSC_NODSupportCrawler_StructureAircraftCommandSet": 2,
+    "FSC_NODSupportCrawler_StructureVehicleCommandSet": 2,
+    "FSC_NODMantisCommandSet": 2
+  },
+  "runtime_tested": false,
+  "hand_of_nod_research_slots": 1
+}

@@ -1,0 +1,201 @@
+<?xml version="1.0"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <Includes>
+    <Include type="reference" source="global.xml" />
+    <Include type="reference" source="static.xml" />
+  </Includes>
+  <ObjectCreationList id="FR_OCL_Arrival_GDIMCV">
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="ON_GROUND_ALIGNED" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>GenericBattleControlOnlineEvaUnit</CreateObject>
+    </CreateObject>
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="ON_GROUND_ALIGNED" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>GDIConstructionYard</CreateObject>
+    </CreateObject>
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="LIKE_EXISTING" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>FR_ArrivalVisual_GDIDeploymentDropPod</CreateObject>
+    </CreateObject>
+  </ObjectCreationList>
+  <ObjectCreationList id="FR_OCL_Arrival_GDIMCVPVEGameMode">
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="ON_GROUND_ALIGNED" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>GenericBattleControlOnlineEvaUnit</CreateObject>
+    </CreateObject>
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="ON_GROUND_ALIGNED" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>GDIConstructionYardPVEGameMode</CreateObject>
+    </CreateObject>
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="LIKE_EXISTING" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>FR_ArrivalVisual_GDIDeploymentDropPodPVEGameMode</CreateObject>
+    </CreateObject>
+  </ObjectCreationList>
+  <ObjectCreationList id="FR_OCL_Arrival_NODMCV">
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="ON_GROUND_ALIGNED" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>GenericBattleControlOnlineEvaUnit</CreateObject>
+    </CreateObject>
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="ON_GROUND_ALIGNED" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>NODConstructionYard</CreateObject>
+    </CreateObject>
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="LIKE_EXISTING" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>FR_ArrivalVisual_NODDeploymentBurrowPod</CreateObject>
+    </CreateObject>
+  </ObjectCreationList>
+  <ObjectCreationList id="FR_OCL_Arrival_NODMCVPVEGameMode">
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="ON_GROUND_ALIGNED" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>GenericBattleControlOnlineEvaUnit</CreateObject>
+    </CreateObject>
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="ON_GROUND_ALIGNED" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>NODConstructionYardPVEGameMode</CreateObject>
+    </CreateObject>
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="LIKE_EXISTING" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>FR_ArrivalVisual_NODDeploymentBurrowPodPVEGameMode</CreateObject>
+    </CreateObject>
+  </ObjectCreationList>
+  <ObjectCreationList id="FR_OCL_Arrival_AlienMCV">
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="ON_GROUND_ALIGNED" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>AlienBattleControlOnlineEvaUnit</CreateObject>
+    </CreateObject>
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="ON_GROUND_ALIGNED" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>AlienDronePlatform</CreateObject>
+    </CreateObject>
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="INHERIT_VELOCITY ABSOLUTE_ANGLE" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <Offset x="0" y="0" z="800" />
+      <CreateObject>FR_ArrivalVisual_AlienDeploymentMeteor</CreateObject>
+    </CreateObject>
+  </ObjectCreationList>
+  <ObjectCreationList id="FR_OCL_Arrival_AlienMCVPVEGameMode">
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="ON_GROUND_ALIGNED" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>AlienBattleControlOnlineEvaUnit</CreateObject>
+    </CreateObject>
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="ON_GROUND_ALIGNED" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <CreateObject>AlienDronePlatformPVEGameMode</CreateObject>
+    </CreateObject>
+    <CreateObject PutInContainer="" ParticleSystem="" CreateFX="" Count="1" Options="IGNORE_ALL_OBJECTS" Disposition="INHERIT_VELOCITY ABSOLUTE_ANGLE" VelocityScale="1" MinForceMagnitude="0" MaxForceMagnitude="0" MinLifetime="0s" MaxLifetime="0s" MinDistanceAFormation="0" MinDistanceBFormation="0" MaxDistanceFormation="0" FadeTime="0s" StartingModelConditions="" TempModelCondition="INVALID" TempModelConditionTime="0s" DispositionIntensity="0" DispositionAngle="0d" MinForcePitch="0d" MaxForcePitch="0d" MinForceYaw="0d" MaxForceYaw="359d" OrientationOffset="0d" FadeSound="" MinHordeDensity="100%" MaxHordeDensity="100%" MinHealth="1" MaxHealth="1" InvulnerableTime="0s" StartingBusyTime="0s" JustBuiltFrames="0s" VeterancyLevel="0" UseUpgradedLocomotor="False" DisabledWhileBusy="False">
+      <Offset x="0" y="0" z="800" />
+      <CreateObject>FR_ArrivalVisual_AlienDeploymentMeteorPVEGameMode</CreateObject>
+    </CreateObject>
+  </ObjectCreationList>
+  <GameObject id="FR_AIControllerGDIOffensive" Side="GDI" EditorSorting="SYSTEM" KindOf="IMMOBILE UNATTACKABLE NO_COLLIDE NOT_AUTOACQUIRABLE IGNORE_FOR_VICTORY IGNORED_IN_FINDPOSITIONAROUND" CommandPoints="0" ForceLuaRegistration="True" CommandSet="FR_AIControllerCommandsGDIOffensive">
+    <Behaviors>
+      <GrantUpgradeCreate id="ModuleTag_Marker" UpgradeToGrant="Upgrade_FR_AIControllerCreated" GiveOnBuildComplete="False" />
+      <OCLSpecialPower id="ModuleTag_AIOffensive" SpecialPowerTemplate="SpecialPower_FR_AIGDIOffensiveCrawler" OCL="OCL_FR_AIGDIOffensiveCrawler" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_AIUseOffensive" CommandButtonName="Command_FR_AIGDIOffensiveCrawler" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+      <OCLSpecialPower id="ModuleTag_AIStartingFunds" SpecialPowerTemplate="SpecialPower_FR_AIStartingFundsGDI" OCL="OCL_FSC_EmergencyRequisitionsGDI" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_AIUseStartingFunds" CommandButtonName="Command_FR_AIStartingFundsGDI" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+      <GrantUpgradeCreate id="ModuleTag_GrantRole" UpgradeToGrant="Upgrade_FR_AIChoiceOffensive" GiveOnBuildComplete="False" />
+      <LifetimeUpdate id="ModuleTag_FR_ControllerLifetime" MinLifetime="120s" MaxLifetime="120s" DeathType="NONE" />
+      <DestroyDie id="ModuleTag_FR_ControllerDestroy">
+        <DieMuxData DeathTypes="ALL" />
+      </DestroyDie>
+    </Behaviors>
+    <Body>
+      <ActiveBody id="ModuleTag_Body" MaxHealth="100" />
+    </Body>
+    <AI>
+      <AIUpdate id="ModuleTag_AI" AutoAcquireEnemiesWhenIdle="NO" AILuaEventsList="FR_ArrivalCrawler_GDIOffensive" />
+    </AI>
+    <VisionInfo VisionRange="0" ShroudClearingRange="0" />
+  </GameObject>
+  <GameObject id="FR_AIControllerGDIDefensive" Side="GDI" EditorSorting="SYSTEM" KindOf="IMMOBILE UNATTACKABLE NO_COLLIDE NOT_AUTOACQUIRABLE IGNORE_FOR_VICTORY IGNORED_IN_FINDPOSITIONAROUND" CommandPoints="0" ForceLuaRegistration="True" CommandSet="FR_AIControllerCommandsGDIDefensive">
+    <Behaviors>
+      <GrantUpgradeCreate id="ModuleTag_Marker" UpgradeToGrant="Upgrade_FR_AIControllerCreated" GiveOnBuildComplete="False" />
+      <OCLSpecialPower id="ModuleTag_AIDefensive" SpecialPowerTemplate="SpecialPower_FR_AIGDIDefensiveCrawler" OCL="OCL_FR_AIGDIDefensiveCrawler" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_AIUseDefensive" CommandButtonName="Command_FR_AIGDIDefensiveCrawler" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+      <OCLSpecialPower id="ModuleTag_AIStartingFunds" SpecialPowerTemplate="SpecialPower_FR_AIStartingFundsGDI" OCL="OCL_FSC_EmergencyRequisitionsGDI" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_AIUseStartingFunds" CommandButtonName="Command_FR_AIStartingFundsGDI" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+      <GrantUpgradeCreate id="ModuleTag_GrantRole" UpgradeToGrant="Upgrade_FR_AIChoiceDefensive" GiveOnBuildComplete="False" />
+      <LifetimeUpdate id="ModuleTag_FR_ControllerLifetime" MinLifetime="120s" MaxLifetime="120s" DeathType="NONE" />
+      <DestroyDie id="ModuleTag_FR_ControllerDestroy">
+        <DieMuxData DeathTypes="ALL" />
+      </DestroyDie>
+    </Behaviors>
+    <Body>
+      <ActiveBody id="ModuleTag_Body" MaxHealth="100" />
+    </Body>
+    <AI>
+      <AIUpdate id="ModuleTag_AI" AutoAcquireEnemiesWhenIdle="NO" AILuaEventsList="FR_ArrivalCrawler_GDIDefensive" />
+    </AI>
+    <VisionInfo VisionRange="0" ShroudClearingRange="0" />
+  </GameObject>
+  <GameObject id="FR_AIControllerGDISupport" Side="GDI" EditorSorting="SYSTEM" KindOf="IMMOBILE UNATTACKABLE NO_COLLIDE NOT_AUTOACQUIRABLE IGNORE_FOR_VICTORY IGNORED_IN_FINDPOSITIONAROUND" CommandPoints="0" ForceLuaRegistration="True" CommandSet="FR_AIControllerCommandsGDISupport">
+    <Behaviors>
+      <GrantUpgradeCreate id="ModuleTag_Marker" UpgradeToGrant="Upgrade_FR_AIControllerCreated" GiveOnBuildComplete="False" />
+      <OCLSpecialPower id="ModuleTag_AISupport" SpecialPowerTemplate="SpecialPower_FR_AIGDISupportCrawler" OCL="OCL_FR_AIGDISupportCrawler" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_AIUseSupport" CommandButtonName="Command_FR_AIGDISupportCrawler" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+      <OCLSpecialPower id="ModuleTag_AIStartingFunds" SpecialPowerTemplate="SpecialPower_FR_AIStartingFundsGDI" OCL="OCL_FSC_EmergencyRequisitionsGDI" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_AIUseStartingFunds" CommandButtonName="Command_FR_AIStartingFundsGDI" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+      <GrantUpgradeCreate id="ModuleTag_GrantRole" UpgradeToGrant="Upgrade_FR_AIChoiceSupport" GiveOnBuildComplete="False" />
+      <LifetimeUpdate id="ModuleTag_FR_ControllerLifetime" MinLifetime="120s" MaxLifetime="120s" DeathType="NONE" />
+      <DestroyDie id="ModuleTag_FR_ControllerDestroy">
+        <DieMuxData DeathTypes="ALL" />
+      </DestroyDie>
+    </Behaviors>
+    <Body>
+      <ActiveBody id="ModuleTag_Body" MaxHealth="100" />
+    </Body>
+    <AI>
+      <AIUpdate id="ModuleTag_AI" AutoAcquireEnemiesWhenIdle="NO" AILuaEventsList="FR_ArrivalCrawler_GDISupport" />
+    </AI>
+    <VisionInfo VisionRange="0" ShroudClearingRange="0" />
+  </GameObject>
+  <GameObject id="FR_AIControllerNODOffensive" Side="NOD" EditorSorting="SYSTEM" KindOf="IMMOBILE UNATTACKABLE NO_COLLIDE NOT_AUTOACQUIRABLE IGNORE_FOR_VICTORY IGNORED_IN_FINDPOSITIONAROUND" CommandPoints="0" ForceLuaRegistration="True" CommandSet="FR_AIControllerCommandsNODOffensive">
+    <Behaviors>
+      <GrantUpgradeCreate id="ModuleTag_Marker" UpgradeToGrant="Upgrade_FR_AIControllerCreated" GiveOnBuildComplete="False" />
+      <OCLSpecialPower id="ModuleTag_AIOffensive" SpecialPowerTemplate="SpecialPower_FR_AINODOffensiveCrawler" OCL="OCL_FR_AINODOffensiveCrawler" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_AIUseOffensive" CommandButtonName="Command_FR_AINODOffensiveCrawler" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+      <OCLSpecialPower id="ModuleTag_AIStartingFunds" SpecialPowerTemplate="SpecialPower_FR_AIStartingFundsNOD" OCL="OCL_FSC_EmergencyRequisitionsNOD" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_AIUseStartingFunds" CommandButtonName="Command_FR_AIStartingFundsNOD" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+      <GrantUpgradeCreate id="ModuleTag_GrantRole" UpgradeToGrant="Upgrade_FR_AIChoiceOffensive" GiveOnBuildComplete="False" />
+      <LifetimeUpdate id="ModuleTag_FR_ControllerLifetime" MinLifetime="120s" MaxLifetime="120s" DeathType="NONE" />
+      <DestroyDie id="ModuleTag_FR_ControllerDestroy">
+        <DieMuxData DeathTypes="ALL" />
+      </DestroyDie>
+    </Behaviors>
+    <Body>
+      <ActiveBody id="ModuleTag_Body" MaxHealth="100" />
+    </Body>
+    <AI>
+      <AIUpdate id="ModuleTag_AI" AutoAcquireEnemiesWhenIdle="NO" AILuaEventsList="FR_ArrivalCrawler_NODOffensive" />
+    </AI>
+    <VisionInfo VisionRange="0" ShroudClearingRange="0" />
+  </GameObject>
+  <GameObject id="FR_AIControllerNODDefensive" Side="NOD" EditorSorting="SYSTEM" KindOf="IMMOBILE UNATTACKABLE NO_COLLIDE NOT_AUTOACQUIRABLE IGNORE_FOR_VICTORY IGNORED_IN_FINDPOSITIONAROUND" CommandPoints="0" ForceLuaRegistration="True" CommandSet="FR_AIControllerCommandsNODDefensive">
+    <Behaviors>
+      <GrantUpgradeCreate id="ModuleTag_Marker" UpgradeToGrant="Upgrade_FR_AIControllerCreated" GiveOnBuildComplete="False" />
+      <OCLSpecialPower id="ModuleTag_AIDefensive" SpecialPowerTemplate="SpecialPower_FR_AINODDefensiveCrawler" OCL="OCL_FR_AINODDefensiveCrawler" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_AIUseDefensive" CommandButtonName="Command_FR_AINODDefensiveCrawler" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+      <OCLSpecialPower id="ModuleTag_AIStartingFunds" SpecialPowerTemplate="SpecialPower_FR_AIStartingFundsNOD" OCL="OCL_FSC_EmergencyRequisitionsNOD" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_AIUseStartingFunds" CommandButtonName="Command_FR_AIStartingFundsNOD" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+      <GrantUpgradeCreate id="ModuleTag_GrantRole" UpgradeToGrant="Upgrade_FR_AIChoiceDefensive" GiveOnBuildComplete="False" />
+      <LifetimeUpdate id="ModuleTag_FR_ControllerLifetime" MinLifetime="120s" MaxLifetime="120s" DeathType="NONE" />
+      <DestroyDie id="ModuleTag_FR_ControllerDestroy">
+        <DieMuxData DeathTypes="ALL" />
+      </DestroyDie>
+    </Behaviors>
+    <Body>
+      <ActiveBody id="ModuleTag_Body" MaxHealth="100" />
+    </Body>
+    <AI>
+      <AIUpdate id="ModuleTag_AI" AutoAcquireEnemiesWhenIdle="NO" AILuaEventsList="FR_ArrivalCrawler_NODDefensive" />
+    </AI>
+    <VisionInfo VisionRange="0" ShroudClearingRange="0" />
+  </GameObject>
+  <GameObject id="FR_AIControllerNODSupport" Side="NOD" EditorSorting="SYSTEM" KindOf="IMMOBILE UNATTACKABLE NO_COLLIDE NOT_AUTOACQUIRABLE IGNORE_FOR_VICTORY IGNORED_IN_FINDPOSITIONAROUND" CommandPoints="0" ForceLuaRegistration="True" CommandSet="FR_AIControllerCommandsNODSupport">
+    <Behaviors>
+      <GrantUpgradeCreate id="ModuleTag_Marker" UpgradeToGrant="Upgrade_FR_AIControllerCreated" GiveOnBuildComplete="False" />
+      <OCLSpecialPower id="ModuleTag_AISupport" SpecialPowerTemplate="SpecialPower_FR_AINODSupportCrawler" OCL="OCL_FR_AINODSupportCrawler" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_AIUseSupport" CommandButtonName="Command_FR_AINODSupportCrawler" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+      <OCLSpecialPower id="ModuleTag_AIStartingFunds" SpecialPowerTemplate="SpecialPower_FR_AIStartingFundsNOD" OCL="OCL_FSC_EmergencyRequisitionsNOD" CreateLocation="USE_OWNER_OBJECT" AvailableAtStart="True" />
+      <AISpecialPowerUpdate id="ModuleTag_AIUseStartingFunds" CommandButtonName="Command_FR_AIStartingFundsNOD" SpecialPowerAIType="SPECIAL_POWER_BUILD_CONYARD" UpdateTime="3s" RandomizeTargetLocation="False" />
+      <GrantUpgradeCreate id="ModuleTag_GrantRole" UpgradeToGrant="Upgrade_FR_AIChoiceSupport" GiveOnBuildComplete="False" />
+      <LifetimeUpdate id="ModuleTag_FR_ControllerLifetime" MinLifetime="120s" MaxLifetime="120s" DeathType="NONE" />
+      <DestroyDie id="ModuleTag_FR_ControllerDestroy">
+        <DieMuxData DeathTypes="ALL" />
+      </DestroyDie>
+    </Behaviors>
+    <Body>
+      <ActiveBody id="ModuleTag_Body" MaxHealth="100" />
+    </Body>
+    <AI>
+      <AIUpdate id="ModuleTag_AI" AutoAcquireEnemiesWhenIdle="NO" AILuaEventsList="FR_ArrivalCrawler_NODSupport" />
+    </AI>
+    <VisionInfo VisionRange="0" ShroudClearingRange="0" />
+  </GameObject>
+</AssetDeclaration>

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\Vinicius Facure\Desktop\Projects\Tiberium_Noon\TW\_Build\tools\verify_112.py", line 22, in <module>
+    assert all(all(old[n][f]==A[n][f] for f in fields) for n in unchanged_custom)
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <FXParticleSystemTemplate id="FSC_GDILaser_MedFire_Light_Vet" Priority="HIGH_OR_ABOVE" Shader="ADDITIVE" Type="PARTICLE" ParticleTexture="FXLenzFlare01" Drawable="" SlaveSystem="" PerParticleAttachedSystem="" SystemLifetime="1" SortLevel="0" EmitterSound="" IsOneShot="False" IsGroundAligned="False" IsEmitAboveGroundOnly="False" IsParticleUpTowardsEmitter="False" UseMaximumHeight="False">
+    <SlavePosOffset x="0" y="0" z="0" />
+    <Lifetime Type="UNIFORM" Low="60" High="60" />
+    <Size Type="UNIFORM" Low="45" High="45" />
+    <StartSizeRate Type="UNIFORM" Low="0" High="0" />
+    <BurstDelay Type="UNIFORM" Low="0" High="0" />
+    <BurstCount Type="UNIFORM" Low="1" High="1" />
+    <InitialDelay Type="UNIFORM" Low="0" High="0" />
+    <Colors HouseColorSaturation="1" UseHouseColor="False">
+      <Color RelativeAge="0%" Frame="1">
+        <Color r="0.411765" g="0.266667" b="0.415686" />
+      </Color>
+      <Color RelativeAge="50%" Frame="2">
+        <Color r="0.372549" g="0.192157" b="0.384314" />
+      </Color>
+      <Color RelativeAge="100%" Frame="3">
+        <Color r="0" g="0" b="0" />
+      </Color>
+      <ColorScale Type="UNIFORM" Low="2" High="2" />
+    </Colors>
+    <Physics>
+      <Default Gravity="0" Swirly="False" ParticlesAttachToBone="False">
+        <VelocityDamping Type="UNIFORM" Low="1" High="1" />
+        <DriftVelocity x="0" y="0" z="0" />
+      </Default>
+    </Physics>
+    <Draw />
+    <Volume>
+      <Cylinder IsHollow="False" Radius="0" RadiusRate="0" Length="0">
+        <Offset x="5" y="0" z="0" />
+      </Cylinder>
+    </Volume>
+    <Velocity>
+      <Ortho>
+        <Position>
+          <x Type="UNIFORM" Low="0" High="0" />
+          <y Type="UNIFORM" Low="0" High="0" />
+          <z Type="UNIFORM" Low="1" High="1" />
+        </Position>
+      </Ortho>
+    </Velocity>
+    <Event />
+    <Update>
+      <Default Rotation="ROTATION_OFF">
+        <SizeRate Type="UNIFORM" Low="1.5" High="1.5" />
+        <SizeRateDamping Type="UNIFORM" Low="0.99" High="0.99" />
+        <AngleZ Type="UNIFORM" Low="-3" High="3" />
+        <AngularRateZ Type="UNIFORM" Low="0" High="0" />
+        <AngularDamping Type="UNIFORM" Low="0" High="0" />
+        <AngleXY Type="UNIFORM" Low="0" High="0" />
+        <AngularRateXY Type="UNIFORM" Low="0" High="0" />
+        <AngularDampingXY Type="UNIFORM" Low="1" High="1" />
+      </Default>
+    </Update>
+  </FXParticleSystemTemplate>
+</AssetDeclaration>

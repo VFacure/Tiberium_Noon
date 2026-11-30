@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <FXList id="FSC_FX_AlienTibRockHit_DominatorsDescent" CullTracking="0s" CullTrackingMin="0" CullTrackingMax="0" PlayEvenIfShrouded="False" Tailorable="False">
+    <NuggetList>
+      <Sound RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Value="ALI_OverlordsWrath_MeteorImpactMS" />
+      <Sound RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Value="Multisound:ALI_SeekerTank_SoundCreate" />
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TibRockHitBaseDist" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TibRockHitBaseGlow" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TibRockHitBaseLightning" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TibRockHitDebris" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TibrockHitDirt" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TibRockHitDist1" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TibRockHitDistRing" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TibRockHitDust" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TibRockHitFlash" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TibRockHitShards" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TibRockHitShockWave" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TibRockHitSmoke" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TibRockHitSmokeColumn" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TibRockHitSpark" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <CameraShakerVolume RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Radius="5000" Duration="3s" Amplitude="3d" />
+      <TerrainScorch RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="NORMAL" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Type="RANDOM" Radius="160">
+        <RandomRange Low="SCORCH_13" High="SCORCH_16" />
+      </TerrainScorch>
+    </NuggetList>
+  </FXList>
+</AssetDeclaration>

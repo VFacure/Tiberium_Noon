@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<LargeGroupAudioMap
+		id="Infantry_GroupSmall_MoveLoop_FS"
+		RequiredModelConditionFlags="MOVING"
+		ExcludedModelConditionFlags="DYING DECELERATE ENGAGED"
+		ExcludedObjectStatusBits="INSIDE_GARRISON"
+		Size="150"
+		HandOffModeTime="1s"
+		MaximumAudioSpeed="100"
+		StartThreshold="3"
+		StopThreshold="3"
+		IgnoreStealthedUnits="True">
+		<Sound
+			Sound="GDI_RifleSoldier_GroupSmall_MoveLoop">
+			<Key>A3999469</Key>
+		</Sound>
+		<Sound
+			Sound="GDI_MissileSoldier_GroupSmall_MoveLoop">
+			<Key>130571C9</Key>
+		</Sound>
+		<Sound
+			Sound="GDI_Sniper_GroupSmall_MoveLoop">
+			<Key>F2395F76</Key>
+		</Sound>
+	</LargeGroupAudioMap>
+</AssetDeclaration>

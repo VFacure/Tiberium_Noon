@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <AIStrategicStateDefinition id="FSC_AlienDemeterTank" UnitUpgradeMultiplier="0">
+    <Heuristic>
+      <ConstantHeuristic Weight="0.65" />
+      <MiddleGameHeuristic />
+    </Heuristic>
+    <TargetHeuristic TargetHeuristic="ClosestStructureHeuristic" WeightMultiplier="1" TargetType="SpreadTarget" />
+    <Tactic Tactic="SimpleAttack" TargetType="Diversion" Difficulty="EASY MEDIUM HARD BRUTAL">
+      <TeamTemplate MinUnits="2" MaxUnits="2" IncludeKindOf="CAN_ATTACK" ExcludeKindOf="AIRCRAFT" AlwaysRecruit="False" AlwaysRelease="False" AutoReinforce="False">
+        <CreateUnits MinUnits="1" MaxUnits="1" UnitName="FSC_AlienDemeterTank" ExperienceLevel="1" />
+        <CreateUnits MinUnits="1" MaxUnits="1" UnitName="FSC_AlienDemeterTank" ExperienceLevel="1" />
+      </TeamTemplate>
+    </Tactic>
+  </AIStrategicStateDefinition>
+</AssetDeclaration>

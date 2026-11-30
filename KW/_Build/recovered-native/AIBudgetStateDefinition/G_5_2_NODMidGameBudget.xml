@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIBudgetStateDefinition
+		id="G_5_2_NODMidGameBudget">
+		<Heuristic>
+			<ConstantHeuristic
+				Weight="1" />
+			<TimerHeuristic
+				StartTime="90s"
+				EndTime="499s" />
+		</Heuristic>
+		<Budget>
+			<AccountShare
+				Account="INVESTMENT"
+				Percent="0%" />
+			<AccountShare
+				Account="SPECIAL_OPERATIONS"
+				Percent="9.999999%" />
+			<AccountShare
+				Account="PRODUCTION"
+				Percent="90%" />
+			<AccountShare
+				Account="DEFENSE"
+				Percent="0%" />
+			<AccountShare
+				Account="TECHNOLOGY"
+				Percent="0%" />
+			<AccountShare
+				Account="SLUSH_FUND"
+				Percent="0%" />
+		</Budget>
+	</AIBudgetStateDefinition>
+</AssetDeclaration>

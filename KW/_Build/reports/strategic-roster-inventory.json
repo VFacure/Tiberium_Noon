@@ -1,0 +1,2670 @@
+{
+  "source": "Finalized TW revision 6 normal faction production queues, including faction Dropship Bays",
+  "units": [
+    {
+      "faction": "GDI",
+      "unit": "GDIRifleSoldierSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "GDIBarracksCommandSet"
+      ],
+      "build_cost": "300",
+      "build_limit": null,
+      "display_name": "Name:GDIRiflemanSquad",
+      "description": "Desc:GDIRiflemanSquad",
+      "type_description": "Type:GDIRiflemanSquad",
+      "icon": "Portrait_GDIRiflemanSquad",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_GDIRifleSoldierSquad.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "GDIRifleSoldierSquad",
+        "Cost": "105",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:GDIRiflemanSquad",
+        "Description": "Desc:GDIRiflemanSquad",
+        "TypeDescription": "Type:GDIRiflemanSquad",
+        "ButtonImage": "Portrait_GDIRiflemanSquad"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIMissileSoldierSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "GDIBarracksCommandSet"
+      ],
+      "build_cost": "400",
+      "build_limit": null,
+      "display_name": "Name:GDIMissileSquad",
+      "description": "Desc:GDIMissileSquad",
+      "type_description": "Type:GDIMissileSquad",
+      "icon": "Portrait_GDIMissileSquad",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_GDIMissileSoldierSquad.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "GDIMissileSoldierSquad",
+        "Cost": "140",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:GDIMissileSquad",
+        "Description": "Desc:GDIMissileSquad",
+        "TypeDescription": "Type:GDIMissileSquad",
+        "ButtonImage": "Portrait_GDIMissileSquad"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIEngineer",
+      "category": "Infantry",
+      "production_queues": [
+        "GDIBarracksCommandSet"
+      ],
+      "build_cost": "500",
+      "build_limit": null,
+      "display_name": "Name:GDIEngineer",
+      "description": "Desc:GDIEngineer",
+      "type_description": "Type:GDIEngineer",
+      "icon": "Portrait_CombatEngineer",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_GDIEngineer.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "GDIEngineer",
+        "Cost": "175",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:GDIEngineer",
+        "Description": "Desc:GDIEngineer",
+        "TypeDescription": "Type:GDIEngineer",
+        "ButtonImage": "Portrait_GDIEngineer"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIGrenadeSoldierSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "GDIBarracksCommandSet"
+      ],
+      "build_cost": "900",
+      "build_limit": null,
+      "display_name": "Name:GDIGrenadierSquad",
+      "description": "Desc:GDIGrenadierSquad",
+      "type_description": "Type:GDIGrenadierSquad",
+      "icon": "Portrait_GDIGrenadierSquad",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>GDICommandPost</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_GDIGrenadeSoldierSquad.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "GDIGrenadeSoldierSquad",
+        "Cost": "280",
+        "Tier": "2",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:GDIGrenadierSquad",
+        "Description": "Desc:GDIGrenadierSquad",
+        "TypeDescription": "Type:GDIGrenadierSquad",
+        "ButtonImage": "Portrait_GDIGrenadierSquad"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDISniperSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "GDIBarracksCommandSet"
+      ],
+      "build_cost": "1200",
+      "build_limit": null,
+      "display_name": "Name:GDISniperTeam",
+      "description": "Desc:GDISniperTeam",
+      "type_description": "Type:GDISniperTeam",
+      "icon": "Portrait_GDISniperTeam",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>GDICommandPost</ns0:RequiredObject>\n      <ns0:RequiredObject>GDIMedicalBay</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_GDISniperSquad.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "GDISniperSquad",
+        "Cost": "350",
+        "Tier": "2",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:GDISniperTeam",
+        "Description": "Desc:GDISniperTeam",
+        "TypeDescription": "Type:GDISniperTeam",
+        "ButtonImage": "Portrait_GDISniperTeam"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIMedicSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "GDIBarracksCommandSet"
+      ],
+      "build_cost": "800",
+      "build_limit": null,
+      "display_name": "Name:GDIMedicSquad",
+      "description": "Desc:GDIMedicSquad",
+      "type_description": "Type:GDIMedicSquad",
+      "icon": "Portrait_GDIMedicSquad",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>GDICommandPost</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_GDIMedicSquad.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIZoneTrooperSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "GDIBarracksCommandSet"
+      ],
+      "build_cost": "1300",
+      "build_limit": null,
+      "display_name": "Name:GDIZoneTrooper",
+      "description": "Desc:GDIZoneTrooper",
+      "type_description": "Type:GDIZoneTrooper",
+      "icon": "Portrait_GDIZoneTrooper",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>GDIArmory</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_GDIZoneTrooperSquad.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "GDIZoneTrooperSquad",
+        "Cost": "455",
+        "Tier": "3",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:GDIZoneTrooper",
+        "Description": "Desc:GDIZoneTrooper",
+        "TypeDescription": "Type:GDIZoneTrooper",
+        "ButtonImage": "Portrait_GDIZoneTrooper"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIZoneRaiderSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "GDIBarracksCommandSet"
+      ],
+      "build_cost": "1500",
+      "build_limit": null,
+      "display_name": "Name:GDIZoneRaider",
+      "description": "Desc:GDIZoneRaider",
+      "type_description": "Type:GDIZoneRaider",
+      "icon": "Portrait_ZoneRaider",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>GDISpaceCommandUplink</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_GDIZoneRaiderSquad.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDICommando",
+      "category": "Infantry",
+      "production_queues": [
+        "GDIBarracksCommandSet"
+      ],
+      "build_cost": "2500",
+      "build_limit": null,
+      "display_name": "Name:GDIZoneCommando",
+      "description": "Desc:GDIZoneCommando",
+      "type_description": "Type:GDIZoneCommando",
+      "icon": "Portrait_GDIZoneCommando",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>GDISpaceCommandUplink</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_GDICommando.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "GDICommando",
+        "Cost": "700",
+        "Tier": "3",
+        "Maximum": "1",
+        "PopCount": "1",
+        "DisplayName": "Name:GDICommando",
+        "Description": "Desc:GDICommando",
+        "TypeDescription": "Type:GDICommando",
+        "ButtonImage": "Portrait_GDICommando"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDIZoneEnforcerSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "GDIBarracksCommandSet",
+        "GDIDropshipBayCommandSet"
+      ],
+      "build_cost": "900",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDIZoneEnforcer",
+      "description": "Desc:FSC_Unit_GDIZoneEnforcerSquad",
+      "type_description": "Type:FSC_GDIZoneEnforcer",
+      "icon": "FSC_Portrait_GDIZoneEnforcer",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDIZoneEnforcerSquad.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDIZoneLancerSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "GDIBarracksCommandSet",
+        "GDIDropshipBayCommandSet"
+      ],
+      "build_cost": "1600",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDIZoneLancer",
+      "description": "Desc:FSC_Unit_GDIZoneLancerSquad",
+      "type_description": "Type:FSC_GDIZoneLancer",
+      "icon": "FSC_Portrait_GDIZoneLancer",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDIZoneLancerSquad.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIFalcon",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "800",
+      "build_limit": null,
+      "display_name": "Name:GDIFalcon",
+      "description": "Desc:GDIFalcon",
+      "type_description": "Type:GDIFalcon",
+      "icon": "Portrait_GDIFalcon",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_GDIFalcon.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIPredator",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "1200",
+      "build_limit": null,
+      "display_name": "Name:GDIPredatorTank",
+      "description": "Desc:GDIPredatorTank",
+      "type_description": "Type:GDIPredatorTank",
+      "icon": "Portrait_GDIPredatorTank",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_GDIPredator.xml",
+      "stock_strategic_entry": {
+        "category": "Vehicles",
+        "Object": "GDIPredator",
+        "Cost": "385",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "2",
+        "DisplayName": "Name:GDIPredatorTank",
+        "Description": "Desc:GDIPredatorTank",
+        "TypeDescription": "Type:GDIPredatorTank",
+        "ButtonImage": "Portrait_GDIPredatorTank"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIWolverine",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "800",
+      "build_limit": null,
+      "display_name": "Name:GDIWolverine",
+      "description": "Desc:GDIWolverine",
+      "type_description": "Type:GDIWolverine",
+      "icon": "Portrait_GDIWolverine",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_GDIWolverine.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIHarvester",
+      "category": "Support",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "1500",
+      "build_limit": null,
+      "display_name": "Name:GDIHarvester",
+      "description": "Desc:GDIHarvester",
+      "type_description": "Type:GDIHarvester",
+      "icon": "Portrait_GDIHarvester",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>GDIRefinery</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_GDIHarvester.xml",
+      "stock_strategic_entry": {
+        "category": "Support",
+        "Object": "GDIHarvester",
+        "Cost": "350",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "2",
+        "DisplayName": "Name:GDIHarvester",
+        "Description": "Desc:GDIHarvester",
+        "TypeDescription": "Type:GDIHarvester",
+        "ButtonImage": "Portrait_GDIHarvester"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIMCV",
+      "category": "Support",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "5000",
+      "build_limit": null,
+      "display_name": "Name:GDIMCV",
+      "description": "Desc:GDIMCV",
+      "type_description": "Type:GDIMCV",
+      "icon": "Portrait_GDIMCV",
+      "prerequisites": null,
+      "source": "source\\assets\\GameObject_GDIMCV.xml",
+      "stock_strategic_entry": {
+        "category": "Support",
+        "Object": "GDIMCV",
+        "Cost": "2000",
+        "Tier": "1",
+        "Maximum": "1",
+        "PopCount": "4",
+        "DisplayName": "Name:GDIMCV",
+        "Description": "Desc:GDIMCV",
+        "TypeDescription": "Type:GDIMCV",
+        "ButtonImage": "Portrait_GDIMCV"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIMRT",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "800",
+      "build_limit": null,
+      "display_name": "Name:GDIMRT",
+      "description": "Desc:GDIMRT",
+      "type_description": "Type:GDIMRT",
+      "icon": "Portrait_GDIMRT",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_GDIMRT.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDISonicTank",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "1500",
+      "build_limit": null,
+      "display_name": "Name:GDISonicTank",
+      "description": "Desc:GDISonicTank",
+      "type_description": "Type:GDISonicTank",
+      "icon": "Portrait_ZoneShatterer",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>GDICommandPost</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_GDISonicTank.xml",
+      "stock_strategic_entry": {
+        "category": "Vehicles",
+        "Object": "GDISonicTank",
+        "Cost": "525",
+        "Tier": "2",
+        "Maximum": "50",
+        "PopCount": "3",
+        "DisplayName": "Name:GDISonicTank",
+        "Description": "Desc:GDISonicTank",
+        "TypeDescription": "Type:GDISonicTank",
+        "ButtonImage": "Portrait_GDISonicTank"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIRig",
+      "category": "Support",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "2000",
+      "build_limit": null,
+      "display_name": "Name:GDIRig",
+      "description": "Desc:GDIRig",
+      "type_description": "Type:GDIRig",
+      "icon": "Portrait_GDIRig",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>GDIMedicalBay</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_GDIRig.xml",
+      "stock_strategic_entry": {
+        "category": "Support",
+        "Object": "GDIRig",
+        "Cost": "700",
+        "Tier": "2",
+        "Maximum": "5",
+        "PopCount": "2",
+        "DisplayName": "Name:GDIRig",
+        "Description": "Desc:GDIRig",
+        "TypeDescription": "Type:GDIRig",
+        "ButtonImage": "Portrait_GDIRig"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDISandstorm",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "1500",
+      "build_limit": null,
+      "display_name": "Name:GDISandstorm",
+      "description": "Desc:GDISandstorm",
+      "type_description": "Type:GDISandstorm",
+      "icon": "Portrait_GDISandstorm",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>GDICommandPost</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_GDISandstorm.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIMobileEMP",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "2000",
+      "build_limit": null,
+      "display_name": "Name:GDIMobileEMP",
+      "description": "Desc:GDIMobileEMP",
+      "type_description": "Type:GDIMobileEMP",
+      "icon": "Portrait_GDIMobileEMP",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>GDIMedicalBay</ns0:RequiredObject>\n      <ns0:RequiredObject>GDIArmory</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_GDIMobileEMP.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIMammoth",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "2700",
+      "build_limit": null,
+      "display_name": "Name:GDIMammothTank",
+      "description": "Desc:GDIMammothTank",
+      "type_description": "Type:GDIMammothTank",
+      "icon": "Portrait_GDIMammothTank",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>GDIArmory</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_GDIMammoth.xml",
+      "stock_strategic_entry": {
+        "category": "Vehicles",
+        "Object": "GDIMammoth",
+        "Cost": "875",
+        "Tier": "3",
+        "Maximum": "50",
+        "PopCount": "4",
+        "DisplayName": "Name:GDIMammothTank",
+        "Description": "Desc:GDIMammothTank",
+        "TypeDescription": "Type:GDIMammothTank",
+        "ButtonImage": "Portrait_GDIMammothTank"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIJuggernaught",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "2500",
+      "build_limit": null,
+      "display_name": "Name:GDIJuggernaught",
+      "description": "Desc:GDIJuggernaught",
+      "type_description": "Type:GDIJuggernaught",
+      "icon": "Portrait_GDIJuggernaut",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>GDIArmory</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_GDIJuggernaught.xml",
+      "stock_strategic_entry": {
+        "category": "Vehicles",
+        "Object": "GDIJuggernaught",
+        "Cost": "770",
+        "Tier": "3",
+        "Maximum": "50",
+        "PopCount": "4",
+        "DisplayName": "Name:GDIJuggernaut",
+        "Description": "Desc:GDIJuggernaut",
+        "TypeDescription": "Type:GDIJuggernaut",
+        "ButtonImage": "Portrait_GDIJuggernaut"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDIBulldog",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "800",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDIBulldog",
+      "description": "Desc:FSC_Unit_GDIBulldog",
+      "type_description": "Type:FSC_GDIBulldog",
+      "icon": "FSC_Portrait_GDIBulldog",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDIBulldog.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDIHunterTank",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "1300",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDIHunterTank",
+      "description": "Desc:FSC_Unit_GDIHunterTank",
+      "type_description": "Type:FSC_GDIHunterTank",
+      "icon": "FSC_Portrait_GDIHunterTank",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDIHunterTank.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDIMammothTank_EP1",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "3000",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDIMammothTank_EP1",
+      "description": "Desc:FSC_Unit_GDIMammothTank_EP1",
+      "type_description": "Type:FSC_GDIMammothTank_EP1",
+      "icon": "FSC_Portrait_GDIMammothTank_EP1",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDIMammothTank_EP1.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDIMastodon",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "3500",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDIMastodon",
+      "description": "Desc:FSC_Unit_GDIMastodon",
+      "type_description": "Type:FSC_GDIMastodon",
+      "icon": "FSC_Portrait_GDIMastodon",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDIMastodon.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDISheppardTank",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "1300",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDISheppardTank",
+      "description": "Desc:FSC_Unit_GDISheppardTank",
+      "type_description": "Type:FSC_GDISheppardTank",
+      "icon": "FSC_Portrait_GDISheppardTank",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDISheppardTank.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDIShockwave",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "1800",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDIShockwave",
+      "description": "Desc:FSC_Unit_GDIShockwave",
+      "type_description": "Type:FSC_GDIShockwave",
+      "icon": "FSC_Portrait_GDIShockwave",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDIShockwave.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDIWolf",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIWarFactoryCommandSet"
+      ],
+      "build_cost": "900",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDIWolf",
+      "description": "Desc:FSC_Unit_GDIWolf",
+      "type_description": "Type:FSC_GDIWolf",
+      "icon": "FSC_Portrait_GDIWolf",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDIWolf.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIOrca",
+      "category": "Aircraft",
+      "production_queues": [
+        "GDIAirTowerCommandSet"
+      ],
+      "build_cost": "1200",
+      "build_limit": null,
+      "display_name": "Name:GDIOrca",
+      "description": "Desc:GDIOrca",
+      "type_description": "Type:GDIOrca",
+      "icon": "Portrait_GDIOrca",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_GDIOrca.xml",
+      "stock_strategic_entry": {
+        "category": "Aircraft",
+        "Object": "GDIOrca",
+        "Cost": "385",
+        "Tier": "2",
+        "Maximum": "20",
+        "PopCount": "3",
+        "DisplayName": "Name:GDIORCA",
+        "Description": "Desc:GDIORCA",
+        "TypeDescription": "Type:GDIORCA",
+        "ButtonImage": "Portrait_GDIORCA"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIHammerhead",
+      "category": "Aircraft",
+      "production_queues": [
+        "GDIAirTowerCommandSet"
+      ],
+      "build_cost": "1500",
+      "build_limit": null,
+      "display_name": "Name:GDIHammerhead",
+      "description": "Desc:GDIHammerhead",
+      "type_description": "Type:GDIHammerhead",
+      "icon": "Portrait_GDIHammerhead",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_GDIHammerhead.xml",
+      "stock_strategic_entry": {
+        "category": "Aircraft",
+        "Object": "GDIHammerhead",
+        "Cost": "525",
+        "Tier": "2",
+        "Maximum": "50",
+        "PopCount": "3",
+        "DisplayName": "Name:GDIHammerhead",
+        "Description": "Desc:GDIHammerhead",
+        "TypeDescription": "Type:GDIHammerhead",
+        "ButtonImage": "Portrait_GDIHammerhead"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIFireHawk",
+      "category": "Aircraft",
+      "production_queues": [
+        "GDIAirTowerCommandSet"
+      ],
+      "build_cost": "1800",
+      "build_limit": null,
+      "display_name": "Name:GDIFirehawk",
+      "description": "Desc:GDIFirehawk",
+      "type_description": "Type:GDIFirehawk",
+      "icon": "Portrait_GDIFirehawk",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>GDIArmory</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_GDIFireHawk.xml",
+      "stock_strategic_entry": {
+        "category": "Aircraft",
+        "Object": "GDIFireHawk",
+        "Cost": "525",
+        "Tier": "3",
+        "Maximum": "20",
+        "PopCount": "3",
+        "DisplayName": "Name:GDIFireHawk",
+        "Description": "Desc:GDIFireHawk",
+        "TypeDescription": "Type:GDIFireHawk",
+        "ButtonImage": "Portrait_GDIFireHawk"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDIArcus",
+      "category": "Aircraft",
+      "production_queues": [
+        "GDIAirTowerCommandSet"
+      ],
+      "build_cost": "5000",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDIArcus",
+      "description": "Desc:FSC_Unit_GDIArcus",
+      "type_description": "Type:FSC_GDIArcus",
+      "icon": "FSC_Portrait_GDIArcus",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDIArcus.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDIHammerhead_EP1",
+      "category": "Aircraft",
+      "production_queues": [
+        "GDIAirTowerCommandSet"
+      ],
+      "build_cost": "3000",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDIHammerhead_EP1",
+      "description": "Desc:FSC_Unit_GDIHammerhead_EP1",
+      "type_description": "Type:FSC_GDIHammerhead_EP1",
+      "icon": "FSC_Portrait_GDIHammerhead_EP1",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDIHammerhead_EP1.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDIHurricane",
+      "category": "Aircraft",
+      "production_queues": [
+        "GDIAirTowerCommandSet"
+      ],
+      "build_cost": "1500",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDIHurricane",
+      "description": "Desc:FSC_Unit_GDIHurricane",
+      "type_description": "Type:FSC_GDIHurricane",
+      "icon": "FSC_Portrait_GDIHurricane",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDIHurricane.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDIOrca_EP1",
+      "category": "Aircraft",
+      "production_queues": [
+        "GDIAirTowerCommandSet"
+      ],
+      "build_cost": "1300",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDIOrca_EP1",
+      "description": "Desc:FSC_Unit_GDIOrca_EP1",
+      "type_description": "Type:FSC_GDIOrca_EP1",
+      "icon": "FSC_Portrait_GDIOrca_EP1",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDIOrca_EP1.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDIPaladin",
+      "category": "Aircraft",
+      "production_queues": [
+        "GDIAirTowerCommandSet"
+      ],
+      "build_cost": "1800",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDIPaladin",
+      "description": "Desc:FSC_Unit_GDIPaladin",
+      "type_description": "Type:FSC_GDIPaladin",
+      "icon": "FSC_Portrait_GDIPaladin",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDIPaladin.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDIRhino",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIDropshipBayCommandSet"
+      ],
+      "build_cost": "3000",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDIRhino",
+      "description": "Desc:FSC_GDIRhino",
+      "type_description": "Type:FSC_GDIRhino",
+      "icon": "FSC_Portrait_GDIRhino",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_FSC_GDIRhino.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "FSC_GDIThunderhead",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIDropshipBayCommandSet"
+      ],
+      "build_cost": "2200",
+      "build_limit": null,
+      "display_name": "Name:FSC_GDIThunderhead",
+      "description": "Desc:FSC_GDIThunderhead",
+      "type_description": "TYPE:FSC_GDIThunderhead",
+      "icon": "FSC_Portrait_GDIThunderhead",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_FSC_GDIThunderhead.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIJetpackTrooper",
+      "category": "Infantry",
+      "production_queues": [
+        "GDIDropshipBayCommandSet"
+      ],
+      "build_cost": "600",
+      "build_limit": null,
+      "display_name": "Name:GDIJetpackTrooper",
+      "description": "Desc:GDIJetpackTrooper",
+      "type_description": "Type:GDIJetpackTrooper",
+      "icon": "Portrait_GDIJetpackTrooper",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDIJetpackTrooper.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIZoneDefenderSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "GDIDropshipBayCommandSet"
+      ],
+      "build_cost": "1600",
+      "build_limit": null,
+      "display_name": "Name:GDIZoneDefender",
+      "description": "Desc:GDIZoneDefender",
+      "type_description": "Type:GDIZoneDefender",
+      "icon": "Portrait_GDIZoneDefender",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDIZoneDefenderSquad.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDICommando_EA",
+      "category": "Infantry",
+      "production_queues": [
+        "GDIDropshipBayCommandSet"
+      ],
+      "build_cost": "2000",
+      "build_limit": null,
+      "display_name": "Name:GDICommando",
+      "description": "Desc:GDICommando",
+      "type_description": "Type:GDICommando",
+      "icon": "Portrait_GDICommando",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_GDICommando_EA.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDITitan",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIDropshipBayCommandSet"
+      ],
+      "build_cost": "1600",
+      "build_limit": null,
+      "display_name": "Name:GDITitan",
+      "description": "Desc:GDITitan",
+      "type_description": "Type:GDITitan",
+      "icon": "Portrait_GDITitan",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_GDITitan.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIArmadillo",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIDropshipBayCommandSet"
+      ],
+      "build_cost": "1100",
+      "build_limit": null,
+      "display_name": "Name:GDIArmadillo",
+      "description": "Desc:GDIArmadillo",
+      "type_description": "Type:GDIArmadillo",
+      "icon": "Portrait_GDIArmadillo",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_GDIArmadillo.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIDisruptor",
+      "category": "Vehicles",
+      "production_queues": [
+        "GDIDropshipBayCommandSet"
+      ],
+      "build_cost": "2200",
+      "build_limit": null,
+      "display_name": "Name:GDIDisruptorTank",
+      "description": "Desc:GDIDisruptorTank",
+      "type_description": "Type:GDIDisruptorTank",
+      "icon": "Portrait_GDIDisruptorTank",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_GDIDisruptor.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "GDI",
+      "unit": "GDIOrcaBattleFortress",
+      "category": "Aircraft",
+      "production_queues": [
+        "GDIDropshipBayCommandSet"
+      ],
+      "build_cost": "2000",
+      "build_limit": null,
+      "display_name": "Name:GDIOrcaRig",
+      "description": "Desc:GDIOrcaRig",
+      "type_description": "Type:GDIOrcaRig",
+      "icon": "Portrait_GDIOrcaBattleFortress",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_GDIOrbitalCommandUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_GDIOrcaBattleFortress.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODMilitantSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "NODHandOfNODCommandSet"
+      ],
+      "build_cost": "300",
+      "build_limit": null,
+      "display_name": "Name:NODMilitantRifle",
+      "description": "Desc:NODMilitantRifle",
+      "type_description": "Type:NODMilitantRifle",
+      "icon": "Portrait_NODMilitantRifle",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_NODMilitantSquad.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "NODMilitantSquad",
+        "Cost": "70",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:NODMilitantRifle",
+        "Description": "Desc:NODMilitantRifle",
+        "TypeDescription": "Type:NODMilitantRifle",
+        "ButtonImage": "Portrait_NODMilitantRifle"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODMilitantRocketSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "NODHandOfNODCommandSet"
+      ],
+      "build_cost": "400",
+      "build_limit": null,
+      "display_name": "Name:NODMilitantRocket",
+      "description": "Desc:NODMilitantRocket",
+      "type_description": "Type:NODMilitantRocket",
+      "icon": "Portrait_NODMilitantMissile",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_NODMilitantRocketSquad.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "NODMilitantRocketSquad",
+        "Cost": "140",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:NODMilitantRocket",
+        "Description": "Desc:NODMilitantRocket",
+        "TypeDescription": "Type:NODMilitantRocket",
+        "ButtonImage": "Portrait_NODMilitantMissile"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODSaboteur",
+      "category": "Infantry",
+      "production_queues": [
+        "NODHandOfNODCommandSet"
+      ],
+      "build_cost": "500",
+      "build_limit": null,
+      "display_name": "Name:NODSaboteur",
+      "description": "Desc:NODSaboteur",
+      "type_description": "Type:NODSaboteur",
+      "icon": "Portrait_NODSaboteur",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_NODSaboteur.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "NODSaboteur",
+        "Cost": "175",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:NODSaboteur",
+        "Description": "Desc:NODSaboteur",
+        "TypeDescription": "Type:NODSaboteur",
+        "ButtonImage": "Portrait_NODSaboteur"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODFanaticSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "NODHandOfNODCommandSet"
+      ],
+      "build_cost": "700",
+      "build_limit": null,
+      "display_name": "Name:NODFanatic",
+      "description": "Desc:NODFanatic",
+      "type_description": "Type:NODFanatic",
+      "icon": "Portrait_NODFanatic",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>NODOperationsCenter</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_NODFanaticSquad.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "NODFanaticSquad",
+        "Cost": "280",
+        "Tier": "2",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:NODFanatic",
+        "Description": "Desc:NODFanatic",
+        "TypeDescription": "Type:NODFanatic",
+        "ButtonImage": "Portrait_NODFanatic"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODBlackHandSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "NODHandOfNODCommandSet"
+      ],
+      "build_cost": "800",
+      "build_limit": null,
+      "display_name": "Name:NODBlackHand",
+      "description": "Desc:NODBlackHand",
+      "type_description": "Type:NODBlackHand",
+      "icon": "Portrait_NODBlackHand",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>NODOperationsCenter</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_NODBlackHandSquad.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "NODBlackHandSquad",
+        "Cost": "315",
+        "Tier": "2",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:NODBlackHand",
+        "Description": "Desc:NODBlackHand",
+        "TypeDescription": "Type:NODBlackHand",
+        "ButtonImage": "Portrait_NODBlackHand"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODShadowSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "NODHandOfNODCommandSet"
+      ],
+      "build_cost": "1000",
+      "build_limit": null,
+      "display_name": "Name:NODShadow",
+      "description": "Desc:NODShadow",
+      "type_description": "Type:NODShadow",
+      "icon": "Portrait_NODShadow",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>NODSecretShrine</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_NODShadowSquad.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "NODShadowSquad",
+        "Cost": "280",
+        "Tier": "2",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:NODShadow",
+        "Description": "Desc:NODShadow",
+        "TypeDescription": "Type:NODShadow",
+        "ButtonImage": "Portrait_NODShadow"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODCommando",
+      "category": "Infantry",
+      "production_queues": [
+        "NODHandOfNODCommandSet"
+      ],
+      "build_cost": "2000",
+      "build_limit": null,
+      "display_name": "Name:NODCommando",
+      "description": "Desc:NODCommando",
+      "type_description": "Type:NODCommando",
+      "icon": "Portrait_NODCommando",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>NODSecretShrine</ns0:RequiredObject>\n      <ns0:RequiredObject>NODTechAssemblyPlant</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_NODCommando.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "NODCommando",
+        "Cost": "700",
+        "Tier": "3",
+        "Maximum": "1",
+        "PopCount": "1",
+        "DisplayName": "Name:NODCommando",
+        "Description": "Desc:NODCommando",
+        "TypeDescription": "Type:NODCommando",
+        "ButtonImage": "Portrait_NODCommando"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "FSC_NODTemplarSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "NODHandOfNODCommandSet",
+        "NODDropshipBayCommandSet"
+      ],
+      "build_cost": "900",
+      "build_limit": null,
+      "display_name": "NAME:FSC_NODTemplar",
+      "description": "Desc:FSC_Unit_NODTemplarSquad",
+      "type_description": "Type:FSC_NODTemplar",
+      "icon": "FSC_Portrait_NODTemplar",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_NODTemplarSquad.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODAttackBike",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "600",
+      "build_limit": null,
+      "display_name": "Name:NODAttackBike",
+      "description": "Desc:NODAttackBike",
+      "type_description": "Type:NODAttackBike",
+      "icon": "Portrait_NODAttackCycle",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_NODAttackBike.xml",
+      "stock_strategic_entry": {
+        "category": "Vehicles",
+        "Object": "NODAttackBike",
+        "Cost": "210",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "2",
+        "DisplayName": "Name:NODAttackBike",
+        "Description": "Desc:NODAttackBike",
+        "TypeDescription": "Type:NODAttackBike",
+        "ButtonImage": "Portrait_NODAttackBike"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODScorpionBuggy",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "600",
+      "build_limit": null,
+      "display_name": "Name:NODRaiderBuggy",
+      "description": "Desc:NODRaiderBuggy",
+      "type_description": "Type:NODRaiderBuggy",
+      "icon": "Portrait_NODRaiderBuggy",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_NODScorpionBuggy.xml",
+      "stock_strategic_entry": {
+        "category": "Vehicles",
+        "Object": "NODScorpionBuggy",
+        "Cost": "280",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "2",
+        "DisplayName": "Name:NODRaiderBuggy",
+        "Description": "Desc:NODRaiderBuggy",
+        "TypeDescription": "Type:NODRaiderBuggy",
+        "ButtonImage": "Portrait_NODRaiderBuggy"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODRaiderTank",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "1000",
+      "build_limit": null,
+      "display_name": "Name:NODScorpionTank",
+      "description": "Desc:NODScorpionTank",
+      "type_description": "Type:NODScorpionTank",
+      "icon": "Portrait_NODScorpionTank",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_NODRaiderTank.xml",
+      "stock_strategic_entry": {
+        "category": "Vehicles",
+        "Object": "NODRaiderTank",
+        "Cost": "140",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "2",
+        "DisplayName": "Name:NODScorpionTank",
+        "Description": "Desc:NODScorpionTank",
+        "TypeDescription": "Type:NODScorpionTank",
+        "ButtonImage": "Portrait_NODScorpionTank"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODHarvester",
+      "category": "Support",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "1500",
+      "build_limit": null,
+      "display_name": "Name:NODHarvester",
+      "description": "Desc:NODHarvester",
+      "type_description": "Type:NODHarvester",
+      "icon": "Portrait_NODHarvester",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>NODRefinery</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_NODHarvester.xml",
+      "stock_strategic_entry": {
+        "category": "Support",
+        "Object": "NODHarvester",
+        "Cost": "350",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "2",
+        "DisplayName": "Name:NODHarvester",
+        "Description": "Desc:NODHarvester",
+        "TypeDescription": "Type:NODHarvester",
+        "ButtonImage": "Portrait_NODHarvester"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODMCV",
+      "category": "Support",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "5000",
+      "build_limit": null,
+      "display_name": "Name:NODMCV",
+      "description": "Desc:NODMCV",
+      "type_description": "Type:NODMCV",
+      "icon": "Portrait_NODMCV",
+      "prerequisites": null,
+      "source": "source\\assets\\GameObject_NODMCV.xml",
+      "stock_strategic_entry": {
+        "category": "Support",
+        "Object": "NODMCV",
+        "Cost": "2000",
+        "Tier": "1",
+        "Maximum": "1",
+        "PopCount": "4",
+        "DisplayName": "Name:NODMCV",
+        "Description": "Desc:NODMCV",
+        "TypeDescription": "Type:NODMCV",
+        "ButtonImage": "Portrait_NODMCV"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODFlameTank",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "1200",
+      "build_limit": null,
+      "display_name": "Name:NODFlameTank",
+      "description": "Desc:NODFlameTank",
+      "type_description": "Type:NODFlameTank",
+      "icon": "Portrait_NODFlameTank",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>NODOperationsCenter</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_NODFlameTank.xml",
+      "stock_strategic_entry": {
+        "category": "Vehicles",
+        "Object": "NODFlameTank",
+        "Cost": "350",
+        "Tier": "2",
+        "Maximum": "50",
+        "PopCount": "2",
+        "DisplayName": "Name:NODFlameTank",
+        "Description": "Desc:NODFlameTank",
+        "TypeDescription": "Type:NODFlameTank",
+        "ButtonImage": "Portrait_NODFlameTank"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODReckoner",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "900",
+      "build_limit": null,
+      "display_name": "Name:NODReckoner",
+      "description": "Desc:NODReckoner",
+      "type_description": "Type:NODReckoner",
+      "icon": "Portrait_NODReckoner",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>NODOperationsCenter</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_NODReckoner.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODBeamCannon",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "1200",
+      "build_limit": null,
+      "display_name": "Name:NODBeamCannon",
+      "description": "Desc:NODBeamCannon",
+      "type_description": "Type:NODBeamCannon",
+      "icon": "Portrait_NODBeamCannon",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>NODOperationsCenter</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_NODBeamCannon.xml",
+      "stock_strategic_entry": {
+        "category": "Vehicles",
+        "Object": "NODBeamCannon",
+        "Cost": "350",
+        "Tier": "2",
+        "Maximum": "50",
+        "PopCount": "3",
+        "DisplayName": "Name:NODBeamCannon",
+        "Description": "Desc:NODBeamCannon",
+        "TypeDescription": "Type:NODBeamCannon",
+        "ButtonImage": "Portrait_NODBeamCannon"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODPhantom",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "1600",
+      "build_limit": null,
+      "display_name": "Name:NODPhantom",
+      "description": "Desc:NODPhantom",
+      "type_description": "Type:NODPhantom",
+      "icon": "Portrait_NODPhantom",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>NODOperationsCenter</ns0:RequiredObject>\n      <ns0:RequiredObject>NODSecretShrine</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_NODPhantom.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODStealthTank",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "1600",
+      "build_limit": null,
+      "display_name": "Name:NODStealthTank",
+      "description": "Desc:NODStealthTank",
+      "type_description": "Type:NODStealthTank",
+      "icon": "Portrait_NODStealthTank",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>NODTechAssemblyPlant</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_NODStealthTank.xml",
+      "stock_strategic_entry": {
+        "category": "Vehicles",
+        "Object": "NODStealthTank",
+        "Cost": "350",
+        "Tier": "3",
+        "Maximum": "50",
+        "PopCount": "3",
+        "DisplayName": "Name:NODStealthTank",
+        "Description": "Desc:NODStealthTank",
+        "TypeDescription": "Type:NODStealthTank",
+        "ButtonImage": "Portrait_NODStealthTank"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODSpecterArtillery",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "1500",
+      "build_limit": null,
+      "display_name": "Name:NODSpecterArtillery",
+      "description": "Desc:NODSpecterArtillery",
+      "type_description": "Type:NODSpecterArtillery",
+      "icon": "Portrait_NODSpecter",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>NODTechAssemblyPlant</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_NODSpecterArtillery.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODAvatar",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "2500",
+      "build_limit": null,
+      "display_name": "Name:NODAvatarWarmech",
+      "description": "Desc:NODAvatarWarmech",
+      "type_description": "Type:NODAvatarWarmech",
+      "icon": "Portrait_NODPurifierWarmech",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>NODTechAssemblyPlant</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_NODAvatar.xml",
+      "stock_strategic_entry": {
+        "category": "Vehicles",
+        "Object": "NODAvatar",
+        "Cost": "770",
+        "Tier": "3",
+        "Maximum": "50",
+        "PopCount": "5",
+        "DisplayName": "Name:NODAvatarWarmech",
+        "Description": "Desc:NODAvatarWarmech",
+        "TypeDescription": "Type:NODAvatarWarmech",
+        "ButtonImage": "Portrait_NODAvatarWarmech"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "NOD",
+      "unit": "FSC_NODCenturion",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "2400",
+      "build_limit": null,
+      "display_name": "Name:FSC_NODCenturion",
+      "description": "Desc:FSC_Unit_NODCenturion",
+      "type_description": "Type:FSC_NODCenturion",
+      "icon": "FSC_Portrait_NODCenturion",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_NODCenturion.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "FSC_NODEiffel",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "3000",
+      "build_limit": null,
+      "display_name": "Name:FSC_NODEiffel",
+      "description": "Desc:FSC_Unit_NODEiffel",
+      "type_description": "Type:FSC_NODEiffel",
+      "icon": "FSC_Portrait_NODEiffel",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_NODEiffel.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "FSC_NODFlameTank_EP1",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "1600",
+      "build_limit": null,
+      "display_name": "Name:FSC_NODFlameTank_EP1",
+      "description": "Desc:FSC_Unit_NODFlameTank_EP1",
+      "type_description": "Type:FSC_NODFlameTank_EP1",
+      "icon": "FSC_Portrait_NODFlameTank_EP1",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_NODFlameTank_EP1.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "FSC_NODMontauk",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "5500",
+      "build_limit": null,
+      "display_name": "Name:FSC_NODMontauk",
+      "description": "Desc:FSC_Unit_NODMontauk",
+      "type_description": "Type:FSC_NODMontauk",
+      "icon": "FSC_Portrait_NODMontauk",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_NODMontauk.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "FSC_NODScorpionTank_EP1",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "1200",
+      "build_limit": null,
+      "display_name": "Name:FSC_NODScorpionTank_EP1",
+      "description": "Desc:FSC_Unit_NODScorpionTank_EP1",
+      "type_description": "Type:FSC_NODScorpionTank_EP1",
+      "icon": "FSC_Portrait_NODScorpionTank_EP1",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_NODScorpionTank_EP1.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "FSC_NODStealthTank_EP1",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "2000",
+      "build_limit": null,
+      "display_name": "Name:FSC_NODStealthTank_EP1",
+      "description": "Desc:FSC_Unit_NODStealthTank_EP1",
+      "type_description": "Type:FSC_NODStealthTank_EP1",
+      "icon": "FSC_Portrait_NODStealthTank_EP1",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_NODStealthTank_EP1.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "FSC_NODWidow",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet",
+        "NODDropZoneCommandSet"
+      ],
+      "build_cost": "1800",
+      "build_limit": null,
+      "display_name": "Name:FSC_NODWidow",
+      "description": "Desc:FSC_NODWidow",
+      "type_description": "Type:FSC_NODWidow",
+      "icon": "FSC_Portrait_NODWidow",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_FSC_NODWidow.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODRedeemer",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet"
+      ],
+      "build_cost": "5000",
+      "build_limit": null,
+      "display_name": "Name:NODRedeemer",
+      "description": "Desc:NODRedeemer",
+      "type_description": "Type:NODRedeemer",
+      "icon": "Portrait_NODRedeemer",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>NODTechAssemblyPlant</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_NODRedeemer.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODDarkTwilight",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODWarmechFacilityCommandSet"
+      ],
+      "build_cost": "5000",
+      "build_limit": null,
+      "display_name": "Name:NODDarkTwilight",
+      "description": "Desc:NODDarkTwilight",
+      "type_description": "Type:NODDarkTwilight",
+      "icon": "Portrait_NODDefender",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>NODTiberiumLiquidationFacility</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_NODDarkTwilight.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "FSC_NODIndra",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODDropshipBayCommandSet"
+      ],
+      "build_cost": "3000",
+      "build_limit": null,
+      "display_name": "Name:FSC_NODIndra",
+      "description": "Desc:FSC_NODIndra",
+      "type_description": "Type:FSC_NODIndra",
+      "icon": "FSC_Portrait_NODIndra",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_FSC_NODIndra.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "FSC_NODUnderminer",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODDropshipBayCommandSet"
+      ],
+      "build_cost": "2200",
+      "build_limit": null,
+      "display_name": "Name:FSC_NODUnderminer",
+      "description": "Desc:FSC_NODUnderminer",
+      "type_description": "Type:FSC_NODUnderminer",
+      "icon": "FSC_Portrait_NODUnderminer",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_FSC_NODUnderminer.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODTerrorDrone",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODDropshipBayCommandSet"
+      ],
+      "build_cost": "500",
+      "build_limit": null,
+      "display_name": "Name:NODTerrorDrone",
+      "description": "Desc:NODTerrorDrone",
+      "type_description": "Type:NODTerrorDrone",
+      "icon": "Portrait_NODTerrorDrone",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_NODTerrorDrone.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODDecimatorSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "NODDropshipBayCommandSet"
+      ],
+      "build_cost": "1000",
+      "build_limit": null,
+      "display_name": "Name:NODDecimator",
+      "description": "Desc:NODDecimator",
+      "type_description": "Type:NODDecimator",
+      "icon": "Portrait_NODDecimator",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_NODDecimatorSquad.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODObliterator",
+      "category": "Infantry",
+      "production_queues": [
+        "NODDropshipBayCommandSet"
+      ],
+      "build_cost": "2000",
+      "build_limit": null,
+      "display_name": "Name:NODObliterator",
+      "description": "Desc:NODObliterator",
+      "type_description": "Type:NODObliterator",
+      "icon": "Portrait_NODObliterator",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_NODObliterator.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODAvengerTank",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODDropshipBayCommandSet"
+      ],
+      "build_cost": "1100",
+      "build_limit": null,
+      "display_name": "Name:NODAvengerTank",
+      "description": "Desc:NODAvengerTank",
+      "type_description": "Type:NODAvengerTank",
+      "icon": "Portrait_NODAvengerTank",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n  ",
+      "source": "source\\assets\\GameObject_NODAvengerTank.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODToxinTank",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODDropshipBayCommandSet"
+      ],
+      "build_cost": "1400",
+      "build_limit": null,
+      "display_name": "Name:NODToxinTank",
+      "description": "Desc:NODToxinTank",
+      "type_description": "Type:NODToxinTank",
+      "icon": "Portrait_NODToxinTank",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_NODToxinTank.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODSpiderDrone",
+      "category": "Vehicles",
+      "production_queues": [
+        "NODDropshipBayCommandSet"
+      ],
+      "build_cost": "1800",
+      "build_limit": null,
+      "display_name": "Name:NODSpiderDrone",
+      "description": "Desc:NODSpiderDrone",
+      "type_description": "Type:NODSpiderDrone",
+      "icon": "Portrait_NODSpiderDrone",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_NODSpiderDrone.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "NOD",
+      "unit": "NODMantis",
+      "category": "Aircraft",
+      "production_queues": [
+        "NODDropshipBayCommandSet"
+      ],
+      "build_cost": "1500",
+      "build_limit": null,
+      "display_name": "Name:NODMantis",
+      "description": "Desc:NODMantis",
+      "type_description": "Type:NODMantis",
+      "icon": "Portrait_NODMantis",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:NeededUpgrade>Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry</ns0:NeededUpgrade>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_NODMantis.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienBuzzers",
+      "category": "Infantry",
+      "production_queues": [
+        "AlienPortalCommandSet"
+      ],
+      "build_cost": "200",
+      "build_limit": null,
+      "display_name": "Name:ALIENBuzzers",
+      "description": "Desc:AlienBuzzers",
+      "type_description": "Type:AlienBuzzers",
+      "icon": "Portrait_ALIENBuzzers",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_AlienBuzzers.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "AlienBuzzers",
+        "Cost": "70",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:ALIENBuzzers",
+        "Description": "Desc:AlienBuzzers",
+        "TypeDescription": "Type:AlienBuzzers",
+        "ButtonImage": "Portrait_ALIENBuzzers"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienRazorDroneSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "AlienPortalCommandSet"
+      ],
+      "build_cost": "300",
+      "build_limit": null,
+      "display_name": "Name:ALIENRazorDrones",
+      "description": "Desc:AlienRazorDrones",
+      "type_description": "Type:AlienRazorDrones",
+      "icon": "Portrait_AlienRazorDrones",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_AlienRazorDroneSquad.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "AlienRazorDroneSquad",
+        "Cost": "105",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:ALIENRazorDrones",
+        "Description": "Desc:AlienRazorDrones",
+        "TypeDescription": "Type:AlienRazorDrones",
+        "ButtonImage": "Portrait_ALIENDisintigrator"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienAssimilator",
+      "category": "Infantry",
+      "production_queues": [
+        "AlienPortalCommandSet"
+      ],
+      "build_cost": "500",
+      "build_limit": null,
+      "display_name": "Name:ALIENAssimilator",
+      "description": "Desc:AlienAssimilator",
+      "type_description": "Type:AlienAssimilator",
+      "icon": "Portrait_AlienAssimilator",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_AlienAssimilator.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "AlienAssimilator",
+        "Cost": "175",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:ALIENAssimilator",
+        "Description": "Desc:AlienAssimilator",
+        "TypeDescription": "Type:AlienAssimilator",
+        "ButtonImage": "Portrait_ALIENAssimilator"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienShockTrooperSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "AlienPortalCommandSet"
+      ],
+      "build_cost": "800",
+      "build_limit": null,
+      "display_name": "Name:ALIENShockTrooper",
+      "description": "Desc:AlienShockTrooper",
+      "type_description": "Type:AlienShockTrooper",
+      "icon": "Portrait_AlienShockTrooper",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienControlCenter</ns0:RequiredObject>\n      <ns0:RequiredObject>AlienStatisChamber</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienShockTrooperSquad.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "AlienShockTrooperSquad",
+        "Cost": "280",
+        "Tier": "2",
+        "Maximum": "50",
+        "PopCount": "1",
+        "DisplayName": "Name:ALIENShockTrooper",
+        "Description": "Desc:AlienShockTrooper",
+        "TypeDescription": "Type:AlienShockTrooper",
+        "ButtonImage": "Portrait_ALIENShockTrooper"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienRavagerSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "AlienPortalCommandSet"
+      ],
+      "build_cost": "900",
+      "build_limit": null,
+      "display_name": "Name:AlienRavager",
+      "description": "Desc:AlienRavager",
+      "type_description": "Type:AlienRavager",
+      "icon": "Portrait_AlienRavager",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienControlCenter</ns0:RequiredObject>\n      <ns0:RequiredObject>AlienStatisChamber</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienRavagerSquad.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienMastermind",
+      "category": "Infantry",
+      "production_queues": [
+        "AlienPortalCommandSet"
+      ],
+      "build_cost": "2500",
+      "build_limit": null,
+      "display_name": "Name:ALIENMastermind",
+      "description": "Desc:AlienMastermind",
+      "type_description": "Type:AlienMastermind",
+      "icon": "Portrait_AlienMastermind",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienStatisChamber</ns0:RequiredObject>\n      <ns0:RequiredObject>AlienReactor</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienMastermind.xml",
+      "stock_strategic_entry": {
+        "category": "Infantry",
+        "Object": "AlienMastermind",
+        "Cost": "525",
+        "Tier": "3",
+        "Maximum": "1",
+        "PopCount": "1",
+        "DisplayName": "Name:ALIENMastermind",
+        "Description": "Desc:AlienMastermind",
+        "TypeDescription": "Type:AlienMastermind",
+        "ButtonImage": "Portrait_ALIENMastermind"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienContaminator",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienGatewayCommandSet",
+        "AlienWarpChasmCommandSet"
+      ],
+      "build_cost": "1200",
+      "build_limit": null,
+      "display_name": "Name:AlienContaminator",
+      "description": "Desc:AlienContaminator",
+      "type_description": "Type:AlienContaminator",
+      "icon": "Portrait_AlienContaminator",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_AlienContaminator.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienRazorback",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienGatewayCommandSet",
+        "AlienWarpChasmCommandSet"
+      ],
+      "build_cost": "900",
+      "build_limit": null,
+      "display_name": "Name:AlienRazorback",
+      "description": "Desc:AlienRazorback",
+      "type_description": "Type:AlienRazorback",
+      "icon": "Portrait_AlienRazorback",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_AlienRazorback.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienHarvester",
+      "category": "Support",
+      "production_queues": [
+        "AlienGatewayCommandSet",
+        "AlienWarpChasmCommandSet"
+      ],
+      "build_cost": "1500",
+      "build_limit": null,
+      "display_name": "Name:ALIENHarvester",
+      "description": "Desc:AlienHarvester",
+      "type_description": "Type:AlienHarvester",
+      "icon": "Portrait_AlienHarvester",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienTiberiumTower</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienHarvester.xml",
+      "stock_strategic_entry": {
+        "category": "Support",
+        "Object": "AlienHarvester",
+        "Cost": "350",
+        "Tier": "1",
+        "Maximum": "50",
+        "PopCount": "2",
+        "DisplayName": "Name:ALIENHarvester",
+        "Description": "Desc:AlienHarvester",
+        "TypeDescription": "Type:AlienHarvester",
+        "ButtonImage": "Portrait_ALIENHarvester"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienDevourerTank",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienGatewayCommandSet",
+        "AlienWarpChasmCommandSet"
+      ],
+      "build_cost": "1500",
+      "build_limit": null,
+      "display_name": "Name:ALIENDevourerTank",
+      "description": "Desc:AlienDevourerTank",
+      "type_description": "Type:AlienDevourerTank",
+      "icon": "Portrait_AlienDevourerTank",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienControlCenter</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienDevourerTank.xml",
+      "stock_strategic_entry": {
+        "category": "Vehicles",
+        "Object": "AlienDevourerTank",
+        "Cost": "490",
+        "Tier": "2",
+        "Maximum": "50",
+        "PopCount": "2",
+        "DisplayName": "Name:ALIENDevourerTank",
+        "Description": "Desc:AlienDevourerTank",
+        "TypeDescription": "Type:AlienDevourerTank",
+        "ButtonImage": "Portrait_ALIENDevourerTank"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienCorrupter",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienGatewayCommandSet",
+        "AlienWarpChasmCommandSet"
+      ],
+      "build_cost": "1000",
+      "build_limit": null,
+      "display_name": "Name:ALIENCorrupter",
+      "description": "Desc:AlienCorrupter",
+      "type_description": "Type:AlienCorrupter",
+      "icon": "Portrait_AlienCorrupter",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienControlCenter</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienCorrupter.xml",
+      "stock_strategic_entry": {
+        "category": "Vehicles",
+        "Object": "AlienCorrupter",
+        "Cost": "350",
+        "Tier": "2",
+        "Maximum": "50",
+        "PopCount": "3",
+        "DisplayName": "Name:ALIENCorrupter",
+        "Description": "Desc:AlienCorrupter",
+        "TypeDescription": "Type:AlienCorrupter",
+        "ButtonImage": "Portrait_ALIENCorrupter"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienStingray",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienGatewayCommandSet",
+        "AlienWarpChasmCommandSet"
+      ],
+      "build_cost": "1200",
+      "build_limit": null,
+      "display_name": "Name:AlienStingray",
+      "description": "Desc:AlienStingray",
+      "type_description": "Type:AlienStingray",
+      "icon": "Portrait_AlienStingray",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienControlCenter</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienStingray.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienMechapede",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienGatewayCommandSet",
+        "AlienWarpChasmCommandSet"
+      ],
+      "build_cost": "1800",
+      "build_limit": null,
+      "display_name": "Name:AlienMechapede",
+      "description": "Desc:AlienMechapede",
+      "type_description": "Type:AlienMechapede",
+      "icon": "Portrait_AlienMechapede",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienReactor</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienMechapede.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienMobileWarpBeacon",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienGatewayCommandSet",
+        "AlienWarpChasmCommandSet"
+      ],
+      "build_cost": "2000",
+      "build_limit": null,
+      "display_name": "Name:AlienMobileWarpBeacon",
+      "description": "Desc:AlienMobileWarpBeacon",
+      "type_description": "Type:AlienMobileWarpBeacon",
+      "icon": "Portrait_AlienMobileWarpBeacon",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienReactor</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_AlienMobileWarpBeacon.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienAnnihilatorTripod",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienGatewayCommandSet",
+        "AlienWarpChasmCommandSet"
+      ],
+      "build_cost": "3000",
+      "build_limit": null,
+      "display_name": "Name:AlienAnnihilatorTripod",
+      "description": "Desc:AlienAnnihilatorTripod",
+      "type_description": "Type:AlienAnnihilatorTripod",
+      "icon": "Portrait_AlienAnnihilatorTripod",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienReactor</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienAnnihilatorTripod.xml",
+      "stock_strategic_entry": {
+        "category": "Vehicles",
+        "Object": "AlienAnnihilatorTripod",
+        "Cost": "770",
+        "Tier": "3",
+        "Maximum": "50",
+        "PopCount": "5",
+        "DisplayName": "Name:AlienAnnihilatorTripod",
+        "Description": "Desc:AlienAnnihilatorTripod",
+        "TypeDescription": "Type:AlienAnnihilatorTripod",
+        "ButtonImage": "Portrait_AlienAnnihilatorTripod"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "Alien",
+      "unit": "FSC_AlienPhantasm",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienGatewayCommandSet",
+        "AlienWarpChasmCommandSet"
+      ],
+      "build_cost": "2400",
+      "build_limit": null,
+      "display_name": "NAME:FSC_AlienPhantasm",
+      "description": "Desc:FSC_AlienPhantasm",
+      "type_description": "TYPE:FSC_AlienPhantasm",
+      "icon": "FSC_Portrait_AlienPhantasm",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:RequiredObject>AlienSignalTransmitter</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_FSC_AlienPhantasm.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "FSC_AlienShardWalker",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienGatewayCommandSet",
+        "AlienWarpChasmCommandSet"
+      ],
+      "build_cost": "900",
+      "build_limit": null,
+      "display_name": "NAME:FSC_AlienShardWalker",
+      "description": "Desc:FSC_AlienShardWalker",
+      "type_description": "Type:FSC_AlienShardWalker",
+      "icon": "Portrait_ShardWalker",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\">\n      <ns0:RequiredObject>AlienSignalTransmitter</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "source\\assets\\GameObject_FSC_AlienShardWalker.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienRazorbackDummySpawnerObject",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienWarpBeaconCommandSet"
+      ],
+      "build_cost": "900",
+      "build_limit": null,
+      "display_name": "Name:AlienRazorback",
+      "description": "Desc:AlienRazorback",
+      "type_description": "Type:AlienRazorback",
+      "icon": "Portrait_AlienRazorback",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_AlienRazorbackDummySpawnerObject.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienStormrider",
+      "category": "Aircraft",
+      "production_queues": [
+        "AlienWarpBeaconCommandSet"
+      ],
+      "build_cost": "1500",
+      "build_limit": null,
+      "display_name": "Name:ALIENStormrider",
+      "description": "Desc:AlienStormrider",
+      "type_description": "Type:AlienStormrider",
+      "icon": "Portrait_AlienStormrider",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_AlienStormrider.xml",
+      "stock_strategic_entry": {
+        "category": "Aircraft",
+        "Object": "AlienStormrider",
+        "Cost": "525",
+        "Tier": "2",
+        "Maximum": "50",
+        "PopCount": "2",
+        "DisplayName": "Name:ALIENStormrider",
+        "Description": "Desc:AlienStormrider",
+        "TypeDescription": "Type:AlienStormrider",
+        "ButtonImage": "Portrait_ALIENStormrider"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienMCV",
+      "category": "Support",
+      "production_queues": [
+        "AlienWarpBeaconCommandSet"
+      ],
+      "build_cost": "5000",
+      "build_limit": null,
+      "display_name": "Name:ALIENMCV",
+      "description": "Desc:AlienMCV",
+      "type_description": "Type:AlienMCV",
+      "icon": "Portrait_AlienMCV",
+      "prerequisites": null,
+      "source": "source\\assets\\GameObject_AlienMCV.xml",
+      "stock_strategic_entry": {
+        "category": "Support",
+        "Object": "AlienMCV",
+        "Cost": "2000",
+        "Tier": "1",
+        "Maximum": "1",
+        "PopCount": "4",
+        "DisplayName": "Name:ALIENMCV",
+        "Description": "Desc:AlienMCV",
+        "TypeDescription": "Type:AlienMCV",
+        "ButtonImage": "Portrait_ALIENMCV"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienDevastatorWarship",
+      "category": "Aircraft",
+      "production_queues": [
+        "AlienWarpBeaconCommandSet"
+      ],
+      "build_cost": "2500",
+      "build_limit": null,
+      "display_name": "Name:ALIENDevastatorWarship",
+      "description": "Desc:AlienDevastatorWarship",
+      "type_description": "Type:AlienDevastatorWarship",
+      "icon": "Portrait_AlienDevastatorWarship",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienReactor</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienDevastatorWarship.xml",
+      "stock_strategic_entry": {
+        "category": "Aircraft",
+        "Object": "AlienDevastatorWarship",
+        "Cost": "840",
+        "Tier": "3",
+        "Maximum": "50",
+        "PopCount": "5",
+        "DisplayName": "Name:AlienDevastatorWarship",
+        "Description": "Desc:AlienDevastatorWarship",
+        "TypeDescription": "Type:AlienDevastatorWarship",
+        "ButtonImage": "Portrait_AlienDevastatorWarship"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienPlanetaryAssaultCarrier",
+      "category": "Aircraft",
+      "production_queues": [
+        "AlienWarpBeaconCommandSet"
+      ],
+      "build_cost": "3000",
+      "build_limit": null,
+      "display_name": "Name:ALIENPlanetaryAssaultCarrier",
+      "description": "Desc:AlienPlanetaryAssaultCarrier",
+      "type_description": "Type:AlienPlanetaryAssaultCarrier",
+      "icon": "Portrait_AlienPlanetaryAssaultCarrier",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienSignalTransmitter</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienPlanetaryAssaultCarrier.xml",
+      "stock_strategic_entry": {
+        "category": "Aircraft",
+        "Object": "AlienPlanetaryAssaultCarrier",
+        "Cost": "1050",
+        "Tier": "3",
+        "Maximum": "50",
+        "PopCount": "5",
+        "DisplayName": "Name:ALIENPlanetaryAssaultCarrier",
+        "Description": "Desc:AlienPlanetaryAssaultCarrier",
+        "TypeDescription": "Type:AlienPlanetaryAssaultCarrier",
+        "ButtonImage": "Portrait_ALIENPlanetaryAssaultCarrier"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienConquerorBattleship",
+      "category": "Aircraft",
+      "production_queues": [
+        "AlienWarpBeaconCommandSet"
+      ],
+      "build_cost": "4000",
+      "build_limit": null,
+      "display_name": "Name:AlienConqueror",
+      "description": "Desc:AlienConqueror",
+      "type_description": "Type:AlienConqueror",
+      "icon": "Portrait_AlienConquerorBattleship",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienSignalTransmitter</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienConquerorBattleship.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienEradicatorHexapod",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienWarpChasmCommandSet"
+      ],
+      "build_cost": "5000",
+      "build_limit": null,
+      "display_name": "Name:AlienEradicatorHexapod",
+      "description": "Desc:AlienEradicatorHexapod",
+      "type_description": "Type:AlienEradicatorHexapod",
+      "icon": "Portrait_AlienEradicatorHexapod",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienReactor</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienEradicatorHexapod.xml",
+      "stock_strategic_entry": {
+        "category": "Vehicles",
+        "Object": "AlienEradicatorHexapod",
+        "Cost": "2000",
+        "Tier": "3",
+        "Maximum": "1",
+        "PopCount": "20",
+        "DisplayName": "Name:AlienEradicatorHexapod",
+        "Description": "Desc:AlienEradicatorHexapod",
+        "TypeDescription": "Type:AlienEradicatorHexapod",
+        "ButtonImage": "Portrait_AlienAnnihilatorTripod"
+      },
+      "needs_new_strategic_entry": false
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienPlanetaryAnnihilator",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienWarpChasmCommandSet"
+      ],
+      "build_cost": "5000",
+      "build_limit": null,
+      "display_name": "Name:AlienPlanetaryAnnihilator",
+      "description": "Desc:AlienPlanetaryAnnihilator",
+      "type_description": "Type:AlienPlanetaryAnnihilator",
+      "icon": "Portrait_AlienPlanetaryAnnihilator",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienStormObelisk</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienPlanetaryAnnihilator.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienHunterSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "AlienDropshipBayCommandSet"
+      ],
+      "build_cost": "600",
+      "build_limit": null,
+      "display_name": "Name:AlienHunter",
+      "description": "Desc:AlienHunter",
+      "type_description": "Type:AlienHunter",
+      "icon": "Portrait_AlienHunter",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_AlienHunterSquad.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienCultistSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "AlienDropshipBayCommandSet"
+      ],
+      "build_cost": "1200",
+      "build_limit": null,
+      "display_name": "Name:AlienCultist",
+      "description": "Desc:AlienCultist",
+      "type_description": "Type:AlienCultist",
+      "icon": "Portrait_AlienCultist",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienControlCenter</ns0:RequiredObject>\n      <ns0:RequiredObject>AlienStatisChamber</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienCultistSquad.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienGroundShakerSquad",
+      "category": "Infantry",
+      "production_queues": [
+        "AlienDropshipBayCommandSet"
+      ],
+      "build_cost": "2000",
+      "build_limit": null,
+      "display_name": "Name:AlienGroundShaker",
+      "description": "Desc:AlienGroundShaker",
+      "type_description": "Type:AlienGroundShaker",
+      "icon": "Portrait_AlienGroundShaker",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienStatisChamber</ns0:RequiredObject>\n      <ns0:RequiredObject>AlienReactor</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienGroundShakerSquad.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienGuardianTank",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienDropshipBayCommandSet"
+      ],
+      "build_cost": "1200",
+      "build_limit": null,
+      "display_name": "Name:AlienGuardianTank",
+      "description": "Desc:AlienGuardianTank",
+      "type_description": "Type:AlienGuardianTank",
+      "icon": "Portrait_AlienGuardianTank",
+      "prerequisites": null,
+      "source": "inputs\\tw-golden\\GameObject_AlienGuardianTank.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienIrradiator",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienDropshipBayCommandSet"
+      ],
+      "build_cost": "1400",
+      "build_limit": null,
+      "display_name": "Name:AlienIrradiator",
+      "description": "Desc:AlienIrradiator",
+      "type_description": "Type:AlienIrradiator",
+      "icon": "Portrait_AlienIrradiator",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienControlCenter</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienIrradiator.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienReaver",
+      "category": "Vehicles",
+      "production_queues": [
+        "AlienDropshipBayCommandSet"
+      ],
+      "build_cost": "1600",
+      "build_limit": null,
+      "display_name": "Name:AlienReaver",
+      "description": "Desc:AlienReaver",
+      "type_description": "Type:AlienReaver",
+      "icon": "Portrait_AlienReaver",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienReactor</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienReaver.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    },
+    {
+      "faction": "Alien",
+      "unit": "AlienScourgeGunship",
+      "category": "Aircraft",
+      "production_queues": [
+        "AlienDropshipBayCommandSet"
+      ],
+      "build_cost": "1500",
+      "build_limit": null,
+      "display_name": "Name:AlienScourgeGunship",
+      "description": "Desc:AlienScourgeGunship",
+      "type_description": "Type:AlienScourgeGunship",
+      "icon": "Portrait_AlienScourgeGunship",
+      "prerequisites": "<ns0:GameDependency xmlns:ns0=\"uri:ea.com:eala:asset\" RequiredModelConditionsAny=\"\" ForbiddenModelConditions=\"\" RequiredObjectStatusAny=\"\">\n      <ns0:RequiredObject>AlienReactor</ns0:RequiredObject>\n    </ns0:GameDependency>\n    ",
+      "source": "inputs\\tw-golden\\GameObject_AlienScourgeGunship.xml",
+      "stock_strategic_entry": null,
+      "needs_new_strategic_entry": true
+    }
+  ],
+  "missing_sources": [],
+  "counts": {
+    "GDI": 47,
+    "NOD": 38,
+    "Alien": 32
+  },
+  "new_entries": 70,
+  "applied": false,
+  "pending": "Generate KW strategic templates, assign tiers/population using stock rules and Firestorm dependencies, preserve campaign-only object aliases."
+}

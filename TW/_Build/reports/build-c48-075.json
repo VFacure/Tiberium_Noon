@@ -1,0 +1,42 @@
+{
+  "build": "compile-112-075",
+  "task": "C-48",
+  "method": "incremental merge into the shipped 071 stream (new vs control compile; changed assets and overrides replace their shipped copy; new assets appended; the aerial Mantis assets removed), strings in data/mod.str, alias regenerated; the touched set equals the author log",
+  "changed_assets": [
+    "UnitAbilityButtonTemplateStore:UnitAbilityButtonTemplateStore_FS"
+  ],
+  "override_assets": [],
+  "new_assets": [
+    "LogicCommand:Command_BattleshipBombard",
+    "LogicCommandSet:GDIBattleshipCommandSet"
+  ],
+  "binary_kw_assets": [],
+  "removed_assets": [],
+  "assets_total": 26611,
+  "untouched_assets_byte_identical": 26608,
+  "alias_assets": 26611,
+  "reference_type_fixed": {},
+  "text_edits": [],
+  "archive": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\ai-candidates\\compile-112-075.big",
+  "bytes": 2051507026,
+  "sha256": "9b462bfa3aacfe6fdea192091db4d9ecc893f42d097ffc1cf8fa00874bf1bd8f",
+  "entries": 2566,
+  "entries_changed": [
+    "data/mod.bin",
+    "data/mod.imp",
+    "data/mod.manifest",
+    "data/mod.relo",
+    "data/mod.str",
+    "data/mod.version",
+    "data/mod_l.bin",
+    "data/mod_l.imp",
+    "data/mod_l.manifest",
+    "data/mod_l.relo",
+    "data/mod_l.version"
+  ],
+  "other_entries_byte_identical": 2555,
+  "previous_build": "compile-112-074",
+  "previous_sha256": "4a62620365369b2a979ce896d1b6190388e12fa551d862117879b6b9ed8b721d",
+  "created_at": "2026-11-22T17:42:03.450846-03:00",
+  "passed": true
+}

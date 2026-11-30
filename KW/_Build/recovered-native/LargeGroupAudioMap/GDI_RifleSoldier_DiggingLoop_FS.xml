@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<LargeGroupAudioMap
+		id="GDI_RifleSoldier_DiggingLoop_FS"
+		RequiredModelConditionFlags="PREPARING"
+		ExcludedModelConditionFlags="MOVING DYING DECELERATE ENGAGED"
+		ExcludedObjectStatusBits="INSIDE_GARRISON"
+		Size="150"
+		HandOffModeTime="1s"
+		MaximumAudioSpeed="100"
+		StartThreshold="2"
+		StopThreshold="2"
+		IgnoreStealthedUnits="True">
+		<Sound
+			Sound="GDI_RifleSoldier_DiggingLoop">
+			<Key>A3999469</Key>
+			<Key>130571C9</Key>
+		</Sound>
+	</LargeGroupAudioMap>
+</AssetDeclaration>

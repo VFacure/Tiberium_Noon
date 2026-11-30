@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="NOD_TerrorDrone_MoveLoop"
+		Volume="35%"
+		VolumeShift="-9.999999%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="LOOP FADE_ON_KILL FADE_ON_START"
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-5"
+			High="5" />
+		<Attack
+			Weight="1000">NUTerror_MovLoop1a</Attack>
+		<Attack
+			Weight="1000">NUTerror_MovLoop1b</Attack>
+		<Attack
+			Weight="1000">NUTerror_MovLoop1c</Attack>
+		<Sound
+			Weight="1000">NUTerror_MovLoop2a</Sound>
+		<Sound
+			Weight="1000">NUTerror_MovLoop2b</Sound>
+		<Sound
+			Weight="1000">NUTerror_MovLoop2c</Sound>
+		<Sound
+			Weight="1000">NUTerror_MovLoop2d</Sound>
+		<Decay
+			Weight="1000">NUTerror_MovLoop3a</Decay>
+	</AudioEvent>
+</AssetDeclaration>

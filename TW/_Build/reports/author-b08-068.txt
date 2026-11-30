@@ -1,0 +1,119 @@
+GameObject:GDIAirTower [assets\GameObject_GDIAirTower.xml] rebased on the decompile of the shipped 0.1.4 object (the source compile had lost its voice/sound lists)
+GameObject:NODAvengerTank [assets\GameObject_NODAvengerTank.xml] rebased on the decompile of the shipped 0.1.4 object (the source compile had lost its voice/sound lists)
+GameObject:NODObliterator [assets\GameObject_NODObliterator.xml] rebased on the decompile of the shipped 0.1.4 object (the source compile had lost its voice/sound lists)
+GameObject:NODSpiderDrone [assets\GameObject_NODSpiderDrone.xml] rebased on the decompile of the shipped 0.1.4 object (the source compile had lost its voice/sound lists)
+GameObject:NODTerrorDrone [assets\GameObject_NODTerrorDrone.xml] rebased on the decompile of the shipped 0.1.4 object (the source compile had lost its voice/sound lists)
+override created: assets/GameObject_GDIOrca.xml from the 067 stream
+override created: assets/GameObject_GDIHammerhead.xml from the 067 stream
+override created: assets/GameObject_GDIFireHawk.xml from the 067 stream
+override created: assets/GameObject_GDIZoneTrooperSquad.xml from the 067 stream
+override created: assets/GameObject_GDIZoneTrooper.xml from the 067 stream
+override created: assets/GameObject_GDIZoneDefender.xml from the 067 stream
+override created: assets/GameObject_GDICommando.xml from the 067 stream
+override created: assets/GameObject_NODBeamCannon.xml from the 067 stream
+override created: assets/GameObject_NODFlameTank.xml from the 067 stream
+override created: assets/GameObject_NODSpecterArtillery.xml from the 067 stream
+override created: assets/GameObject_NODVertigo.xml from the 067 stream
+override created: assets/GameObject_NODHarvester.xml from the 067 stream
+override created: assets/GameObject_NODHarvesterPVEGameMode.xml from the 067 stream
+override created: assets/GameObject_NODPhantom.xml from the 067 stream
+override created: assets/GameObject_NODCyborgInfantrySquad.xml from the 067 stream
+override created: assets/GameObject_NODCyborgInfantry.xml from the 067 stream
+override created: assets/GameObject_NODReaper.xml from the 067 stream
+override created: assets/GameObject_AlienBuzzers.xml from the 067 stream
+override created: assets/GameObject_AlienMechapede.xml from the 067 stream
+weapon created: assets/WeaponTemplate_GDIZoneTrooperRailgunAccelerated.xml from GDIZoneTrooperRailgun: [('<FiringDuration\n\t\t\tMinSeconds="1.8s"\n\t\t\tMaxSeconds="2.2s" />', '<FiringDuration\n\t\t\tMinSeconds="1.5s"\n\t\t\tMaxSeconds="1.8s" />')]
+GameObject:GDIZoneTrooper [assets\GameObject_GDIZoneTrooper.xml] add StatusBitsUpgrade WEAPON_UPGRADED_02 <- Rail Accelerators
+GameObject:GDIZoneTrooper [assets\GameObject_GDIZoneTrooper.xml] weapon GDIZoneTrooperRailgunAccelerated (ObjectStatus WEAPON_UPGRADED_02) next to GDIZoneTrooperRailgun
+GameObject:GDIZoneTrooper [assets\GameObject_GDIZoneTrooper.xml] DisplayUpgrade + Upgrade_GDIArmoryRailgunTechAccelerator
+GameObject:GDIZoneTrooperSquad [assets\GameObject_GDIZoneTrooperSquad.xml] DisplayUpgrade + Upgrade_GDIArmoryRailgunTechAccelerator
+GameObject:GDIZoneDefender [assets\GameObject_GDIZoneDefender.xml] add AttributeModifierUpgrade AttributeModifier_ImprovedResonanceTech <- Upgrade_GDIEnhancedResonanceTech
+GameObject:GDIZoneDefender [assets\GameObject_GDIZoneDefender.xml] DisplayUpgrade + Upgrade_GDIEnhancedResonanceTech
+GameObject:GDIZoneDefenderSquad [assets\GameObject_GDIZoneDefenderSquad.xml] DisplayUpgrade + Upgrade_GDIEnhancedResonanceTech
+GameObject:FSC_GDIZoneLancer [assets\GameObject_GDIZoneLancer.xml] add AttributeModifierUpgrade AttributeModifier_LaserRangeFinderMech <- Upgrade_GDILaserRangeFinderUpgrade
+GameObject:FSC_GDIZoneLancer [assets\GameObject_GDIZoneLancer.xml] DisplayUpgrade + Upgrade_GDILaserRangeFinderUpgrade
+GameObject:FSC_GDIZoneLancerSquad [assets\GameObject_GDIZoneLancerSquad.xml] add AttributeModifierUpgrade AttributeModifier_LaserRangeFinderMech <- Upgrade_GDILaserRangeFinderUpgrade
+GameObject:FSC_GDIZoneLancerSquad [assets\GameObject_GDIZoneLancerSquad.xml] DisplayUpgrade + Upgrade_GDILaserRangeFinderUpgrade
+GameObject:GDICommando [assets\GameObject_GDICommando.xml] add AttributeModifierUpgrade AttributeModifier_LaserRangeFinderMech <- Upgrade_GDILaserRangeFinderUpgrade
+GameObject:GDICommando [assets\GameObject_GDICommando.xml] DisplayUpgrade + Upgrade_GDILaserRangeFinderUpgrade
+weapon created: assets/WeaponTemplate_FSC_GDIPaladinLaserEmitter_Overkill.xml from FSC_GDIPaladinLaserEmitter: [('Damage="1000"', 'Damage="1150"'), ('Radius="8"', 'Radius="10"')]
+GameObject:FSC_GDIPaladin [assets\GameObject_GDIPaladin.xml] add StatusBitsUpgrade WEAPON_UPGRADED_01 <- Overkill
+GameObject:FSC_GDIPaladin [assets\GameObject_GDIPaladin.xml] weapon FSC_GDIPaladinLaserEmitter_Overkill (ObjectStatus WEAPON_UPGRADED_01) next to FSC_GDIPaladinLaserEmitter
+GameObject:FSC_GDIPaladin [assets\GameObject_GDIPaladin.xml] DisplayUpgrade + Upgrade_GDIOverkill
+GameObject:FSC_GDISupportCrawler [assets\GameObject_GDISupportCrawler.xml] G6: StatusBitsUpgrade RIDER1 (+1 HEATFS upgrade sound) TriggeredBy Weaponized Support Crawlers -> Thermobaric Missiles
+GameObject:FSC_GDISupportCrawler [assets\GameObject_GDISupportCrawler.xml] DisplayUpgrade + Upgrade_ThermobaricMissiles
+GameObject:FSC_GDISupportCrawler_StructureAircraft [assets\GameObject_GDISupportCrawler_StructureAircraft.xml] G6: StatusBitsUpgrade RIDERLESS (+1 HEATFS upgrade sound) TriggeredBy Weaponized Support Crawlers -> Thermobaric Missiles
+GameObject:FSC_GDISupportCrawler_StructureAircraft [assets\GameObject_GDISupportCrawler_StructureAircraft.xml] DisplayUpgrade + Upgrade_ThermobaricMissiles
+GameObject:FR_AI_FSC_GDISupportCrawler_StructureAircraft [CrawlerAI.xml] G6: StatusBitsUpgrade RIDERLESS (+1 HEATFS upgrade sound) TriggeredBy Weaponized Support Crawlers -> Thermobaric Missiles
+GameObject:FR_AI_FSC_GDISupportCrawler_StructureAircraft [CrawlerAI.xml] DisplayUpgrade + Upgrade_ThermobaricMissiles
+GameObject:NODAvengerTank [assets\GameObject_NODAvengerTank.xml] add AttributeModifierUpgrade FSC_AttributeModifier_NODEPPlatingArmorEffect <- Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODAvengerTank [assets\GameObject_NODAvengerTank.xml] DisplayUpgrade + Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODBeamCannon [assets\GameObject_NODBeamCannon.xml] add AttributeModifierUpgrade FSC_AttributeModifier_NODEPPlatingArmorEffect <- Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODBeamCannon [assets\GameObject_NODBeamCannon.xml] DisplayUpgrade + Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODFlameTank [assets\GameObject_NODFlameTank.xml] add AttributeModifierUpgrade FSC_AttributeModifier_NODEPPlatingArmorEffect <- Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODFlameTank [assets\GameObject_NODFlameTank.xml] DisplayUpgrade + Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODSpecterArtillery [assets\GameObject_NODSpecterArtillery.xml] add AttributeModifierUpgrade FSC_AttributeModifier_NODEPPlatingArmorEffect <- Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODSpecterArtillery [assets\GameObject_NODSpecterArtillery.xml] DisplayUpgrade + Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODSpiderDrone [assets\GameObject_NODSpiderDrone.xml] add AttributeModifierUpgrade FSC_AttributeModifier_NODEPPlatingArmorEffect <- Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODSpiderDrone [assets\GameObject_NODSpiderDrone.xml] DisplayUpgrade + Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODVertigo [assets\GameObject_NODVertigo.xml] add AttributeModifierUpgrade FSC_AttributeModifier_NODEPPlatingArmorEffect <- Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODVertigo [assets\GameObject_NODVertigo.xml] DisplayUpgrade + Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODHarvester [assets\GameObject_NODHarvester.xml] add AttributeModifierUpgrade FSC_AttributeModifier_NODEPPlatingArmorEffect <- Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODHarvester [assets\GameObject_NODHarvester.xml] DisplayUpgrade + Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODHarvesterPVEGameMode [assets\GameObject_NODHarvesterPVEGameMode.xml] add AttributeModifierUpgrade FSC_AttributeModifier_NODEPPlatingArmorEffect <- Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODHarvesterPVEGameMode [assets\GameObject_NODHarvesterPVEGameMode.xml] DisplayUpgrade + Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODTerrorDrone [assets\GameObject_NODTerrorDrone.xml] add AttributeModifierUpgrade FSC_AttributeModifier_NODEPPlatingArmorEffect <- Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODTerrorDrone [assets\GameObject_NODTerrorDrone.xml] DisplayUpgrade + Upgrade_FSC_NODElectromagneticPlating
+GameObject:FSC_NODDefensiveCrawler [assets\GameObject_NODDefensiveCrawler.xml] add AttributeModifierUpgrade FSC_AttributeModifier_NODEPPlatingArmorEffect <- Upgrade_FSC_NODElectromagneticPlating
+GameObject:FSC_NODDefensiveCrawler [assets\GameObject_NODDefensiveCrawler.xml] DisplayUpgrade + Upgrade_FSC_NODElectromagneticPlating
+GameObject:FSC_NODDefensiveCrawler_Deployed [assets\GameObject_NODDefensiveCrawler_Deployed.xml] add AttributeModifierUpgrade FSC_AttributeModifier_NODEPPlatingArmorEffect <- Upgrade_FSC_NODElectromagneticPlating
+GameObject:FSC_NODDefensiveCrawler_Deployed [assets\GameObject_NODDefensiveCrawler_Deployed.xml] DisplayUpgrade + Upgrade_FSC_NODElectromagneticPlating
+GameObject:FR_AI_FSC_NODDefensiveCrawler_Deployed [CrawlerAI.xml] add AttributeModifierUpgrade FSC_AttributeModifier_NODEPPlatingArmorEffect <- Upgrade_FSC_NODElectromagneticPlating
+GameObject:FR_AI_FSC_NODDefensiveCrawler_Deployed [CrawlerAI.xml] DisplayUpgrade + Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODPhantom [assets\GameObject_NODPhantom.xml] add AttributeModifierUpgrade FSC_AttributeModifier_NODEPPlatingArmorEffect <- Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODPhantom [assets\GameObject_NODPhantom.xml] DisplayUpgrade + Upgrade_FSC_NODElectromagneticPlating
+GameObject:NODPhantom [assets\GameObject_NODPhantom.xml] add InvisibilityUpdate + StealthUpgrade <- Disruption Modules
+GameObject:NODPhantom [assets\GameObject_NODPhantom.xml] DisplayUpgrade + Upgrade_NODDisruptionModules
+GameObject:NODCyborgInfantrySquad [assets\GameObject_NODCyborgInfantrySquad.xml] add AttributeModifierUpgrade AttributeModifier_CyberneticAugmentation <- Upgrade_CyberneticAugmentation
+GameObject:NODCyborgInfantrySquad [assets\GameObject_NODCyborgInfantrySquad.xml] DisplayUpgrade + Upgrade_CyberneticAugmentation
+GameObject:NODCyborgInfantry [assets\GameObject_NODCyborgInfantry.xml] add AttributeModifierUpgrade AttributeModifier_CyberneticAugmentation <- Upgrade_CyberneticAugmentation
+GameObject:NODCyborgInfantry [assets\GameObject_NODCyborgInfantry.xml] DisplayUpgrade + Upgrade_CyberneticAugmentation
+GameObject:NODReaper [assets\GameObject_NODReaper.xml] add AttributeModifierUpgrade AttributeModifier_CyberneticAugmentation <- Upgrade_CyberneticAugmentation
+GameObject:NODReaper [assets\GameObject_NODReaper.xml] DisplayUpgrade + Upgrade_CyberneticAugmentation
+GameObject:NODObliterator [assets\GameObject_NODObliterator.xml] add AttributeModifierUpgrade AttributeModifier_CyberneticAugmentation <- Upgrade_CyberneticAugmentation
+GameObject:NODObliterator [assets\GameObject_NODObliterator.xml] DisplayUpgrade + Upgrade_CyberneticAugmentation
+GameObject:FSC_NODTemplarSquad [assets\GameObject_NODTemplarSquad.xml] add AttributeModifierUpgrade AttributeModifier_CyberneticAugmentation <- Upgrade_CyberneticAugmentation
+GameObject:FSC_NODTemplarSquad [assets\GameObject_NODTemplarSquad.xml] DisplayUpgrade + Upgrade_CyberneticAugmentation
+GameObject:FSC_NODTemplar [assets\GameObject_NODTemplar.xml] add AttributeModifierUpgrade AttributeModifier_CyberneticAugmentation <- Upgrade_CyberneticAugmentation
+GameObject:FSC_NODTemplar [assets\GameObject_NODTemplar.xml] DisplayUpgrade + Upgrade_CyberneticAugmentation
+GameObject:AlienBuzzers [assets\GameObject_AlienBuzzers.xml] add AttributeModifierUpgrade AttributeModifier_AdvancedArticulators <- Upgrade_AlienAdvancedArticulators
+GameObject:AlienBuzzers [assets\GameObject_AlienBuzzers.xml] DisplayUpgrade + Upgrade_AlienAdvancedArticulators
+GameObject:AlienMechapede [assets\GameObject_AlienMechapede.xml] add AttributeModifierUpgrade AttributeModifier_IonStormArmor <- Upgrade_IonStormArmor
+GameObject:AlienMechapede [assets\GameObject_AlienMechapede.xml] DisplayUpgrade + Upgrade_IonStormArmor
+GameObject:NODHarvester [assets\GameObject_NODHarvester.xml] StealthUpgrade x1: TriggeredBy Upgrade_ActivateDisruptionModule -> Upgrade_NODDisruptionModules
+GameObject:NODHarvesterPVEGameMode [assets\GameObject_NODHarvesterPVEGameMode.xml] StealthUpgrade x1: TriggeredBy Upgrade_ActivateDisruptionModule -> Upgrade_NODDisruptionModules
+GameObject:NODTerrorDrone [assets\GameObject_NODTerrorDrone.xml] StealthUpgrade x1: TriggeredBy Upgrade_ActivateDisruptionModule -> Upgrade_NODDisruptionModules
+GameObject:GDIOrca [assets\GameObject_GDIOrca.xml] remove 1 SubObjectsUpgrade triggered by Upgrade_AirSupremacyDummyUpgrade
+GameObject:GDIOrca [assets\GameObject_GDIOrca.xml] remove 1 ModelConditionUpgrade triggered by Upgrade_GDIAirSupremacy
+GameObject:GDIOrca [assets\GameObject_GDIOrca.xml] remove 1 LevelUpUpgrade triggered by Upgrade_AirSupremacyLevelup
+GameObject:GDIOrca [assets\GameObject_GDIOrca.xml] AILuaEventsList GenericGDIAirSupremacyAircraftFunctions removed (it only served Air Supremacy)
+GameObject:GDIFireHawk [assets\GameObject_GDIFireHawk.xml] remove 1 SubObjectsUpgrade triggered by Upgrade_AirSupremacyDummyUpgrade
+GameObject:GDIFireHawk [assets\GameObject_GDIFireHawk.xml] remove 1 ModelConditionUpgrade triggered by Upgrade_GDIAirSupremacy
+GameObject:GDIFireHawk [assets\GameObject_GDIFireHawk.xml] remove 1 LevelUpUpgrade triggered by Upgrade_AirSupremacyLevelup
+GameObject:GDIFireHawk [assets\GameObject_GDIFireHawk.xml] AILuaEventsList GenericGDIAirSupremacyAircraftFunctions removed (it only served Air Supremacy)
+GameObject:GDIHammerhead [assets\GameObject_GDIHammerhead.xml] remove 1 SubObjectsUpgrade triggered by Upgrade_AirSupremacyDummyUpgrade
+GameObject:GDIHammerhead [assets\GameObject_GDIHammerhead.xml] remove 1 ModelConditionUpgrade triggered by Upgrade_GDIAirSupremacy
+GameObject:GDIHammerhead [assets\GameObject_GDIHammerhead.xml] remove 1 LevelUpUpgrade triggered by Upgrade_AirSupremacyLevelup
+GameObject:GDIAirTower [assets\GameObject_GDIAirTower.xml] remove 1 SubObjectsUpgrade triggered by Upgrade_GDIAirSupremacy
+LogicCommandSet:GDIAirTowerCommandSet [assets\LogicCommandSet_GDIAirTowerCommandSet.xml] Cmd Command_PurchaseUpgradeGDIAirSupremacy removed
+button store: PlayerUpgradeButton Command_PurchaseUpgradeGDIAirSupremacy removed
+scripts: event OnAirSupremacyUpgraded, event list GenericGDIAirSupremacyAircraftFunctions, the Hammerhead handler, Lua OnGDIAircraftCreated and OnGDIAirSupremacyPurchased, the dummy grant in OnGDIHammerheadCreated removed
+GameObject:FSC_GDIZoneLancerSquad [assets\GameObject_GDIZoneLancerSquad.xml] add the Zone Trooper squad jump-jet modules 6BCF5013 31CCCE23 C2EE2FDA 7216D329 E4FE2772 747D3711 3F02602F
+GameObject:FSC_GDIZoneLancer [assets\GameObject_GDIZoneLancer.xml] add the Zone Trooper member jump-jet modules 6BCF5013 31CCCE23 3F02602F
+GameObject:FSC_GDIZoneLancer [assets\GameObject_GDIZoneLancer.xml] draw: jump-jet animation states (FSC_GUS_INFANTRYT_FLYA)
+GameObject:FSC_GDIZoneEnforcerSquad [assets\GameObject_GDIZoneEnforcerSquad.xml] add the Zone Trooper squad jump-jet modules 6BCF5013 31CCCE23 C2EE2FDA 7216D329 E4FE2772 747D3711 3F02602F
+GameObject:FSC_GDIZoneEnforcerSquad [assets\GameObject_GDIZoneEnforcerSquad.xml] CommandSet -> FSC_GDIZoneEnforcerSquadCommandSet (new: the generic set plus the jump-jet buttons)
+GameObject:FSC_GDIZoneEnforcer [assets\GameObject_GDIZoneEnforcer.xml] add the Zone Trooper member jump-jet modules 6BCF5013 31CCCE23 3F02602F
+GameObject:FSC_GDIZoneEnforcer [assets\GameObject_GDIZoneEnforcer.xml] draw: jump-jet animation states (FSC_GUS_INFANTRYS_FLYA, FSC_GUS_INFANTRYS_JMP3)
+LogicCommandSet:FSC_GDIZoneLancerSquadCommandSet [assets\LogicCommandSet_GDIZoneLancerSquadCommandSet.xml] Cmds + Command_ZoneTrooperSquadGetToJumpJetRange, Command_ZoneTrooperSquadFireJumpJets
+LogicCommandSet FSC_GDIZoneEnforcerSquadCommandSet created (FSC_GenericInfantryCallForTransportCommandSet plus Command_ZoneTrooperSquadGetToJumpJetRange, Command_ZoneTrooperSquadFireJumpJets)

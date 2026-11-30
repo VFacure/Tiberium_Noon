@@ -1,0 +1,1913 @@
+{
+ "tw_manifest": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\compile-112-075\\release-root\\data\\mod.manifest",
+ "kw_manifest": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\KW\\_Build\\candidate\\data\\static_mod.manifest",
+ "sidebar": {
+  "tw": 75,
+  "kw": 75
+ },
+ "hosted": {
+  "tw": 210,
+  "kw": 210
+ },
+ "abilities": {
+  "tw": 171,
+  "kw": 172
+ },
+ "differences": {
+  "sidebar_tw_only": [],
+  "sidebar_kw_only": [],
+  "hosted_tw_only": [],
+  "hosted_kw_only": [],
+  "abilities_tw_only": [],
+  "abilities_kw_only": [
+   "Command_AlienBlinkMastermindAOEMindControl"
+  ]
+ },
+ "open_gaps": [
+  {
+   "spell": "Command_AlienBlinkMastermindAOEMindControl",
+   "kind": "not_a_gap",
+   "reason": "On the Blink Mastermind, a Traveler-59 stock unit that no side can build in the Noon roster (subfaction-specific, owner order C-45 item 3). Not a player spell in either edition.",
+   "where": [
+    "abilities_kw_only"
+   ]
+  }
+ ],
+ "stale_exceptions": [],
+ "unlisted_differences": {
+  "sidebar_tw_only": [],
+  "sidebar_kw_only": [],
+  "hosted_tw_only": [],
+  "hosted_kw_only": [],
+  "abilities_tw_only": [],
+  "abilities_kw_only": []
+ },
+ "hosted_by": {
+  "tw": {
+   "SpecialPower_TargetedRepairVehicle": [
+    "GDIMedicalBay",
+    "GDIReclamatorHub",
+    "GDIReclamatorHubPVEGameMode",
+    "GDIWarFactory",
+    "GDIWarFactoryPVEGameMode",
+    "NODDropZone",
+    "NODDropZonePVEGameMode",
+    "NODWarmechFacility",
+    "NODWarmechFacilityPVEGameMode"
+   ],
+   "SpecialPowerCallSupportHunterKillerTeam": [
+    "GDIMedicalBay",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerCallSupportMedicSupportTeam": [
+    "GDIMedicalBay",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerCallForTransportNOD": [
+    "FSC_NODIndra",
+    "FSC_NODScorpionTank_EP1",
+    "FSC_NODTemplarSquad",
+    "NODAttackBike",
+    "NODBeamCannon",
+    "NODBlackHandSquad",
+    "NODCommando",
+    "NODCyborgCommando",
+    "NODCyborgInfantrySquad",
+    "NODDecimatorSquad",
+    "NODEmissary",
+    "NODEmissaryPVEGameMode",
+    "NODFanaticSquad",
+    "NODFlameTank",
+    "NODHarvester",
+    "NODHarvesterPVEGameMode",
+    "NODMilitantRocketSquad",
+    "NODMilitantSquad",
+    "NODObliterator",
+    "NODPhantom",
+    "NODPummelerSquad",
+    "NODRaiderTank",
+    "NODReaper",
+    "NODReckoner",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode",
+    "NODScorpionBuggy",
+    "NODSpecterArtillery",
+    "NODSpiderDrone",
+    "NODStealthTank",
+    "NODTerrorDrone",
+    "NODTiberiumTrooperSquad"
+   ],
+   "SpecialPowerMoveToPositionAndEvacuate": [
+    "AlienScourgeGunship",
+    "FSC_GDIHunterTank",
+    "FSC_NODWidow",
+    "GDIArmadillo",
+    "GDIHammerhead",
+    "GDIHarvester",
+    "GDIHarvesterPVEGameMode",
+    "GDIMRT",
+    "MutantAPC",
+    "MutantHumvee",
+    "NODReckoner"
+   ],
+   "SpecialPower_TargetedRepairVehicleAndStructure": [
+    "GDIEngineer",
+    "GDIEngineerPVEGameMode",
+    "GDIMRT",
+    "MutantHumvee",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "SpecialPowerCallForTransportMutant": [
+    "MutantFiendSquad",
+    "MutantGhostStalker",
+    "MutantHumvee",
+    "MutantMarauderSquad",
+    "MutantPitbull",
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode",
+    "MutantSkirmisherSquad",
+    "MutantViceroidSquad"
+   ],
+   "SpecialPowerReturnToProducer": [
+    "AlienStormrider",
+    "AlienWraith",
+    "FSC_GDIOrca_EP1",
+    "GDIFireHawk",
+    "GDIOrca",
+    "NODBanshee",
+    "NODVertigo"
+   ],
+   "SpecialPowerPulseScan": [
+    "GDIOrca"
+   ],
+   "SpecialPowerSensorPod_Dispatch": [
+    "GDIOrca"
+   ],
+   "SpecialPowerSensorPod_UnTargeted": [
+    "GDIOrca"
+   ],
+   "SpecialPowerSensorPod_Targeted": [
+    "GDIOrca"
+   ],
+   "SpecialPowerSensorPod_Targeted_Allies": [
+    "GDIOrca"
+   ],
+   "SpecialPower_TargetedRepairAircraft": [
+    "GDIAirTower",
+    "GDIOrcaBattleFortress",
+    "NODHangar"
+   ],
+   "SpecialPower_GrantUnpackUpgrade": [
+    "AlienExplorer",
+    "AlienExplorerPVEGameMode",
+    "AlienMCV",
+    "AlienMCVPVEGameMode",
+    "FSC_GDIRhino",
+    "FSC_GDIThunderhead",
+    "GDIArmadillo",
+    "GDIMCV",
+    "GDIMCVPVEGameMode",
+    "GDIOrcaBattleFortress",
+    "GDIRig",
+    "GDISurveyor",
+    "GDISurveyorPVEGameMode",
+    "MutantAPC",
+    "NODEmissary",
+    "NODEmissaryPVEGameMode",
+    "NODMCV",
+    "NODMCVPVEGameMode",
+    "NODPhantom",
+    "NODReckoner"
+   ],
+   "SpecialPower_DeployIonStormStart": [
+    "AlienConquerorBattleship",
+    "AlienPlanetaryAssaultCarrier"
+   ],
+   "SpecialPower_DeployIonStorm": [
+    "AlienConquerorBattleship",
+    "AlienPlanetaryAssaultCarrier"
+   ],
+   "SpecialPowerCallForTransportGDI": [
+    "FSC_GDIBulldog",
+    "FSC_GDIHunterTank",
+    "FSC_GDISheppardTank",
+    "FSC_GDIShockwave",
+    "FSC_GDIWolf",
+    "FSC_GDIZoneEnforcerSquad",
+    "FSC_GDIZoneLancerSquad",
+    "GDICommando",
+    "GDICommando_EA",
+    "GDIEngineer",
+    "GDIEngineerPVEGameMode",
+    "GDIFalcon",
+    "GDIGrenadeSoldierSquad",
+    "GDIHarvester",
+    "GDIHarvesterPVEGameMode",
+    "GDIMRT",
+    "GDIMedicSquad",
+    "GDIMissileSoldierSquad",
+    "GDIPaladinTank",
+    "GDIPredator",
+    "GDIRifleSoldierSquad",
+    "GDIRig",
+    "GDISandstorm",
+    "GDISniperSquad",
+    "GDISonicTank",
+    "GDISurveyor",
+    "GDISurveyorPVEGameMode",
+    "GDIWolverine",
+    "GDIZoneDefenderSquad",
+    "GDIZoneRaiderSquad",
+    "GDIZoneTrooperSquad"
+   ],
+   "SpecialPowerUncombineWithUnit": [
+    "AlienAnnihilatorTripod",
+    "AlienContaminator",
+    "AlienCorrupter",
+    "AlienDevourerTank",
+    "AlienEradicatorHexapod",
+    "AlienGuardianTank",
+    "AlienHarvester",
+    "AlienHarvesterPVEGameMode",
+    "AlienIrradiator",
+    "AlienMechapede",
+    "AlienPlanetaryAnnihilator",
+    "AlienReaver",
+    "AlienStingray",
+    "FSC_AlienPhantasm",
+    "FSC_AlienShardWalker"
+   ],
+   "SpecialPower_UseBlinkPack": [
+    "AlienExplorer",
+    "AlienExplorerPVEGameMode",
+    "AlienReaver",
+    "AlienShockTrooperSquad"
+   ],
+   "SpecialPower_ToggleHoverUnitWaterLocomotor": [
+    "AlienDevourerTank",
+    "AlienExplorer",
+    "AlienExplorerPVEGameMode",
+    "AlienGuardianTank",
+    "AlienHarvester",
+    "AlienHarvesterPVEGameMode",
+    "AlienReaver",
+    "AlienStingray",
+    "GDIFalcon",
+    "GDISandstorm",
+    "GDISonicTank"
+   ],
+   "SpecialPower_ToggleHoverUnitGroundLocomotor": [
+    "AlienDevourerTank",
+    "AlienExplorer",
+    "AlienExplorerPVEGameMode",
+    "AlienGuardianTank",
+    "AlienHarvester",
+    "AlienHarvesterPVEGameMode",
+    "AlienReaver",
+    "AlienStingray",
+    "GDIFalcon",
+    "GDISandstorm",
+    "GDISonicTank"
+   ],
+   "SpecialPower_AlienChargeDefensesGetInRange": [
+    "AlienShockTrooperSquad"
+   ],
+   "SpecialPower_AlienChargeDefensesDispatch": [
+    "AlienShockTrooperSquad"
+   ],
+   "SpecialPower_AlienChargeDefenses": [
+    "AlienShockTrooperSquad"
+   ],
+   "SpecialPower_AlienChargeDefensesTrigger": [
+    "AlienShockTrooperSquad"
+   ],
+   "SpecialPowerLaunchCatalystMissile": [
+    "NODPowerStore",
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPowerSeedTiberium": [
+    "NODPowerStore",
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPowerSeedTiberium_Green": [
+    "NODPowerStore",
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPowerSeedTiberium_Blue": [
+    "NODPowerStore",
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPowerTibVeinDetonation": [
+    "NODPowerStore",
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPowerTibVeinDetonation_Green": [
+    "NODPowerStore",
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPowerTibVeinDetonation_Blue": [
+    "NODPowerStore",
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPower_FSC_SpawnNODOffensiveCrawler": [
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPower_FSC_SpawnNODDefensiveCrawler": [
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPower_FSC_SpawnNODSupportCrawler": [
+    "NODTiberiumLiquidationFacility"
+   ],
+   "FSC_SpecialPowerNODDrillerPodSummonMantis": [
+    "NODTiberiumLiquidationFacility"
+   ],
+   "FSC_SpecialPowerGDIArcusLoneHarbinger": [
+    "FSC_GDIArcus"
+   ],
+   "SpecialPower_OverlordsWrathWeapon": [
+    "AlienPowerStore",
+    "AlienRiftGenerator",
+    "AlienRiftGeneratorPVEGameMode"
+   ],
+   "SpecialPower_ReturnToDock": [
+    "AlienHarvester",
+    "AlienHarvesterPVEGameMode",
+    "GDIHarvester",
+    "GDIHarvesterPVEGameMode",
+    "NODHarvester",
+    "NODHarvesterPVEGameMode"
+   ],
+   "SpecialPowerCloneObjectSelect": [
+    "NODOperationsCenter",
+    "NODPowerStore"
+   ],
+   "SpecialPowerCloneObjectSpawn": [
+    "NODOperationsCenter",
+    "NODPowerStore"
+   ],
+   "SpecialPowerDispatchRadarJammingMissile": [
+    "NODOperationsCenter",
+    "NODPowerStore"
+   ],
+   "SpecialPowerRadarJamMissile": [
+    "NODOperationsCenter",
+    "NODPowerStore"
+   ],
+   "SpecialPowerCallSpyPlane": [
+    "NODHangar",
+    "NODPowerStore"
+   ],
+   "SpecialPowerCallSupportTemplarDrop": [
+    "NODHangar",
+    "NODPowerStore"
+   ],
+   "SpecialPower_BurrowMines": [
+    "NODHangar",
+    "NODPowerStore"
+   ],
+   "SpecialPowerRedShadowStrikeTeam": [
+    "NODPowerStore",
+    "NODSecretShrine"
+   ],
+   "SpecialPower_CloakingField": [
+    "NODPowerStore",
+    "NODTechAssemblyPlant"
+   ],
+   "SpecialPowerCallSupportPhantomArmy": [
+    "NODPowerStore",
+    "NODTechAssemblyPlant"
+   ],
+   "SpecialPower_Redemption": [
+    "NODPowerStore",
+    "NODTemple"
+   ],
+   "SpecialPowerAirDispersion": [
+    "NODPowerStore",
+    "NODTemple"
+   ],
+   "SpecialPower_SummonNODLeviathan": [
+    "NODPowerStore",
+    "NODTemple"
+   ],
+   "SpecialPowerComputerCounterMeasures": [
+    "NODPowerStore",
+    "NODTemple"
+   ],
+   "SpecialPowerNuclearMissile": [
+    "NODPowerStore",
+    "NODTempleOfNOD",
+    "NODTempleOfNODPVEGameMode"
+   ],
+   "SpecialPower_GuardianTankDigIn": [
+    "NODAvengerTank",
+    "NODBeamCannon"
+   ],
+   "SpecialPower_GuardianTankDigOut": [
+    "NODAvengerTank",
+    "NODBeamCannon"
+   ],
+   "SpecialPowerRadarScan": [
+    "GDICommandPost",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerBombingRun": [
+    "GDICommandPost",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerCallSupportBloodhound": [
+    "GDIAirTower",
+    "GDIArmory",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerCallSupportGDIAirborne": [
+    "GDIAirTower",
+    "GDIPowerStore"
+   ],
+   "SpecialPower_CallSupportColossusStrike": [
+    "GDIArmory",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerGDI_SpaceCommandDropPods": [
+    "GDIPowerStore",
+    "GDISpaceCommandUplink"
+   ],
+   "SpecialPowerGDI_SpaceCommandShockwaveArtillery": [
+    "GDIPowerStore",
+    "GDISpaceCommandUplink"
+   ],
+   "SpecialPower_SummonGDIKodiak": [
+    "GDIPowerStore",
+    "GDISpaceCommandUplink"
+   ],
+   "SpecialPower_SupersonicAirAttack": [
+    "GDIAdvancedLab",
+    "GDIPowerStore"
+   ],
+   "SpecialPower_MjolnirStrike": [
+    "GDIAdvancedLab",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerIonCannonControlIonCannon": [
+    "GDIIonCannonControl",
+    "GDIIonCannonControlPVEGameMode",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerInfantryDigInTrigger": [
+    "GDIMissileSoldierSquad",
+    "GDIRifleSoldierSquad"
+   ],
+   "SpecialPowerInfantryDigIn": [
+    "GDIMissileSoldierSquad",
+    "GDIRifleSoldierSquad"
+   ],
+   "SpecialPower_AlienPhaseShield": [
+    "AlienPhaseGenerator"
+   ],
+   "SpecialPower_RecallAllAircraft": [
+    "AlienWarpBeacon",
+    "AlienWarpBeaconPVEGameMode",
+    "GDIAirSupport",
+    "GDIAirTower",
+    "NODAirSupport",
+    "NODHangar"
+   ],
+   "SpecialPower_UseEradicatorBlinkPack": [
+    "AlienConquerorBattleship",
+    "AlienEradicatorHexapod"
+   ],
+   "SpecialPower_FSC_SpawnGDIOffensiveCrawler": [
+    "GDISpaceCommandUplink"
+   ],
+   "SpecialPower_FSC_SpawnGDIDefensiveCrawler": [
+    "GDISpaceCommandUplink"
+   ],
+   "SpecialPower_FSC_SpawnGDISupportCrawler": [
+    "GDISpaceCommandUplink"
+   ],
+   "FSC_SpecialPowerGDI_SpaceCommandRaiderPods": [
+    "GDISpaceCommandUplink"
+   ],
+   "SpecialPower_AlienPhaseBarrier": [
+    "AlienAssimilator",
+    "AlienAssimilatorPVEGameMode"
+   ],
+   "SpecialPower_RepairCivBuilding": [
+    "AlienAssimilator",
+    "AlienAssimilatorPVEGameMode",
+    "GDIEngineer",
+    "GDIEngineerPVEGameMode",
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "SpecialPower_AlienLeechBeam": [
+    "AlienPlanetaryAnnihilator"
+   ],
+   "SpecialPower_ConversionBeam": [
+    "AlienAnnihilatorTripod",
+    "AlienDevourerTank",
+    "AlienGuardianTank",
+    "AlienPhotonCannon"
+   ],
+   "SpecialPower_CrystalShield": [
+    "AlienPowerStore",
+    "AlienStatisChamber"
+   ],
+   "FSC_SpecialPowerNODDrillerPodSMFaithfulLiberators": [
+    "NODTechAssemblyPlant"
+   ],
+   "FSC_SpecialPowerNODDrillerPodSummonPurifier": [
+    "NODTechAssemblyPlant"
+   ],
+   "SpecialPower_PlaceBoobyTrapDispatch": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "SpecialPower_PlaceBoobyTrapAtTechBuilding": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "SpecialPower_PlaceBoobyTrapAtBuilding": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "SpecialPower_PlaceBoobyTrapAtBridge": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "SpecialPower_PlaceBoobyTrapAtHusk": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "EMPBlastGetInRange": [
+    "NODPummelerSquad"
+   ],
+   "EMPBlastDispatch": [
+    "NODPummelerSquad"
+   ],
+   "EMPBlast": [
+    "NODPummelerSquad"
+   ],
+   "EMPBlastTrigger": [
+    "NODPummelerSquad"
+   ],
+   "SpecialPowerCaptureBuildingGetInRange": [
+    "AlienAssimilator",
+    "GDIEngineer",
+    "MutantSalvager",
+    "NODSaboteur"
+   ],
+   "SpecialPowerCaptureBuilding": [
+    "AlienAssimilator",
+    "GDIEngineer",
+    "MutantSalvager",
+    "NODSaboteur"
+   ],
+   "SpecialPowerGetToJumpJetRange": [
+    "FSC_GDIZoneEnforcerSquad",
+    "FSC_GDIZoneLancerSquad",
+    "GDIZoneDefenderSquad",
+    "GDIZoneRaiderSquad",
+    "GDIZoneTrooperSquad"
+   ],
+   "SpecialPowerJumpJetDispatch": [
+    "FSC_GDIZoneEnforcerSquad",
+    "FSC_GDIZoneLancerSquad",
+    "GDIZoneDefenderSquad",
+    "GDIZoneRaiderSquad",
+    "GDIZoneTrooperSquad"
+   ],
+   "SpecialPowerJumpJetHordeTrigger": [
+    "FSC_GDIZoneEnforcerSquad",
+    "FSC_GDIZoneLancerSquad",
+    "GDIZoneDefenderSquad",
+    "GDIZoneRaiderSquad",
+    "GDIZoneTrooperSquad"
+   ],
+   "SpecialPowerTriggerJumpJets": [
+    "FSC_GDIZoneEnforcerSquad",
+    "FSC_GDIZoneLancerSquad",
+    "GDICommando",
+    "GDICommando_EA",
+    "GDIZoneDefenderSquad",
+    "GDIZoneRaiderSquad",
+    "GDIZoneTrooperSquad"
+   ],
+   "FSC_SpecialPower_GDIArbiterEMPRing": [
+    "FSC_GDIArbiter"
+   ],
+   "SpecialPower_GlobalStealthScan": [
+    "Alien_ControlNode",
+    "GDI_ASATDefense",
+    "NODSpySatellite"
+   ],
+   "SpecialPower_GliderLiftOff": [
+    "NODShadowSquad"
+   ],
+   "SpecialPower_GliderLiftOffDispatch": [
+    "NODShadowSquad"
+   ],
+   "SpecialPower_GliderLiftOffTrigger": [
+    "NODShadowSquad"
+   ],
+   "SpecialPower_GliderLand": [
+    "NODShadowSquad"
+   ],
+   "SpecialPower_GliderLandDispatch": [
+    "NODShadowSquad"
+   ],
+   "SpecialPower_GliderLandTrigger": [
+    "NODShadowSquad"
+   ],
+   "SpecialPower_PlaceSatchelCharge_NOD": [
+    "NODShadowSquad"
+   ],
+   "ShadowSquadBeaconGetInRange": [
+    "NODShadowSquad"
+   ],
+   "SpecialPower_ShadowSquadBeaconDispatch": [
+    "NODShadowSquad"
+   ],
+   "SpecialPowerDeployBeacon": [
+    "NODCommando",
+    "NODShadowSquad"
+   ],
+   "SpecialPower_ShadowSquadBeaconTrigger": [
+    "NODShadowSquad"
+   ],
+   "FSC_GDIHammerheadEP1FullSender": [
+    "FSC_GDIHammerhead_EP1"
+   ],
+   "SpecialPower_FR_AIStartingUnpackGDI": [
+    "GDIMCV"
+   ],
+   "SpecialPower_ChargeDefensesTrigger": [
+    "NODBeamCannon",
+    "NODSpiderDrone"
+   ],
+   "SpecialPower_ReflectorAttack": [
+    "NODBeamCannon",
+    "NODSpiderDrone"
+   ],
+   "FSC_SpecialPowerNODDrillerPodSummonEiffel": [
+    "NODTemple"
+   ],
+   "FSC_SpecialPowerNODDrillerPodSummonFlameTank": [
+    "NODTemple"
+   ],
+   "FSC_SpecialPowerNODDrillerPodSummonStealthTank_EP1": [
+    "NODTemple"
+   ],
+   "SpecialPower_FR_AIStartingUnpackNOD": [
+    "NODMCV"
+   ],
+   "SpecialPowerCaptureControlPoint": [
+    "FSC_GDIZoneEnforcerSquad",
+    "FSC_GDIZoneLancerSquad",
+    "FSC_NODTemplarSquad"
+   ],
+   "SpecialPower_RazorbackLiftOffDispatch": [
+    "AlienRazorback"
+   ],
+   "SpecialPower_RazorbackLiftOffTrigger": [
+    "AlienRazorback"
+   ],
+   "SpecialPower_RazorbackAbilitiesReload": [
+    "AlienRazorback"
+   ],
+   "SpecialPower_RazorbackLandDispatch": [
+    "AlienRazorback"
+   ],
+   "SpecialPower_RazorbackLandTrigger": [
+    "AlienRazorback"
+   ],
+   "SpecialPowerAlienRepairDrones": [
+    "AlienGateway",
+    "AlienPowerStore"
+   ],
+   "SpecialPowerAlienIchorPod": [
+    "AlienGateway",
+    "AlienGatewayPVEGameMode",
+    "AlienPowerStore"
+   ],
+   "SpecialPower_SpectralScan": [
+    "AlienControlCenter",
+    "AlienPowerStore"
+   ],
+   "SpecialPower_TiberiumVibrationScan": [
+    "AlienControlCenter",
+    "AlienPowerStore"
+   ],
+   "SpecialPower_Swarm": [
+    "AlienControlCenter",
+    "AlienPowerStore"
+   ],
+   "SpecialPower_LightningSpike": [
+    "AlienControlCenter",
+    "AlienPowerStore"
+   ],
+   "SpecialPower_PhaseField": [
+    "AlienPowerStore",
+    "AlienReactor"
+   ],
+   "SpecialPower_AlienSeedTiberium": [
+    "AlienPowerStore",
+    "AlienReactor"
+   ],
+   "SpecialPower_AlienSeedGreenTiberium": [
+    "AlienPowerStore",
+    "AlienReactor"
+   ],
+   "SpecialPower_AlienSeedBlueTiberium": [
+    "AlienPowerStore",
+    "AlienReactor"
+   ],
+   "SpecialPower_WormHole": [
+    "AlienPowerStore",
+    "AlienSignalTransmitter"
+   ],
+   "SpecialPower_SummonMothership": [
+    "AlienPowerStore",
+    "AlienSignalTransmitter"
+   ],
+   "SpecialPower_TemporalWormhole": [
+    "AlienPowerStore",
+    "AlienSignalTransmitter"
+   ],
+   "SpecialPower_AlienBlinkPods": [
+    "AlienPowerStore",
+    "AlienSignalTransmitter"
+   ],
+   "SpecialPower_AlienRavagerPods": [
+    "AlienPowerStore",
+    "AlienSignalTransmitter"
+   ],
+   "SpecialPower_IonSuperstorm": [
+    "AlienPowerStore",
+    "AlienStormObelisk"
+   ],
+   "SpecialPower_RiftGeneratorWeapon": [
+    "AlienPowerStore"
+   ],
+   "SpecialPower_DeploySupportHospital": [
+    "GDIMedicSquad"
+   ],
+   "SpecialPower_CultistMindControl": [
+    "AlienCultistSquad"
+   ],
+   "SpecialPowerDummyTriggered3": [
+    "AlienCultistSquad",
+    "AlienEradicatorHexapod",
+    "AlienMastermind",
+    "AlienMastermindPVEGameMode",
+    "AlienMechapede"
+   ],
+   "SpecialPower_AlienStingrayChargeDefenses": [
+    "AlienStingray"
+   ],
+   "SpecialPowerTriggerWolverineJumpJets": [
+    "GDIWolverine"
+   ],
+   "FSC_SpecialPower_ObeliskOfRevelationChargeDefensesTrigger": [
+    "FSC_NODObeliskOfRevelation"
+   ],
+   "SpecialAbilityStratoFighter": [
+    "GDIFireHawk"
+   ],
+   "SpecialPowerCaptureVehicleGetInRange": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode"
+   ],
+   "SpecialPowerCaptureVehicle": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode"
+   ],
+   "SpecialPower_UseMastermindBlinkPack": [
+    "AlienMastermind",
+    "AlienMastermindPVEGameMode"
+   ],
+   "SpecialPowerMastermindTeleportObjectSelect": [
+    "AlienMastermind",
+    "AlienMastermindPVEGameMode"
+   ],
+   "SpecialPowerMastermindTeleportObject": [
+    "AlienMastermind",
+    "AlienMastermindPVEGameMode"
+   ],
+   "SpecialPower_ManipulateObjectPVEGameMode": [
+    "AlienMastermindPVEGameMode"
+   ],
+   "SpecialPower_CommandoEMPBlast": [
+    "NODCyborgCommando"
+   ],
+   "SpecialPower_GDICommandoJumpJet_Dispatch": [
+    "GDICommando_EA"
+   ],
+   "SpecialPower_JumpJetPlaceSatchelCharge": [
+    "GDICommando_EA"
+   ],
+   "SpecialPower_PlaceSatchelCharge": [
+    "GDICommando_EA"
+   ],
+   "SpecialPower_UseTunnelDown": [
+    "AlienCorrupter",
+    "AlienIrradiator",
+    "AlienRavagerSquad"
+   ],
+   "SpecialPower_CorrosiveFieldGreen": [
+    "AlienIrradiator"
+   ],
+   "SpecialPower_CorrosiveFieldBlue": [
+    "AlienIrradiator"
+   ],
+   "SpecialPowerCombineWithUnit": [
+    "AlienBuzzers"
+   ],
+   "SpecialPower_SpotMothershipBombardDummy": [
+    "AlienDevastatorWarship"
+   ],
+   "SpecialPower_SpotMothershipBombardDispatch": [
+    "AlienDevastatorWarship"
+   ],
+   "SpecialPower_SpotMothershipBombard": [
+    "AlienDevastatorWarship"
+   ],
+   "SpecialPower_SpotMothershipBombardPlanetaryDevastation": [
+    "AlienDevastatorWarship"
+   ],
+   "SpecialPower_SpotMothershipBombardPlanetaryDevastation_BlueIchor": [
+    "AlienDevastatorWarship"
+   ],
+   "SpecialPowerGDI_APCMinefield": [
+    "GDIMRT"
+   ],
+   "NODSignatureGenerator": [
+    "NODVenom"
+   ],
+   "TiberiumAgitationGetInRange": [
+    "AlienRavagerSquad"
+   ],
+   "SpecialPower_TiberiumAgitationDispatch": [
+    "AlienRavagerSquad"
+   ],
+   "SpecialPower_UseTiberiumAgitation": [
+    "AlienContaminator",
+    "AlienRavagerSquad"
+   ],
+   "SpecialPower_TiberiumAgitationTrigger": [
+    "AlienRavagerSquad"
+   ],
+   "SpecialPower_MechapedeManipulateObject": [
+    "AlienMechapede"
+   ],
+   "SpecialPowerGDI_EngineerMinefield": [
+    "GDIEngineer",
+    "GDIEngineerPVEGameMode"
+   ],
+   "FSC_SpecialPowerGDIDropPodSM_GDIZoneShatterer": [
+    "GDIArmory"
+   ],
+   "SpecialPower_SubterraneanMove": [
+    "NODToxinTank"
+   ],
+   "FSC_SpecialPowerGDIRainingMammoths": [
+    "GDIAdvancedLab"
+   ],
+   "FSC_SpecialPowerGDIJuggernautDelivery": [
+    "GDIAdvancedLab"
+   ],
+   "SpecialPower_SpotTargetBombardDummy": [
+    "GDIJuggernaught"
+   ],
+   "SpecialPower_SpotTargetBombardDispatch": [
+    "GDIJuggernaught"
+   ],
+   "SpecialPower_SpotTargetBombard": [
+    "GDIJuggernaught"
+   ],
+   "SpecialPower_SpotTargetBombardUpgraded": [
+    "GDIJuggernaught"
+   ],
+   "FSC_NODMontaukUltimateDefence": [
+    "FSC_NODMontauk"
+   ],
+   "FSC_SpecialPower_NODDrillerPodScorpionTankMKIV": [
+    "FSC_NODMontauk"
+   ],
+   "FSC_SpecialPower_NODDrillerPodDevilsTongue": [
+    "FSC_NODMontauk"
+   ],
+   "SpecialPower_FR_AIStartingUnpackAlien": [
+    "AlienMCV"
+   ],
+   "NodRageGenerator": [
+    "NODRedeemer"
+   ],
+   "SpecialPower_AlienEradicatorManipulateObject": [
+    "AlienEradicatorHexapod"
+   ],
+   "SpecialPower_UseTiberiumAgitation_Green": [
+    "AlienContaminator"
+   ],
+   "SpecialPower_UseTiberiumAgitation_Blue": [
+    "AlienContaminator"
+   ],
+   "EMPGrenadesGetInRange": [
+    "GDIGrenadeSoldierSquad"
+   ],
+   "SpecialPower_EMPGrenadesDispatch": [
+    "GDIGrenadeSoldierSquad"
+   ],
+   "SpecialPower_FireEMPGrenades": [
+    "GDIGrenadeSoldierSquad"
+   ],
+   "SpecialPower_EMPGrenadesTrigger": [
+    "GDIGrenadeSoldierSquad"
+   ],
+   "SpecialPowerDisruptionPod_Dispatch": [
+    "NODVertigo"
+   ],
+   "SpecialPowerDisruptionPod_UnTargeted": [
+    "NODVertigo"
+   ],
+   "SpecialPowerDisruptionPod_Targeted": [
+    "NODVertigo"
+   ],
+   "SpecialPowerDisruptionPod_Targeted_Allies": [
+    "NODVertigo"
+   ],
+   "EmpBurst": [
+    "NODScorpionBuggy"
+   ],
+   "SpecialPower_EMPMortar": [
+    "MutantPitbull"
+   ],
+   "SpecialPower_SpotBeaconBombardDummy": [
+    "NODSpecterArtillery"
+   ],
+   "SpecialPower_SpotBeaconBombardDispatch": [
+    "NODSpecterArtillery"
+   ],
+   "SpecialPower_SpotBeaconBombard": [
+    "NODSpecterArtillery"
+   ],
+   "SpecialPower_SpotBeaconBombardFirestormIgnition": [
+    "NODSpecterArtillery"
+   ],
+   "SpecialPower_ManipulateObject": [
+    "AlienMastermind"
+   ],
+   "SpecialPower_ManipulateObject_Structure": [
+    "AlienMastermind"
+   ],
+   "SpecialPower_ManipulateObject_Others": [
+    "AlienMastermind"
+   ]
+  },
+  "kw": {
+   "SpecialPower_TargetedRepairVehicle": [
+    "GDIMedicalBay",
+    "GDIReclamatorHub",
+    "GDIReclamatorHubPVEGameMode",
+    "GDIWarFactory",
+    "GDIWarFactoryPVEGameMode",
+    "NODDropZone",
+    "NODDropZonePVEGameMode",
+    "NODWarmechFacility",
+    "NODWarmechFacilityPVEGameMode"
+   ],
+   "SpecialPowerCallSupportHunterKillerTeam": [
+    "GDIMedicalBay",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerCallSupportMedicSupportTeam": [
+    "GDIMedicalBay",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerCallForTransportNOD": [
+    "FSC_NODIndra",
+    "FSC_NODScorpionTank_EP1",
+    "FSC_NODTemplarSquad",
+    "NODAttackBike",
+    "NODBeamCannon",
+    "NODBlackHandSquad",
+    "NODCommando",
+    "NODCyborgCommando",
+    "NODCyborgInfantrySquad",
+    "NODDecimatorSquad",
+    "NODEmissary",
+    "NODEmissaryPVEGameMode",
+    "NODFanaticSquad",
+    "NODFlameTank",
+    "NODHarvester",
+    "NODHarvesterPVEGameMode",
+    "NODMilitantRocketSquad",
+    "NODMilitantSquad",
+    "NODObliterator",
+    "NODPhantom",
+    "NODPummelerSquad",
+    "NODRaiderTank",
+    "NODReaper",
+    "NODReckoner",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode",
+    "NODScorpionBuggy",
+    "NODSpecterArtillery",
+    "NODSpiderDrone",
+    "NODStealthTank",
+    "NODTerrorDrone",
+    "NODTiberiumTrooperSquad"
+   ],
+   "SpecialPowerMoveToPositionAndEvacuate": [
+    "AlienScourgeGunship",
+    "FSC_GDIHunterTank",
+    "FSC_NODWidow",
+    "GDIArmadillo",
+    "GDIHammerhead",
+    "GDIHarvester",
+    "GDIHarvesterPVEGameMode",
+    "GDIMRT",
+    "MutantAPC",
+    "MutantHumvee",
+    "NODReckoner"
+   ],
+   "SpecialPower_TargetedRepairVehicleAndStructure": [
+    "GDIEngineer",
+    "GDIEngineerPVEGameMode",
+    "GDIMRT",
+    "MutantHumvee",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "SpecialPowerCallForTransportMutant": [
+    "MutantFiendSquad",
+    "MutantGhostStalker",
+    "MutantHumvee",
+    "MutantMarauderSquad",
+    "MutantPitbull",
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode",
+    "MutantSkirmisherSquad",
+    "MutantViceroidSquad"
+   ],
+   "SpecialPowerReturnToProducer": [
+    "AlienStormrider",
+    "AlienWraith",
+    "FSC_GDIOrca_EP1",
+    "GDIFireHawk",
+    "GDIOrca",
+    "NODBanshee",
+    "NODVertigo"
+   ],
+   "SpecialPowerPulseScan": [
+    "GDIOrca"
+   ],
+   "SpecialPowerSensorPod_Dispatch": [
+    "GDIOrca"
+   ],
+   "SpecialPowerSensorPod_UnTargeted": [
+    "GDIOrca"
+   ],
+   "SpecialPowerSensorPod_Targeted": [
+    "GDIOrca"
+   ],
+   "SpecialPowerSensorPod_Targeted_Allies": [
+    "GDIOrca"
+   ],
+   "SpecialPower_TargetedRepairAircraft": [
+    "GDIAirTower",
+    "GDIOrcaBattleFortress",
+    "NODHangar"
+   ],
+   "SpecialPower_GrantUnpackUpgrade": [
+    "AlienExplorer",
+    "AlienExplorerPVEGameMode",
+    "AlienMCV",
+    "AlienMCVPVEGameMode",
+    "FSC_GDIRhino",
+    "FSC_GDIThunderhead",
+    "GDIArmadillo",
+    "GDIMCV",
+    "GDIMCVPVEGameMode",
+    "GDIOrcaBattleFortress",
+    "GDIRig",
+    "GDISurveyor",
+    "GDISurveyorPVEGameMode",
+    "MutantAPC",
+    "NODEmissary",
+    "NODEmissaryPVEGameMode",
+    "NODMCV",
+    "NODMCVPVEGameMode",
+    "NODPhantom",
+    "NODReckoner"
+   ],
+   "SpecialPower_DeployIonStormStart": [
+    "AlienConquerorBattleship",
+    "AlienPlanetaryAssaultCarrier"
+   ],
+   "SpecialPower_DeployIonStorm": [
+    "AlienConquerorBattleship",
+    "AlienPlanetaryAssaultCarrier"
+   ],
+   "SpecialPowerCallForTransportGDI": [
+    "FSC_GDIBulldog",
+    "FSC_GDIHunterTank",
+    "FSC_GDISheppardTank",
+    "FSC_GDIShockwave",
+    "FSC_GDIWolf",
+    "FSC_GDIZoneEnforcerSquad",
+    "FSC_GDIZoneLancerSquad",
+    "GDICommando",
+    "GDICommando_EA",
+    "GDIEngineer",
+    "GDIEngineerPVEGameMode",
+    "GDIFalcon",
+    "GDIGrenadeSoldierSquad",
+    "GDIHarvester",
+    "GDIHarvesterPVEGameMode",
+    "GDIMRT",
+    "GDIMedicSquad",
+    "GDIMissileSoldierSquad",
+    "GDIPaladinTank",
+    "GDIPredator",
+    "GDIRifleSoldierSquad",
+    "GDIRig",
+    "GDISandstorm",
+    "GDISniperSquad",
+    "GDISonicTank",
+    "GDISurveyor",
+    "GDISurveyorPVEGameMode",
+    "GDIWolverine",
+    "GDIZoneDefenderSquad",
+    "GDIZoneRaiderSquad",
+    "GDIZoneTrooperSquad"
+   ],
+   "SpecialPowerUncombineWithUnit": [
+    "AlienAnnihilatorTripod",
+    "AlienContaminator",
+    "AlienCorrupter",
+    "AlienDevourerTank",
+    "AlienEradicatorHexapod",
+    "AlienGuardianTank",
+    "AlienHarvester",
+    "AlienHarvesterPVEGameMode",
+    "AlienIrradiator",
+    "AlienMechapede",
+    "AlienPlanetaryAnnihilator",
+    "AlienReaver",
+    "AlienStingray",
+    "FSC_AlienPhantasm",
+    "FSC_AlienShardWalker"
+   ],
+   "SpecialPower_UseBlinkPack": [
+    "AlienExplorer",
+    "AlienExplorerPVEGameMode",
+    "AlienReaver",
+    "AlienShockTrooperSquad"
+   ],
+   "SpecialPower_ToggleHoverUnitWaterLocomotor": [
+    "AlienDevourerTank",
+    "AlienExplorer",
+    "AlienExplorerPVEGameMode",
+    "AlienGuardianTank",
+    "AlienHarvester",
+    "AlienHarvesterPVEGameMode",
+    "AlienReaver",
+    "AlienStingray",
+    "GDIFalcon",
+    "GDISandstorm",
+    "GDISonicTank"
+   ],
+   "SpecialPower_ToggleHoverUnitGroundLocomotor": [
+    "AlienDevourerTank",
+    "AlienExplorer",
+    "AlienExplorerPVEGameMode",
+    "AlienGuardianTank",
+    "AlienHarvester",
+    "AlienHarvesterPVEGameMode",
+    "AlienReaver",
+    "AlienStingray",
+    "GDIFalcon",
+    "GDISandstorm",
+    "GDISonicTank"
+   ],
+   "SpecialPower_AlienChargeDefensesGetInRange": [
+    "AlienShockTrooperSquad"
+   ],
+   "SpecialPower_AlienChargeDefensesDispatch": [
+    "AlienShockTrooperSquad"
+   ],
+   "SpecialPower_AlienChargeDefenses": [
+    "AlienShockTrooperSquad"
+   ],
+   "SpecialPower_AlienChargeDefensesTrigger": [
+    "AlienShockTrooperSquad"
+   ],
+   "SpecialPowerLaunchCatalystMissile": [
+    "NODPowerStore",
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPowerSeedTiberium": [
+    "NODPowerStore",
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPowerSeedTiberium_Green": [
+    "NODPowerStore",
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPowerSeedTiberium_Blue": [
+    "NODPowerStore",
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPowerTibVeinDetonation": [
+    "NODPowerStore",
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPowerTibVeinDetonation_Green": [
+    "NODPowerStore",
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPowerTibVeinDetonation_Blue": [
+    "NODPowerStore",
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPower_FSC_SpawnNODOffensiveCrawler": [
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPower_FSC_SpawnNODDefensiveCrawler": [
+    "NODTiberiumLiquidationFacility"
+   ],
+   "SpecialPower_FSC_SpawnNODSupportCrawler": [
+    "NODTiberiumLiquidationFacility"
+   ],
+   "FSC_SpecialPowerNODDrillerPodSummonMantis": [
+    "NODTiberiumLiquidationFacility"
+   ],
+   "FSC_SpecialPowerGDIArcusLoneHarbinger": [
+    "FSC_GDIArcus"
+   ],
+   "SpecialPower_OverlordsWrathWeapon": [
+    "AlienPowerStore",
+    "AlienRiftGenerator",
+    "AlienRiftGeneratorPVEGameMode"
+   ],
+   "SpecialPower_ReturnToDock": [
+    "AlienHarvester",
+    "AlienHarvesterPVEGameMode",
+    "GDIHarvester",
+    "GDIHarvesterPVEGameMode",
+    "NODHarvester",
+    "NODHarvesterPVEGameMode"
+   ],
+   "SpecialPowerCloneObjectSelect": [
+    "NODOperationsCenter",
+    "NODPowerStore"
+   ],
+   "SpecialPowerCloneObjectSpawn": [
+    "NODOperationsCenter",
+    "NODPowerStore"
+   ],
+   "SpecialPowerDispatchRadarJammingMissile": [
+    "NODOperationsCenter",
+    "NODPowerStore"
+   ],
+   "SpecialPowerRadarJamMissile": [
+    "NODOperationsCenter",
+    "NODPowerStore"
+   ],
+   "SpecialPowerCallSpyPlane": [
+    "NODHangar",
+    "NODPowerStore"
+   ],
+   "SpecialPowerCallSupportTemplarDrop": [
+    "NODHangar",
+    "NODPowerStore"
+   ],
+   "SpecialPower_BurrowMines": [
+    "NODHangar",
+    "NODPowerStore"
+   ],
+   "SpecialPowerRedShadowStrikeTeam": [
+    "NODPowerStore",
+    "NODSecretShrine"
+   ],
+   "SpecialPower_CloakingField": [
+    "NODPowerStore",
+    "NODTechAssemblyPlant"
+   ],
+   "SpecialPowerCallSupportPhantomArmy": [
+    "NODPowerStore",
+    "NODTechAssemblyPlant"
+   ],
+   "SpecialPower_Redemption": [
+    "NODPowerStore",
+    "NODTemple"
+   ],
+   "SpecialPowerAirDispersion": [
+    "NODPowerStore",
+    "NODTemple"
+   ],
+   "SpecialPower_SummonNODLeviathan": [
+    "NODPowerStore",
+    "NODTemple"
+   ],
+   "SpecialPowerComputerCounterMeasures": [
+    "NODPowerStore",
+    "NODTemple"
+   ],
+   "SpecialPowerNuclearMissile": [
+    "NODPowerStore",
+    "NODTempleOfNOD",
+    "NODTempleOfNODPVEGameMode"
+   ],
+   "SpecialPower_GuardianTankDigIn": [
+    "NODAvengerTank",
+    "NODBeamCannon"
+   ],
+   "SpecialPower_GuardianTankDigOut": [
+    "NODAvengerTank",
+    "NODBeamCannon"
+   ],
+   "SpecialPowerRadarScan": [
+    "GDICommandPost",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerBombingRun": [
+    "GDICommandPost",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerCallSupportGDIAirborne": [
+    "GDIAirTower",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerGDI_SpaceCommandDropPods": [
+    "GDIPowerStore",
+    "GDISpaceCommandUplink"
+   ],
+   "SpecialPowerGDI_SpaceCommandShockwaveArtillery": [
+    "GDIPowerStore",
+    "GDISpaceCommandUplink"
+   ],
+   "SpecialPower_SummonGDIKodiak": [
+    "GDIPowerStore",
+    "GDISpaceCommandUplink"
+   ],
+   "SpecialPower_SupersonicAirAttack": [
+    "GDIAdvancedLab",
+    "GDIPowerStore"
+   ],
+   "SpecialPower_MjolnirStrike": [
+    "GDIAdvancedLab",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerIonCannonControlIonCannon": [
+    "GDIIonCannonControl",
+    "GDIIonCannonControlPVEGameMode",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerCallSupportBloodhound": [
+    "GDIAirTower",
+    "GDIArmory",
+    "GDIPowerStore"
+   ],
+   "SpecialPower_CallSupportColossusStrike": [
+    "GDIArmory",
+    "GDIPowerStore"
+   ],
+   "SpecialPowerInfantryDigInTrigger": [
+    "GDIMissileSoldierSquad",
+    "GDIRifleSoldierSquad"
+   ],
+   "SpecialPowerInfantryDigIn": [
+    "GDIMissileSoldierSquad",
+    "GDIRifleSoldierSquad"
+   ],
+   "SpecialPower_AlienPhaseShield": [
+    "AlienPhaseGenerator"
+   ],
+   "SpecialPower_RecallAllAircraft": [
+    "AlienWarpBeacon",
+    "AlienWarpBeaconPVEGameMode",
+    "GDIAirSupport",
+    "GDIAirTower",
+    "NODAirSupport",
+    "NODHangar"
+   ],
+   "SpecialPower_UseEradicatorBlinkPack": [
+    "AlienConquerorBattleship",
+    "AlienEradicatorHexapod"
+   ],
+   "SpecialPower_FSC_SpawnGDIOffensiveCrawler": [
+    "GDISpaceCommandUplink"
+   ],
+   "SpecialPower_FSC_SpawnGDIDefensiveCrawler": [
+    "GDISpaceCommandUplink"
+   ],
+   "SpecialPower_FSC_SpawnGDISupportCrawler": [
+    "GDISpaceCommandUplink"
+   ],
+   "FSC_SpecialPowerGDI_SpaceCommandRaiderPods": [
+    "GDISpaceCommandUplink"
+   ],
+   "SpecialPower_AlienPhaseBarrier": [
+    "AlienAssimilator",
+    "AlienAssimilatorPVEGameMode"
+   ],
+   "SpecialPower_RepairCivBuilding": [
+    "AlienAssimilator",
+    "AlienAssimilatorPVEGameMode",
+    "GDIEngineer",
+    "GDIEngineerPVEGameMode",
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "SpecialPower_AlienLeechBeam": [
+    "AlienPlanetaryAnnihilator"
+   ],
+   "SpecialPower_ConversionBeam": [
+    "AlienAnnihilatorTripod",
+    "AlienDevourerTank",
+    "AlienGuardianTank",
+    "AlienPhotonCannon"
+   ],
+   "SpecialPower_CrystalShield": [
+    "AlienPowerStore",
+    "AlienStatisChamber"
+   ],
+   "FSC_SpecialPowerNODDrillerPodSMFaithfulLiberators": [
+    "NODTechAssemblyPlant"
+   ],
+   "FSC_SpecialPowerNODDrillerPodSummonPurifier": [
+    "NODTechAssemblyPlant"
+   ],
+   "SpecialPower_PlaceBoobyTrapDispatch": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "SpecialPower_PlaceBoobyTrapAtTechBuilding": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "SpecialPower_PlaceBoobyTrapAtBuilding": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "SpecialPower_PlaceBoobyTrapAtBridge": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "SpecialPower_PlaceBoobyTrapAtHusk": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode",
+    "NODSaboteur",
+    "NODSaboteurPVEGameMode"
+   ],
+   "EMPBlastGetInRange": [
+    "NODPummelerSquad"
+   ],
+   "EMPBlastDispatch": [
+    "NODPummelerSquad"
+   ],
+   "EMPBlast": [
+    "NODPummelerSquad"
+   ],
+   "EMPBlastTrigger": [
+    "NODPummelerSquad"
+   ],
+   "SpecialPowerCaptureBuildingGetInRange": [
+    "AlienAssimilator",
+    "GDIEngineer",
+    "MutantSalvager",
+    "NODSaboteur"
+   ],
+   "SpecialPowerCaptureBuilding": [
+    "AlienAssimilator",
+    "GDIEngineer",
+    "MutantSalvager",
+    "NODSaboteur"
+   ],
+   "SpecialPowerGetToJumpJetRange": [
+    "FSC_GDIZoneEnforcerSquad",
+    "FSC_GDIZoneLancerSquad",
+    "GDIZoneDefenderSquad",
+    "GDIZoneRaiderSquad",
+    "GDIZoneTrooperSquad"
+   ],
+   "SpecialPowerJumpJetDispatch": [
+    "FSC_GDIZoneEnforcerSquad",
+    "FSC_GDIZoneLancerSquad",
+    "GDIZoneDefenderSquad",
+    "GDIZoneRaiderSquad",
+    "GDIZoneTrooperSquad"
+   ],
+   "SpecialPowerJumpJetHordeTrigger": [
+    "FSC_GDIZoneEnforcerSquad",
+    "FSC_GDIZoneLancerSquad",
+    "GDIZoneDefenderSquad",
+    "GDIZoneRaiderSquad",
+    "GDIZoneTrooperSquad"
+   ],
+   "SpecialPowerTriggerJumpJets": [
+    "FSC_GDIZoneEnforcerSquad",
+    "FSC_GDIZoneLancerSquad",
+    "GDICommando",
+    "GDICommando_EA",
+    "GDIZoneDefenderSquad",
+    "GDIZoneRaiderSquad",
+    "GDIZoneTrooperSquad"
+   ],
+   "FSC_SpecialPower_GDIArbiterEMPRing": [
+    "FSC_GDIArbiter"
+   ],
+   "SpecialPower_GlobalStealthScan": [
+    "Alien_ControlNode",
+    "GDI_ASATDefense",
+    "NODSpySatellite"
+   ],
+   "SpecialPower_GliderLiftOff": [
+    "NODShadowSquad"
+   ],
+   "SpecialPower_GliderLiftOffDispatch": [
+    "NODShadowSquad"
+   ],
+   "SpecialPower_GliderLiftOffTrigger": [
+    "NODShadowSquad"
+   ],
+   "SpecialPower_GliderLand": [
+    "NODShadowSquad"
+   ],
+   "SpecialPower_GliderLandDispatch": [
+    "NODShadowSquad"
+   ],
+   "SpecialPower_GliderLandTrigger": [
+    "NODShadowSquad"
+   ],
+   "SpecialPower_PlaceSatchelCharge_NOD": [
+    "NODShadowSquad"
+   ],
+   "ShadowSquadBeaconGetInRange": [
+    "NODShadowSquad"
+   ],
+   "SpecialPower_ShadowSquadBeaconDispatch": [
+    "NODShadowSquad"
+   ],
+   "SpecialPowerDeployBeacon": [
+    "NODCommando",
+    "NODShadowSquad"
+   ],
+   "SpecialPower_ShadowSquadBeaconTrigger": [
+    "NODShadowSquad"
+   ],
+   "FSC_GDIHammerheadEP1FullSender": [
+    "FSC_GDIHammerhead_EP1"
+   ],
+   "SpecialPower_FR_AIStartingUnpackGDI": [
+    "GDIMCV"
+   ],
+   "SpecialPower_ChargeDefensesTrigger": [
+    "NODBeamCannon",
+    "NODSpiderDrone"
+   ],
+   "SpecialPower_ReflectorAttack": [
+    "NODBeamCannon",
+    "NODSpiderDrone"
+   ],
+   "FSC_SpecialPowerNODDrillerPodSummonEiffel": [
+    "NODTemple"
+   ],
+   "FSC_SpecialPowerNODDrillerPodSummonFlameTank": [
+    "NODTemple"
+   ],
+   "FSC_SpecialPowerNODDrillerPodSummonStealthTank_EP1": [
+    "NODTemple"
+   ],
+   "SpecialPower_FR_AIStartingUnpackNOD": [
+    "NODMCV"
+   ],
+   "SpecialPowerCaptureControlPoint": [
+    "FSC_GDIZoneEnforcerSquad",
+    "FSC_GDIZoneLancerSquad",
+    "FSC_NODTemplarSquad"
+   ],
+   "SpecialPower_RazorbackLiftOffDispatch": [
+    "AlienRazorback"
+   ],
+   "SpecialPower_RazorbackLiftOffTrigger": [
+    "AlienRazorback"
+   ],
+   "SpecialPower_RazorbackAbilitiesReload": [
+    "AlienRazorback"
+   ],
+   "SpecialPower_RazorbackLandDispatch": [
+    "AlienRazorback"
+   ],
+   "SpecialPower_RazorbackLandTrigger": [
+    "AlienRazorback"
+   ],
+   "SpecialPowerAlienRepairDrones": [
+    "AlienGateway",
+    "AlienPowerStore"
+   ],
+   "SpecialPowerAlienIchorPod": [
+    "AlienGateway",
+    "AlienGatewayPVEGameMode",
+    "AlienPowerStore"
+   ],
+   "SpecialPower_SpectralScan": [
+    "AlienControlCenter",
+    "AlienPowerStore"
+   ],
+   "SpecialPower_TiberiumVibrationScan": [
+    "AlienControlCenter",
+    "AlienPowerStore"
+   ],
+   "SpecialPower_Swarm": [
+    "AlienControlCenter",
+    "AlienPowerStore"
+   ],
+   "SpecialPower_LightningSpike": [
+    "AlienControlCenter",
+    "AlienPowerStore"
+   ],
+   "SpecialPower_PhaseField": [
+    "AlienPowerStore",
+    "AlienReactor"
+   ],
+   "SpecialPower_AlienSeedTiberium": [
+    "AlienPowerStore",
+    "AlienReactor"
+   ],
+   "SpecialPower_AlienSeedGreenTiberium": [
+    "AlienPowerStore",
+    "AlienReactor"
+   ],
+   "SpecialPower_AlienSeedBlueTiberium": [
+    "AlienPowerStore",
+    "AlienReactor"
+   ],
+   "SpecialPower_WormHole": [
+    "AlienPowerStore",
+    "AlienSignalTransmitter"
+   ],
+   "SpecialPower_SummonMothership": [
+    "AlienPowerStore",
+    "AlienSignalTransmitter"
+   ],
+   "SpecialPower_TemporalWormhole": [
+    "AlienPowerStore",
+    "AlienSignalTransmitter"
+   ],
+   "SpecialPower_AlienBlinkPods": [
+    "AlienPowerStore",
+    "AlienSignalTransmitter"
+   ],
+   "SpecialPower_AlienRavagerPods": [
+    "AlienPowerStore",
+    "AlienSignalTransmitter"
+   ],
+   "SpecialPower_IonSuperstorm": [
+    "AlienPowerStore",
+    "AlienStormObelisk"
+   ],
+   "SpecialPower_RiftGeneratorWeapon": [
+    "AlienPowerStore"
+   ],
+   "SpecialPower_DeploySupportHospital": [
+    "GDIMedicSquad"
+   ],
+   "SpecialPower_CultistMindControl": [
+    "AlienCultistSquad"
+   ],
+   "SpecialPowerDummyTriggered3": [
+    "AlienCultistSquad",
+    "AlienEradicatorHexapod",
+    "AlienMastermind",
+    "AlienMastermindPVEGameMode",
+    "AlienMechapede"
+   ],
+   "SpecialPower_AlienStingrayChargeDefenses": [
+    "AlienStingray"
+   ],
+   "SpecialPowerTriggerWolverineJumpJets": [
+    "GDIWolverine"
+   ],
+   "FSC_SpecialPower_ObeliskOfRevelationChargeDefensesTrigger": [
+    "FSC_NODObeliskOfRevelation"
+   ],
+   "SpecialAbilityStratoFighter": [
+    "GDIFireHawk"
+   ],
+   "SpecialPowerCaptureVehicleGetInRange": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode"
+   ],
+   "SpecialPowerCaptureVehicle": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode"
+   ],
+   "SpecialPower_UseMastermindBlinkPack": [
+    "AlienMastermind",
+    "AlienMastermindPVEGameMode"
+   ],
+   "SpecialPowerMastermindTeleportObjectSelect": [
+    "AlienMastermind",
+    "AlienMastermindPVEGameMode"
+   ],
+   "SpecialPowerMastermindTeleportObject": [
+    "AlienMastermind",
+    "AlienMastermindPVEGameMode"
+   ],
+   "SpecialPower_ManipulateObjectPVEGameMode": [
+    "AlienMastermindPVEGameMode"
+   ],
+   "SpecialPower_CommandoEMPBlast": [
+    "NODCyborgCommando"
+   ],
+   "SpecialPower_GDICommandoJumpJet_Dispatch": [
+    "GDICommando_EA"
+   ],
+   "SpecialPower_JumpJetPlaceSatchelCharge": [
+    "GDICommando_EA"
+   ],
+   "SpecialPower_PlaceSatchelCharge": [
+    "GDICommando_EA"
+   ],
+   "SpecialPower_UseTunnelDown": [
+    "AlienCorrupter",
+    "AlienIrradiator",
+    "AlienRavagerSquad"
+   ],
+   "SpecialPower_CorrosiveFieldGreen": [
+    "AlienIrradiator"
+   ],
+   "SpecialPower_CorrosiveFieldBlue": [
+    "AlienIrradiator"
+   ],
+   "SpecialPowerCombineWithUnit": [
+    "AlienBuzzers"
+   ],
+   "SpecialPower_SpotMothershipBombardDummy": [
+    "AlienDevastatorWarship"
+   ],
+   "SpecialPower_SpotMothershipBombardDispatch": [
+    "AlienDevastatorWarship"
+   ],
+   "SpecialPower_SpotMothershipBombard": [
+    "AlienDevastatorWarship"
+   ],
+   "SpecialPower_SpotMothershipBombardPlanetaryDevastation": [
+    "AlienDevastatorWarship"
+   ],
+   "SpecialPower_SpotMothershipBombardPlanetaryDevastation_BlueIchor": [
+    "AlienDevastatorWarship"
+   ],
+   "SpecialPowerGDI_APCMinefield": [
+    "GDIMRT"
+   ],
+   "NODSignatureGenerator": [
+    "NODVenom"
+   ],
+   "TiberiumAgitationGetInRange": [
+    "AlienRavagerSquad"
+   ],
+   "SpecialPower_TiberiumAgitationDispatch": [
+    "AlienRavagerSquad"
+   ],
+   "SpecialPower_UseTiberiumAgitation": [
+    "AlienContaminator",
+    "AlienRavagerSquad"
+   ],
+   "SpecialPower_TiberiumAgitationTrigger": [
+    "AlienRavagerSquad"
+   ],
+   "SpecialPower_MechapedeManipulateObject": [
+    "AlienMechapede"
+   ],
+   "SpecialPowerGDI_EngineerMinefield": [
+    "GDIEngineer",
+    "GDIEngineerPVEGameMode"
+   ],
+   "FSC_SpecialPowerGDIDropPodSM_GDIZoneShatterer": [
+    "GDIArmory"
+   ],
+   "SpecialPower_SubterraneanMove": [
+    "NODToxinTank"
+   ],
+   "FSC_SpecialPowerGDIRainingMammoths": [
+    "GDIAdvancedLab"
+   ],
+   "FSC_SpecialPowerGDIJuggernautDelivery": [
+    "GDIAdvancedLab"
+   ],
+   "SpecialPower_SpotTargetBombardDummy": [
+    "GDIJuggernaught"
+   ],
+   "SpecialPower_SpotTargetBombardDispatch": [
+    "GDIJuggernaught"
+   ],
+   "SpecialPower_SpotTargetBombard": [
+    "GDIJuggernaught"
+   ],
+   "SpecialPower_SpotTargetBombardUpgraded": [
+    "GDIJuggernaught"
+   ],
+   "FSC_NODMontaukUltimateDefence": [
+    "FSC_NODMontauk"
+   ],
+   "FSC_SpecialPower_NODDrillerPodScorpionTankMKIV": [
+    "FSC_NODMontauk"
+   ],
+   "FSC_SpecialPower_NODDrillerPodDevilsTongue": [
+    "FSC_NODMontauk"
+   ],
+   "SpecialPower_FR_AIStartingUnpackAlien": [
+    "AlienMCV"
+   ],
+   "NodRageGenerator": [
+    "NODRedeemer"
+   ],
+   "SpecialPower_AlienEradicatorManipulateObject": [
+    "AlienEradicatorHexapod"
+   ],
+   "SpecialPower_UseTiberiumAgitation_Green": [
+    "AlienContaminator"
+   ],
+   "SpecialPower_UseTiberiumAgitation_Blue": [
+    "AlienContaminator"
+   ],
+   "EMPGrenadesGetInRange": [
+    "GDIGrenadeSoldierSquad"
+   ],
+   "SpecialPower_EMPGrenadesDispatch": [
+    "GDIGrenadeSoldierSquad"
+   ],
+   "SpecialPower_FireEMPGrenades": [
+    "GDIGrenadeSoldierSquad"
+   ],
+   "SpecialPower_EMPGrenadesTrigger": [
+    "GDIGrenadeSoldierSquad"
+   ],
+   "SpecialPowerDisruptionPod_Dispatch": [
+    "NODVertigo"
+   ],
+   "SpecialPowerDisruptionPod_UnTargeted": [
+    "NODVertigo"
+   ],
+   "SpecialPowerDisruptionPod_Targeted": [
+    "NODVertigo"
+   ],
+   "SpecialPowerDisruptionPod_Targeted_Allies": [
+    "NODVertigo"
+   ],
+   "EmpBurst": [
+    "NODScorpionBuggy"
+   ],
+   "SpecialPower_EMPMortar": [
+    "MutantPitbull"
+   ],
+   "SpecialPower_SpotBeaconBombardDummy": [
+    "NODSpecterArtillery"
+   ],
+   "SpecialPower_SpotBeaconBombardDispatch": [
+    "NODSpecterArtillery"
+   ],
+   "SpecialPower_SpotBeaconBombard": [
+    "NODSpecterArtillery"
+   ],
+   "SpecialPower_SpotBeaconBombardFirestormIgnition": [
+    "NODSpecterArtillery"
+   ],
+   "SpecialPower_ManipulateObject": [
+    "AlienMastermind"
+   ],
+   "SpecialPower_ManipulateObject_Structure": [
+    "AlienMastermind"
+   ],
+   "SpecialPower_ManipulateObject_Others": [
+    "AlienMastermind"
+   ]
+  }
+ }
+}

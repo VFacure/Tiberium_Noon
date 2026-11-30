@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="G_3_3_NOD_B_RocketMilitantLimiter_Medium"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<ScriptedFlagHeuristic
+				FlagName="NB1_Flag_ActivateRocketMilitantLimiterHeuristic" />
+			<ConstantHeuristic
+				Weight="1" />
+		</Heuristic>
+		<UnitOverride
+			UnitName="NODMilitantRocketSquad"
+			Percentage="-1%"
+			Difficulty="EASY MEDIUM HARD BRUTAL" />
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

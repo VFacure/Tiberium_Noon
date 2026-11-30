@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_NUS_AIRCRAFTL_EP_SKN" Hierarchy="FSC_NUS_AIRCRAFTL_SKL">
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_NUS_AIRCRAFTL_EP_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="NUS_AIRCRAFTL">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUS_AIRCRAFTL_EP_SKN.NUS_AIRCRAFTL</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="17" SubObjectID="FXSTROBE">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUS_AIRCRAFTL_EP_SKN.FXSTROBE</Mesh>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

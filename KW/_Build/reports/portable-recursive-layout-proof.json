@@ -1,0 +1,95 @@
+{
+  "types": [
+    {
+      "type": "InGameUIPlayerPowerCommandSlots",
+      "recursive_layout_equal": false,
+      "tw_layout_sha256": "7fe50b5e8491330b70f2da44b68cafe4da28a1822983d12a1621e7d2ea1268d2",
+      "kw_layout_sha256": "ed817bddac5930327e57b63a9709435fc43f38f8297e738515b72491c18f6e6f",
+      "tw": [
+        "struct",
+        [
+          [
+            "EntryInheritance",
+            {},
+            [
+              "struct",
+              []
+            ],
+            []
+          ],
+          [
+            "EntryList",
+            {
+              "MinLength": "0",
+              "MaxLength": "0"
+            },
+            [
+              "primitive",
+              "HotKeySlotRef"
+            ],
+            []
+          ]
+        ]
+      ],
+      "kw": [
+        "primitive",
+        "InGameUIPlayerPowerCommandSlots"
+      ]
+    },
+    {
+      "type": "MappableKey",
+      "recursive_layout_equal": true,
+      "tw_layout_sha256": "6e953917d6ede0e4ccb31981cde925da96f5dea9f1c4eb3792563535ca496705",
+      "kw_layout_sha256": "6e953917d6ede0e4ccb31981cde925da96f5dea9f1c4eb3792563535ca496705"
+    },
+    {
+      "type": "OnDemandTexture",
+      "recursive_layout_equal": true,
+      "tw_layout_sha256": "ddcd2f3ebd628ab9364b04bac6348f91281a9e9bbeadc6052b35bd0a6f8c4624",
+      "kw_layout_sha256": "ddcd2f3ebd628ab9364b04bac6348f91281a9e9bbeadc6052b35bd0a6f8c4624"
+    },
+    {
+      "type": "OnlineChatColors",
+      "recursive_layout_equal": true,
+      "tw_layout_sha256": "44de5b7c07dd702bfbeb48bae0c18e5ddf31a8a781640b9fdf14f762d46522ee",
+      "kw_layout_sha256": "44de5b7c07dd702bfbeb48bae0c18e5ddf31a8a781640b9fdf14f762d46522ee"
+    },
+    {
+      "type": "TargetingCompareList",
+      "recursive_layout_equal": true,
+      "tw_layout_sha256": "51b72565c77355bdbd84a7ad06cdf53c0796c99d2a3ff82e00964af92893c887",
+      "kw_layout_sha256": "51b72565c77355bdbd84a7ad06cdf53c0796c99d2a3ff82e00964af92893c887"
+    },
+    {
+      "type": "Texture",
+      "recursive_layout_equal": true,
+      "tw_layout_sha256": "d1730ec6ccb30c98dbd693b81329fdf18555edcee206d8c0205486f8fc870339",
+      "kw_layout_sha256": "d1730ec6ccb30c98dbd693b81329fdf18555edcee206d8c0205486f8fc870339"
+    },
+    {
+      "type": "W3DAnimation",
+      "recursive_layout_equal": true,
+      "tw_layout_sha256": "c7408c708b083db23aa5bbea39a1d0a38a2f8403a0d5150a1499ada01e95caea",
+      "kw_layout_sha256": "c7408c708b083db23aa5bbea39a1d0a38a2f8403a0d5150a1499ada01e95caea"
+    },
+    {
+      "type": "W3DCollisionBox",
+      "recursive_layout_equal": true,
+      "tw_layout_sha256": "f76581169a8c456f515eb5f2c7a03e5d3bda55d930f391080ebc27b439b2d1b6",
+      "kw_layout_sha256": "f76581169a8c456f515eb5f2c7a03e5d3bda55d930f391080ebc27b439b2d1b6"
+    },
+    {
+      "type": "W3DContainer",
+      "recursive_layout_equal": true,
+      "tw_layout_sha256": "671789413a52dbfbb6bdd0e6069d4c9cc47c28973008b8fb596bf744db8f0eb8",
+      "kw_layout_sha256": "671789413a52dbfbb6bdd0e6069d4c9cc47c28973008b8fb596bf744db8f0eb8"
+    },
+    {
+      "type": "W3DHierarchy",
+      "recursive_layout_equal": true,
+      "tw_layout_sha256": "60f530a4b566ac8e4bd70536278368d02f905d596f60308bf9da052a03d85ad8",
+      "kw_layout_sha256": "60f530a4b566ac8e4bd70536278368d02f905d596f60308bf9da052a03d85ad8"
+    }
+  ],
+  "rule": "Only matching recursive layouts can be preserved directly; actual reference closure and cdata coverage still require final validation."
+}

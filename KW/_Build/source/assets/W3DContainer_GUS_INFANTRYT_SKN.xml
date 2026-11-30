@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_GUS_INFANTRYT_SKN" Hierarchy="FSC_GUS_INFANTRYT_SKL">
+    <SubObject BoneIndex="0" SubObjectID="GUINFANTRYT_BACKPACK">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUS_INFANTRYT_SKN.GUINFANTRYT_BACKPACK</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="GUINFANTRYT_BASE">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUS_INFANTRYT_SKN.GUINFANTRYT_BASE</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_GUS_INFANTRYT_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="GUINFANTRYT">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUS_INFANTRYT_SKN.GUINFANTRYT</Mesh>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPowerSeedTiberium" TargetType="LOCATION" Flags="NO_FORBIDDEN_OBJECTS PATHABLE_ONLY NOT_CLIFF_CELL SHARED_SYNC IS_PLAYER_POWER NOT_ON_BRIDGE NOT_BENEATH_BRIDGE" ReloadTime="240s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="60" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="60" EvaEventToPlayWhenSelectingTarget="SelectLocation" RestrictionType="UNRESTRICTED" Money="-1000" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="True">
+    <ObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+    <ForbiddenObjectFilter Rule="NONE" Relationship="" Alignment="NONE" Include="STRUCTURE" Exclude="">
+      <ExcludeThing>TiberiumFona01</ExcludeThing>
+      <ExcludeThing>TiberiumFona02</ExcludeThing>
+      <ExcludeThing>TiberiumFona03</ExcludeThing>
+      <ExcludeThing>TiberiumFona05</ExcludeThing>
+      <ExcludeThing>TiberiumFona06</ExcludeThing>
+      <ExcludeThing>TiberiumFona07</ExcludeThing>
+      <ExcludeThing>TiberiumFonaBlue01</ExcludeThing>
+      <ExcludeThing>TiberiumFonaBlue02</ExcludeThing>
+      <ExcludeThing>TiberiumFonaBlue03</ExcludeThing>
+      <ExcludeThing>TiberiumFonaBlue03B</ExcludeThing>
+      <ExcludeThing>TiberiumFonaBlue04</ExcludeThing>
+      <ExcludeThing>TiberiumFonaBlue05</ExcludeThing>
+      <ExcludeThing>TiberiumFonaBlue06</ExcludeThing>
+    </ForbiddenObjectFilter>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

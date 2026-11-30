@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="GDI_IonStrike_Explosion"
+		Volume="130%"
+		VolumeShift="-20%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="HIGHEST"
+		Type="WORLD SHROUDED EVERYONE"
+		Control=""
+		MinRange="1000"
+		MaxRange="2500"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-10"
+			High="10" />
+		<Delay
+			Low="4200"
+			High="4200" />
+		<Sound
+			Weight="1000">GBIonCa_IonStrikeExplosion</Sound>
+	</AudioEvent>
+</AssetDeclaration>

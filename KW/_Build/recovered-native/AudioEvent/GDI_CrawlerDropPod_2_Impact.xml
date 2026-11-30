@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="GDI_CrawlerDropPod_2_Impact"
+		Volume="70%"
+		VolumeShift="-9.999999%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="HIGH"
+		Type="WORLD SHROUDED EVERYONE"
+		Control=""
+		MinRange="500"
+		MaxRange="1500"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<Sound
+			Weight="1000">GUCrawl_DropPod_2impacta</Sound>
+		<Sound
+			Weight="1000">GUCrawl_DropPod_2impactb</Sound>
+		<Sound
+			Weight="1000">GUCrawl_DropPod_2impactc</Sound>
+		<Sound
+			Weight="1000">GUCrawl_DropPod_2impactd</Sound>
+	</AudioEvent>
+</AssetDeclaration>

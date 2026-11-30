@@ -1,0 +1,93 @@
+{
+ "purpose": "Reviewed C-35 balance change (KW port of TW B-05 / TW 0.1.3): GDI and Nod Tiberium Silo cost, build time, health and income doubled, cap 8 -> 2; Scrin Growth Accelerator (AlienSporePod) income 80 -> 40 (80 with Overlord's Blessing). See docs/BALANCE_CHANGES.md.",
+ "fields": [
+  {
+   "asset": "GameObject:GDITiberiumSilo",
+   "path": "/Behaviors[0]/AutoDepositUpdate[0]@DepositAmount",
+   "before": "40",
+   "after": "80",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_GDITiberiumSilo.xml",
+   "state": "patched"
+  },
+  {
+   "asset": "GameObject:GDITiberiumSilo",
+   "path": "/Body[0]/ActiveBody[0]@MaxHealth",
+   "before": "3000",
+   "after": "6000",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_GDITiberiumSilo.xml",
+   "state": "patched"
+  },
+  {
+   "asset": "GameObject:GDITiberiumSilo",
+   "path": "@BuildCost",
+   "before": "500",
+   "after": "1000",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_GDITiberiumSilo.xml",
+   "state": "patched"
+  },
+  {
+   "asset": "GameObject:GDITiberiumSilo",
+   "path": "@BuildTime",
+   "before": "5",
+   "after": "10",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_GDITiberiumSilo.xml",
+   "state": "patched"
+  },
+  {
+   "asset": "GameObject:GDITiberiumSilo",
+   "path": "@MaxSimultaneousOfType",
+   "before": "8",
+   "after": "2",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_GDITiberiumSilo.xml",
+   "state": "patched"
+  },
+  {
+   "asset": "GameObject:NODTiberiumSilo",
+   "path": "/Behaviors[0]/AutoDepositUpdate[0]@DepositAmount",
+   "before": "40",
+   "after": "80",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODTiberiumSilo.xml",
+   "state": "patched"
+  },
+  {
+   "asset": "GameObject:NODTiberiumSilo",
+   "path": "/Body[0]/ActiveBody[0]@MaxHealth",
+   "before": "3000",
+   "after": "6000",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODTiberiumSilo.xml",
+   "state": "patched"
+  },
+  {
+   "asset": "GameObject:NODTiberiumSilo",
+   "path": "@BuildCost",
+   "before": "500",
+   "after": "1000",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODTiberiumSilo.xml",
+   "state": "patched"
+  },
+  {
+   "asset": "GameObject:NODTiberiumSilo",
+   "path": "@BuildTime",
+   "before": "5",
+   "after": "10",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODTiberiumSilo.xml",
+   "state": "patched"
+  },
+  {
+   "asset": "GameObject:NODTiberiumSilo",
+   "path": "@MaxSimultaneousOfType",
+   "before": "8",
+   "after": "2",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_NODTiberiumSilo.xml",
+   "state": "patched"
+  },
+  {
+   "asset": "GameObject:AlienSporePod",
+   "path": "/Behaviors[0]/AutoDepositUpdate[0]@DepositAmount",
+   "before": "80",
+   "after": "40",
+   "file": "_Build\\source\\kw-converted\\render_GameObject_AlienSporePod.xml",
+   "state": "patched"
+  }
+ ]
+}

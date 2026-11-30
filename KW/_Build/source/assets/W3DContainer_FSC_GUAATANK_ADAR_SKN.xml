@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_GUAATANK_ADAR_SKN" Hierarchy="GUAATANK_SKL">
+    <SubObject BoneIndex="1" SubObjectID="HEADLIGHTS">
+      <RenderObject>
+        <Mesh>W3DMesh:GUAATANK_SKN.HEADLIGHTS</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="2" SubObjectID="LIGHTR">
+      <RenderObject>
+        <Mesh>W3DMesh:GUAATANK_SKN.LIGHTR</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="15" SubObjectID="FXMUZZLEFLASH04">
+      <RenderObject>
+        <Mesh>W3DMesh:GUAATANK_SKN.FXMUZZLEFLASH04</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="12" SubObjectID="FXMUZZLEFLASH03">
+      <RenderObject>
+        <Mesh>W3DMesh:GUAATANK_SKN.FXMUZZLEFLASH03</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="9" SubObjectID="FXMUZZLEFLASH02">
+      <RenderObject>
+        <Mesh>W3DMesh:GUAATANK_SKN.FXMUZZLEFLASH02</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="6" SubObjectID="FXMUZZLEFLASH01">
+      <RenderObject>
+        <Mesh>W3DMesh:GUAATANK_SKN.FXMUZZLEFLASH01</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="GUAATANK_BODY">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUAATANK_ADAR_SKN.GUAATANK_BODY</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:GUAATANK_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<SpecialPowerTemplate
+		id="SpecialPower_FireOverloadBeamSelfStunWeapon"
+		TargetType="NONE"
+		Flags=""
+		ReloadTime="10s"
+		InitiateSound=""
+		InitiateAtLocationSound=""
+		ViewObjectDuration="0s"
+		ViewObjectRange="0"
+		RadiusCursorRadius="0"
+		PreventConditions=""
+		RequiredConditions=""
+		DisallowedTargetModelStates=""
+		RequiredTargetObjectStatus=""
+		DisallowedTargetObjectStatus=""
+		MaxCastRange="1000000"
+		MinCastRange="0"
+		ForbiddenObjectRange="0"
+		NameOfVoiceNameToUseAsInitiateIntendToDoVoice="D6AB46C3"
+		RestrictionType="UNRESTRICTED"
+		Money="0"
+		TimerImage=""
+		ReachableTargetsCircleDisplayRadius="0"
+		MetaGameOperation="INVALID"
+		ActiveMetaGamePhases=""
+		StrikeForceRejectStatus=""
+		WaypointModeTerminal="True"
+		StrikeForceRejectMatchAll="False">
+		<ObjectFilter
+			Rule="UNPARSED"
+			Relationship=""
+			Alignment="NONE"
+			Include=""
+			Exclude=""
+			StatusBitFlags=""
+			RejectStatusBitFlags=""
+			AcceptModelCondition=""
+			RejectModelCondition="" />
+		<ForbiddenObjectFilter
+			Rule="UNPARSED"
+			Relationship=""
+			Alignment="NONE"
+			Include=""
+			Exclude=""
+			StatusBitFlags=""
+			RejectStatusBitFlags=""
+			AcceptModelCondition=""
+			RejectModelCondition="" />
+	</SpecialPowerTemplate>
+</AssetDeclaration>

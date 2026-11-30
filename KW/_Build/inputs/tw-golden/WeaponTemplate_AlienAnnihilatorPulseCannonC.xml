@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <WeaponTemplate id="AlienAnnihilatorPulseCannonC" Name="AlienAnnihilatorPulseCannonC" AttackRange="350" MinimumAttackRange="0" RangeBonusMinHeight="0" RangeBonus="0" RangeBonusPerFoot="0" RequestAssistRange="0" AcceptableAimDelta="0d" AimDirection="0d" ScatterRadius="0" ScatterLength="0" ScatterTargetScalar="0" WeaponSpeed="999999" MinWeaponSpeed="99999" MaxWeaponSpeed="99999" IdleAfterFiringDelaySeconds="-1s" HoldAfterFiringDelaySeconds="0s" WeaponRecoil="0d" MinTargetPitch="-15d" MaxTargetPitch="15d" FireSound="ALI_AnnihilatorTripod_Weapon1FireMS" FireFX="FX_AlienDevourerFire" FireVeteranFX="FX_AlienDevourerFireHeroic" FireFlankFX="" PreAttackFX="" ClipSize="1" ContinuousFireOne="99999" ContinuousFireTwo="99999" ContinuousFireCoastSeconds="0s" AutoReloadWhenIdleSeconds="0s" ShotsPerBarrel="0" RequiredFiringObjectStatus="" ForbiddenFiringObjectStatus="" ContinueAttackRange="0" SuspendFXDelaySeconds="0s" HitPercentage="100%" HitPassengerPercentage="100%" HealthProportionalResolution="0" MaxAttackPassengers="0" RestrictedHeightRange="0" Flags="NONE" PreAttackType="PER_SHOT" ReAcquireDetailType="PRE_FIRE" AutoReloadsClip="AUTO" SingleAmmoReloadedNotFullSound="" ClipReloadedSound="" RadiusDamageAffects="ENEMIES NEUTRALS" ProjectileCollidesWith="STRUCTURES" AntiMask="ANTI_GROUND ANTI_STRUCTURE" ProjectileStreamName="" ScatterIndependently="False" DisableScatterForTargetsOnWall="False" ScaleWeaponSpeed="False" CanBeDodged="False" HoldDuringReload="False" CanFireWhileMoving="True" CanFireWhileCharging="False" FiringLoopSoundContinuesDuringReload="True" DamageDealtAtSelfPosition="False" CheckStatusFlagsInRangeChecks="True" ProjectileSelf="False" MeleeWeapon="False" ChaseWeapon="False" LeechRangeWeapon="False" HitStoredTarget="False" CapableOfFollowingWaypoints="False" ShowsAmmoPips="False" AllowAttackGarrisonedBldgs="False" PlayFXWhenStealthed="False" IgnoreLinearFirstTarget="False" ForceDisplayPercentReady="False" IsAimingWeapon="False" NoVictimNeeded="False" RotatingTurret="True" PassengerProportionalAttack="False" FinishAttackOnceStarted="True" CannotTargetCastleVictims="False" RequireFollowThru="False" ShareTimers="False" ShouldPlayUnderAttackEvaEvent="True" InstantLoadClipOnActivate="False" LockWhenUsing="False" BombardType="False" UseInnateAttributes="False" StopFiringOnCanBeInvisible="False" ContactWeapon="False">
+    <FiringDuration MinSeconds="1s" MaxSeconds="1s" />
+    <ClipReloadTime MinSeconds="0.25s" MaxSeconds="0.75s" />
+    <Nuggets>
+      <ActivateLaserNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="" Lifetime="1s" LaserId="3" HitGroundFX="" />
+      <DamageNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="" Damage="37" DamageTaperOff="-1" Radius="5" MinRadius="0" DamageArc="360d" DamageMaxHeight="-1" DamageMaxHeightAboveTerrain="-1" FlankingBonus="0" FlankedScalar="1" DelayTimeSeconds="0s" DamageType="CANNON" DeathType="LASERED" DamageFXType="ALIEN_PLASMADISK" DamageSubType="NORMAL" DrainLifeMultiplier="1" DamageSpeed="0" VictimShroudRevealer="" DamageArcInverted="False" AcceptDamageAdd="True" OnlyKillOwnerWhenTriggered="False" DrainLife="False" CylinderAOE="False">
+        <DamageScalarDetails Scalar="150%">
+          <Filter Rule="NONE" Relationship="" Alignment="NONE" Include="CIVILIAN_BUILDING" Exclude="" />
+        </DamageScalarDetails>
+        <DamageScalarDetails Scalar="50%">
+          <Filter Rule="NONE" Relationship="" Alignment="NONE" Include="INFANTRY" Exclude="" />
+        </DamageScalarDetails>
+      </DamageNugget>
+      <SuppressionNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="" Radius="15" Suppression="50" DurationSeconds="5s" />
+    </Nuggets>
+    <ScatterRadiusVsType Radius="45">
+      <Filter Rule="NONE" Relationship="" Alignment="NONE" Include="INFANTRY" Exclude="" />
+    </ScatterRadiusVsType>
+  </WeaponTemplate>
+</AssetDeclaration>

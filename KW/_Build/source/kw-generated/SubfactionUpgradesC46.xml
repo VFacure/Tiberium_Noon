@@ -1,0 +1,484 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <!-- C-46 (tools/author_c46.py): nine themed uplinks. Sides and unit lists: tools/c46_sides.py. -->
+  <UpgradeTemplate id="Upgrade_FSC_C46_GDI" Type="PLAYER" BuildCost="0" BuildTime="1s" Options="DO_NOT_TRANSFER" DisplayName="UpgradeName:FSC_C46_GDI" Description="UpgradeDesc:FSC_C46_GDI" IconImage="FSC_Portrait_GDIDefensiveCrawler" ResearchCompleteEvaEvent="UpgradeComplete" SkirmishAIHeuristic="IMPORTANT" />
+  <AttributeModifier id="FSC_AttributeModifier_C46_GDI" Category="NONE" Duration="0s" MetaDuration="0" StartFX="" EndFX="" ObjectStatusToSet="" StackingLimit="1" ReplaceInCategoryIfLongest="False" IgnoreIfAnticategoryActive="False">
+    <Modifier Type="RATE_OF_FIRE" Value="110%" />
+    <Modifier Type="HEALTH_MULT" Value="110%" />
+  </AttributeModifier>
+  <LogicCommand id="Command_FSC_C46_GDIUplink" Type="PLAYER_UPGRADE">
+    <Upgrade>Upgrade_FSC_C46_GDI</Upgrade>
+  </LogicCommand>
+  <ButtonSingleStateData id="FR_State_Command_FSC_C46_GDIUplink">
+    <State Image="FSC_Portrait_GDIDefensiveCrawler" Title="UpgradeName:FSC_C46_GDI" Description="UpgradeDesc:FSC_C46_GDI" />
+  </ButtonSingleStateData>
+  <UnitAbilityButtonTemplate id="FR_Button_Command_FSC_C46_GDIUplink" LogicCommand="Command_FSC_C46_GDIUplink">
+    <Data>
+      <PlayerUpgrade StateData="FR_State_Command_FSC_C46_GDIUplink" />
+    </Data>
+  </UnitAbilityButtonTemplate>
+  <UpgradeTemplate id="Upgrade_FSC_C46_SteelTalons" Type="PLAYER" BuildCost="0" BuildTime="1s" Options="DO_NOT_TRANSFER" DisplayName="UpgradeName:FSC_C46_SteelTalons" Description="UpgradeDesc:FSC_C46_SteelTalons" IconImage="FSC_Portrait_GDIDefensiveCrawler" ResearchCompleteEvaEvent="UpgradeComplete" SkirmishAIHeuristic="IMPORTANT" />
+  <AttributeModifier id="FSC_AttributeModifier_C46_SteelTalons" Category="NONE" Duration="0s" MetaDuration="0" StartFX="" EndFX="" ObjectStatusToSet="" StackingLimit="1" ReplaceInCategoryIfLongest="False" IgnoreIfAnticategoryActive="False">
+    <Modifier Type="RATE_OF_FIRE" Value="110%" />
+    <Modifier Type="HEALTH_MULT" Value="110%" />
+  </AttributeModifier>
+  <LogicCommand id="Command_FSC_C46_SteelTalonsUplink" Type="PLAYER_UPGRADE">
+    <Upgrade>Upgrade_FSC_C46_SteelTalons</Upgrade>
+  </LogicCommand>
+  <ButtonSingleStateData id="FR_State_Command_FSC_C46_SteelTalonsUplink">
+    <State Image="FSC_Portrait_GDIDefensiveCrawler" Title="UpgradeName:FSC_C46_SteelTalons" Description="UpgradeDesc:FSC_C46_SteelTalons" />
+  </ButtonSingleStateData>
+  <UnitAbilityButtonTemplate id="FR_Button_Command_FSC_C46_SteelTalonsUplink" LogicCommand="Command_FSC_C46_SteelTalonsUplink">
+    <Data>
+      <PlayerUpgrade StateData="FR_State_Command_FSC_C46_SteelTalonsUplink" />
+    </Data>
+  </UnitAbilityButtonTemplate>
+  <UpgradeTemplate id="Upgrade_FSC_C46_ZOCOM" Type="PLAYER" BuildCost="0" BuildTime="1s" Options="DO_NOT_TRANSFER" DisplayName="UpgradeName:FSC_C46_ZOCOM" Description="UpgradeDesc:FSC_C46_ZOCOM" IconImage="FSC_Portrait_GDIDefensiveCrawler" ResearchCompleteEvaEvent="UpgradeComplete" SkirmishAIHeuristic="IMPORTANT" />
+  <AttributeModifier id="FSC_AttributeModifier_C46_ZOCOM" Category="NONE" Duration="0s" MetaDuration="0" StartFX="" EndFX="" ObjectStatusToSet="" StackingLimit="1" ReplaceInCategoryIfLongest="False" IgnoreIfAnticategoryActive="False">
+    <Modifier Type="RATE_OF_FIRE" Value="110%" />
+    <Modifier Type="HEALTH_MULT" Value="110%" />
+  </AttributeModifier>
+  <LogicCommand id="Command_FSC_C46_ZOCOMUplink" Type="PLAYER_UPGRADE">
+    <Upgrade>Upgrade_FSC_C46_ZOCOM</Upgrade>
+  </LogicCommand>
+  <ButtonSingleStateData id="FR_State_Command_FSC_C46_ZOCOMUplink">
+    <State Image="FSC_Portrait_GDIDefensiveCrawler" Title="UpgradeName:FSC_C46_ZOCOM" Description="UpgradeDesc:FSC_C46_ZOCOM" />
+  </ButtonSingleStateData>
+  <UnitAbilityButtonTemplate id="FR_Button_Command_FSC_C46_ZOCOMUplink" LogicCommand="Command_FSC_C46_ZOCOMUplink">
+    <Data>
+      <PlayerUpgrade StateData="FR_State_Command_FSC_C46_ZOCOMUplink" />
+    </Data>
+  </UnitAbilityButtonTemplate>
+  <UpgradeTemplate id="Upgrade_FSC_C46_NOD" Type="PLAYER" BuildCost="0" BuildTime="1s" Options="DO_NOT_TRANSFER" DisplayName="UpgradeName:FSC_C46_NOD" Description="UpgradeDesc:FSC_C46_NOD" IconImage="FSC_Portrait_NODDefensiveCrawler" ResearchCompleteEvaEvent="UpgradeComplete" SkirmishAIHeuristic="IMPORTANT" />
+  <AttributeModifier id="FSC_AttributeModifier_C46_NOD" Category="NONE" Duration="0s" MetaDuration="0" StartFX="" EndFX="" ObjectStatusToSet="" StackingLimit="1" ReplaceInCategoryIfLongest="False" IgnoreIfAnticategoryActive="False">
+    <Modifier Type="RATE_OF_FIRE" Value="110%" />
+    <Modifier Type="HEALTH_MULT" Value="110%" />
+  </AttributeModifier>
+  <LogicCommand id="Command_FSC_C46_NODUplink" Type="PLAYER_UPGRADE">
+    <Upgrade>Upgrade_FSC_C46_NOD</Upgrade>
+  </LogicCommand>
+  <ButtonSingleStateData id="FR_State_Command_FSC_C46_NODUplink">
+    <State Image="FSC_Portrait_NODDefensiveCrawler" Title="UpgradeName:FSC_C46_NOD" Description="UpgradeDesc:FSC_C46_NOD" />
+  </ButtonSingleStateData>
+  <UnitAbilityButtonTemplate id="FR_Button_Command_FSC_C46_NODUplink" LogicCommand="Command_FSC_C46_NODUplink">
+    <Data>
+      <PlayerUpgrade StateData="FR_State_Command_FSC_C46_NODUplink" />
+    </Data>
+  </UnitAbilityButtonTemplate>
+  <UpgradeTemplate id="Upgrade_FSC_C46_BlackHand" Type="PLAYER" BuildCost="0" BuildTime="1s" Options="DO_NOT_TRANSFER" DisplayName="UpgradeName:FSC_C46_BlackHand" Description="UpgradeDesc:FSC_C46_BlackHand" IconImage="FSC_Portrait_NODDefensiveCrawler" ResearchCompleteEvaEvent="UpgradeComplete" SkirmishAIHeuristic="IMPORTANT" />
+  <AttributeModifier id="FSC_AttributeModifier_C46_BlackHand" Category="NONE" Duration="0s" MetaDuration="0" StartFX="" EndFX="" ObjectStatusToSet="" StackingLimit="1" ReplaceInCategoryIfLongest="False" IgnoreIfAnticategoryActive="False">
+    <Modifier Type="RATE_OF_FIRE" Value="110%" />
+    <Modifier Type="HEALTH_MULT" Value="110%" />
+  </AttributeModifier>
+  <LogicCommand id="Command_FSC_C46_BlackHandUplink" Type="PLAYER_UPGRADE">
+    <Upgrade>Upgrade_FSC_C46_BlackHand</Upgrade>
+  </LogicCommand>
+  <ButtonSingleStateData id="FR_State_Command_FSC_C46_BlackHandUplink">
+    <State Image="FSC_Portrait_NODDefensiveCrawler" Title="UpgradeName:FSC_C46_BlackHand" Description="UpgradeDesc:FSC_C46_BlackHand" />
+  </ButtonSingleStateData>
+  <UnitAbilityButtonTemplate id="FR_Button_Command_FSC_C46_BlackHandUplink" LogicCommand="Command_FSC_C46_BlackHandUplink">
+    <Data>
+      <PlayerUpgrade StateData="FR_State_Command_FSC_C46_BlackHandUplink" />
+    </Data>
+  </UnitAbilityButtonTemplate>
+  <UpgradeTemplate id="Upgrade_FSC_C46_MarkedOfKane" Type="PLAYER" BuildCost="0" BuildTime="1s" Options="DO_NOT_TRANSFER" DisplayName="UpgradeName:FSC_C46_MarkedOfKane" Description="UpgradeDesc:FSC_C46_MarkedOfKane" IconImage="FSC_Portrait_NODDefensiveCrawler" ResearchCompleteEvaEvent="UpgradeComplete" SkirmishAIHeuristic="IMPORTANT" />
+  <AttributeModifier id="FSC_AttributeModifier_C46_MarkedOfKane" Category="NONE" Duration="0s" MetaDuration="0" StartFX="" EndFX="" ObjectStatusToSet="" StackingLimit="1" ReplaceInCategoryIfLongest="False" IgnoreIfAnticategoryActive="False">
+    <Modifier Type="RATE_OF_FIRE" Value="110%" />
+    <Modifier Type="HEALTH_MULT" Value="110%" />
+  </AttributeModifier>
+  <LogicCommand id="Command_FSC_C46_MarkedOfKaneUplink" Type="PLAYER_UPGRADE">
+    <Upgrade>Upgrade_FSC_C46_MarkedOfKane</Upgrade>
+  </LogicCommand>
+  <ButtonSingleStateData id="FR_State_Command_FSC_C46_MarkedOfKaneUplink">
+    <State Image="FSC_Portrait_NODDefensiveCrawler" Title="UpgradeName:FSC_C46_MarkedOfKane" Description="UpgradeDesc:FSC_C46_MarkedOfKane" />
+  </ButtonSingleStateData>
+  <UnitAbilityButtonTemplate id="FR_Button_Command_FSC_C46_MarkedOfKaneUplink" LogicCommand="Command_FSC_C46_MarkedOfKaneUplink">
+    <Data>
+      <PlayerUpgrade StateData="FR_State_Command_FSC_C46_MarkedOfKaneUplink" />
+    </Data>
+  </UnitAbilityButtonTemplate>
+  <UpgradeTemplate id="Upgrade_FSC_C46_Alien" Type="PLAYER" BuildCost="0" BuildTime="1s" Options="DO_NOT_TRANSFER" DisplayName="UpgradeName:FSC_C46_Alien" Description="UpgradeDesc:FSC_C46_Alien" IconImage="Portrait_AlienSignalTransmitter" ResearchCompleteEvaEvent="UpgradeComplete" SkirmishAIHeuristic="IMPORTANT" />
+  <AttributeModifier id="FSC_AttributeModifier_C46_Alien" Category="NONE" Duration="0s" MetaDuration="0" StartFX="" EndFX="" ObjectStatusToSet="" StackingLimit="1" ReplaceInCategoryIfLongest="False" IgnoreIfAnticategoryActive="False">
+    <Modifier Type="RATE_OF_FIRE" Value="110%" />
+    <Modifier Type="HEALTH_MULT" Value="110%" />
+  </AttributeModifier>
+  <LogicCommand id="Command_FSC_C46_AlienUplink" Type="PLAYER_UPGRADE">
+    <Upgrade>Upgrade_FSC_C46_Alien</Upgrade>
+  </LogicCommand>
+  <ButtonSingleStateData id="FR_State_Command_FSC_C46_AlienUplink">
+    <State Image="Portrait_AlienSignalTransmitter" Title="UpgradeName:FSC_C46_Alien" Description="UpgradeDesc:FSC_C46_Alien" />
+  </ButtonSingleStateData>
+  <UnitAbilityButtonTemplate id="FR_Button_Command_FSC_C46_AlienUplink" LogicCommand="Command_FSC_C46_AlienUplink">
+    <Data>
+      <PlayerUpgrade StateData="FR_State_Command_FSC_C46_AlienUplink" />
+    </Data>
+  </UnitAbilityButtonTemplate>
+  <UpgradeTemplate id="Upgrade_FSC_C46_Reaper17" Type="PLAYER" BuildCost="0" BuildTime="1s" Options="DO_NOT_TRANSFER" DisplayName="UpgradeName:FSC_C46_Reaper17" Description="UpgradeDesc:FSC_C46_Reaper17" IconImage="Portrait_AlienSignalTransmitter" ResearchCompleteEvaEvent="UpgradeComplete" SkirmishAIHeuristic="IMPORTANT" />
+  <AttributeModifier id="FSC_AttributeModifier_C46_Reaper17" Category="NONE" Duration="0s" MetaDuration="0" StartFX="" EndFX="" ObjectStatusToSet="" StackingLimit="1" ReplaceInCategoryIfLongest="False" IgnoreIfAnticategoryActive="False">
+    <Modifier Type="RATE_OF_FIRE" Value="110%" />
+    <Modifier Type="HEALTH_MULT" Value="110%" />
+  </AttributeModifier>
+  <LogicCommand id="Command_FSC_C46_Reaper17Uplink" Type="PLAYER_UPGRADE">
+    <Upgrade>Upgrade_FSC_C46_Reaper17</Upgrade>
+  </LogicCommand>
+  <ButtonSingleStateData id="FR_State_Command_FSC_C46_Reaper17Uplink">
+    <State Image="Portrait_AlienSignalTransmitter" Title="UpgradeName:FSC_C46_Reaper17" Description="UpgradeDesc:FSC_C46_Reaper17" />
+  </ButtonSingleStateData>
+  <UnitAbilityButtonTemplate id="FR_Button_Command_FSC_C46_Reaper17Uplink" LogicCommand="Command_FSC_C46_Reaper17Uplink">
+    <Data>
+      <PlayerUpgrade StateData="FR_State_Command_FSC_C46_Reaper17Uplink" />
+    </Data>
+  </UnitAbilityButtonTemplate>
+  <UpgradeTemplate id="Upgrade_FSC_C46_Traveler59" Type="PLAYER" BuildCost="0" BuildTime="1s" Options="DO_NOT_TRANSFER" DisplayName="UpgradeName:FSC_C46_Traveler59" Description="UpgradeDesc:FSC_C46_Traveler59" IconImage="Portrait_AlienSignalTransmitter" ResearchCompleteEvaEvent="UpgradeComplete" SkirmishAIHeuristic="IMPORTANT" />
+  <AttributeModifier id="FSC_AttributeModifier_C46_Traveler59" Category="NONE" Duration="0s" MetaDuration="0" StartFX="" EndFX="" ObjectStatusToSet="" StackingLimit="1" ReplaceInCategoryIfLongest="False" IgnoreIfAnticategoryActive="False">
+    <Modifier Type="RATE_OF_FIRE" Value="110%" />
+    <Modifier Type="HEALTH_MULT" Value="110%" />
+  </AttributeModifier>
+  <LogicCommand id="Command_FSC_C46_Traveler59Uplink" Type="PLAYER_UPGRADE">
+    <Upgrade>Upgrade_FSC_C46_Traveler59</Upgrade>
+  </LogicCommand>
+  <ButtonSingleStateData id="FR_State_Command_FSC_C46_Traveler59Uplink">
+    <State Image="Portrait_AlienSignalTransmitter" Title="UpgradeName:FSC_C46_Traveler59" Description="UpgradeDesc:FSC_C46_Traveler59" />
+  </ButtonSingleStateData>
+  <UnitAbilityButtonTemplate id="FR_Button_Command_FSC_C46_Traveler59Uplink" LogicCommand="Command_FSC_C46_Traveler59Uplink">
+    <Data>
+      <PlayerUpgrade StateData="FR_State_Command_FSC_C46_Traveler59Uplink" />
+    </Data>
+  </UnitAbilityButtonTemplate>
+  <LogicCommandSet id="FSC_C46_SteelTalons_FSC_GDIDefensiveCrawler_DeployedCommandSet">
+    <Cmd>Command_ConstructGDIPredator</Cmd>
+    <Cmd>Command_ConstructGDIHarvester</Cmd>
+    <Cmd>Command_ConstructGDIMCV</Cmd>
+    <Cmd>Command_ConstructGDITitan</Cmd>
+    <Cmd>Command_ConstructGDIMRT</Cmd>
+    <Cmd>Command_ConstructGDIRifleSoldierSquad</Cmd>
+    <Cmd>Command_ConstructGDIMissileSoldierSquad</Cmd>
+    <Cmd>Command_ConstructGDIEngineer</Cmd>
+    <Cmd>Command_ConstructGDIGrenadeSoldierSquad</Cmd>
+    <Cmd>Command_ConstructGDISniperSquad</Cmd>
+    <Cmd>Command_ConstructGDICommando</Cmd>
+    <Cmd>Command_ConstructGDIZoneTrooperSquad</Cmd>
+    <Cmd>Command_ConstructGDIZoneRaiderSquad</Cmd>
+    <Cmd>Command_ConstructGDIMedicSquad</Cmd>
+    <Cmd>Command_FSC_Construct_GDIZoneEnforcerSquad</Cmd>
+    <Cmd>Command_ConstructGDIZoneDefenderSquad</Cmd>
+    <Cmd>Command_ConstructGDIFalcon</Cmd>
+    <Cmd>Command_ConstructGDIJetpackTrooper</Cmd>
+    <Cmd>Command_ConstructGDIArmadillo</Cmd>
+    <Cmd>Command_ConstructGDITiberiumSilo</Cmd>
+    <Cmd>Command_ConstructGDIWallHub</Cmd>
+    <Cmd>Command_FSC_Construct_GDIZoneLancerSquad</Cmd>
+    <Cmd>Command_ConstructGDICommando_EA</Cmd>
+    <Cmd>FSC_Command_PackUniCrawler</Cmd>
+    <Cmd>Command_FSC_GDIWeaponizedDefensiveCrawlers</Cmd>
+    <Cmd>Command_FSC_GDIOrbitalCommandUplink_Infantry</Cmd>
+    <Cmd>Command_FSC_C46_SteelTalonsUplink</Cmd>
+    <Cmd>Command_ConstructGDIDisruptor</Cmd>
+    <Cmd>Command_ConstructGDIOrcaBattleFortress</Cmd>
+  </LogicCommandSet>
+  <LogicCommandSet id="FSC_C46_ZOCOM_FSC_GDIDefensiveCrawler_DeployedCommandSet">
+    <Cmd>Command_ConstructGDIPredator</Cmd>
+    <Cmd>Command_ConstructGDIHarvester</Cmd>
+    <Cmd>Command_ConstructGDIMCV</Cmd>
+    <Cmd>Command_ConstructGDITitan</Cmd>
+    <Cmd>Command_ConstructGDIMRT</Cmd>
+    <Cmd>Command_ConstructGDIRifleSoldierSquad</Cmd>
+    <Cmd>Command_ConstructGDIMissileSoldierSquad</Cmd>
+    <Cmd>Command_ConstructGDIEngineer</Cmd>
+    <Cmd>Command_ConstructGDIGrenadeSoldierSquad</Cmd>
+    <Cmd>Command_ConstructGDISniperSquad</Cmd>
+    <Cmd>Command_ConstructGDICommando</Cmd>
+    <Cmd>Command_ConstructGDIZoneTrooperSquad</Cmd>
+    <Cmd>Command_ConstructGDIZoneRaiderSquad</Cmd>
+    <Cmd>Command_ConstructGDIMedicSquad</Cmd>
+    <Cmd>Command_FSC_Construct_GDIZoneEnforcerSquad</Cmd>
+    <Cmd>Command_ConstructGDIZoneDefenderSquad</Cmd>
+    <Cmd>Command_ConstructGDIFalcon</Cmd>
+    <Cmd>Command_ConstructGDIJetpackTrooper</Cmd>
+    <Cmd>Command_ConstructGDIArmadillo</Cmd>
+    <Cmd>Command_ConstructGDITiberiumSilo</Cmd>
+    <Cmd>Command_ConstructGDIWallHub</Cmd>
+    <Cmd>Command_FSC_Construct_GDIZoneLancerSquad</Cmd>
+    <Cmd>Command_ConstructGDICommando_EA</Cmd>
+    <Cmd>FSC_Command_PackUniCrawler</Cmd>
+    <Cmd>Command_FSC_GDIWeaponizedDefensiveCrawlers</Cmd>
+    <Cmd>Command_FSC_GDIOrbitalCommandUplink_Infantry</Cmd>
+    <Cmd>Command_FSC_C46_ZOCOMUplink</Cmd>
+    <Cmd>Command_ConstructGDIDisruptor</Cmd>
+    <Cmd>Command_ConstructGDIOrcaBattleFortress</Cmd>
+  </LogicCommandSet>
+  <LogicCommandSet id="FSC_C46_SteelTalons_FSC_GDIOffensiveCrawler_DeployedCommandSet">
+    <Cmd>Command_ConstructGDIPredator</Cmd>
+    <Cmd>Command_ConstructGDIHarvester</Cmd>
+    <Cmd>Command_ConstructGDIMCV</Cmd>
+    <Cmd>Command_ConstructGDISonicTank</Cmd>
+    <Cmd>Command_ConstructGDIRig</Cmd>
+    <Cmd>Command_ConstructGDIMammoth</Cmd>
+    <Cmd>Command_ConstructGDIJuggernaught</Cmd>
+    <Cmd>Command_ConstructGDIMRT</Cmd>
+    <Cmd>Command_ConstructGDIWolverine</Cmd>
+    <Cmd>Command_ConstructGDIFalcon</Cmd>
+    <Cmd>Command_ConstructGDISandstorm</Cmd>
+    <Cmd>Command_ConstructGDIMobileEMP</Cmd>
+    <Cmd>Command_FSC_Construct_GDIBulldog</Cmd>
+    <Cmd>Command_FSC_Construct_GDIHunterTank</Cmd>
+    <Cmd>Command_FSC_Construct_GDIMastodon</Cmd>
+    <Cmd>Command_FSC_Construct_GDISheppardTank</Cmd>
+    <Cmd>Command_FSC_Construct_GDIShockwave</Cmd>
+    <Cmd>Command_FSC_Construct_GDIWolf</Cmd>
+    <Cmd>Command_FSC_GDIWeaponizedOffensiveCrawlers</Cmd>
+    <Cmd>Command_FSC_GDIOrbitalCommandUplink_Vehicle</Cmd>
+    <Cmd>Command_FSC_C46_SteelTalonsUplink</Cmd>
+    <Cmd>FSC_Command_PackUniCrawler</Cmd>
+    <Cmd>Command_ConstructGDITiberiumSilo</Cmd>
+    <Cmd>Command_ConstructGDIWallHub</Cmd>
+  </LogicCommandSet>
+  <LogicCommandSet id="FSC_C46_ZOCOM_FSC_GDIOffensiveCrawler_DeployedCommandSet">
+    <Cmd>Command_ConstructGDIPredator</Cmd>
+    <Cmd>Command_ConstructGDIHarvester</Cmd>
+    <Cmd>Command_ConstructGDIMCV</Cmd>
+    <Cmd>Command_ConstructGDISonicTank</Cmd>
+    <Cmd>Command_ConstructGDIRig</Cmd>
+    <Cmd>Command_ConstructGDIMammoth</Cmd>
+    <Cmd>Command_ConstructGDIJuggernaught</Cmd>
+    <Cmd>Command_ConstructGDIMRT</Cmd>
+    <Cmd>Command_ConstructGDIWolverine</Cmd>
+    <Cmd>Command_ConstructGDIFalcon</Cmd>
+    <Cmd>Command_ConstructGDISandstorm</Cmd>
+    <Cmd>Command_ConstructGDIMobileEMP</Cmd>
+    <Cmd>Command_FSC_Construct_GDIBulldog</Cmd>
+    <Cmd>Command_FSC_Construct_GDIHunterTank</Cmd>
+    <Cmd>Command_FSC_Construct_GDIMastodon</Cmd>
+    <Cmd>Command_FSC_Construct_GDISheppardTank</Cmd>
+    <Cmd>Command_FSC_Construct_GDIShockwave</Cmd>
+    <Cmd>Command_FSC_Construct_GDIWolf</Cmd>
+    <Cmd>Command_FSC_GDIWeaponizedOffensiveCrawlers</Cmd>
+    <Cmd>Command_FSC_GDIOrbitalCommandUplink_Vehicle</Cmd>
+    <Cmd>Command_FSC_C46_ZOCOMUplink</Cmd>
+    <Cmd>FSC_Command_PackUniCrawler</Cmd>
+    <Cmd>Command_ConstructGDITiberiumSilo</Cmd>
+    <Cmd>Command_ConstructGDIWallHub</Cmd>
+  </LogicCommandSet>
+  <LogicCommandSet id="FSC_C46_SteelTalons_FSC_GDISupportCrawler_StructureAircraftCommandSet">
+    <Cmd>Command_ConstructGDIOrca</Cmd>
+    <Cmd>Command_ConstructGDIHammerhead</Cmd>
+    <Cmd>Command_ConstructGDIFireHawk</Cmd>
+    <Cmd>Command_FSC_Construct_GDIArcus</Cmd>
+    <Cmd>Command_FSC_Construct_GDIHammerhead_EP1</Cmd>
+    <Cmd>Command_FSC_Construct_GDIHurricane</Cmd>
+    <Cmd>Command_FSC_Construct_GDIOrca_EP1</Cmd>
+    <Cmd>Command_FSC_Construct_GDIPaladin</Cmd>
+    <Cmd>Command_ConstructGDIPredator</Cmd>
+    <Cmd>Command_ConstructGDIMCV</Cmd>
+    <Cmd>Command_FSC_SupportCrawlerOrder_GDIHarvester</Cmd>
+    <Cmd>Command_ConstructGDIFalcon</Cmd>
+    <Cmd>Command_FSC_SupportCrawlerOrder_GDIMRT</Cmd>
+    <Cmd>FSC_Command_PackUniCrawler</Cmd>
+    <Cmd>Command_FSC_GDIWeaponizedSupportCrawlers</Cmd>
+    <Cmd>Command_FSC_GDIOrbitalCommandUplink_Aircraft</Cmd>
+    <Cmd>Command_FSC_C46_SteelTalonsUplink</Cmd>
+    <Cmd>Command_ConstructGDITiberiumSilo</Cmd>
+    <Cmd>Command_ConstructGDIAirSupport</Cmd>
+    <Cmd>Command_ConstructGDIWallHub</Cmd>
+  </LogicCommandSet>
+  <LogicCommandSet id="FSC_C46_ZOCOM_FSC_GDISupportCrawler_StructureAircraftCommandSet">
+    <Cmd>Command_ConstructGDIOrca</Cmd>
+    <Cmd>Command_ConstructGDIHammerhead</Cmd>
+    <Cmd>Command_ConstructGDIFireHawk</Cmd>
+    <Cmd>Command_FSC_Construct_GDIArcus</Cmd>
+    <Cmd>Command_FSC_Construct_GDIHammerhead_EP1</Cmd>
+    <Cmd>Command_FSC_Construct_GDIHurricane</Cmd>
+    <Cmd>Command_FSC_Construct_GDIOrca_EP1</Cmd>
+    <Cmd>Command_FSC_Construct_GDIPaladin</Cmd>
+    <Cmd>Command_ConstructGDIPredator</Cmd>
+    <Cmd>Command_ConstructGDIMCV</Cmd>
+    <Cmd>Command_FSC_SupportCrawlerOrder_GDIHarvester</Cmd>
+    <Cmd>Command_ConstructGDIFalcon</Cmd>
+    <Cmd>Command_FSC_SupportCrawlerOrder_GDIMRT</Cmd>
+    <Cmd>FSC_Command_PackUniCrawler</Cmd>
+    <Cmd>Command_FSC_GDIWeaponizedSupportCrawlers</Cmd>
+    <Cmd>Command_FSC_GDIOrbitalCommandUplink_Aircraft</Cmd>
+    <Cmd>Command_FSC_C46_ZOCOMUplink</Cmd>
+    <Cmd>Command_ConstructGDITiberiumSilo</Cmd>
+    <Cmd>Command_ConstructGDIAirSupport</Cmd>
+    <Cmd>Command_ConstructGDIWallHub</Cmd>
+  </LogicCommandSet>
+  <LogicCommandSet id="FSC_C46_BlackHand_FSC_NODDefensiveCrawler_DeployedCommandSet">
+    <Cmd>Command_ConstructNODAttackBike</Cmd>
+    <Cmd>Command_ConstructNODScorpionBuggy</Cmd>
+    <Cmd>Command_ConstructNODRaiderTank</Cmd>
+    <Cmd>Command_ConstructNODHarvester</Cmd>
+    <Cmd>Command_ConstructNODMCV</Cmd>
+    <Cmd>Command_ConstructNODMilitantSquad</Cmd>
+    <Cmd>Command_ConstructNODMilitantRocketSquad</Cmd>
+    <Cmd>Command_ConstructNODSaboteur</Cmd>
+    <Cmd>Command_ConstructNODFanaticSquad</Cmd>
+    <Cmd>Command_ConstructNODBlackHandSquad</Cmd>
+    <Cmd>Command_ConstructNODShadowSquad</Cmd>
+    <Cmd>Command_ConstructNODCommando</Cmd>
+    <Cmd>Command_FSC_Construct_NODTemplarSquad</Cmd>
+    <Cmd>Command_ConstructNODDecimatorSquad</Cmd>
+    <Cmd>Command_FSC_Regular_NODIndra</Cmd>
+    <Cmd>Command_FSC_Regular_NODUnderminer</Cmd>
+    <Cmd>Command_ConstructNODTerrorDrone</Cmd>
+    <Cmd>Command_ConstructNODAvengerTank</Cmd>
+    <Cmd>Command_ConstructNODToxinTank</Cmd>
+    <Cmd>Command_NOD_BuildTiberiumSilo</Cmd>
+    <Cmd>Command_NOD_BuildWallHub</Cmd>
+    <Cmd>Command_ConstructNODObliterator</Cmd>
+    <Cmd>FSC_Command_PackUniCrawler</Cmd>
+    <Cmd>Command_FSC_NODWeaponizedDefensiveCrawlers</Cmd>
+    <Cmd>Command_FSC_NODSubterraneanOperationsUplink_Infantry</Cmd>
+    <Cmd>Command_FSC_C46_BlackHandUplink</Cmd>
+    <Cmd>Command_ConstructNODSpiderDrone</Cmd>
+    <Cmd>Command_C43_ConstructFSC_NODMantis</Cmd>
+  </LogicCommandSet>
+  <LogicCommandSet id="FSC_C46_MarkedOfKane_FSC_NODDefensiveCrawler_DeployedCommandSet">
+    <Cmd>Command_ConstructNODAttackBike</Cmd>
+    <Cmd>Command_ConstructNODScorpionBuggy</Cmd>
+    <Cmd>Command_ConstructNODRaiderTank</Cmd>
+    <Cmd>Command_ConstructNODHarvester</Cmd>
+    <Cmd>Command_ConstructNODMCV</Cmd>
+    <Cmd>Command_ConstructNODMilitantSquad</Cmd>
+    <Cmd>Command_ConstructNODMilitantRocketSquad</Cmd>
+    <Cmd>Command_ConstructNODSaboteur</Cmd>
+    <Cmd>Command_ConstructNODFanaticSquad</Cmd>
+    <Cmd>Command_ConstructNODBlackHandSquad</Cmd>
+    <Cmd>Command_ConstructNODShadowSquad</Cmd>
+    <Cmd>Command_ConstructNODCommando</Cmd>
+    <Cmd>Command_FSC_Construct_NODTemplarSquad</Cmd>
+    <Cmd>Command_ConstructNODDecimatorSquad</Cmd>
+    <Cmd>Command_FSC_Regular_NODIndra</Cmd>
+    <Cmd>Command_FSC_Regular_NODUnderminer</Cmd>
+    <Cmd>Command_ConstructNODTerrorDrone</Cmd>
+    <Cmd>Command_ConstructNODAvengerTank</Cmd>
+    <Cmd>Command_ConstructNODToxinTank</Cmd>
+    <Cmd>Command_NOD_BuildTiberiumSilo</Cmd>
+    <Cmd>Command_NOD_BuildWallHub</Cmd>
+    <Cmd>Command_ConstructNODObliterator</Cmd>
+    <Cmd>FSC_Command_PackUniCrawler</Cmd>
+    <Cmd>Command_FSC_NODWeaponizedDefensiveCrawlers</Cmd>
+    <Cmd>Command_FSC_NODSubterraneanOperationsUplink_Infantry</Cmd>
+    <Cmd>Command_FSC_C46_MarkedOfKaneUplink</Cmd>
+    <Cmd>Command_ConstructNODSpiderDrone</Cmd>
+    <Cmd>Command_C43_ConstructFSC_NODMantis</Cmd>
+  </LogicCommandSet>
+  <LogicCommandSet id="FSC_C46_BlackHand_FSC_NODOffensiveCrawler_DeployedCommandSet">
+    <Cmd>Command_ConstructNODAttackBike</Cmd>
+    <Cmd>Command_ConstructNODScorpionBuggy</Cmd>
+    <Cmd>Command_ConstructNODRaiderTank</Cmd>
+    <Cmd>Command_ConstructNODHarvester</Cmd>
+    <Cmd>Command_ConstructNODMCV</Cmd>
+    <Cmd>Command_ConstructNODFlameTank</Cmd>
+    <Cmd>Command_ConstructNODReckoner</Cmd>
+    <Cmd>Command_ConstructNODBeamCannon</Cmd>
+    <Cmd>Command_ConstructNODStealthTank</Cmd>
+    <Cmd>Command_ConstructNODSpecterArtillery</Cmd>
+    <Cmd>Command_ConstructNODAvatar</Cmd>
+    <Cmd>Command_ConstructNODPhantom</Cmd>
+    <Cmd>Command_FSC_Construct_NODCenturion</Cmd>
+    <Cmd>Command_FSC_Construct_NODFlameTank_EP1</Cmd>
+    <Cmd>Command_FSC_Construct_NODMontauk</Cmd>
+    <Cmd>Command_FSC_Construct_NODScorpionTank_EP1</Cmd>
+    <Cmd>Command_FSC_Construct_NODStealthTank_EP1</Cmd>
+    <Cmd>Command_FSC_Regular_NODWidow</Cmd>
+    <Cmd>Command_FSC_NODWeaponizedOffensiveCrawlers</Cmd>
+    <Cmd>Command_FSC_NODSubterraneanOperationsUplink_Vehicle</Cmd>
+    <Cmd>Command_FSC_C46_BlackHandUplink</Cmd>
+    <Cmd>FSC_Command_PackUniCrawler</Cmd>
+    <Cmd>Command_NOD_BuildTiberiumSilo</Cmd>
+    <Cmd>Command_NOD_BuildWallHub</Cmd>
+  </LogicCommandSet>
+  <LogicCommandSet id="FSC_C46_MarkedOfKane_FSC_NODOffensiveCrawler_DeployedCommandSet">
+    <Cmd>Command_ConstructNODAttackBike</Cmd>
+    <Cmd>Command_ConstructNODScorpionBuggy</Cmd>
+    <Cmd>Command_ConstructNODRaiderTank</Cmd>
+    <Cmd>Command_ConstructNODHarvester</Cmd>
+    <Cmd>Command_ConstructNODMCV</Cmd>
+    <Cmd>Command_ConstructNODFlameTank</Cmd>
+    <Cmd>Command_ConstructNODReckoner</Cmd>
+    <Cmd>Command_ConstructNODBeamCannon</Cmd>
+    <Cmd>Command_ConstructNODStealthTank</Cmd>
+    <Cmd>Command_ConstructNODSpecterArtillery</Cmd>
+    <Cmd>Command_ConstructNODAvatar</Cmd>
+    <Cmd>Command_ConstructNODPhantom</Cmd>
+    <Cmd>Command_FSC_Construct_NODCenturion</Cmd>
+    <Cmd>Command_FSC_Construct_NODFlameTank_EP1</Cmd>
+    <Cmd>Command_FSC_Construct_NODMontauk</Cmd>
+    <Cmd>Command_FSC_Construct_NODScorpionTank_EP1</Cmd>
+    <Cmd>Command_FSC_Construct_NODStealthTank_EP1</Cmd>
+    <Cmd>Command_FSC_Regular_NODWidow</Cmd>
+    <Cmd>Command_FSC_NODWeaponizedOffensiveCrawlers</Cmd>
+    <Cmd>Command_FSC_NODSubterraneanOperationsUplink_Vehicle</Cmd>
+    <Cmd>Command_FSC_C46_MarkedOfKaneUplink</Cmd>
+    <Cmd>FSC_Command_PackUniCrawler</Cmd>
+    <Cmd>Command_NOD_BuildTiberiumSilo</Cmd>
+    <Cmd>Command_NOD_BuildWallHub</Cmd>
+  </LogicCommandSet>
+  <LogicCommandSet id="FSC_C46_BlackHand_FSC_NODSupportCrawler_StructureAircraftCommandSet">
+    <Cmd>Command_ConstructNODVenom</Cmd>
+    <Cmd>Command_ConstructNODVertigo</Cmd>
+    <Cmd>Command_ConstructNODBanshee</Cmd>
+    <Cmd>Command_FSC_Construct_NODBasilisk</Cmd>
+    <Cmd>Command_FSC_Construct_NODCobra</Cmd>
+    <Cmd>Command_FSC_Construct_NODHarpy</Cmd>
+    <Cmd>Command_FSC_Construct_NODSalamander</Cmd>
+    <Cmd>Command_FSC_Construct_NODSiren</Cmd>
+    <Cmd>Command_FSC_Construct_NODViper</Cmd>
+    <Cmd>Command_ConstructNODAttackBike</Cmd>
+    <Cmd>Command_ConstructNODScorpionBuggy</Cmd>
+    <Cmd>Command_ConstructNODRaiderTank</Cmd>
+    <Cmd>Command_ConstructNODHarvester</Cmd>
+    <Cmd>Command_ConstructNODMCV</Cmd>
+    <Cmd>FSC_Command_PackUniCrawler</Cmd>
+    <Cmd>Command_FSC_NODWeaponizedSupportCrawlers</Cmd>
+    <Cmd>Command_FSC_NODSubterraneanOperationsUplink_Aircraft</Cmd>
+    <Cmd>Command_FSC_C46_BlackHandUplink</Cmd>
+    <Cmd>Command_NOD_BuildTiberiumSilo</Cmd>
+    <Cmd>Command_ConstructNODAirSupport</Cmd>
+    <Cmd>Command_NOD_BuildWallHub</Cmd>
+  </LogicCommandSet>
+  <LogicCommandSet id="FSC_C46_MarkedOfKane_FSC_NODSupportCrawler_StructureAircraftCommandSet">
+    <Cmd>Command_ConstructNODVenom</Cmd>
+    <Cmd>Command_ConstructNODVertigo</Cmd>
+    <Cmd>Command_ConstructNODBanshee</Cmd>
+    <Cmd>Command_FSC_Construct_NODBasilisk</Cmd>
+    <Cmd>Command_FSC_Construct_NODCobra</Cmd>
+    <Cmd>Command_FSC_Construct_NODHarpy</Cmd>
+    <Cmd>Command_FSC_Construct_NODSalamander</Cmd>
+    <Cmd>Command_FSC_Construct_NODSiren</Cmd>
+    <Cmd>Command_FSC_Construct_NODViper</Cmd>
+    <Cmd>Command_ConstructNODAttackBike</Cmd>
+    <Cmd>Command_ConstructNODScorpionBuggy</Cmd>
+    <Cmd>Command_ConstructNODRaiderTank</Cmd>
+    <Cmd>Command_ConstructNODHarvester</Cmd>
+    <Cmd>Command_ConstructNODMCV</Cmd>
+    <Cmd>FSC_Command_PackUniCrawler</Cmd>
+    <Cmd>Command_FSC_NODWeaponizedSupportCrawlers</Cmd>
+    <Cmd>Command_FSC_NODSubterraneanOperationsUplink_Aircraft</Cmd>
+    <Cmd>Command_FSC_C46_MarkedOfKaneUplink</Cmd>
+    <Cmd>Command_NOD_BuildTiberiumSilo</Cmd>
+    <Cmd>Command_ConstructNODAirSupport</Cmd>
+    <Cmd>Command_NOD_BuildWallHub</Cmd>
+  </LogicCommandSet>
+  <LogicCommandSet id="FSC_C46_Reaper17_AlienSignalTransmitterCommandSet">
+    <Cmd>Command_PurchaseUpgradePlanetaryDevastation</Cmd>
+    <Cmd>Command_PurchaseUpgradeAdvancedProduction</Cmd>
+    <Cmd>Command_PurchaseUpgradeOverlordsBlessing</Cmd>
+    <Cmd>Command_FSC_C46_Reaper17Uplink</Cmd>
+    <Cmd>Command_AlienRavagerPods</Cmd>
+    <Cmd>Command_TogglePower</Cmd>
+    <Cmd>Command_SelfRepair</Cmd>
+    <Cmd>Command_Sell</Cmd>
+  </LogicCommandSet>
+  <LogicCommandSet id="FSC_C46_Traveler59_AlienSignalTransmitterCommandSet">
+    <Cmd>Command_PurchaseUpgradePlanetaryDevastation</Cmd>
+    <Cmd>Command_PurchaseUpgradeAdvancedProduction</Cmd>
+    <Cmd>Command_PurchaseUpgradeOverlordsBlessing</Cmd>
+    <Cmd>Command_FSC_C46_Traveler59Uplink</Cmd>
+    <Cmd>Command_AlienRavagerPods</Cmd>
+    <Cmd>Command_TogglePower</Cmd>
+    <Cmd>Command_SelfRepair</Cmd>
+    <Cmd>Command_Sell</Cmd>
+  </LogicCommandSet>
+</AssetDeclaration>

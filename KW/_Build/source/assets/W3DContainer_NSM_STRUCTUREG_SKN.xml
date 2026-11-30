@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_NSM_STRUCTUREG_SKN" Hierarchy="FSC_NSM_STRUCTUREG_SKL">
+    <SubObject BoneIndex="10" SubObjectID="OBBOX02">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_NSM_STRUCTUREG_SKN.OBBOX02</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="9" SubObjectID="OBBOX01">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_NSM_STRUCTUREG_SKN.OBBOX01</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="8" SubObjectID="NSM_STRUCTUREG">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NSM_STRUCTUREG_SKN.NSM_STRUCTUREG</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="6" SubObjectID="NSM_STRUCTUREG_UPG">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NSM_STRUCTUREG_SKN.NSM_STRUCTUREG_UPG</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="3" SubObjectID="NSM_STRUCTUREG_BASE">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NSM_STRUCTUREG_SKN.NSM_STRUCTUREG_BASE</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="1" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_NSM_STRUCTUREG_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

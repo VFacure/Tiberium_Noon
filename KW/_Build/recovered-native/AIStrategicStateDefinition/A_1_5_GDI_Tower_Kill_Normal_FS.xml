@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="A_1_5_GDI_Tower_Kill_Normal_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<ScriptedFlagHeuristic
+				FlagName="G_A_AITowerSiege" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="ClosestPhaseGeneratorHeuristic"
+			WeightMultiplier="1"
+			TargetType="Structure" />
+		<Tactic
+			Tactic="SimpleAttack"
+			TargetType="Structure"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="8"
+				MaxUnits="12"
+				IncludeKindOf="CAN_ATTACK"
+				ExcludeKindOf="AIRCRAFT"
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

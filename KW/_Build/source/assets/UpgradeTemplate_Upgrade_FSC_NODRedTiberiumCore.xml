@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <UpgradeTemplate id="Upgrade_FSC_NODRedTiberiumCore" Type="PLAYER" BuildTime="45s" BuildCost="1500" Options="DO_NOT_TRANSFER" ResearchCompleteEvaEvent="UpgradeComplete" IconImage="Button_Upgrade_TibCoreMissiles" DisplayName="UpgradeName:Upgrade_FSC_NODRedTiberiumCore" Description="UpgradeDesc:FSC_FSC_NODRedTiberiumCore">
+    <GameDependency>
+      <NeededUpgrade>Upgrade_NODTechCenterTibCoreMissiles</NeededUpgrade>
+      <NeededUpgrade>Upgrade_NODChemicalPlantBlueTibCore</NeededUpgrade>
+    </GameDependency>
+  </UpgradeTemplate>
+</AssetDeclaration>

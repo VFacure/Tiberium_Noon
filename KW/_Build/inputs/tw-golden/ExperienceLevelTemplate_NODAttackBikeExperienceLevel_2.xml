@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <ExperienceLevelTemplate id="NODAttackBikeExperienceLevel_2" Rank="2" RequiredExperience="1800" ExperienceAward="780" ExperienceAwardOwnGuysDie="0" Prerequisite="" LevelUpOCL="" ModelConditionState="SPECIAL_CHEERING" LevelUpTintPreColorTime="0s" LevelUpTintPostColorTime="0s" LevelUpTintSustainColorTime="0s" LevelUpTintFrequency="0" LevelUpTintAmplitude="0" InformUpdateModule="False" SinglePlayerOnly="False" MultiPlayerOnly="False" ShowLevelUpTint="False">
+    <LevelUpTintColor r="1" g="1" b="1" a="0" />
+    <Upgrade>Upgrade_Veterancy_VETERAN</Upgrade>
+    <LevelUpFxList FxList="FX_NODLevelUp_01" />
+    <Target>NODAttackBike</Target>
+    <AttributeModifier>Unit_Veteran</AttributeModifier>
+    <Decal Texture="decal_N_Level1" Texture2="decal_Nod_S_CO" Style="MERGE_DECAL" OpacityMin="79.99999%" OpacityMax="100%" OpacityThrobTime="1000" RotationsPerMinute="0" MaxRadius="200" MinRadius="75" MaxSelectedUnits="40" SpiralAcceleration="0" OnlyVisibleToOwningPlayer="False">
+      <Color R="0" G="0" B="0" A="0" />
+    </Decal>
+  </ExperienceLevelTemplate>
+</AssetDeclaration>

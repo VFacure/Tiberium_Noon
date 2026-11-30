@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="FSC_SpecialPowerGDIRainingMammoths" TargetType="LOCATION" Flags="NO_FORBIDDEN_OBJECTS NOT_CLIFF_CELL SHARED_SYNC IS_PLAYER_POWER" ReloadTime="380s" InitiateSound="" InitiateAtLocationSound="AudioEvent:FSC_GDI_MammothTank_EP1_VoiceMoveAttack" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="150" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="150" EvaEventToPlayWhenSelectingTarget="SelectSpecialPowerTarget" RestrictionType="UNRESTRICTED" Money="-6500" TimerImage="" ReachableTargetsCircleDisplayRadius="0" MetaGameOperation="INVALID" ActiveMetaGamePhases="" StrikeForceRejectStatus="" WaypointModeTerminal="True" StrikeForceRejectMatchAll="False">
+    <ObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+    <ForbiddenObjectFilter Rule="ANY" Relationship="" Alignment="NONE" Include="STRUCTURE" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+    <GameDependency>
+      <RequiredObject>GDIAdvancedLab</RequiredObject>
+    </GameDependency>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

@@ -1,0 +1,476 @@
+{
+ "build": "compile-112-068",
+ "checks": [
+  {
+   "check": "068 stream = 067 minus the four Air Supremacy assets, plus the three new assets appended, order kept",
+   "passed": true,
+   "detail": "(26292, 26293)"
+  },
+  {
+   "check": "exactly the changed and overridden objects differ among the common assets",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "AlienBuzzers: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "AlienMechapede: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "FR_AI_FSC_GDISupportCrawler_StructureAircraft: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "FR_AI_FSC_NODDefensiveCrawler_Deployed: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "FSC_GDIPaladin: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "FSC_GDISupportCrawler: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "FSC_GDISupportCrawler_StructureAircraft: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "FSC_GDIZoneEnforcer: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "FSC_GDIZoneEnforcerSquad: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "FSC_GDIZoneLancer: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "FSC_GDIZoneLancerSquad: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "FSC_NODDefensiveCrawler: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "FSC_NODDefensiveCrawler_Deployed: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "FSC_NODTemplar: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "FSC_NODTemplarSquad: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "GDIAirTower: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "GDICommando: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "GDIFireHawk: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "GDIHammerhead: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "GDIOrca: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "GDIZoneDefender: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "GDIZoneDefenderSquad: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "GDIZoneTrooper: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "GDIZoneTrooperSquad: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "NODAvengerTank: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "NODBeamCannon: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "NODCyborgInfantry: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "NODCyborgInfantrySquad: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "NODFlameTank: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "NODHarvester: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "NODHarvesterPVEGameMode: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "NODObliterator: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "NODPhantom: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "NODReaper: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "NODSpecterArtillery: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "NODSpiderDrone: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "NODTerrorDrone: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "NODVertigo: decompile-and-diff shows exactly the B-08 change (and the voice/sound lists are unchanged)",
+   "passed": true,
+   "detail": "{'unexpected': [], 'missing': []}"
+  },
+  {
+   "check": "Airfield command set: only the Air Supremacy button is gone",
+   "passed": true,
+   "detail": "(['Command_PurchaseUpgradeGDIAirSupremacy', 'Command_PurchaseUpgradeStratofighterBooster', 'Command_StanceDrillDown', 'Command_ConstructGDIOrca', 'Command_ConstructGDIHammerhead', 'Command_ConstructGDIFireHawk', 'Command_GDIRecallAllAircraft', 'Command_RepairAircraft', 'Command_TogglePower', 'Command_SelfRepair', 'Command_Sell', 'Command_SetDefaultBuilding', 'Command_SetRallyPoint_GDIAircraft', 'Command_FSC_Construct_GDIArcus', 'Command_FSC_Construct_GDIHammerhead_EP1', 'Command_FSC_Construct_GDIHurricane', 'Command_FSC_Construct_GDIOrca_EP1', 'Command_FSC_Construct_GDIPaladin'], ['Command_PurchaseUpgradeStratofighterBooster', 'Command_StanceDrillDown', 'Command_ConstructGDIOrca', 'Command_ConstructGDIHammerhead', 'Command_ConstructGDIFireHawk', 'Command_GDIRecallAllAircraft', 'Command_RepairAircraft', 'Command_TogglePower', 'Command_SelfRepair', 'Command_Sell', 'Command_SetDefaultBuilding', 'Command_SetRallyPoint_GDIAircraft', 'Command_FSC_Construct_GDIArcus', 'Command_FSC_Construct_GDIHammerhead_EP1', 'Command_FSC_Construct_GDIHurricane', 'Command_FSC_Construct_GDIOrca_EP1', 'Command_FSC_Construct_GDIPaladin'])"
+  },
+  {
+   "check": "Zone Lancer command set: the two Zone Trooper jump-jet buttons added, nothing else",
+   "passed": true,
+   "detail": "(['Command_GDICallForTransportInfantry', 'Command_Stop', 'Command_AttackMove'], ['Command_GDICallForTransportInfantry', 'Command_ZoneTrooperSquadGetToJumpJetRange', 'Command_ZoneTrooperSquadFireJumpJets', 'Command_Stop', 'Command_AttackMove'])"
+  },
+  {
+   "check": "Zone Enforcer command set = the generic infantry set plus the two jump-jet buttons",
+   "passed": true,
+   "detail": "(['Command_GDICallForTransportInfantry', 'Command_Stop', 'Command_AttackMove'], ['Command_GDICallForTransportInfantry', 'Command_ZoneTrooperSquadGetToJumpJetRange', 'Command_ZoneTrooperSquadFireJumpJets', 'Command_Stop', 'Command_AttackMove'])"
+  },
+  {
+   "check": "button store: only the Air Supremacy button removed",
+   "passed": true,
+   "detail": "['-\\t\\t\\t</PlayerUpgradeButton>', '-\\t\\t\\t<PlayerUpgradeButton', '-\\t\\t\\t\\tId=\"Command_PurchaseUpgradeGDIAirSupremacy\">', '-\\t\\t\\t\\t<State', '-\\t\\t\\t\\t\\tImage=\"Button_Upgrade_GDIAirSupremacy\"', '-\\t\\t\\t\\t\\tTitle=\"Name:GDIAirSupremacy\"', '-\\t\\t\\t\\t\\tDescription=\"Desc:GDIAirSupremacy\" />']"
+  },
+  {
+   "check": "GDIZoneTrooperRailgunAccelerated: a copy of GDIZoneTrooperRailgun with only [('MinSeconds=\"1.8s\"', 'MinSeconds=\"1.5s\"'), ('MaxSeconds=\"2.2s\"', 'MaxSeconds=\"1.8s\"')]",
+   "passed": true,
+   "detail": "['-MinSeconds=\"1.8s\"', '-MaxSeconds=\"2.2s\"', '+MinSeconds=\"1.5s\"', '+MaxSeconds=\"1.8s\"']"
+  },
+  {
+   "check": "FSC_GDIPaladinLaserEmitter_Overkill: a copy of FSC_GDIPaladinLaserEmitter with only [('Damage=\"1000\"', 'Damage=\"1150\"'), ('Radius=\"8\"', 'Radius=\"10\"')]",
+   "passed": true,
+   "detail": "['-Damage=\"1000\"', '+Damage=\"1150\"', '-Radius=\"8\"', '+Radius=\"10\"']"
+  },
+  {
+   "check": "mod.str: keys removed are exactly the six Air Supremacy keys",
+   "passed": true,
+   "detail": "['Desc:GDIAirSupremacy', 'Name:GDIAirSupremacy', 'UpgradeDesc:GDIAirSupremacy', 'UpgradeName:GDIAirSupremacy', 'UpgradePrereq:GDIAirSupremacy', 'UpgradeType:GDIAirSupremacy']"
+  },
+  {
+   "check": "mod.str: keys added are exactly the descriptions the mod did not carry yet",
+   "passed": true,
+   "detail": "['Desc:AlienBuzzers', 'Desc:GDILaserRangeFinder']"
+  },
+  {
+   "check": "mod.str: the changed keys are exactly the edited ones",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "mod.str: every edited key is exactly its edit applied to the 067 (or stock) text",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "mod.str: no Air Supremacy text left",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/scripts/scripts.lua: only Air Supremacy lines removed, nothing added",
+   "passed": true,
+   "detail": "['-\\tObjectGrantUpgrade(self, \"Upgrade_AirSupremacyDummyUpgrade\")', '-end', '-', '-function OnGDIAircraftCreated(self)', '-\\tObjectGrantUpgrade(self, \"Upgrade_AirSupremacyDummyUpgrade\")', '-end', '-', '-function OnGDIAirSupremacyPurchased(self)', '-\\tObjectGrantUpgrade(self, \"Upgrade_AirSupremacyLevelup\")']"
+  },
+  {
+   "check": "data/scripts/scriptevents.xml: only Air Supremacy lines removed, nothing added",
+   "passed": true,
+   "detail": "['-    <ModelConditionEvent Name=\"OnAirSupremacyUpgraded\">', '-      <Conditions>+USER_2 +USER_5</Conditions>', '-    </ModelConditionEvent>', '-  <EventList Name=\"GenericGDIAirSupremacyAircraftFunctions\" Inherit=\"BaseScriptFunctions\">', '-    <EventHandler EventName=\"OnCreated\" ScriptFunctionName=\"OnGDIAircraftCreated\" DebugSingleStep=\"false\" />', '-    <EventHandler EventName=\"OnAirSupremacyUpgraded\" ScriptFunctionName=\"OnGDIAirSupremacyPurchased\" DebugSingleStep=\"false\" />', '-  </EventList>', '-    <EventHandler EventName=\"OnAirSupremacyUpgraded\" ScriptFunctionName=\"OnGDIAirSupremacyPurchased\" DebugSingleStep=\"false\" />']"
+  },
+  {
+   "check": "grep: no AirSupremacy in the decompiled 068 stream (all GameObjects, upgrades, commands, command sets, button store)",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "grep: no AirSupremacy in _Build/source",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "archive: only data/mod.*, data/mod_l.* and the two scripts changed; every other entry byte-identical",
+   "passed": true,
+   "detail": "['data/mod.bin', 'data/mod.imp', 'data/mod.manifest', 'data/mod.relo', 'data/mod.str', 'data/mod.version', 'data/mod_l.bin', 'data/mod_l.imp', 'data/mod_l.manifest', 'data/mod_l.relo', 'data/mod_l.version', 'data/scripts/scriptevents.xml', 'data/scripts/scripts.lua']"
+  }
+ ],
+ "passed": true,
+ "failed": [],
+ "object_diffs": {
+  "AlienBuzzers": [
+   "('display+', 'Upgrade_AlienAdvancedArticulators')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_AlienAdvancedArticulators',), 'AttributeModifier_AdvancedArticulators')"
+  ],
+  "AlienMechapede": [
+   "('display+', 'Upgrade_IonStormArmor')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_IonStormArmor',), 'AttributeModifier_IonStormArmor')"
+  ],
+  "FR_AI_FSC_GDISupportCrawler_StructureAircraft": [
+   "('display+', 'Upgrade_ThermobaricMissiles')",
+   "('retrigger', 'AudioLoopUpgrade', 'Upgrade_FSC_GDIWeaponizedSupportCrawlers', 'Upgrade_ThermobaricMissiles')",
+   "('retrigger', 'StatusBitsUpgrade', 'Upgrade_FSC_GDIWeaponizedSupportCrawlers', 'Upgrade_ThermobaricMissiles')"
+  ],
+  "FR_AI_FSC_NODDefensiveCrawler_Deployed": [
+   "('display+', 'Upgrade_FSC_NODElectromagneticPlating')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_FSC_NODElectromagneticPlating',), 'FSC_AttributeModifier_NODEPPlatingArmorEffect')"
+  ],
+  "FSC_GDIPaladin": [
+   "('display+', 'Upgrade_GDIOverkill')",
+   "('module+', 'StatusBitsUpgrade', ('Upgrade_GDIOverkill',), 'WEAPON_UPGRADED_01')",
+   "('weapon+', ('FSC_GDIPaladinLaserEmitter_Overkill', 'WEAPON_UPGRADED_01'))"
+  ],
+  "FSC_GDISupportCrawler": [
+   "('display+', 'Upgrade_ThermobaricMissiles')",
+   "('retrigger', 'AudioLoopUpgrade', 'Upgrade_FSC_GDIWeaponizedSupportCrawlers', 'Upgrade_ThermobaricMissiles')",
+   "('retrigger', 'StatusBitsUpgrade', 'Upgrade_FSC_GDIWeaponizedSupportCrawlers', 'Upgrade_ThermobaricMissiles')"
+  ],
+  "FSC_GDISupportCrawler_StructureAircraft": [
+   "('display+', 'Upgrade_ThermobaricMissiles')",
+   "('retrigger', 'AudioLoopUpgrade', 'Upgrade_FSC_GDIWeaponizedSupportCrawlers', 'Upgrade_ThermobaricMissiles')",
+   "('retrigger', 'StatusBitsUpgrade', 'Upgrade_FSC_GDIWeaponizedSupportCrawlers', 'Upgrade_ThermobaricMissiles')"
+  ],
+  "FSC_GDIZoneEnforcer": [
+   "('module+', 'BezierProjectile', (), '')",
+   "('module+', 'SpecialPower', (), 'SpecialPowerTriggerJumpJets')",
+   "('module+', 'WeaponFireSpecialAbilityUpdate', (), 'SpecialPowerTriggerJumpJets')",
+   "('state+', 'State_AboutToLand')",
+   "('state+', 'State_JumpJetInitiate')",
+   "('state+', 'State_JumpJetJumping')"
+  ],
+  "FSC_GDIZoneEnforcerSquad": [
+   "('attr', 'CommandSet', 'FSC_GenericInfantryCallForTransportCommandSet', 'FSC_GDIZoneEnforcerSquadCommandSet')",
+   "('module+', 'BezierProjectile', (), '')",
+   "('module+', 'HordeDispatchSpecialPower', (), 'SpecialPowerTriggerJumpJets')",
+   "('module+', 'SpecialAbilityUpdate', (), 'SpecialPowerGetToJumpJetRange')",
+   "('module+', 'SpecialPower', (), 'SpecialPowerGetToJumpJetRange')",
+   "('module+', 'SpecialPower', (), 'SpecialPowerJumpJetHordeTrigger')",
+   "('module+', 'SpecialPowerDispatchSpecialPower', (), 'SpecialPowerJumpJetDispatch')",
+   "('module+', 'WeaponFireSpecialAbilityUpdate', (), 'SpecialPowerJumpJetHordeTrigger')"
+  ],
+  "FSC_GDIZoneLancer": [
+   "('display+', 'Upgrade_GDILaserRangeFinderUpgrade')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_GDILaserRangeFinderUpgrade',), 'AttributeModifier_LaserRangeFinderMech')",
+   "('module+', 'BezierProjectile', (), '')",
+   "('module+', 'SpecialPower', (), 'SpecialPowerTriggerJumpJets')",
+   "('module+', 'WeaponFireSpecialAbilityUpdate', (), 'SpecialPowerTriggerJumpJets')",
+   "('state+', 'State_JumpJetInitiate')",
+   "('state+', 'State_JumpJetJumping')"
+  ],
+  "FSC_GDIZoneLancerSquad": [
+   "('display+', 'Upgrade_GDILaserRangeFinderUpgrade')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_GDILaserRangeFinderUpgrade',), 'AttributeModifier_LaserRangeFinderMech')",
+   "('module+', 'BezierProjectile', (), '')",
+   "('module+', 'HordeDispatchSpecialPower', (), 'SpecialPowerTriggerJumpJets')",
+   "('module+', 'SpecialAbilityUpdate', (), 'SpecialPowerGetToJumpJetRange')",
+   "('module+', 'SpecialPower', (), 'SpecialPowerGetToJumpJetRange')",
+   "('module+', 'SpecialPower', (), 'SpecialPowerJumpJetHordeTrigger')",
+   "('module+', 'SpecialPowerDispatchSpecialPower', (), 'SpecialPowerJumpJetDispatch')",
+   "('module+', 'WeaponFireSpecialAbilityUpdate', (), 'SpecialPowerJumpJetHordeTrigger')"
+  ],
+  "FSC_NODDefensiveCrawler": [
+   "('display+', 'Upgrade_FSC_NODElectromagneticPlating')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_FSC_NODElectromagneticPlating',), 'FSC_AttributeModifier_NODEPPlatingArmorEffect')"
+  ],
+  "FSC_NODDefensiveCrawler_Deployed": [
+   "('display+', 'Upgrade_FSC_NODElectromagneticPlating')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_FSC_NODElectromagneticPlating',), 'FSC_AttributeModifier_NODEPPlatingArmorEffect')"
+  ],
+  "FSC_NODTemplar": [
+   "('display+', 'Upgrade_CyberneticAugmentation')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_CyberneticAugmentation',), 'AttributeModifier_CyberneticAugmentation')"
+  ],
+  "FSC_NODTemplarSquad": [
+   "('display+', 'Upgrade_CyberneticAugmentation')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_CyberneticAugmentation',), 'AttributeModifier_CyberneticAugmentation')"
+  ],
+  "GDIAirTower": [
+   "('module-', 'SubObjectsUpgrade', ('Upgrade_GDIAirSupremacy',))"
+  ],
+  "GDICommando": [
+   "('display+', 'Upgrade_GDILaserRangeFinderUpgrade')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_GDILaserRangeFinderUpgrade',), 'AttributeModifier_LaserRangeFinderMech')"
+  ],
+  "GDIFireHawk": [
+   "('ailua', 'GenericGDIAirSupremacyAircraftFunctions', '')",
+   "('module-', 'LevelUpUpgrade', ('Upgrade_AirSupremacyLevelup',))",
+   "('module-', 'ModelConditionUpgrade', ('Upgrade_GDIAirSupremacy',))",
+   "('module-', 'SubObjectsUpgrade', ('Upgrade_AirSupremacyDummyUpgrade',))"
+  ],
+  "GDIHammerhead": [
+   "('module-', 'LevelUpUpgrade', ('Upgrade_AirSupremacyLevelup',))",
+   "('module-', 'ModelConditionUpgrade', ('Upgrade_GDIAirSupremacy',))",
+   "('module-', 'SubObjectsUpgrade', ('Upgrade_AirSupremacyDummyUpgrade',))"
+  ],
+  "GDIOrca": [
+   "('ailua', 'GenericGDIAirSupremacyAircraftFunctions', '')",
+   "('module-', 'LevelUpUpgrade', ('Upgrade_AirSupremacyLevelup',))",
+   "('module-', 'ModelConditionUpgrade', ('Upgrade_GDIAirSupremacy',))",
+   "('module-', 'SubObjectsUpgrade', ('Upgrade_AirSupremacyDummyUpgrade',))"
+  ],
+  "GDIZoneDefender": [
+   "('display+', 'Upgrade_GDIEnhancedResonanceTech')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_GDIEnhancedResonanceTech',), 'AttributeModifier_ImprovedResonanceTech')"
+  ],
+  "GDIZoneDefenderSquad": [
+   "('display+', 'Upgrade_GDIEnhancedResonanceTech')"
+  ],
+  "GDIZoneTrooper": [
+   "('display+', 'Upgrade_GDIArmoryRailgunTechAccelerator')",
+   "('module+', 'StatusBitsUpgrade', ('Upgrade_GDIArmoryRailgunTechAccelerator',), 'WEAPON_UPGRADED_02')",
+   "('weapon+', ('GDIZoneTrooperRailgunAccelerated', 'WEAPON_UPGRADED_02'))"
+  ],
+  "GDIZoneTrooperSquad": [
+   "('display+', 'Upgrade_GDIArmoryRailgunTechAccelerator')"
+  ],
+  "NODAvengerTank": [
+   "('display+', 'Upgrade_FSC_NODElectromagneticPlating')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_FSC_NODElectromagneticPlating',), 'FSC_AttributeModifier_NODEPPlatingArmorEffect')"
+  ],
+  "NODBeamCannon": [
+   "('display+', 'Upgrade_FSC_NODElectromagneticPlating')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_FSC_NODElectromagneticPlating',), 'FSC_AttributeModifier_NODEPPlatingArmorEffect')"
+  ],
+  "NODCyborgInfantry": [
+   "('display+', 'Upgrade_CyberneticAugmentation')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_CyberneticAugmentation',), 'AttributeModifier_CyberneticAugmentation')"
+  ],
+  "NODCyborgInfantrySquad": [
+   "('display+', 'Upgrade_CyberneticAugmentation')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_CyberneticAugmentation',), 'AttributeModifier_CyberneticAugmentation')"
+  ],
+  "NODFlameTank": [
+   "('display+', 'Upgrade_FSC_NODElectromagneticPlating')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_FSC_NODElectromagneticPlating',), 'FSC_AttributeModifier_NODEPPlatingArmorEffect')"
+  ],
+  "NODHarvester": [
+   "('display+', 'Upgrade_FSC_NODElectromagneticPlating')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_FSC_NODElectromagneticPlating',), 'FSC_AttributeModifier_NODEPPlatingArmorEffect')",
+   "('retrigger', 'StealthUpgrade', 'Upgrade_ActivateDisruptionModule', 'Upgrade_NODDisruptionModules')"
+  ],
+  "NODHarvesterPVEGameMode": [
+   "('display+', 'Upgrade_FSC_NODElectromagneticPlating')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_FSC_NODElectromagneticPlating',), 'FSC_AttributeModifier_NODEPPlatingArmorEffect')",
+   "('retrigger', 'StealthUpgrade', 'Upgrade_ActivateDisruptionModule', 'Upgrade_NODDisruptionModules')"
+  ],
+  "NODObliterator": [
+   "('display+', 'Upgrade_CyberneticAugmentation')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_CyberneticAugmentation',), 'AttributeModifier_CyberneticAugmentation')"
+  ],
+  "NODPhantom": [
+   "('display+', 'Upgrade_FSC_NODElectromagneticPlating')",
+   "('display+', 'Upgrade_NODDisruptionModules')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_FSC_NODElectromagneticPlating',), 'FSC_AttributeModifier_NODEPPlatingArmorEffect')",
+   "('module+', 'InvisibilityUpdate', (), '')",
+   "('module+', 'StealthUpgrade', ('Upgrade_NODDisruptionModules',), '')"
+  ],
+  "NODReaper": [
+   "('display+', 'Upgrade_CyberneticAugmentation')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_CyberneticAugmentation',), 'AttributeModifier_CyberneticAugmentation')"
+  ],
+  "NODSpecterArtillery": [
+   "('display+', 'Upgrade_FSC_NODElectromagneticPlating')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_FSC_NODElectromagneticPlating',), 'FSC_AttributeModifier_NODEPPlatingArmorEffect')"
+  ],
+  "NODSpiderDrone": [
+   "('display+', 'Upgrade_FSC_NODElectromagneticPlating')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_FSC_NODElectromagneticPlating',), 'FSC_AttributeModifier_NODEPPlatingArmorEffect')"
+  ],
+  "NODTerrorDrone": [
+   "('display+', 'Upgrade_FSC_NODElectromagneticPlating')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_FSC_NODElectromagneticPlating',), 'FSC_AttributeModifier_NODEPPlatingArmorEffect')",
+   "('retrigger', 'StealthUpgrade', 'Upgrade_ActivateDisruptionModule', 'Upgrade_NODDisruptionModules')"
+  ],
+  "NODVertigo": [
+   "('display+', 'Upgrade_FSC_NODElectromagneticPlating')",
+   "('module+', 'AttributeModifierUpgrade', ('Upgrade_FSC_NODElectromagneticPlating',), 'FSC_AttributeModifier_NODEPPlatingArmorEffect')"
+  ]
+ }
+}

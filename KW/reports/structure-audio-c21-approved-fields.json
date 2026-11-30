@@ -1,0 +1,4623 @@
+{
+ "purpose": "C-21 structure audio restoration approved fields (sound arrays only, no gameplay fields)",
+ "objects": [
+  "GameObject:AlienBuzzerHive",
+  "GameObject:AlienControlCenter",
+  "GameObject:AlienFoundry",
+  "GameObject:AlienFoundryPVEGameMode",
+  "GameObject:AlienGateway",
+  "GameObject:AlienGatewayPVEGameMode",
+  "GameObject:AlienInfestationSporePod",
+  "GameObject:AlienPhaseGenerator",
+  "GameObject:AlienPhotonCannon",
+  "GameObject:AlienPlasmaMissileBattery",
+  "GameObject:AlienPortal",
+  "GameObject:AlienPortalPVEGameMode",
+  "GameObject:AlienPowerProjector",
+  "GameObject:AlienPowerProjectorPVEGameMode",
+  "GameObject:AlienReactor",
+  "GameObject:AlienRiftGenerator",
+  "GameObject:AlienRiftGeneratorPVEGameMode",
+  "GameObject:AlienSignalTransmitter",
+  "GameObject:AlienStatisChamber",
+  "GameObject:AlienStormColumn",
+  "GameObject:AlienStormObelisk",
+  "GameObject:AlienTiberiumTower",
+  "GameObject:AlienTiberiumTowerPVEGameMode",
+  "GameObject:AlienWallHub",
+  "GameObject:AlienWallSegment",
+  "GameObject:AlienWarpBeacon",
+  "GameObject:AlienWarpBeaconPVEGameMode",
+  "GameObject:AlienWarpChasm",
+  "GameObject:AlienWarpChasmPVEGameMode",
+  "GameObject:Alien_ControlNode",
+  "GameObject:DefensiveTower",
+  "GameObject:GDIAABattery",
+  "GameObject:GDIBarracks",
+  "GameObject:GDIBarracksPVEGameMode",
+  "GameObject:GDIBattleBase",
+  "GameObject:GDIBattleBase_Elite",
+  "GameObject:GDIBattleBase_Heroic",
+  "GameObject:GDIBattleBase_Veteran",
+  "GameObject:GDICommandPost",
+  "GameObject:GDICrane",
+  "GameObject:GDICranePVEGameMode",
+  "GameObject:GDIDigInBuilding",
+  "GameObject:GDIGolumCannon",
+  "GameObject:GDIIonCannonControl",
+  "GameObject:GDIIonCannonControlPVEGameMode",
+  "GameObject:GDIMedicHospital",
+  "GameObject:GDIMedicalBay",
+  "GameObject:GDIMiniMCVOutpost",
+  "GameObject:GDIMiniMCVOutpostPVEGameMode",
+  "GameObject:GDIMissileBattery",
+  "GameObject:GDIPowerPlant",
+  "GameObject:GDIPowerPlantPVEGameMode",
+  "GameObject:GDIReclamatorHub",
+  "GameObject:GDIReclamatorHubPVEGameMode",
+  "GameObject:GDIRefinery",
+  "GameObject:GDIRefineryPVEGameMode",
+  "GameObject:GDIRippleRocketBattery",
+  "GameObject:GDITerraformingStation",
+  "GameObject:GDITiberiumProcessingPlant",
+  "GameObject:GDIWallHub",
+  "GameObject:GDIWallSegment",
+  "GameObject:GDIWarFactory",
+  "GameObject:GDIWarFactoryPVEGameMode",
+  "GameObject:GDIWatchTower",
+  "GameObject:GDI_ASATDefense",
+  "GameObject:MutantAPCDeployed",
+  "GameObject:NODCompoundLaserCannonSpawn",
+  "GameObject:NODCompoundNODShredderTurret",
+  "GameObject:NODCompoundRocketBunkerSpawn",
+  "GameObject:NODCrane",
+  "GameObject:NODCranePVEGameMode",
+  "GameObject:NODDropZone",
+  "GameObject:NODDropZonePVEGameMode",
+  "GameObject:NODHangar",
+  "GameObject:NODIncineratorTower",
+  "GameObject:NODLaserCannon",
+  "GameObject:NODLaserCannonSpawn",
+  "GameObject:NODMiniMCVOutpost",
+  "GameObject:NODMiniMCVOutpostPVEGameMode",
+  "GameObject:NODNukeFacilityPowerPlant",
+  "GameObject:NODObelisk",
+  "GameObject:NODOperationsCenter",
+  "GameObject:NODPowerPlant",
+  "GameObject:NODPowerPlantPVEGameMode",
+  "GameObject:NODPropagandaTower",
+  "GameObject:NODRefinery",
+  "GameObject:NODRefineryPVEGameMode",
+  "GameObject:NODRocketBunker",
+  "GameObject:NODRocketBunkerSpawn",
+  "GameObject:NODSecretShrine",
+  "GameObject:NODShredderTurret",
+  "GameObject:NODShredderTurretHub",
+  "GameObject:NODSpySatellite",
+  "GameObject:NODTempleOfNOD",
+  "GameObject:NODTempleOfNODPVEGameMode",
+  "GameObject:NODWallHub",
+  "GameObject:NODWallSegment",
+  "GameObject:NODWarmechFacility",
+  "GameObject:NODWarmechFacilityPVEGameMode",
+  "GameObject:SubwayNode",
+  "GameObject:VeinholeMonster"
+ ],
+ "fields": [
+  {
+   "asset": "GameObject:GDIDigInBuilding",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIDigInBuilding",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIDigInBuilding",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIDigInBuilding",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIDigInBuilding",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIDigInBuilding",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIDigInBuilding",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIDigInBuilding",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIDigInBuilding",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:SubwayNode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:SubwayNode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:SubwayNode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:SubwayNode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:SubwayNode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:SubwayNode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:SubwayNode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:SubwayNode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:SubwayNode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienFoundryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienFoundryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienFoundryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienFoundryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienFoundryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienFoundryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienFoundryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienFoundryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienFoundryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienFoundry",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienFoundry",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienFoundry",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienFoundry",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienFoundry",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienFoundry",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienFoundry",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienFoundry",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienFoundry",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODWallSegment",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODWallHub",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODCompoundLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODCompoundLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCompoundLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODCompoundLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODCompoundLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODCompoundLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCompoundLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCompoundLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODCompoundLaserCannonSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienControlCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienPortalPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienPortalPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPortalPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienPortalPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienPortalPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienPortalPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPortalPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPortalPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienPortalPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienPortal",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienPortal",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPortal",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienPortal",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienPortal",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienPortal",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPortal",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPortal",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienPortal",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpostPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODMiniMCVOutpost",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:AlienRiftGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienRiftGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienRiftGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienRiftGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienRiftGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienRiftGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienRiftGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienRiftGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienRiftGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienRiftGeneratorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienRiftGeneratorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienRiftGeneratorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienRiftGeneratorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienRiftGeneratorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienRiftGeneratorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienRiftGeneratorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienRiftGeneratorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienRiftGeneratorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControl",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControl",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControl",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControl",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControl",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControl",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControl",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControl",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControl",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControlPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControlPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControlPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControlPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControlPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControlPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControlPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControlPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIIonCannonControlPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:AlienPhaseGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienPhaseGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPhaseGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienPhaseGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienPhaseGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPhaseGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPhaseGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienPhaseGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienPhaseGenerator",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIMedicHospital",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIMedicHospital",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIMedicHospital",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIMedicHospital",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIMedicHospital",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIMedicHospital",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIMedicHospital",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIMedicHospital",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIMedicHospital",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:DefensiveTower",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:DefensiveTower",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:DefensiveTower",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:DefensiveTower",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:DefensiveTower",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:DefensiveTower",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:DefensiveTower",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:DefensiveTower",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:DefensiveTower",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:AlienStatisChamber",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienStatisChamber",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienStatisChamber",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienStatisChamber",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienStatisChamber",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienStatisChamber",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienStatisChamber",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienStatisChamber",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienStatisChamber",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:NODPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODNukeFacilityPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODNukeFacilityPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODNukeFacilityPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODNukeFacilityPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODNukeFacilityPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODNukeFacilityPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODNukeFacilityPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODNukeFacilityPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODNukeFacilityPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODCranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODCranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODCranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODCranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODCranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODCranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienReactor",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienStormObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienStormObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienStormObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienStormObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienStormObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienStormObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienStormObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienStormObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienStormObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:GDIPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIPowerPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIPowerPlantPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODCrane",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODCrane",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCrane",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODCrane",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODCrane",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCrane",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCrane",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODCrane",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODCrane",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienGateway",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienGateway",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienGateway",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienGateway",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienGateway",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienGateway",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienGateway",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienGateway",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienGateway",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienGatewayPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienGatewayPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienGatewayPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienGatewayPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienGatewayPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienGatewayPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienGatewayPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienGatewayPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienGatewayPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:NODTempleOfNOD",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODTempleOfNOD",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODTempleOfNOD",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODTempleOfNOD",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODTempleOfNOD",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODTempleOfNOD",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODTempleOfNOD",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODTempleOfNOD",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODTempleOfNOD",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDICranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDICranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDICranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDICranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDICranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDICranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDICranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDICranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDICranePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODTempleOfNODPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODTempleOfNODPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODTempleOfNODPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODTempleOfNODPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODTempleOfNODPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODTempleOfNODPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODTempleOfNODPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODTempleOfNODPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODTempleOfNODPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDICrane",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDICrane",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDICrane",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDICrane",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDICrane",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDICrane",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDICrane",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDICrane",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDICrane",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienStormColumn",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienStormColumn",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienStormColumn",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienStormColumn",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienStormColumn",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienStormColumn",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienStormColumn",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienStormColumn",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienStormColumn",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:GDIBarracks",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIBarracks",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBarracks",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIBarracks",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIBarracks",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIBarracks",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBarracks",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBarracks",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIBarracks",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIBarracksPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIBarracksPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBarracksPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIBarracksPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIBarracksPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIBarracksPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBarracksPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBarracksPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIBarracksPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDITerraformingStation",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDITerraformingStation",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDITerraformingStation",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDITerraformingStation",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDITerraformingStation",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDITerraformingStation",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDITerraformingStation",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDITerraformingStation",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDITerraformingStation",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTower",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienWarpBeaconPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienWarpBeaconPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienWarpBeaconPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWarpBeaconPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienWarpBeaconPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienWarpBeaconPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWarpBeaconPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienWarpBeaconPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWarpBeaconPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienWarpBeacon",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienWarpBeacon",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienWarpBeacon",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWarpBeacon",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienWarpBeacon",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienWarpBeacon",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWarpBeacon",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienWarpBeacon",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWarpBeacon",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTowerPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTowerPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTowerPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTowerPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTowerPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTowerPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTowerPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTowerPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienTiberiumTowerPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienBuzzerHive",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienBuzzerHive",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienBuzzerHive",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienBuzzerHive",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienBuzzerHive",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienBuzzerHive",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienBuzzerHive",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienBuzzerHive",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienBuzzerHive",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:GDIAABattery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIAABattery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIAABattery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIAABattery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIAABattery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIAABattery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIAABattery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIAABattery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIAABattery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienSignalTransmitter",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:NODPropagandaTower",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODPropagandaTower",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPropagandaTower",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODPropagandaTower",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODPropagandaTower",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPropagandaTower",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODPropagandaTower",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODPropagandaTower",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODPropagandaTower",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:VeinholeMonster",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:VeinholeMonster",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:VeinholeMonster",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODObelisk",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjectorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjectorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPowerProjectorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjectorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjectorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjectorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPowerProjectorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPowerProjectorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjectorPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienPowerProjector",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:NODIncineratorTower",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODIncineratorTower",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODIncineratorTower",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODIncineratorTower",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODIncineratorTower",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODIncineratorTower",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODIncineratorTower",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODIncineratorTower",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODIncineratorTower",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIMedicalBay",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIMedicalBay",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIMedicalBay",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIMedicalBay",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIMedicalBay",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIMedicalBay",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIMedicalBay",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIMedicalBay",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIMedicalBay",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODDropZone",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODDropZone",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODDropZone",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODDropZone",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS"
+  },
+  {
+   "asset": "GameObject:NODDropZone",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODDropZone",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODDropZone",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODDropZone",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODDropZone",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_LightDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDIWarFactory",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIWarFactory",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWarFactory",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIWarFactory",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDIWarFactory",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIWarFactory",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWarFactory",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWarFactory",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIWarFactory",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_LightDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDIWarFactoryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIWarFactoryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWarFactoryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIWarFactoryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDIWarFactoryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIWarFactoryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWarFactoryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWarFactoryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIWarFactoryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_LightDamage_MS"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:Alien_ControlNode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:NODDropZonePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODDropZonePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODDropZonePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODDropZonePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS"
+  },
+  {
+   "asset": "GameObject:NODDropZonePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODDropZonePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODDropZonePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODDropZonePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODDropZonePVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_LightDamage_MS"
+  },
+  {
+   "asset": "GameObject:NODCompoundNODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODCompoundNODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCompoundNODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODCompoundNODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODCompoundNODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCompoundNODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCompoundNODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODCompoundNODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODCompoundNODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODShredderTurret",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS"
+  },
+  {
+   "asset": "GameObject:NODRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_LightDamage_MS"
+  },
+  {
+   "asset": "GameObject:NODRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS"
+  },
+  {
+   "asset": "GameObject:NODRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_LightDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDIRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDIRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIRefineryPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_LightDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDIRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDIRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIRefinery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_LightDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDIWatchTower",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIWatchTower",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWatchTower",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIWatchTower",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIWatchTower",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIWatchTower",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWatchTower",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIWatchTower",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIWatchTower",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODHangar",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODHangar",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODHangar",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODHangar",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODHangar",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODHangar",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODHangar",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODHangar",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODHangar",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODSpySatellite",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODSpySatellite",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODSpySatellite",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODSpySatellite",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS"
+  },
+  {
+   "asset": "GameObject:NODSpySatellite",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODSpySatellite",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODSpySatellite",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODSpySatellite",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_LightDamage_MS"
+  },
+  {
+   "asset": "GameObject:NODSpySatellite",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienPhotonCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienPhotonCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPhotonCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienPhotonCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienPhotonCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienPhotonCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPhotonCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPhotonCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienPhotonCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:NODLaserCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODLaserCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODLaserCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODLaserCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODLaserCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODLaserCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODLaserCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODLaserCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODLaserCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDI_ASATDefense",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDI_ASATDefense",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDI_ASATDefense",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDI_ASATDefense",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDI_ASATDefense",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDI_ASATDefense",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDI_ASATDefense",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDI_ASATDefense",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_LightDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDI_ASATDefense",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDITiberiumProcessingPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDITiberiumProcessingPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDITiberiumProcessingPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDITiberiumProcessingPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDITiberiumProcessingPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDITiberiumProcessingPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDITiberiumProcessingPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDITiberiumProcessingPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_LightDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDITiberiumProcessingPlant",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:MutantAPCDeployed",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:MutantAPCDeployed",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:MutantAPCDeployed",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:MutantAPCDeployed",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:MutantAPCDeployed",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:MutantAPCDeployed",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:MutantAPCDeployed",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:MutantAPCDeployed",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:MutantAPCDeployed",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODOperationsCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODOperationsCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODOperationsCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODOperationsCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODOperationsCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODOperationsCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODOperationsCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODOperationsCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODOperationsCenter",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODSecretShrine",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODSecretShrine",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODSecretShrine",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODSecretShrine",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODSecretShrine",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODSecretShrine",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODSecretShrine",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODSecretShrine",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODSecretShrine",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDICommandPost",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDICommandPost",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDICommandPost",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDICommandPost",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDICommandPost",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDICommandPost",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDICommandPost",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDICommandPost",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDICommandPost",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:AlienWarpChasm",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienWarpChasm",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWarpChasm",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienWarpChasm",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienWarpChasm",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienWarpChasm",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWarpChasm",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWarpChasm",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienWarpChasm",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienWarpChasmPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienWarpChasmPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWarpChasmPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienWarpChasmPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienWarpChasmPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienWarpChasmPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWarpChasmPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienWarpChasmPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienWarpChasmPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:NODRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODCompoundRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODCompoundRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCompoundRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODCompoundRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODCompoundRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODCompoundRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCompoundRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODCompoundRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODCompoundRocketBunkerSpawn",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:AlienInfestationSporePod",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienInfestationSporePod",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienInfestationSporePod",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienInfestationSporePod",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienInfestationSporePod",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienInfestationSporePod",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienInfestationSporePod",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienInfestationSporePod",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienInfestationSporePod",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:AlienPlasmaMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:AlienPlasmaMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPlasmaMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:ALI_Building_HeavyDamage"
+  },
+  {
+   "asset": "GameObject:AlienPlasmaMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "AudioEvent:ALI_Building_LightDamage"
+  },
+  {
+   "asset": "GameObject:AlienPlasmaMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPlasmaMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:AlienPlasmaMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:AlienPlasmaMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "AudioEvent:ALI_Building_Placed"
+  },
+  {
+   "asset": "GameObject:AlienPlasmaMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODShredderTurretHub",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODShredderTurretHub",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODShredderTurretHub",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODShredderTurretHub",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODShredderTurretHub",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODShredderTurretHub",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODShredderTurretHub",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODShredderTurretHub",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODShredderTurretHub",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIRippleRocketBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIRippleRocketBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIRippleRocketBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIRippleRocketBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIRippleRocketBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIRippleRocketBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIRippleRocketBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIRippleRocketBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIRippleRocketBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIMissileBattery",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHub",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHub",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHub",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHub",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHub",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHub",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHub",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHub",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHub",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_LightDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHubPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHubPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHubPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHubPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHubPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHubPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHubPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHubPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIReclamatorHubPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_LightDamage_MS"
+  },
+  {
+   "asset": "GameObject:GDIGolumCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIGolumCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIGolumCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIGolumCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIGolumCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIGolumCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIGolumCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIGolumCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIGolumCannon",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:NODWarmechFacilityPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODWarmechFacilityPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODWarmechFacilityPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODWarmechFacilityPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS"
+  },
+  {
+   "asset": "GameObject:NODWarmechFacilityPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODWarmechFacilityPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODWarmechFacilityPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODWarmechFacilityPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODWarmechFacilityPVEGameMode",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_LightDamage_MS"
+  },
+  {
+   "asset": "GameObject:NODWarmechFacility",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODWarmechFacility",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODWarmechFacility",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODWarmechFacility",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_HeavyDamage_MS"
+  },
+  {
+   "asset": "GameObject:NODWarmechFacility",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODWarmechFacility",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODWarmechFacility",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODWarmechFacility",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODWarmechFacility",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_LargeBuilding_LightDamage_MS"
+  },
+  {
+   "asset": "GameObject:NODRocketBunker",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:NODRocketBunker",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODRocketBunker",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:NODRocketBunker",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:NODRocketBunker",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:NODRocketBunker",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODRocketBunker",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:NODRocketBunker",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:NODRocketBunker",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_SmallBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Heroic",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Heroic",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Heroic",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Heroic",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Heroic",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Heroic",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Heroic",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Heroic",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Heroic",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Elite",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Elite",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Elite",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Elite",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Elite",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Elite",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Elite",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Elite",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Elite",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Veteran",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Veteran",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Veteran",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Veteran",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Veteran",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Veteran",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Veteran",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Veteran",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase_Veteran",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@AudioType",
+   "after": "soundOnReallyDamaged"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@AudioType",
+   "after": "soundOnDamaged"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase",
+   "path": "/AudioArraySound[0]/AudioEntry[0]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBattleBase",
+   "path": "/AudioArraySound[0]/AudioEntry[2]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBattleBase",
+   "path": "/AudioArraySound[0]/AudioEntry[1]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_HeavyDamageMS"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@AudioType",
+   "after": "soundUnderConstruction"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase",
+   "path": "/AudioArraySound[0]/AudioEntry[1]#",
+   "after": ""
+  },
+  {
+   "asset": "GameObject:GDIBattleBase",
+   "path": "/AudioArraySound[0]/AudioEntry[0]@Sound",
+   "after": "AudioEvent:GDI_BuildingPlaced"
+  },
+  {
+   "asset": "GameObject:GDIBattleBase",
+   "path": "/AudioArraySound[0]/AudioEntry[2]@Sound",
+   "after": "Multisound:HumanFaction_MediumBuilding_LightDamageMS"
+  }
+ ]
+}

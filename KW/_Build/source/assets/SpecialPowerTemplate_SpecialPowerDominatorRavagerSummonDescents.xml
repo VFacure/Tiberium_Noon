@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="FSC_SpecialPowerDominatorRavagerSummonDescents" TargetType="LOCATION" Flags="NO_FORBIDDEN_OBJECTS PATHABLE_ONLY NOT_CLIFF_CELL NOT_ON_BRIDGE NOT_BENEATH_BRIDGE" ReloadTime="180s" InitiateSound="" InitiateAtLocationSound="ALI_SeekerTank_SoundAttack" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="100" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="80" RestrictionType="UNRESTRICTED" Money="0" TimerImage="" ReachableTargetsCircleDisplayRadius="0" MetaGameOperation="INVALID" ActiveMetaGamePhases="" StrikeForceRejectStatus="" WaypointModeTerminal="True" StrikeForceRejectMatchAll="False">
+    <ObjectFilter id="F4C97CE7" Rule="NONE" Relationship="" Alignment="NONE" Include="" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+    <ForbiddenObjectFilter Rule="ANY" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="STRUCTURE" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+  </SpecialPowerTemplate>
+</AssetDeclaration>

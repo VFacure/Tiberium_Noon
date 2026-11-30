@@ -1,0 +1,35 @@
+Progress: 500 succeeded, 0 failed
+Progress: 1000 succeeded, 0 failed
+Progress: 1500 succeeded, 0 failed
+Progress: 2000 succeeded, 0 failed
+Progress: 2500 succeeded, 0 failed
+Progress: 3000 succeeded, 0 failed
+Progress: 3500 succeeded, 0 failed
+FAIL GameObject:NODDisruptionTower: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: startIndex
+   at System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   at System.BitConverter.ToUInt32(Byte[] value, Int32 startIndex)
+   at Files.FileHelper.GetUInt(Int32 address, Byte[] target)
+   at SAGE.Compiler.AssetCompiler.DecompileEntry(File stream, List`1 referencedStreams, BaseEntryType baseEntry, XmlDocument document, XmlNode entryNode, List`1 assetReferences, Byte[] bin, Byte[] imp, Byte[] relo, Int32& binPosition)
+   at SAGE.Compiler.AssetCompiler.DecompileEntry(File stream, List`1 referencedStreams, BaseEntryType baseEntry, XmlDocument document, XmlNode entryNode, List`1 assetReferences, Byte[] bin, Byte[] imp, Byte[] relo, Int32& binPosition)
+   at SAGE.Compiler.AssetCompiler.DecompileEntry(File stream, List`1 referencedStreams, BaseEntryType baseEntry, XmlDocument document, XmlNode entryNode, List`1 assetReferences, Byte[] bin, Byte[] imp, Byte[] relo, Int32& binPosition)
+   at SAGE.Compiler.AssetCompiler.DecompileEntry(File stream, List`1 referencedStreams, BaseEntryType baseEntry, XmlDocument document, XmlNode entryNode, List`1 assetReferences, Byte[] bin, Byte[] imp, Byte[] relo, Int32& binPosition)
+   at SAGE.Compiler.AssetCompiler.DecompileEntry(File stream, List`1 referencedStreams, BaseEntryType baseEntry, XmlDocument document, XmlNode entryNode, List`1 assetReferences, Byte[] bin, Byte[] imp, Byte[] relo, Int32& binPosition)
+   at SAGE.Compiler.AssetCompiler.Decompile(String& output, GameDefinition game, File stream, AssetEntry asset, List`1 assetReferences, Byte[] bin, Byte[] imp, Byte[] relo, List`1 referencedStreams)
+   at SageBatchDecompile.Decompile(File stream, String manifestPath, String binaryPath, String importsPath, String relocationsPath, String assetName, String outputPath, GameDefinition game, List`1 streamReferences)
+   at SageBatchDecompile.Main(String[] args)
+FAIL GameObject:NODPhantomDeployed: System.ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: startIndex
+   at System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   at System.BitConverter.ToUInt32(Byte[] value, Int32 startIndex)
+   at Files.FileHelper.GetUInt(Int32 address, Byte[] target)
+   at SAGE.Compiler.AssetCompiler.DecompileEntry(File stream, List`1 referencedStreams, BaseEntryType baseEntry, XmlDocument document, XmlNode entryNode, List`1 assetReferences, Byte[] bin, Byte[] imp, Byte[] relo, Int32& binPosition)
+   at SAGE.Compiler.AssetCompiler.DecompileEntry(File stream, List`1 referencedStreams, BaseEntryType baseEntry, XmlDocument document, XmlNode entryNode, List`1 assetReferences, Byte[] bin, Byte[] imp, Byte[] relo, Int32& binPosition)
+   at SAGE.Compiler.AssetCompiler.DecompileEntry(File stream, List`1 referencedStreams, BaseEntryType baseEntry, XmlDocument document, XmlNode entryNode, List`1 assetReferences, Byte[] bin, Byte[] imp, Byte[] relo, Int32& binPosition)
+   at SAGE.Compiler.AssetCompiler.DecompileEntry(File stream, List`1 referencedStreams, BaseEntryType baseEntry, XmlDocument document, XmlNode entryNode, List`1 assetReferences, Byte[] bin, Byte[] imp, Byte[] relo, Int32& binPosition)
+   at SAGE.Compiler.AssetCompiler.DecompileEntry(File stream, List`1 referencedStreams, BaseEntryType baseEntry, XmlDocument document, XmlNode entryNode, List`1 assetReferences, Byte[] bin, Byte[] imp, Byte[] relo, Int32& binPosition)
+   at SAGE.Compiler.AssetCompiler.Decompile(String& output, GameDefinition game, File stream, AssetEntry asset, List`1 assetReferences, Byte[] bin, Byte[] imp, Byte[] relo, List`1 referencedStreams)
+   at SageBatchDecompile.Decompile(File stream, String manifestPath, String binaryPath, String importsPath, String relocationsPath, String assetName, String outputPath, GameDefinition game, List`1 streamReferences)
+   at SageBatchDecompile.Main(String[] args)
+Progress: 4000 succeeded, 2 failed
+Succeeded=4223 Failed=2

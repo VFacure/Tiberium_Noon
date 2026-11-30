@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_NUMECH_SKN_EP" Hierarchy="NUMECH_SKL">
+    <SubObject BoneIndex="54" SubObjectID="S_GENERATOR">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUMECH_SKN_EP.S_GENERATOR</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="53" SubObjectID="S_DETECTOR">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUMECH_SKN_EP.S_DETECTOR</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="52" SubObjectID="NUBEAM">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUMECH_SKN_EP.NUBEAM</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="FLAMETANK">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUMECH_SKN_EP.FLAMETANK</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:NUMECH_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="AVATAR_TOP">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUMECH_SKN_EP.AVATAR_TOP</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="AVATAR_BOTTOM">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUMECH_SKN_EP.AVATAR_BOTTOM</Mesh>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

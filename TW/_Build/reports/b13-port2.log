@@ -1,0 +1,14 @@
+closure: AudioEvent recompile 2, AudioFile recompile 1, ExperienceLevelTemplate recompile 2, GameObject recompile 2, LogicCommand recompile 2, LogicCommandSet recompile 2, PackedTextureImage recompile 3, Texture binary 9, W3DAnimation binary 7, W3DCollisionBox binary 30, W3DContainer binary 8, W3DHierarchy binary 9, W3DMesh recompile 243; 38 references already in TW
+AudioEvent:NOD_AirSupportTower_Select: not ported (KW-only audio data that no TW stream holds); the Air Support Tower uses the TW Hangar select sound NOD_HangarSelect
+AudioFile:NBAirSu_selecta: not ported (KW-only audio data that no TW stream holds); the Air Support Tower uses the TW Hangar select sound NOD_HangarSelect
+ExperienceLevelTemplate:GDIAirSupportExperienceLevel_1: converted for TW
+ExperienceLevelTemplate:NODAirSupport_1: converted for TW
+GameObject:GDIAirSupport: converted for TW
+GameObject:NODAirSupport: converted for TW
+PackedTextureImage:Portrait_AirSupport: converted for TW
+PackedTextureImage:Portrait_AirSupportTower: converted for TW
+PackedTextureImage:Portrait_NODAirSupport: converted for TW
+converted 255 XML assets into _assets/kw-airfield/tw
+binary reference stream _assets/kw-airfield/bin/kw_airfield.manifest: 66 assets (63 KW art assets with the TW type hash, and the KW portrait atlases PackedImages_028, PackedImages_029, PackedImages_210 as KWAF_*)
+../../../_assets/kw-airfield/tw/GameObject/GDIAirSupport.xml:6
+../../../_assets/kw-airfield/tw/GameObject/NODAirSupport.xml:6

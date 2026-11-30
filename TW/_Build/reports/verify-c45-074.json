@@ -1,0 +1,35 @@
+{
+ "diff": {
+  "passed": true,
+  "changed": [
+   "GameObject:AlienGateway",
+   "GameObject:NODVenom",
+   "LogicCommandSet:AlienReactorCommandSet",
+   "LogicCommandSet:NODTechAssemblyPlantCommandSet",
+   "LogicCommandSet:NODTiberiumLiquidationFacilityCommandSet",
+   "LogicCommandSet:NODVenomCommandSet"
+  ],
+  "added": [],
+  "removed": [],
+  "untouched": 26603
+ },
+ "sets": {
+  "passed": true,
+  "sets": 4,
+  "problems": {}
+ },
+ "modules": {
+  "passed": true,
+  "venom_added": [
+   "SpecialPowerTemplate:NODSignatureGenerator"
+  ],
+  "gateway_added": [
+   "ObjectCreationList:OCL_SpecialPowerAlienRepairDrones",
+   "SpecialPowerTemplate:SpecialPowerAlienRepairDrones"
+  ]
+ },
+ "hosts": {
+  "passed": true,
+  "problems": []
+ }
+}

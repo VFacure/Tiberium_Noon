@@ -1,0 +1,258 @@
+{
+  "build": "compile-112-061",
+  "archive_sha256": "b8865ba01e202b992a517aeebc5df73b3d3ad9cdbb5a31eeeb0431cfe8d1c479",
+  "passed": true,
+  "failed": [],
+  "checks": [
+    {
+      "check": "candidate archive hash equals the package record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "same asset list and order as 060",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exactly the eight infantry command sets differ from 060",
+      "passed": true,
+      "detail": "['LogicCommandSet:FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet', 'LogicCommandSet:FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet', 'LogicCommandSet:FSC_GDIDefensiveCrawler_DeployedCommandSet', 'LogicCommandSet:FSC_NODDefensiveCrawler_DeployedCommandSet', 'LogicCommandSet:GDIBarracksCommandSet', 'LogicCommandSet:GDIBarracksPVEGameModeCommandSet', 'LogicCommandSet:NODHandOfNODCommandSet', 'LogicCommandSet:NODHandOfNODPVEGameModeCommandSet']"
+    },
+    {
+      "check": "GDIBarracksCommandSet: compiled order equals the reviewed source order",
+      "passed": true,
+      "detail": "['Command_StanceDrillDown', 'Command_ConstructGDIRifleSoldierSquad', 'Command_ConstructGDIMissileSoldierSquad', 'Command_ConstructGDIEngineer', 'Command_ConstructGDIGrenadeSoldierSquad', 'Command_ConstructGDISniperSquad', 'Command_ConstructGDIMedicSquad', 'Command_ConstructGDIZoneTrooperSquad', 'Command_ConstructGDIZoneRaiderSquad', 'Command_FSC_Construct_GDIZoneEnforcerSquad', 'Command_TogglePower', 'Command_SelfRepair', 'Command_Sell', 'Command_SetDefaultBuilding', 'Command_SetRallyPoint_GDIInfantry', 'Command_FSC_Construct_GDIZoneDefenderSquad', 'Command_FSC_Construct_GDIZoneLancerSquad', 'Command_ConstructGDICommando', 'Command_FSC_Construct_GDICommando_EA']"
+    },
+    {
+      "check": "GDIBarracksCommandSet: compiled 060 order equals the reviewed \"before\"",
+      "passed": true,
+      "detail": "['Command_StanceDrillDown', 'Command_ConstructGDIRifleSoldierSquad', 'Command_ConstructGDIMissileSoldierSquad', 'Command_ConstructGDIEngineer', 'Command_ConstructGDIGrenadeSoldierSquad', 'Command_ConstructGDISniperSquad', 'Command_ConstructGDIMedicSquad', 'Command_ConstructGDIZoneTrooperSquad', 'Command_ConstructGDIZoneRaiderSquad', 'Command_ConstructGDICommando', 'Command_TogglePower', 'Command_SelfRepair', 'Command_Sell', 'Command_SetDefaultBuilding', 'Command_SetRallyPoint_GDIInfantry', 'Command_FSC_Construct_GDIZoneEnforcerSquad', 'Command_FSC_Construct_GDIZoneLancerSquad', 'Command_FSC_Construct_GDIZoneDefenderSquad', 'Command_FSC_Construct_GDICommando_EA']"
+    },
+    {
+      "check": "GDIBarracksCommandSet: same commands, same count, none dropped or duplicated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GDIBarracksCommandSet: every non-infantry command on its 060 slot",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GDIBarracksCommandSet: infantry tail is ['GDIZoneEnforcerSquad', 'GDIZoneDefenderSquad', 'GDIZoneLancerSquad', 'GDICommando', 'GDICommando_EA']",
+      "passed": true,
+      "detail": "['GDIRifleSoldierSquad', 'GDIMissileSoldierSquad', 'GDIEngineer', 'GDIGrenadeSoldierSquad', 'GDISniperSquad', 'GDIMedicSquad', 'GDIZoneTrooperSquad', 'GDIZoneRaiderSquad', 'GDIZoneEnforcerSquad', 'GDIZoneDefenderSquad', 'GDIZoneLancerSquad', 'GDICommando', 'GDICommando_EA']"
+    },
+    {
+      "check": "GDIBarracksPVEGameModeCommandSet: compiled order equals the reviewed source order",
+      "passed": true,
+      "detail": "['Command_StanceDrillDown', 'Command_ConstructGDIRifleSoldierSquad', 'Command_ConstructGDIMissileSoldierSquad', 'Command_ConstructGDIEngineerPVEGameMode', 'Command_ConstructGDIGrenadeSoldierSquad', 'Command_ConstructGDISniperSquad', 'Command_ConstructGDIMedicSquad', 'Command_ConstructGDIZoneTrooperSquad', 'Command_ConstructGDIZoneRaiderSquad', 'Command_FSC_Construct_GDIZoneEnforcerSquad', 'Command_TogglePower', 'Command_SelfRepair', 'Command_Sell', 'Command_SetDefaultBuilding', 'Command_SetRallyPoint_GDIInfantry', 'Command_FSC_Construct_GDIZoneDefenderSquad', 'Command_FSC_Construct_GDIZoneLancerSquad', 'Command_ConstructGDICommando', 'Command_FSC_Construct_GDICommando_EA']"
+    },
+    {
+      "check": "GDIBarracksPVEGameModeCommandSet: compiled 060 order equals the reviewed \"before\"",
+      "passed": true,
+      "detail": "['Command_StanceDrillDown', 'Command_ConstructGDIRifleSoldierSquad', 'Command_ConstructGDIMissileSoldierSquad', 'Command_ConstructGDIEngineerPVEGameMode', 'Command_ConstructGDIGrenadeSoldierSquad', 'Command_ConstructGDISniperSquad', 'Command_ConstructGDIMedicSquad', 'Command_ConstructGDIZoneTrooperSquad', 'Command_ConstructGDIZoneRaiderSquad', 'Command_ConstructGDICommando', 'Command_TogglePower', 'Command_SelfRepair', 'Command_Sell', 'Command_SetDefaultBuilding', 'Command_SetRallyPoint_GDIInfantry', 'Command_FSC_Construct_GDIZoneEnforcerSquad', 'Command_FSC_Construct_GDIZoneLancerSquad', 'Command_FSC_Construct_GDIZoneDefenderSquad', 'Command_FSC_Construct_GDICommando_EA']"
+    },
+    {
+      "check": "GDIBarracksPVEGameModeCommandSet: same commands, same count, none dropped or duplicated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GDIBarracksPVEGameModeCommandSet: every non-infantry command on its 060 slot",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GDIBarracksPVEGameModeCommandSet: infantry tail is ['GDIZoneEnforcerSquad', 'GDIZoneDefenderSquad', 'GDIZoneLancerSquad', 'GDICommando', 'GDICommando_EA']",
+      "passed": true,
+      "detail": "['GDIRifleSoldierSquad', 'GDIMissileSoldierSquad', 'GDIEngineer', 'GDIGrenadeSoldierSquad', 'GDISniperSquad', 'GDIMedicSquad', 'GDIZoneTrooperSquad', 'GDIZoneRaiderSquad', 'GDIZoneEnforcerSquad', 'GDIZoneDefenderSquad', 'GDIZoneLancerSquad', 'GDICommando', 'GDICommando_EA']"
+    },
+    {
+      "check": "NODHandOfNODCommandSet: compiled order equals the reviewed source order",
+      "passed": true,
+      "detail": "['Command_StanceDrillDown', 'Command_ConstructNODMilitantSquad', 'Command_ConstructNODMilitantRocketSquad', 'Command_ConstructNODSaboteur', 'Command_ConstructNODFanaticSquad', 'Command_ConstructNODBlackHandSquad', 'Command_ConstructNODShadowSquad', 'Command_FSC_Construct_NODTemplarSquad', 'Command_TogglePower', 'Command_SelfRepair', 'Command_Sell', 'Command_SetDefaultBuilding', 'Command_SetRallyPoint_NODInfantry', 'Command_FSC_Construct_NODDecimatorSquad', 'Command_PurchaseCyberneticAugmentation', 'Command_FSC_Construct_NODObliterator', 'Command_ConstructNODCommando']"
+    },
+    {
+      "check": "NODHandOfNODCommandSet: compiled 060 order equals the reviewed \"before\"",
+      "passed": true,
+      "detail": "['Command_StanceDrillDown', 'Command_ConstructNODMilitantSquad', 'Command_ConstructNODMilitantRocketSquad', 'Command_ConstructNODSaboteur', 'Command_ConstructNODFanaticSquad', 'Command_ConstructNODBlackHandSquad', 'Command_ConstructNODShadowSquad', 'Command_ConstructNODCommando', 'Command_TogglePower', 'Command_SelfRepair', 'Command_Sell', 'Command_SetDefaultBuilding', 'Command_SetRallyPoint_NODInfantry', 'Command_FSC_Construct_NODTemplarSquad', 'Command_PurchaseCyberneticAugmentation', 'Command_FSC_Construct_NODDecimatorSquad', 'Command_FSC_Construct_NODObliterator']"
+    },
+    {
+      "check": "NODHandOfNODCommandSet: same commands, same count, none dropped or duplicated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "NODHandOfNODCommandSet: every non-infantry command on its 060 slot",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "NODHandOfNODCommandSet: infantry tail is ['NODTemplarSquad', 'NODDecimatorSquad', 'NODObliterator', 'NODCommando']",
+      "passed": true,
+      "detail": "['NODMilitantSquad', 'NODMilitantRocketSquad', 'NODSaboteur', 'NODFanaticSquad', 'NODBlackHandSquad', 'NODShadowSquad', 'NODTemplarSquad', 'NODDecimatorSquad', 'NODObliterator', 'NODCommando']"
+    },
+    {
+      "check": "NODHandOfNODPVEGameModeCommandSet: compiled order equals the reviewed source order",
+      "passed": true,
+      "detail": "['Command_StanceDrillDown', 'Command_ConstructNODMilitantSquad', 'Command_ConstructNODMilitantRocketSquad', 'Command_ConstructNODSaboteurPVEGameMode', 'Command_ConstructNODFanaticSquad', 'Command_ConstructNODBlackHandSquad', 'Command_ConstructNODShadowSquad', 'Command_FSC_Construct_NODTemplarSquad', 'Command_TogglePower', 'Command_SelfRepair', 'Command_Sell', 'Command_SetDefaultBuilding', 'Command_SetRallyPoint_NODInfantry', 'Command_FSC_Construct_NODDecimatorSquad', 'Command_PurchaseCyberneticAugmentation', 'Command_FSC_Construct_NODObliterator', 'Command_ConstructNODCommando']"
+    },
+    {
+      "check": "NODHandOfNODPVEGameModeCommandSet: compiled 060 order equals the reviewed \"before\"",
+      "passed": true,
+      "detail": "['Command_StanceDrillDown', 'Command_ConstructNODMilitantSquad', 'Command_ConstructNODMilitantRocketSquad', 'Command_ConstructNODSaboteurPVEGameMode', 'Command_ConstructNODFanaticSquad', 'Command_ConstructNODBlackHandSquad', 'Command_ConstructNODShadowSquad', 'Command_ConstructNODCommando', 'Command_TogglePower', 'Command_SelfRepair', 'Command_Sell', 'Command_SetDefaultBuilding', 'Command_SetRallyPoint_NODInfantry', 'Command_FSC_Construct_NODTemplarSquad', 'Command_PurchaseCyberneticAugmentation', 'Command_FSC_Construct_NODDecimatorSquad', 'Command_FSC_Construct_NODObliterator']"
+    },
+    {
+      "check": "NODHandOfNODPVEGameModeCommandSet: same commands, same count, none dropped or duplicated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "NODHandOfNODPVEGameModeCommandSet: every non-infantry command on its 060 slot",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "NODHandOfNODPVEGameModeCommandSet: infantry tail is ['NODTemplarSquad', 'NODDecimatorSquad', 'NODObliterator', 'NODCommando']",
+      "passed": true,
+      "detail": "['NODMilitantSquad', 'NODMilitantRocketSquad', 'NODSaboteur', 'NODFanaticSquad', 'NODBlackHandSquad', 'NODShadowSquad', 'NODTemplarSquad', 'NODDecimatorSquad', 'NODObliterator', 'NODCommando']"
+    },
+    {
+      "check": "FSC_GDIDefensiveCrawler_DeployedCommandSet: compiled order equals the reviewed source order",
+      "passed": true,
+      "detail": "['Command_ConstructGDIRifleSoldierSquad', 'Command_ConstructGDIMissileSoldierSquad', 'Command_ConstructGDIEngineer', 'Command_ConstructGDIGrenadeSoldierSquad', 'Command_ConstructGDISniperSquad', 'Command_ConstructGDIMedicSquad', 'Command_ConstructGDIZoneTrooperSquad', 'Command_ConstructGDIZoneRaiderSquad', 'Command_FSC_Construct_GDIZoneEnforcerSquad', 'Command_ConstructGDIZoneDefenderSquad', 'Command_FSC_Construct_GDIZoneLancerSquad', 'Command_FSC_Regular_GDIRhino', 'Command_FSC_Regular_GDIThunderhead', 'Command_ConstructGDIJetpackTrooper', 'Command_ConstructGDITitan', 'Command_ConstructGDIArmadillo', 'Command_ConstructGDITiberiumSilo', 'Command_ConstructGDICommando', 'Command_ConstructGDICommando_EA', 'FSC_Command_PackUniCrawler', 'Command_FSC_GDIWeaponizedDefensiveCrawlers', 'Command_FSC_GDIOrbitalCommandUplink_Infantry', 'Command_ConstructGDIDisruptor', 'Command_ConstructGDIOrcaBattleFortress', 'Command_ConstructGDIMCV']"
+    },
+    {
+      "check": "FSC_GDIDefensiveCrawler_DeployedCommandSet: compiled 060 order equals the reviewed \"before\"",
+      "passed": true,
+      "detail": "['Command_ConstructGDIRifleSoldierSquad', 'Command_ConstructGDIMissileSoldierSquad', 'Command_ConstructGDIEngineer', 'Command_ConstructGDIGrenadeSoldierSquad', 'Command_ConstructGDISniperSquad', 'Command_ConstructGDIMedicSquad', 'Command_ConstructGDIZoneTrooperSquad', 'Command_ConstructGDIZoneRaiderSquad', 'Command_ConstructGDICommando', 'Command_ConstructGDIZoneDefenderSquad', 'Command_ConstructGDICommando_EA', 'Command_FSC_Regular_GDIRhino', 'Command_FSC_Regular_GDIThunderhead', 'Command_ConstructGDIJetpackTrooper', 'Command_ConstructGDITitan', 'Command_ConstructGDIArmadillo', 'Command_ConstructGDITiberiumSilo', 'Command_FSC_Construct_GDIZoneEnforcerSquad', 'Command_FSC_Construct_GDIZoneLancerSquad', 'FSC_Command_PackUniCrawler', 'Command_FSC_GDIWeaponizedDefensiveCrawlers', 'Command_FSC_GDIOrbitalCommandUplink_Infantry', 'Command_ConstructGDIDisruptor', 'Command_ConstructGDIOrcaBattleFortress', 'Command_ConstructGDIMCV']"
+    },
+    {
+      "check": "FSC_GDIDefensiveCrawler_DeployedCommandSet: same commands, same count, none dropped or duplicated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "FSC_GDIDefensiveCrawler_DeployedCommandSet: every non-infantry command on its 060 slot",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "FSC_GDIDefensiveCrawler_DeployedCommandSet: infantry tail is ['GDIZoneEnforcerSquad', 'GDIZoneDefenderSquad', 'GDIZoneLancerSquad', 'GDICommando', 'GDICommando_EA']",
+      "passed": true,
+      "detail": "['GDIRifleSoldierSquad', 'GDIMissileSoldierSquad', 'GDIEngineer', 'GDIGrenadeSoldierSquad', 'GDISniperSquad', 'GDIMedicSquad', 'GDIZoneTrooperSquad', 'GDIZoneRaiderSquad', 'GDIZoneEnforcerSquad', 'GDIZoneDefenderSquad', 'GDIZoneLancerSquad', 'GDICommando', 'GDICommando_EA']"
+    },
+    {
+      "check": "FSC_NODDefensiveCrawler_DeployedCommandSet: compiled order equals the reviewed source order",
+      "passed": true,
+      "detail": "['Command_ConstructNODMilitantSquad', 'Command_ConstructNODMilitantRocketSquad', 'Command_ConstructNODSaboteur', 'Command_ConstructNODFanaticSquad', 'Command_ConstructNODBlackHandSquad', 'Command_ConstructNODShadowSquad', 'Command_FSC_Construct_NODTemplarSquad', 'Command_ConstructNODDecimatorSquad', 'Command_ConstructNODObliterator', 'Command_FSC_Regular_NODIndra', 'Command_FSC_Regular_NODUnderminer', 'Command_ConstructNODTerrorDrone', 'Command_ConstructNODAvengerTank', 'Command_ConstructNODToxinTank', 'Command_NOD_BuildTiberiumSilo', 'Command_ConstructNODCommando', 'FSC_Command_PackUniCrawler', 'Command_FSC_NODWeaponizedDefensiveCrawlers', 'Command_FSC_NODSubterraneanOperationsUplink_Infantry', 'Command_ConstructNODSpiderDrone', 'Command_ConstructNODMantis', 'Command_ConstructNODMCV']"
+    },
+    {
+      "check": "FSC_NODDefensiveCrawler_DeployedCommandSet: compiled 060 order equals the reviewed \"before\"",
+      "passed": true,
+      "detail": "['Command_ConstructNODMilitantSquad', 'Command_ConstructNODMilitantRocketSquad', 'Command_ConstructNODSaboteur', 'Command_ConstructNODFanaticSquad', 'Command_ConstructNODBlackHandSquad', 'Command_ConstructNODShadowSquad', 'Command_ConstructNODCommando', 'Command_ConstructNODDecimatorSquad', 'Command_ConstructNODObliterator', 'Command_FSC_Regular_NODIndra', 'Command_FSC_Regular_NODUnderminer', 'Command_ConstructNODTerrorDrone', 'Command_ConstructNODAvengerTank', 'Command_ConstructNODToxinTank', 'Command_NOD_BuildTiberiumSilo', 'Command_FSC_Construct_NODTemplarSquad', 'FSC_Command_PackUniCrawler', 'Command_FSC_NODWeaponizedDefensiveCrawlers', 'Command_FSC_NODSubterraneanOperationsUplink_Infantry', 'Command_ConstructNODSpiderDrone', 'Command_ConstructNODMantis', 'Command_ConstructNODMCV']"
+    },
+    {
+      "check": "FSC_NODDefensiveCrawler_DeployedCommandSet: same commands, same count, none dropped or duplicated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "FSC_NODDefensiveCrawler_DeployedCommandSet: every non-infantry command on its 060 slot",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "FSC_NODDefensiveCrawler_DeployedCommandSet: infantry tail is ['NODTemplarSquad', 'NODDecimatorSquad', 'NODObliterator', 'NODCommando']",
+      "passed": true,
+      "detail": "['NODMilitantSquad', 'NODMilitantRocketSquad', 'NODSaboteur', 'NODFanaticSquad', 'NODBlackHandSquad', 'NODShadowSquad', 'NODTemplarSquad', 'NODDecimatorSquad', 'NODObliterator', 'NODCommando']"
+    },
+    {
+      "check": "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet: compiled order equals the reviewed source order",
+      "passed": true,
+      "detail": "['Command_ConstructGDIRifleSoldierSquad', 'Command_ConstructGDIMissileSoldierSquad', 'Command_ConstructGDIEngineer', 'Command_ConstructGDIGrenadeSoldierSquad', 'Command_ConstructGDISniperSquad', 'Command_ConstructGDIMedicSquad', 'Command_ConstructGDIZoneTrooperSquad', 'Command_ConstructGDIZoneRaiderSquad', 'Command_FSC_Construct_GDIZoneEnforcerSquad', 'Command_ConstructGDIZoneDefenderSquad', 'Command_FSC_Construct_GDIZoneLancerSquad', 'Command_FSC_Regular_GDIRhino', 'Command_FSC_Regular_GDIThunderhead', 'Command_ConstructGDIJetpackTrooper', 'Command_ConstructGDITitan', 'Command_ConstructGDIArmadillo', 'Command_ConstructGDITiberiumSilo', 'Command_ConstructGDICommando', 'Command_ConstructGDICommando_EA', 'FSC_Command_PackUniCrawler', 'Command_FSC_GDIOrbitalCommandUplink_Infantry', 'Command_FSC_GDIWeaponizedDefensiveCrawlers', 'Command_ConstructGDIDisruptor', 'Command_ConstructGDIOrcaBattleFortress', 'Command_ConstructGDIMCV']"
+    },
+    {
+      "check": "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet: compiled 060 order equals the reviewed \"before\"",
+      "passed": true,
+      "detail": "['Command_ConstructGDIRifleSoldierSquad', 'Command_ConstructGDIMissileSoldierSquad', 'Command_ConstructGDIEngineer', 'Command_ConstructGDIGrenadeSoldierSquad', 'Command_ConstructGDISniperSquad', 'Command_ConstructGDIMedicSquad', 'Command_ConstructGDIZoneTrooperSquad', 'Command_ConstructGDIZoneRaiderSquad', 'Command_ConstructGDICommando', 'Command_ConstructGDIZoneDefenderSquad', 'Command_ConstructGDICommando_EA', 'Command_FSC_Regular_GDIRhino', 'Command_FSC_Regular_GDIThunderhead', 'Command_ConstructGDIJetpackTrooper', 'Command_ConstructGDITitan', 'Command_ConstructGDIArmadillo', 'Command_ConstructGDITiberiumSilo', 'Command_FSC_Construct_GDIZoneEnforcerSquad', 'Command_FSC_Construct_GDIZoneLancerSquad', 'FSC_Command_PackUniCrawler', 'Command_FSC_GDIOrbitalCommandUplink_Infantry', 'Command_FSC_GDIWeaponizedDefensiveCrawlers', 'Command_ConstructGDIDisruptor', 'Command_ConstructGDIOrcaBattleFortress', 'Command_ConstructGDIMCV']"
+    },
+    {
+      "check": "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet: same commands, same count, none dropped or duplicated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet: every non-infantry command on its 060 slot",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet: infantry tail is ['GDIZoneEnforcerSquad', 'GDIZoneDefenderSquad', 'GDIZoneLancerSquad', 'GDICommando', 'GDICommando_EA']",
+      "passed": true,
+      "detail": "['GDIRifleSoldierSquad', 'GDIMissileSoldierSquad', 'GDIEngineer', 'GDIGrenadeSoldierSquad', 'GDISniperSquad', 'GDIMedicSquad', 'GDIZoneTrooperSquad', 'GDIZoneRaiderSquad', 'GDIZoneEnforcerSquad', 'GDIZoneDefenderSquad', 'GDIZoneLancerSquad', 'GDICommando', 'GDICommando_EA']"
+    },
+    {
+      "check": "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet: compiled order equals the reviewed source order",
+      "passed": true,
+      "detail": "['Command_ConstructNODMilitantSquad', 'Command_ConstructNODMilitantRocketSquad', 'Command_ConstructNODSaboteur', 'Command_ConstructNODFanaticSquad', 'Command_ConstructNODBlackHandSquad', 'Command_ConstructNODShadowSquad', 'Command_FSC_Construct_NODTemplarSquad', 'Command_ConstructNODDecimatorSquad', 'Command_ConstructNODObliterator', 'Command_FSC_Regular_NODIndra', 'Command_FSC_Regular_NODUnderminer', 'Command_ConstructNODTerrorDrone', 'Command_ConstructNODAvengerTank', 'Command_ConstructNODToxinTank', 'Command_NOD_BuildTiberiumSilo', 'Command_ConstructNODCommando', 'FSC_Command_PackUniCrawler', 'Command_FSC_NODSubterraneanOperationsUplink_Infantry', 'Command_FSC_NODWeaponizedDefensiveCrawlers', 'Command_ConstructNODSpiderDrone', 'Command_ConstructNODMantis', 'Command_ConstructNODMCV']"
+    },
+    {
+      "check": "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet: compiled 060 order equals the reviewed \"before\"",
+      "passed": true,
+      "detail": "['Command_ConstructNODMilitantSquad', 'Command_ConstructNODMilitantRocketSquad', 'Command_ConstructNODSaboteur', 'Command_ConstructNODFanaticSquad', 'Command_ConstructNODBlackHandSquad', 'Command_ConstructNODShadowSquad', 'Command_ConstructNODCommando', 'Command_ConstructNODDecimatorSquad', 'Command_ConstructNODObliterator', 'Command_FSC_Regular_NODIndra', 'Command_FSC_Regular_NODUnderminer', 'Command_ConstructNODTerrorDrone', 'Command_ConstructNODAvengerTank', 'Command_ConstructNODToxinTank', 'Command_NOD_BuildTiberiumSilo', 'Command_FSC_Construct_NODTemplarSquad', 'FSC_Command_PackUniCrawler', 'Command_FSC_NODSubterraneanOperationsUplink_Infantry', 'Command_FSC_NODWeaponizedDefensiveCrawlers', 'Command_ConstructNODSpiderDrone', 'Command_ConstructNODMantis', 'Command_ConstructNODMCV']"
+    },
+    {
+      "check": "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet: same commands, same count, none dropped or duplicated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet: every non-infantry command on its 060 slot",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet: infantry tail is ['NODTemplarSquad', 'NODDecimatorSquad', 'NODObliterator', 'NODCommando']",
+      "passed": true,
+      "detail": "['NODMilitantSquad', 'NODMilitantRocketSquad', 'NODSaboteur', 'NODFanaticSquad', 'NODBlackHandSquad', 'NODShadowSquad', 'NODTemplarSquad', 'NODDecimatorSquad', 'NODObliterator', 'NODCommando']"
+    },
+    {
+      "check": "scripts.lua equals the fixed source (line endings aside)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "scripts.lua differs from 060 in exactly two bytes (5 -> 1)",
+      "passed": true,
+      "detail": "[23756, 24684]"
+    },
+    {
+      "check": "Zone Defender squad threshold 4 x delay1, Decimator 2 x delay1",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no GDI or Nod squad left at the dropship rate (delay5 only for Scrin and mutant squads)",
+      "passed": true,
+      "detail": "['AlienRazorDroneSquad', 'AlienShockTrooperSquad', 'AlienRavagerSquad', 'AlienHunterSquad', 'AlienCultistSquad', 'AlienGroundShakerSquad', 'MutantMarauderSquad', 'MutantFiendSquad', 'MutantViceroidSquad', 'MutantSkirmisherSquad']"
+    },
+    {
+      "check": "mod.str byte-identical to 060",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "archive entry list identical to 060; other entries byte-identical (checked at packaging)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "verify_gameplay.py passes (canonical infantry order with the C-26 tails)",
+      "passed": true,
+      "detail": "Gameplay source checks passed: 6 crawlers, 34 buildables, 0 defenses\n"
+    }
+  ]
+}

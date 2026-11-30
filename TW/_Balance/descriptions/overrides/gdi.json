@@ -1,0 +1,3889 @@
+{
+ "faction": "GDI",
+ "standard": "DESCRIPTION_STANDARD.md",
+ "generator": "tools/curate_main.py",
+ "type_extra": [
+  "Crate",
+  "Tech Structure",
+  "Utility Aircraft"
+ ],
+ "entries": [
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "DefensiveTower",
+   "ids": [
+    "DefensiveTower"
+   ],
+   "kw_ids": [
+    "DefensiveTower"
+   ],
+   "type_key": "Type:TechBuilding",
+   "desc_key": "Desc:TechBuildingDefensiveTower",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Defensive Tower",
+   "type": "Tech Structure. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIAAScout",
+   "ids": [
+    "FSC_GDIAAScout"
+   ],
+   "kw_ids": [
+    "FSC_GDIAAScout"
+   ],
+   "type_key": "Type:FSC_GDIAAScout",
+   "desc_key": "Desc:FSC_GDIAAScout",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Slingshot",
+   "type": "Light Vehicle. Damage Type: GUN\\nStrong vs. Aircraft.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIArbalest",
+   "ids": [
+    "FSC_GDIArbalest"
+   ],
+   "kw_ids": [
+    "FSC_GDIArbalest"
+   ],
+   "type_key": "Type:FSC_GDIArbalest",
+   "desc_key": "Desc:FSC_Unit_GDIArbalest",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Arbalest",
+   "type": "Elite Base Defense. Damage Type: LASER\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -35\\nRequires: Space Command Uplink\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth"
+   ],
+   "contradicted": [
+    "strong vs: text said Everything, now Vehicles, Aircraft, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIArbiter",
+   "ids": [
+    "FSC_GDIArbiter"
+   ],
+   "kw_ids": [
+    "FSC_GDIArbiter"
+   ],
+   "type_key": "Type:FSC_GDIArbiter",
+   "desc_key": "Desc:FSC_Unit_GDIArbiter",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Arbiter",
+   "type": "Elite Base Defense. Damage Type: CANNON, BLAST\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -30\\nRequires: Space Command Uplink\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth"
+   ],
+   "contradicted": [
+    "strong vs: text said Vehicles, Structures, Aircraft, now Vehicles, Aircraft, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIArcus",
+   "ids": [
+    "FSC_GDIArcus"
+   ],
+   "kw_ids": [
+    "FSC_GDIArcus"
+   ],
+   "type_key": "Type:FSC_GDIArcus",
+   "desc_key": "Desc:FSC_Unit_GDIArcus",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Arcus",
+   "type": "Superheavy Capital Ship. Damage Type: ROCKET, GUN\\nStrong vs. Infantry, Aircraft.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Overkill (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": [
+    "strong vs: text said Everything, now Infantry, Aircraft"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIArmadillo_Deployed",
+   "ids": [
+    "FSC_GDIArmadillo_Deployed",
+    "FSC_GDIArmadillo_Deployed_Elite",
+    "FSC_GDIArmadillo_Deployed_Heroic",
+    "FSC_GDIArmadillo_Deployed_Veteran",
+    "FSC_GDIArmadillo_Elite",
+    "FSC_GDIArmadillo_Heroic",
+    "FSC_GDIArmadillo_Veteran",
+    "GDIArmadillo"
+   ],
+   "kw_ids": [
+    "FSC_GDIArmadillo_Deployed",
+    "FSC_GDIArmadillo_Deployed_Elite",
+    "FSC_GDIArmadillo_Deployed_Heroic",
+    "FSC_GDIArmadillo_Deployed_Veteran",
+    "FSC_GDIArmadillo_Elite",
+    "FSC_GDIArmadillo_Heroic",
+    "FSC_GDIArmadillo_Veteran",
+    "GDIArmadillo"
+   ],
+   "type_key": "Type:GDIArmadillo",
+   "desc_key": "Desc:GDIArmadillo",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Armadillo APC",
+   "type": "Transport Vehicle. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\n     » Deploy into a permanent Bunker\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Garrison Infantry",
+    "Can heal garrisoned Infantry",
+    "Deploy into a permanent Bunker",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "strong vs: text said Infantry, Aircraft, now Infantry"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIAvalanche",
+   "ids": [
+    "FSC_GDIAvalanche"
+   ],
+   "kw_ids": [
+    "FSC_GDIAvalanche"
+   ],
+   "type_key": "Type:FSC_GDIAvalanche",
+   "desc_key": "Desc:FSC_Unit_GDIAvalanche",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Avalanche",
+   "type": "Advanced Base Defense. Damage Type: BLAST\\nStrong vs. Infantry, Structures.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -25\\nRequires: Space Command Uplink\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth"
+   ],
+   "contradicted": [
+    "strong vs: text said Structures, now Infantry, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIBulldog",
+   "ids": [
+    "FSC_GDIBulldog"
+   ],
+   "kw_ids": [
+    "FSC_GDIBulldog"
+   ],
+   "type_key": "Type:FSC_GDIBulldog",
+   "desc_key": "Desc:FSC_Unit_GDIBulldog",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Bulldog",
+   "type": "Light Vehicle. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » Detects Stealth\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Overkill (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth"
+   ],
+   "contradicted": [
+    "strong vs: text said Vehicles, Aircraft, now Vehicles, Aircraft, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIColossus",
+   "ids": [
+    "FSC_GDIColossus"
+   ],
+   "kw_ids": [
+    "FSC_GDIColossus"
+   ],
+   "type_key": "Type:FSC_GDIColossus",
+   "desc_key": "Desc:FSC_CallinUnit_FSC_GDIColossus",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Colossus",
+   "type": "Heavy Walker. Damage Type: CANNON, ROCKET\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Rail Accelerators (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": [
+    "strong vs: text said Infantry, Vehicles, now Vehicles, Aircraft, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIDefensiveCrawler",
+   "ids": [
+    "FSC_GDIDefensiveCrawler"
+   ],
+   "kw_ids": [
+    "FSC_GDIDefensiveCrawler"
+   ],
+   "type_key": "Type:FSC_GDIDefensiveCrawler",
+   "desc_key": "Desc:FSC_GDIDefensiveCrawler",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "GDI Defensive Crawler",
+   "type": "Construction Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Deploys to produce infantry and defenses\\n     » Researches Orbital Command Uplink (Defensive)\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Weaponized Crawlers (Defensive) (Deployed crawler)",
+   "notes": [],
+   "unverified": [
+    "Deploys to produce infantry and defenses",
+    "Researches Orbital Command Uplink (Defensive)"
+   ],
+   "contradicted": [
+    "strong vs: text said Infantry, Vehicles, Aircraft, now None"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIDefensiveCrawler_Deployed",
+   "ids": [
+    "FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "kw_ids": [
+    "FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "type_key": "Type:FSC_GDIDefensiveCrawler_Deployed",
+   "desc_key": "Desc:FSC_GDIDefensiveCrawler_Deployed",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "GDI Defensive Crawler (Deployed)",
+   "type": "Armed Production Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: +15\\nRequires: None\\nProduces:\\n     » Armadillo APC\\n     » Combat Engineer\\n     » Combat Medic Team\\n     » Disruptor\\n     » Falcon Commando\\n     » Grenadier Squad\\n     » Jetpack Trooper\\n     » MCV\\n     » and 13 more\\nResearches:\\n     » Orbital Command Uplink (Defensive)\\n     » Weaponized Crawlers (Defensive)\\nUnlocks:\\n     » None\\nAbilities:\\n     » Can pack up into a Crawler\\nUpgrades:\\n     » Weaponized Crawlers (Defensive) (Deployed crawler)",
+   "notes": [],
+   "unverified": [
+    "Can pack up into a Crawler"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIHammerhead_EP1",
+   "ids": [
+    "FSC_GDIHammerhead_EP1"
+   ],
+   "kw_ids": [
+    "FSC_GDIHammerhead_EP1"
+   ],
+   "type_key": "Type:FSC_GDIHammerhead_EP1",
+   "desc_key": "Desc:FSC_Unit_GDIHammerhead_EP1",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Hammerhead MK.II",
+   "type": "Heavy Aircraft. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Overkill (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": [
+    "strong vs: text said Infantry, Vehicles, Aircraft, now Vehicles, Aircraft"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIHunterTank",
+   "ids": [
+    "FSC_GDIHunterTank"
+   ],
+   "kw_ids": [
+    "FSC_GDIHunterTank"
+   ],
+   "type_key": "Type:FSC_GDIHunterTank",
+   "desc_key": "Desc:FSC_Unit_GDIHunterTank",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Hunter Tank",
+   "type": "Medium Tank. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Overkill (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIHurricane",
+   "ids": [
+    "FSC_GDIHurricane"
+   ],
+   "kw_ids": [
+    "FSC_GDIHurricane"
+   ],
+   "type_key": "Type:FSC_GDIHurricane",
+   "desc_key": "Desc:FSC_Unit_GDIHurricane",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Hurricane",
+   "type": "Medium Aircraft. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": [
+    "strong vs: text said Infantry, Aircraft, now Infantry"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIJuggernaught_EP1",
+   "ids": [
+    "FSC_GDIJuggernaught_EP1"
+   ],
+   "kw_ids": [
+    "FSC_GDIJuggernaught_EP1"
+   ],
+   "type_key": "Type:FSC_GDIJuggernaught_EP1",
+   "desc_key": "Desc:FSC_CallinUnit_FSC_GDIJuggernaught_EP1",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Juggernaut Mk.IV",
+   "type": "Heavy Artillery Walker. Damage Type: CANNON, BLAST\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Sticky Bombs\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Resonance Amplifiers (Space Command Uplink)",
+   "notes": [],
+   "unverified": [
+    "Sticky Bombs"
+   ],
+   "contradicted": [
+    "strong vs: text said Structures, now Vehicles, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIMammothMKIV",
+   "ids": [
+    "FSC_GDIMammothMKIV"
+   ],
+   "kw_ids": [
+    "FSC_GDIMammothMKIV"
+   ],
+   "type_key": "Type:FSC_GDIMammothMKIV",
+   "desc_key": "Desc:FSC_GDIMammothMKIV",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "FSC_GDIMammothMKIV",
+   "type": "Superheavy Tank. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Overkill (Advanced Battle Lab)\\n     » Rail Accelerators (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIMammothTank_EP1",
+   "ids": [
+    "FSC_GDIMammothTank_EP1"
+   ],
+   "kw_ids": [
+    "FSC_GDIMammothTank_EP1"
+   ],
+   "type_key": "Type:FSC_GDIMammothTank_EP1",
+   "desc_key": "Desc:FSC_Unit_GDIMammothTank_EP1",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Mammoth Tank MK.II",
+   "type": "Superheavy Tank. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Overkill (Advanced Battle Lab)\\n     » Rail Accelerators (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": [
+    "strong vs: text said Vehicles, Structures, now Vehicles, Aircraft, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIMastodon",
+   "ids": [
+    "FSC_GDIMastodon"
+   ],
+   "kw_ids": [
+    "FSC_GDIMastodon"
+   ],
+   "type_key": "Type:FSC_GDIMastodon",
+   "desc_key": "Desc:FSC_Unit_GDIMastodon",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Mastodon",
+   "type": "Superheavy Walker. Damage Type: BLAST, ROCKET\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Overkill (Advanced Battle Lab)\\n     » Resonance Amplifiers (Space Command Uplink)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": [
+    "strong vs: text said Structures, now Vehicles, Aircraft, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIOffensiveCrawler",
+   "ids": [
+    "FSC_GDIOffensiveCrawler"
+   ],
+   "kw_ids": [
+    "FSC_GDIOffensiveCrawler"
+   ],
+   "type_key": "Type:FSC_GDIOffensiveCrawler",
+   "desc_key": "Desc:FSC_GDIOffensiveCrawler",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "GDI Offensive Crawler",
+   "type": "Construction Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Deploys to produce vehicles\\n     » Builds Tiberium Silos when deployed\\n     » Researches Orbital Command Uplink (Offensive)\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Sonic Weaponry (Space Command Uplink)\\n     » Weaponized Crawlers (Offensive) (Deployed crawler)",
+   "notes": [],
+   "unverified": [
+    "Deploys to produce vehicles",
+    "Builds Tiberium Silos when deployed",
+    "Researches Orbital Command Uplink (Offensive)"
+   ],
+   "contradicted": [
+    "strong vs: text said Infantry, Vehicles, Aircraft, now None"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIOffensiveCrawler_Deployed",
+   "ids": [
+    "FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "kw_ids": [
+    "FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "type_key": "Type:FSC_GDIOffensiveCrawler_Deployed",
+   "desc_key": "Desc:FSC_GDIOffensiveCrawler_Deployed",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "GDI Offensive Crawler (Deployed)",
+   "type": "Armed Production Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: +15\\nRequires: None\\nProduces:\\n     » Behemoth Walker\\n     » Bulldog\\n     » Falcon\\n     » Guardian MRT\\n     » Heavy Harvester\\n     » Hunter Tank\\n     » MARV\\n     » MCV\\n     » and 13 more\\nResearches:\\n     » Orbital Command Uplink (Offensive)\\n     » Weaponized Crawlers (Offensive)\\nUnlocks:\\n     » None\\nAbilities:\\n     » Can pack up into a Crawler\\nUpgrades:\\n     » Sonic Weaponry (Space Command Uplink)\\n     » Weaponized Crawlers (Offensive) (Deployed crawler)",
+   "notes": [],
+   "unverified": [
+    "Can pack up into a Crawler"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIOrca_EP1",
+   "ids": [
+    "FSC_GDIOrca_EP1"
+   ],
+   "kw_ids": [
+    "FSC_GDIOrca_EP1"
+   ],
+   "type_key": "Type:FSC_GDIOrca_EP1",
+   "desc_key": "Desc:FSC_Unit_GDIOrca_EP1",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Orca MK.IV",
+   "type": "Medium Aircraft. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Overkill (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIPaladin",
+   "ids": [
+    "FSC_GDIPaladin"
+   ],
+   "kw_ids": [
+    "FSC_GDIPaladin"
+   ],
+   "type_key": "Type:FSC_GDIPaladin",
+   "desc_key": "Desc:FSC_Unit_GDIPaladin",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Paladin",
+   "type": "Medium Aircraft. Damage Type: LASER\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": [
+    "strong vs: text said Vehicles, Aircraft, now Vehicles, Aircraft, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIPaladinTank",
+   "ids": [
+    "FSC_GDIPaladinTank"
+   ],
+   "kw_ids": [
+    "FSC_GDIPaladinTank"
+   ],
+   "type_key": "Type:FSC_GDIPaladinTank",
+   "desc_key": "Desc:FSC_CallinUnit_FSC_GDIPaladinTank",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Laser Paladin",
+   "type": "Heavy Tank. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Rail Accelerators (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": [
+    "strong vs: text said Infantry, Vehicles, now Vehicles, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIRhino",
+   "ids": [
+    "FSC_GDIRhino",
+    "FSC_GDIRhino_Elite",
+    "FSC_GDIRhino_Heroic",
+    "FSC_GDIRhino_Veteran"
+   ],
+   "kw_ids": [
+    "FSC_GDIRhino",
+    "FSC_GDIRhino_Elite",
+    "FSC_GDIRhino_Heroic",
+    "FSC_GDIRhino_Veteran"
+   ],
+   "type_key": "Type:FSC_GDIRhino",
+   "desc_key": "Desc:FSC_GDIRhino",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Rhino",
+   "type": "Medium Artillery. Damage Type: BLAST\\nStrong vs. Infantry, Structures.",
+   "desc": "Abilities:\\n     » Deploys to bombard distant ground targets\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Sonic Weaponry (Space Command Uplink)",
+   "notes": [],
+   "unverified": [
+    "Deploys to bombard distant ground targets"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIRhino_Deployed",
+   "ids": [
+    "FSC_GDIRhino_Deployed",
+    "FSC_GDIRhino_Deployed_Elite",
+    "FSC_GDIRhino_Deployed_Heroic",
+    "FSC_GDIRhino_Deployed_Veteran"
+   ],
+   "kw_ids": [
+    "FSC_GDIRhino_Deployed",
+    "FSC_GDIRhino_Deployed_Elite",
+    "FSC_GDIRhino_Deployed_Heroic",
+    "FSC_GDIRhino_Deployed_Veteran"
+   ],
+   "type_key": "Type:FSC_GDIRhino",
+   "desc_key": "Desc:FSC_GDIRhino_Deployed",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Rhino (Deployed)",
+   "type": "Medium Artillery. Damage Type: BLAST\\nStrong vs. Infantry, Structures.",
+   "desc": "Abilities:\\n     » Bombards distant ground targets\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Sonic Weaponry (Space Command Uplink)",
+   "notes": [],
+   "unverified": [
+    "Bombards distant ground targets"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDISheppardTank",
+   "ids": [
+    "FSC_GDISheppardTank"
+   ],
+   "kw_ids": [
+    "FSC_GDISheppardTank"
+   ],
+   "type_key": "Type:FSC_GDISheppardTank",
+   "desc_key": "Desc:FSC_Unit_GDISheppardTank",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Sheppard Tank",
+   "type": "Medium Tank. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Detects Stealth\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Rail Accelerators (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIShockwave",
+   "ids": [
+    "FSC_GDIShockwave"
+   ],
+   "kw_ids": [
+    "FSC_GDIShockwave"
+   ],
+   "type_key": "Type:FSC_GDIShockwave",
+   "desc_key": "Desc:FSC_Unit_GDIShockwave",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Shockwave",
+   "type": "Medium Hovercraft. Damage Type: BLAST\\nStrong vs. Infantry, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Resonance Amplifiers (Space Command Uplink)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDISupportCrawler",
+   "ids": [
+    "FSC_GDISupportCrawler"
+   ],
+   "kw_ids": [
+    "FSC_GDISupportCrawler"
+   ],
+   "type_key": "Type:FSC_GDISupportCrawler",
+   "desc_key": "Desc:FSC_GDISupportCrawler",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "GDI Support Crawler",
+   "type": "Construction Aircraft. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Deploys to produce aircraft and vehicles\\n     » Researches Orbital Command Uplink (Support)\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Weaponized Crawlers (Support) (Deployed crawler)",
+   "notes": [],
+   "unverified": [
+    "Deploys to produce aircraft and vehicles",
+    "Researches Orbital Command Uplink (Support)"
+   ],
+   "contradicted": [
+    "strong vs: text said Vehicles, Aircraft, now None"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDISupportCrawler_StructureAircraft",
+   "ids": [
+    "FSC_GDISupportCrawler_StructureAircraft"
+   ],
+   "kw_ids": [
+    "FSC_GDISupportCrawler_StructureAircraft"
+   ],
+   "type_key": "Type:GDISupportCrawler_Structure",
+   "desc_key": "Desc:FSC_GDISupportCrawler_StructureAircraft",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "GDI Support Crawler (Deployed)",
+   "type": "Armed Production Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: +15\\nRequires: None\\nProduces:\\n     » Arcus\\n     » Falcon\\n     » Firehawk\\n     » Guardian MRT\\n     » Hammerhead Gunship\\n     » Hammerhead MK.II\\n     » Heavy Harvester\\n     » Hurricane\\n     » and 5 more\\nResearches:\\n     » Orbital Command Uplink (Support)\\n     » Weaponized Crawlers (Support)\\nUnlocks:\\n     » None\\nAbilities:\\n     » Can pack up into a Crawler\\nUpgrades:\\n     » Weaponized Crawlers (Support) (Deployed crawler)",
+   "notes": [],
+   "unverified": [
+    "Can pack up into a Crawler"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIThunderhead",
+   "ids": [
+    "FSC_GDIThunderhead",
+    "FSC_GDIThunderhead_Elite",
+    "FSC_GDIThunderhead_Heroic",
+    "FSC_GDIThunderhead_Veteran"
+   ],
+   "kw_ids": [
+    "FSC_GDIThunderhead",
+    "FSC_GDIThunderhead_Elite",
+    "FSC_GDIThunderhead_Heroic",
+    "FSC_GDIThunderhead_Veteran"
+   ],
+   "type_key": "TYPE:FSC_GDIThunderhead",
+   "desc_key": "Desc:FSC_GDIThunderhead",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Thunderhead",
+   "type": "Heavy Anti-Air. Damage Type: LASER\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Deploys to engage aircraft\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Deploys to engage aircraft"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIThunderhead_Deployed",
+   "ids": [
+    "FSC_GDIThunderhead_Deployed",
+    "FSC_GDIThunderhead_Deployed_Elite",
+    "FSC_GDIThunderhead_Deployed_Heroic",
+    "FSC_GDIThunderhead_Deployed_Veteran"
+   ],
+   "kw_ids": [
+    "FSC_GDIThunderhead_Deployed",
+    "FSC_GDIThunderhead_Deployed_Elite",
+    "FSC_GDIThunderhead_Deployed_Heroic",
+    "FSC_GDIThunderhead_Deployed_Veteran"
+   ],
+   "type_key": "TYPE:FSC_GDIThunderhead_Deployed",
+   "desc_key": "Desc:FSC_GDIThunderhead_Deployed",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Thunderhead (Deployed)",
+   "type": "Base Defense. Damage Type: LASER\\nStrong vs. Aircraft.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » None\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDITitan_EP1",
+   "ids": [
+    "FSC_GDITitan_EP1"
+   ],
+   "kw_ids": [
+    "FSC_GDITitan_EP1"
+   ],
+   "type_key": "Type:FSC_GDITitan_EP1",
+   "desc_key": "Desc:FSC_Unit_GDITitan_EP1",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Titan",
+   "type": "Heavy Walker. Damage Type: CANNON, LASER\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Rail Accelerators (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": [
+    "strong vs: text said Vehicles, Aircraft, now Vehicles, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIWolf",
+   "ids": [
+    "FSC_GDIWolf"
+   ],
+   "kw_ids": [
+    "FSC_GDIWolf"
+   ],
+   "type_key": "Type:FSC_GDIWolf",
+   "desc_key": "Desc:FSC_Unit_GDIWolf",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Wolf",
+   "type": "Medium Tank. Damage Type: GUN, CANNON\\nStrong vs. Infantry, Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Select Minigun or Autocannon Loadout\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Sonic Weaponry (Space Command Uplink)",
+   "notes": [],
+   "unverified": [
+    "Select Minigun or Autocannon Loadout"
+   ],
+   "contradicted": [
+    "strong vs: text said Infantry, Aircraft, now Infantry, Vehicles, Aircraft"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIZoneEnforcer",
+   "ids": [
+    "FSC_GDIZoneEnforcer"
+   ],
+   "kw_ids": [
+    "FSC_GDIZoneEnforcer"
+   ],
+   "type_key": "Type:FSC_GDIZoneEnforcer",
+   "desc_key": "Desc:FSC_GDIZoneEnforcer",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Zone Enforcer",
+   "type": "Advanced Infantry. Damage Type: GRENADE\\nStrong vs. Infantry, Aircraft.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » Composite Packs (Command Post)\\n     » HE Ammo (Tank Armory)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIZoneEnforcerSquad",
+   "ids": [
+    "FSC_GDIZoneEnforcerSquad"
+   ],
+   "kw_ids": [
+    "FSC_GDIZoneEnforcerSquad"
+   ],
+   "type_key": "Type:FSC_GDIZoneEnforcer",
+   "desc_key": "Desc:FSC_Unit_GDIZoneEnforcerSquad",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Zone Enforcer",
+   "type": "Advanced Infantry. Damage Type: GRENADE\\nStrong vs. Infantry, Aircraft.",
+   "desc": "Abilities:\\n     » Immune to Tiberium Radiation\\nUpgrades:\\n     » Composite Packs (Command Post)\\n     » HE Ammo (Tank Armory)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIZoneLancer",
+   "ids": [
+    "FSC_GDIZoneLancer"
+   ],
+   "kw_ids": [
+    "FSC_GDIZoneLancer"
+   ],
+   "type_key": "Type:FSC_GDIZoneLancer",
+   "desc_key": "Desc:FSC_GDIZoneLancer",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Zone Lancer",
+   "type": "Heavy Infantry. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » Detects Stealth (100m)\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Composite Packs (Command Post)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth (100m)",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "strong vs: text said Vehicles, Structures, now Vehicles, Aircraft, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIZoneLancerSquad",
+   "ids": [
+    "FSC_GDIZoneLancerSquad"
+   ],
+   "kw_ids": [
+    "FSC_GDIZoneLancerSquad"
+   ],
+   "type_key": "Type:FSC_GDIZoneLancer",
+   "desc_key": "Desc:FSC_Unit_GDIZoneLancerSquad",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Zone Lancer",
+   "type": "Heavy Infantry. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » Detects Stealth (100m)\\n     » Immune to Tiberium Radiation\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Composite Packs (Command Post)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth (100m)",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "strong vs: text said Vehicles, Structures, now Vehicles, Aircraft, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_GDIZoneShatterer",
+   "ids": [
+    "FSC_GDIZoneShatterer",
+    "FSC_GDIZoneShatterer_Veteran"
+   ],
+   "kw_ids": [
+    "FSC_GDIZoneShatterer",
+    "FSC_GDIZoneShatterer_Veteran"
+   ],
+   "type_key": "Type:FSC_GDIZoneShatterer",
+   "desc_key": "Desc:FSC_CallinUnit_FSC_GDIZoneShatterer",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Zone Shatterer",
+   "type": "Medium Hovercraft. Damage Type: BLAST\\nStrong vs. Infantry, Structures.",
+   "desc": "Abilities:\\n     » Fire Overload Beam\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Resonance Amplifiers (Space Command Uplink)",
+   "notes": [],
+   "unverified": [
+    "Fire Overload Beam"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "FSC_SupplyAirliftGDI",
+   "ids": [
+    "FSC_SupplyAirliftGDI",
+    "FSC_SupplyDepartureGDI",
+    "GDIV35Ox_CallSupportBloodhoundPaladin",
+    "GDIV35Ox_SummonedForVehicle"
+   ],
+   "kw_ids": [
+    "FSC_SupplyAirliftGDI",
+    "FSC_SupplyDepartureGDI",
+    "GDIV35Ox_CallSupportBloodhoundPaladin",
+    "GDIV35Ox_SummonedForVehicle"
+   ],
+   "type_key": "Type:GDIOx",
+   "desc_key": "Desc:GDIOxVehicle",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Condor Carryall",
+   "type": "Transport Aircraft. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Garrison Vehicle\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Garrison Vehicle"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIAABattery",
+   "ids": [
+    "GDIAABattery"
+   ],
+   "kw_ids": [
+    "GDIAABattery"
+   ],
+   "type_key": "Type:GDIAABattery",
+   "desc_key": "Desc:GDIAABattery",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "AA Battery",
+   "type": "Base Defense. Damage Type: GUN\\nStrong vs. Aircraft.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -6\\nRequires: Command Post\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\nUpgrades:\\n     » HE Ammo (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIAPC",
+   "ids": [
+    "GDIAPC",
+    "GDIAPC_Veteran"
+   ],
+   "kw_ids": [
+    "GDIAPC",
+    "GDIAPC_Veteran"
+   ],
+   "type_key": "Type:GDIAPC",
+   "desc_key": "Desc:GDIAPC",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Guardian APC",
+   "type": "Transport Vehicle. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Lay Minefield\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Garrison Infantry",
+    "Can heal garrisoned Infantry",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "strong vs: text said Infantry, Aircraft, now Infantry"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIAdvancedLab",
+   "ids": [
+    "GDIAdvancedLab"
+   ],
+   "kw_ids": [
+    "GDIAdvancedLab"
+   ],
+   "type_key": "Type:GDIAdvancedLab",
+   "desc_key": "Desc:GDIAdvancedLab",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Advanced Battle Lab",
+   "type": "Advanced Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -15\\nRequires: Tech Center\\nProduces:\\n     » None\\nResearches:\\n     » Adaptive Armor\\n     » Overkill\\n     » Rail Accelerators\\nUnlocks:\\n     » Mammoth Walker MK.II\\nAbilities:\\n     » Support Power: Supersonic Air Attack\\n     » Support Power: Orbital Bombardment\\n     » Only one may be built at a time\\nUpgrades:\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Support Power: Supersonic Air Attack",
+    "Support Power: Orbital Bombardment",
+    "Only one may be built at a time"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIAirTower",
+   "ids": [
+    "GDIAirTower"
+   ],
+   "kw_ids": [
+    "GDIAirTower"
+   ],
+   "type_key": "Type:GDIAirfield",
+   "desc_key": "Desc:GDIAirfield",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Airfield",
+   "type": "Production Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -8\\nRequires: Command Post\\nProduces:\\n     » Arcus\\n     » Firehawk\\n     » Hammerhead Gunship\\n     » Hammerhead MK.II\\n     » Hurricane\\n     » Orca Fighter\\n     » Orca MK.IV\\n     » Paladin\\nResearches:\\n     » Air Supremacy\\nUnlocks:\\n     » None\\nAbilities:\\n     » Repairs nearby Aircraft\\n     » Support Power: Bloodhounds\\n     » Support Power: GDI Airborne\\n     » Enables Call for Transport\\nUpgrades:\\n     » Battle Drones (Command Post)\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Repairs nearby Aircraft",
+    "Support Power: Bloodhounds",
+    "Support Power: GDI Airborne",
+    "Enables Call for Transport"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIArmadilloDeployed",
+   "ids": [
+    "GDIArmadilloDeployed"
+   ],
+   "kw_ids": [
+    "GDIArmadilloDeployed"
+   ],
+   "type_key": "Type:GDIArmadilloDeployed",
+   "desc_key": "Desc:GDIArmadilloDeployed",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Deployed Armadillo APC",
+   "type": "Bunker Vehicle. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\n     » Immune to Hallucinogenic effects\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Garrison Infantry",
+    "Can heal garrisoned Infantry",
+    "Immune to Hallucinogenic effects"
+   ],
+   "contradicted": [
+    "strong vs: text said Infantry, Aircraft, now Infantry"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIArmory",
+   "ids": [
+    "GDIArmory"
+   ],
+   "kw_ids": [
+    "GDIArmory"
+   ],
+   "type_key": "Type:GDITechCenter",
+   "desc_key": "Desc:GDITechCenter",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Tech Center",
+   "type": "Advanced Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -12\\nRequires: Command Post\\nProduces:\\n     » None\\nResearches:\\n     » Ceramic Plating\\n     » Sonic Repulsion Field\\n     » Thermobaric Missiles\\nUnlocks:\\n     » Advanced Battle Lab\\n     » Behemoth Walker\\n     » Colossus Walker\\n     » Firehawk\\n     » Ion Cannon Control Center\\n     » MARV\\n     » Mammoth Tank\\n     » Mobile EMP Cannon\\n     » and 6 more\\nAbilities:\\n     » Support Power: Colossus Strike Team\\n     » Only one may be built at a time\\nUpgrades:\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Support Power: Colossus Strike Team",
+    "Only one may be built at a time"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIBarracks",
+   "ids": [
+    "GDIBarracks",
+    "GDIBarracksPVEGameMode"
+   ],
+   "kw_ids": [
+    "GDIBarracks",
+    "GDIBarracksPVEGameMode"
+   ],
+   "type_key": "Type:GDIBarracks",
+   "desc_key": "Desc:GDIBarracks",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Barracks",
+   "type": "Production Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -7\\nRequires: Power Plant\\nProduces:\\n     » Combat Engineer\\n     » Combat Medic Team\\n     » Falcon Commando\\n     » Grenadier Squad\\n     » Missile Squad\\n     » Rifleman Squad\\n     » Sniper Team\\n     » Zone Commando\\n     » and 5 more\\nResearches:\\n     » None\\nUnlocks:\\n     » Guardian Cannon\\nAbilities:\\n     » Replenishes Infantry Squads\\nUpgrades:\\n     » Tiberium Field Suits (Command Post)\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [
+    "B-19 part 2: Falcon Commando and Zone Defenders moved here from the Dropship Bay / Defensive Crawler vehicle queue (infantry queue now)"
+   ],
+   "unverified": [
+    "Replenishes Infantry Squads"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIBattleBase",
+   "ids": [
+    "GDIBattleBase",
+    "GDIBattleBase_Elite",
+    "GDIBattleBase_Heroic",
+    "GDIBattleBase_Veteran"
+   ],
+   "kw_ids": [
+    "GDIBattleBase",
+    "GDIBattleBase_Elite",
+    "GDIBattleBase_Heroic",
+    "GDIBattleBase_Veteran"
+   ],
+   "type_key": "Type:GDIForwardBattleBase",
+   "desc_key": "Desc:GDIForwardBattleBase",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Battle Base",
+   "type": "Advanced Base Defense. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » Rail Gun Loadout\\n     » Sonic Cannon Loadout\\nUnlocks:\\n     » None\\nAbilities:\\n     » Select Loadout\\n     » Detects Stealth\\n     » Repairs nearby Vehicles and Aircraft\\n     » Can pack up into a Rig\\nUpgrades:\\n     » Battle Drones (Command Post)\\n     » HE Ammo (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Rail Accelerators (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Select Loadout",
+    "Detects Stealth",
+    "Repairs nearby Vehicles and Aircraft",
+    "Can pack up into a Rig"
+   ],
+   "contradicted": [
+    "strong vs: text said Infantry, Vehicles, Structures, now Vehicles, Aircraft, Structures",
+    "upgrades in the text but not in the data: Rail Guns (Tech Center); Thermobaric Missiles (Tech Center); Sonic Weaponry (Space Command Uplink)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIColossus",
+   "ids": [
+    "GDIColossus"
+   ],
+   "kw_ids": [
+    "GDIColossus"
+   ],
+   "type_key": "Type:GDIColossus",
+   "desc_key": "Desc:GDIColossus",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Colossus Walker",
+   "type": "Heavy Walker. Damage Type: CANNON, ROCKET\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » Select Loadout\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Laser Range-Finder (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Rail Accelerators (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Select Loadout"
+   ],
+   "contradicted": [
+    "damage type: text said CANNON, now CANNON, ROCKET",
+    "strong vs: text said Infantry, Vehicles, Structures, now Vehicles, Aircraft, Structures",
+    "upgrades in the text but not in the data: Rail Guns (Tech Center); Thermobaric Missiles (Tech Center); Sonic Weaponry (Space Command Uplink)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDICommandPost",
+   "ids": [
+    "GDICommandPost"
+   ],
+   "kw_ids": [
+    "GDICommandPost"
+   ],
+   "type_key": "Type:GDICommandPost",
+   "desc_key": "Desc:GDICommandPost",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Command Post",
+   "type": "Support Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -10\\nRequires: Power Plant, Tiberium Refinery\\nProduces:\\n     » None\\nResearches:\\n     » Battle Drones\\n     » Composite Packs\\n     » EMP Grenades\\n     » Tiberium Field Suits\\nUnlocks:\\n     » AA Battery\\n     » Airfield\\n     » Combat Medic Team\\n     » Deployed Armadillo APC\\n     » Grenadier Squad\\n     » Missile Battery\\n     » Sandstorm\\n     » Slingshot\\n     » and 3 more\\nAbilities:\\n     » Enables Radar\\n     » Support Power: Satellite Recon\\n     » Support Power: Orca Strike\\nUpgrades:\\n     » Composite Packs (Command Post)\\n     » EMP Grenades (Command Post)\\n     » Tiberium Field Suits (Command Post)\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Enables Radar",
+    "Support Power: Satellite Recon",
+    "Support Power: Orca Strike"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDICommando",
+   "ids": [
+    "GDICommando"
+   ],
+   "kw_ids": [
+    "GDICommando"
+   ],
+   "type_key": "Type:GDIZoneCommando",
+   "desc_key": "Desc:GDIZoneCommando",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Zone Commando",
+   "type": "Commando. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Jump Jets\\n     » Immune to Suppression\\n     » Immune to Mind Control\\n     » Immune to Tiberium Radiation\\n     » Call for Transport (Airfield)\\n     » Spots targets for Behemoth, Specter, Devastator\\n     » Only one may be trained at a time\\nUpgrades:\\n     » Composite Packs (Command Post)",
+   "notes": [],
+   "unverified": [
+    "Immune to Suppression",
+    "Immune to Mind Control",
+    "Immune to Tiberium Radiation",
+    "Call for Transport (Airfield)",
+    "Spots targets for Behemoth, Specter, Devastator",
+    "Only one may be trained at a time"
+   ],
+   "contradicted": [
+    "damage type: text said CANNON, now GUN",
+    "strong vs: text said Infantry, Vehicles, Structures, now Infantry"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDICommando_EA",
+   "ids": [
+    "GDICommando_EA"
+   ],
+   "kw_ids": [
+    "GDICommando_EA"
+   ],
+   "type_key": "Type:GDICommando",
+   "desc_key": "Desc:GDICommando",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Falcon Commando",
+   "type": "Commando. Damage Type: SNIPER\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Jump Jets\\n     » Destroy Vehicle\\n     » Destroy Structure\\n     » Immune to Mind Control\\n     » Immune to Tiberium Radiation\\n     » Call for Transport (Airfield)\\n     » Spots targets for Behemoth, Specter, Devastator\\n     » Only one may be trained at a time\\nUpgrades:\\n     » Composite Packs (Command Post)\\n     » HE Ammo (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Jump Jets",
+    "Destroy Vehicle",
+    "Destroy Structure",
+    "Immune to Mind Control",
+    "Immune to Tiberium Radiation",
+    "Call for Transport (Airfield)",
+    "Spots targets for Behemoth, Specter, Devastator",
+    "Only one may be trained at a time"
+   ],
+   "contradicted": [
+    "strong vs: text said Infantry, Structures, now Infantry"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIConstructionYard",
+   "ids": [
+    "GDIConstructionYard",
+    "GDIConstructionYardPVEGameMode"
+   ],
+   "kw_ids": [
+    "GDIConstructionYard",
+    "GDIConstructionYardPVEGameMode"
+   ],
+   "type_key": "Type:GDIConstructionYard",
+   "desc_key": "Desc:GDIConstructionYard",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Construction Yard",
+   "type": "Production Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: +15\\nRequires: None\\nProduces:\\n     » Advanced Battle Lab\\n     » Arbalest\\n     » Arbiter\\n     » Avalanche\\n     » Colossus Walker\\n     » Guardian Cannon\\n     » Missile Battery\\n     » Reclamator Hub\\n     » and 6 more\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Enables Radar\\nUpgrades:\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Enables Radar"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDICrane",
+   "ids": [
+    "GDICrane",
+    "GDICranePVEGameMode"
+   ],
+   "kw_ids": [
+    "GDICrane",
+    "GDICranePVEGameMode"
+   ],
+   "type_key": "Type:GDICrane",
+   "desc_key": "Desc:GDICrane",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Crane",
+   "type": "Support Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard\\nPower: -10\\nRequires: None\\nProduces:\\n     » Advanced Battle Lab\\n     » Arbalest\\n     » Arbiter\\n     » Avalanche\\n     » Guardian Cannon\\n     » Missile Battery\\n     » Money Crate\\n     » Reclamator Hub\\n     » and 3 more\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Adds a structure production queue\\nUpgrades:\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Adds a structure production queue"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIDigInBuilding",
+   "ids": [
+    "GDIDigInBuilding"
+   ],
+   "kw_ids": [
+    "GDIDigInBuilding"
+   ],
+   "type_key": "Type:GDIDigInBuilding",
+   "desc_key": "Desc:GDIDigInBuilding",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Foxhole",
+   "type": "Support Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIDisruptor",
+   "ids": [
+    "GDIDisruptor"
+   ],
+   "kw_ids": [
+    "GDIDisruptor"
+   ],
+   "type_key": "Type:GDIDisruptorTank",
+   "desc_key": "Desc:GDIDisruptorTank",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Disruptor",
+   "type": "Heavy Tank. Damage Type: BLAST\\nStrong vs. Infantry, Structures.",
+   "desc": "Abilities:\\n     » Can clear garrisoned Structures\\n     » Immune to Tiberium slow-down effects\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Can clear garrisoned Structures",
+    "Immune to Tiberium slow-down effects"
+   ],
+   "contradicted": [
+    "damage type: text said GRENADE, now BLAST",
+    "strong vs: text said Infantry, Structures, Tiberium-Based Lifeforms, now Infantry, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIEngineer",
+   "ids": [
+    "GDIEngineer",
+    "GDIEngineerPVEGameMode"
+   ],
+   "kw_ids": [
+    "GDIEngineer",
+    "GDIEngineerPVEGameMode"
+   ],
+   "type_key": "Type:GDIEngineer",
+   "desc_key": "Desc:GDIEngineer",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Combat Engineer",
+   "type": "Utility Infantry. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Lay Mines\\n     » Repair Bridge\\n     » Capture Walker Husk\\n     » Capture or Repair Structure\\n     » Repairs nearby Vehicles and Structures\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Battle Drones (Command Post)\\n     » Tiberium Field Suits (Command Post)\\n     » HE Ammo (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Repair Bridge",
+    "Capture Walker Husk",
+    "Capture or Repair Structure",
+    "Repairs nearby Vehicles and Structures",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIFalcon",
+   "ids": [
+    "GDIFalcon"
+   ],
+   "kw_ids": [
+    "GDIFalcon"
+   ],
+   "type_key": "Type:GDIFalcon",
+   "desc_key": "Desc:GDIFalcon",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Falcon",
+   "type": "Hovercraft. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Toggle Amphibious Mode\\n     » Detects Stealth\\n     » Immune to Tiberium slow-down effects\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth",
+    "Immune to Tiberium slow-down effects",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Thermobaric Missiles (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIFireHawk",
+   "ids": [
+    "GDIFireHawk"
+   ],
+   "kw_ids": [
+    "GDIFireHawk"
+   ],
+   "type_key": "Type:GDIFirehawk",
+   "desc_key": "Desc:GDIFirehawk",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Firehawk",
+   "type": "Heavy Aircraft. Damage Type: GRENADE, ROCKET\\nStrong vs. Infantry, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » Select Loadout\\n     » Stratofighter\\nUpgrades:\\n     » Ceramic Plating (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Air Supremacy (Airfield)",
+   "notes": [],
+   "unverified": [
+    "Select Loadout",
+    "Stratofighter"
+   ],
+   "contradicted": [
+    "damage type: text said GRENADE, now GRENADE, ROCKET",
+    "strong vs: text said Infantry, Structures, Aircraft, now Infantry, Aircraft, Structures",
+    "upgrades in the text but not in the data: Stratofighter Booster (Airfield); Ceramic Plating (Tech Center); Thermobaric Missiles (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIGolumCannon",
+   "ids": [
+    "GDIGolumCannon"
+   ],
+   "kw_ids": [
+    "GDIGolumCannon"
+   ],
+   "type_key": "Type:GDIGolumCannon",
+   "desc_key": "Desc:GDIGolumCannon",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Guardian Cannon",
+   "type": "Base Defense. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -10\\nRequires: Barracks\\nProduces:\\n     » None\\nResearches:\\n     » Rail Gun Loadout\\n     » Sonic Cannon Loadout\\nUnlocks:\\n     » None\\nAbilities:\\n     » Select Loadout\\n     » Detects Stealth\\nUpgrades:\\n     » Rail Accelerators (Advanced Battle Lab)\\n     » Sonic Weaponry (Space Command Uplink)",
+   "notes": [],
+   "unverified": [
+    "Select Loadout",
+    "Detects Stealth"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Rail Guns (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIGrenadeSoldier",
+   "ids": [
+    "GDIGrenadeSoldier",
+    "GDIGrenadeSoldierSquad",
+    "GDIGrenadeSoldierSquad_Veteran"
+   ],
+   "kw_ids": [
+    "GDIGrenadeSoldier",
+    "GDIGrenadeSoldierSquad",
+    "GDIGrenadeSoldierSquad_Veteran"
+   ],
+   "type_key": "Type:GDIGrenadierSquad",
+   "desc_key": "Desc:GDIGrenadierSquad",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Grenadier Squad",
+   "type": "Advanced Infantry. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Fire EMP Grenades\\n     » Can clear garrisoned Structures\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » EMP Grenades (Command Post)\\n     » Tiberium Field Suits (Command Post)\\n     » Sonic Weaponry (Space Command Uplink)",
+   "notes": [],
+   "unverified": [
+    "Fire EMP Grenades",
+    "Can clear garrisoned Structures",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "strong vs: text said Infantry, Structures, now Infantry"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIHammerhead",
+   "ids": [
+    "GDIHammerhead"
+   ],
+   "kw_ids": [
+    "GDIHammerhead"
+   ],
+   "type_key": "Type:GDIHammerhead",
+   "desc_key": "Desc:GDIHammerhead",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Hammerhead Gunship",
+   "type": "Assault Aircraft. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\nUpgrades:\\n     » Ceramic Plating (Tank Armory)\\n     » HE Ammo (Tank Armory)\\n     » Air Supremacy (Airfield)",
+   "notes": [],
+   "unverified": [
+    "Garrison Infantry",
+    "Can heal garrisoned Infantry"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Ceramic Plating (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIHarvester",
+   "ids": [
+    "GDIHarvester",
+    "GDIHarvesterPVEGameMode"
+   ],
+   "kw_ids": [
+    "GDIHarvester",
+    "GDIHarvesterPVEGameMode"
+   ],
+   "type_key": "Type:GDIHarvester",
+   "desc_key": "Desc:GDIHarvester",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Heavy Harvester",
+   "type": "Utility Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\n     » Call for Transport (Airfield)\\n     » Gathers Tiberium for a nearby Refinery\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Garrison Infantry",
+    "Can heal garrisoned Infantry",
+    "Call for Transport (Airfield)",
+    "Gathers Tiberium for a nearby Refinery"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIIonCannonControl",
+   "ids": [
+    "GDIIonCannonControl",
+    "GDIIonCannonControlPVEGameMode"
+   ],
+   "kw_ids": [
+    "GDIIonCannonControl",
+    "GDIIonCannonControlPVEGameMode"
+   ],
+   "type_key": "Type:GDIIonCannon",
+   "desc_key": "Desc:GDIIonCannon",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Ion Cannon Control Center",
+   "type": "Strategic Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -20\\nRequires: Tech Center\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Charges the Ion Cannon superweapon\\n     » Only one may be built at a time\\nUpgrades:\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Charges the Ion Cannon superweapon",
+    "Only one may be built at a time"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIJetpackTrooper",
+   "ids": [
+    "GDIJetpackTrooper"
+   ],
+   "kw_ids": [
+    "GDIJetpackTrooper"
+   ],
+   "type_key": "Type:GDIJetpackTrooper",
+   "desc_key": "Desc:GDIJetpackTrooper",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Jetpack Trooper",
+   "type": "Airborne Infantry. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Detects Stealth\\nUpgrades:\\n     » Composite Packs (Command Post)\\n     » Tiberium Field Suits (Command Post)\\n     » HE Ammo (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth"
+   ],
+   "contradicted": [
+    "strong vs: text said Infantry, Aircraft, now Infantry"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIJuggernaught",
+   "ids": [
+    "GDIJuggernaught"
+   ],
+   "kw_ids": [
+    "GDIJuggernaught"
+   ],
+   "type_key": "Type:GDIJuggernaught",
+   "desc_key": "Desc:GDIJuggernaught",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Behemoth Walker",
+   "type": "Heavy Artillery Walker. Damage Type: BLAST\\nStrong vs. Infantry, Structures.",
+   "desc": "Abilities:\\n     » Select Upgrade Modules\\n     » Bombard Spotted Target\\nUpgrades:\\n     » Composite Packs (Command Post)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Overkill (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Select Upgrade Modules"
+   ],
+   "contradicted": [
+    "damage type: text said GRENADE, now BLAST"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIKodiak",
+   "ids": [
+    "GDIKodiak"
+   ],
+   "kw_ids": [
+    "GDIKodiak"
+   ],
+   "type_key": "Type:GDIKodiak",
+   "desc_key": "Desc:GDIKodiak",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Kodiak Battlecruiser",
+   "type": "Superheavy Airship. Damage Type: CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Overkill (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": [
+    "strong vs: text said Vehicles, Structures, now Vehicles, Aircraft, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIMARV",
+   "ids": [
+    "GDIMARV"
+   ],
+   "kw_ids": [
+    "GDIMARV"
+   ],
+   "type_key": "Type:GDIMARV",
+   "desc_key": "Desc:GDIMARV",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "MARV",
+   "type": "Superheavy Tank. Damage Type: CANNON, ROCKET\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » Immune to Tiberium slow-down effects\\n     » Harvests Tiberium Crystals when driving over them\\nUpgrades:\\n     » Laser Range-Finder (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Immune to Tiberium slow-down effects",
+    "Harvests Tiberium Crystals when driving over them"
+   ],
+   "contradicted": [
+    "damage type: text said CANNON, now CANNON, ROCKET",
+    "strong vs: text said Infantry, Vehicles, Structures, now Vehicles, Aircraft, Structures",
+    "upgrades in the text but not in the data: Thermobaric Missiles (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIMCV",
+   "ids": [
+    "GDIMCV",
+    "GDIMCVPVEGameMode"
+   ],
+   "kw_ids": [
+    "GDIMCV",
+    "GDIMCVPVEGameMode"
+   ],
+   "type_key": "Type:GDIMCV",
+   "desc_key": "Desc:GDIMCV",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "MCV",
+   "type": "Construction Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Unpacks into a Construction Yard\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Unpacks into a Construction Yard"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIMRT",
+   "ids": [
+    "GDIMRT"
+   ],
+   "kw_ids": [
+    "GDIMRT"
+   ],
+   "type_key": "Type:GDIMRT",
+   "desc_key": "Desc:GDIMRT",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Guardian MRT",
+   "type": "Transport Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Lay Minefield\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\n     » Repairs nearby Vehicles and Structures\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Battle Drones (Command Post)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Garrison Infantry",
+    "Can heal garrisoned Infantry",
+    "Repairs nearby Vehicles and Structures",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIMammoth",
+   "ids": [
+    "GDIMammoth"
+   ],
+   "kw_ids": [
+    "GDIMammoth"
+   ],
+   "type_key": "Type:GDIMammothTank",
+   "desc_key": "Desc:GDIMammothTank",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Mammoth Tank",
+   "type": "Heavy Tank. Damage Type: ROCKET, CANNON\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » Select Loadout\\nUpgrades:\\n     » Laser Range-Finder (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Rail Accelerators (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Select Loadout"
+   ],
+   "contradicted": [
+    "damage type: text said CANNON, now ROCKET, CANNON",
+    "strong vs: text said Vehicles, Structures, now Vehicles, Aircraft, Structures",
+    "upgrades in the text but not in the data: Rail Guns (Tech Center); Thermobaric Missiles (Tech Center); Sonic Weaponry (Space Command Uplink)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIMammothMK2",
+   "ids": [
+    "GDIMammothMK2"
+   ],
+   "kw_ids": [
+    "GDIMammothMK2"
+   ],
+   "type_key": "Type:GDIMammothMK2",
+   "desc_key": "Desc:GDIMammothMK2",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Mammoth Walker MK.II",
+   "type": "Superheavy Walker. Damage Type: CANNON, ROCKET\\nStrong vs. Vehicles, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Rail Accelerators (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": [
+    "damage type: text said CANNON, now CANNON, ROCKET",
+    "strong vs: text said Everything, now Vehicles, Aircraft, Structures",
+    "upgrades in the text but not in the data: Thermobaric Missiles (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIMedic",
+   "ids": [
+    "GDIMedic",
+    "GDIMedicSquad",
+    "GDIMedicSquad_Veteran"
+   ],
+   "kw_ids": [
+    "GDIMedic",
+    "GDIMedicSquad",
+    "GDIMedicSquad_Veteran"
+   ],
+   "type_key": "Type:GDIMedicSquad",
+   "desc_key": "Desc:GDIMedicSquad",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Combat Medic Team",
+   "type": "Support Infantry. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Heals nearby allied Infantry\\n     » Deploy into a Combat Support Hospital\\nUpgrades:\\n     » Tiberium Field Suits (Command Post)\\n     » HE Ammo (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Heals nearby allied Infantry",
+    "Deploy into a Combat Support Hospital"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIMedicHospital",
+   "ids": [
+    "GDIMedicHospital"
+   ],
+   "kw_ids": [
+    "GDIMedicHospital"
+   ],
+   "type_key": "Type:GDIMedicHospital",
+   "desc_key": "Desc:GDIMedicHospital",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Combat Support Hospital",
+   "type": "Support Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Heals nearby allied Infantry\\n     » Replenishes Infantry Squads\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Heals nearby allied Infantry",
+    "Replenishes Infantry Squads"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIMedicalBay",
+   "ids": [
+    "GDIMedicalBay"
+   ],
+   "kw_ids": [
+    "GDIMedicalBay"
+   ],
+   "type_key": "Type:GDIArmory",
+   "desc_key": "Desc:GDIArmory",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Tank Armory",
+   "type": "Support Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -8\\nRequires: War Factory\\nProduces:\\n     » None\\nResearches:\\n     » HE Ammo\\n     » Laser Range-Finder\\n     » Nano-Repair Systems\\nUnlocks:\\n     » Mobile EMP Cannon\\n     » Rig\\n     » Sniper Team\\nAbilities:\\n     » Repairs nearby Vehicles\\n     » Support Power: Sharpshooter Team\\n     » Support Power: Medic Support Team\\nUpgrades:\\n     » Battle Drones (Command Post)\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Repairs nearby Vehicles",
+    "Support Power: Sharpshooter Team",
+    "Support Power: Medic Support Team"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIMiniMCVOutpost",
+   "ids": [
+    "GDIMiniMCVOutpost",
+    "GDIMiniMCVOutpostPVEGameMode"
+   ],
+   "kw_ids": [
+    "GDIMiniMCVOutpost",
+    "GDIMiniMCVOutpostPVEGameMode"
+   ],
+   "type_key": "Type:Outpost",
+   "desc_key": "Desc:GDIOutpost",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Surveyor Outpost",
+   "type": "Support Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\n     » Repairs nearby Vehicles\\n     » Provides additional Ground Control\\n     » Can pack up into a Surveyor\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth",
+    "Repairs nearby Vehicles",
+    "Provides additional Ground Control",
+    "Can pack up into a Surveyor"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIMissileBattery",
+   "ids": [
+    "GDIMissileBattery"
+   ],
+   "kw_ids": [
+    "GDIMissileBattery"
+   ],
+   "type_key": "Type:GDIMissileBattery",
+   "desc_key": "Desc:GDIMissileBattery",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Missile Battery",
+   "type": "Base Defense. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -8\\nRequires: Command Post\\nProduces:\\n     » None\\nResearches:\\n     » Missile Storm Loadout\\n     » Sonic Hailstorm Loadout\\nUnlocks:\\n     » None\\nAbilities:\\n     » Select Loadout\\n     » Detects Stealth\\nUpgrades:\\n     » Thermobaric Missiles (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Select Loadout",
+    "Detects Stealth"
+   ],
+   "contradicted": [
+    "strong vs: text said Aircraft, now Vehicles, Aircraft",
+    "upgrades in the text but not in the data: Thermobaric Missiles (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIMissileSoldier",
+   "ids": [
+    "GDIMissileSoldier",
+    "GDIMissileSoldierSquad",
+    "GDIMissileSoldierSquad_Veteran"
+   ],
+   "kw_ids": [
+    "GDIMissileSoldier",
+    "GDIMissileSoldierSquad",
+    "GDIMissileSoldierSquad_Veteran"
+   ],
+   "type_key": "Type:GDIMissileSquad",
+   "desc_key": "Desc:GDIMissileSquad",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Missile Squad",
+   "type": "Basic Infantry. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Dig In\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Tiberium Field Suits (Command Post)\\n     » Thermobaric Missiles (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Dig In",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Thermobaric Missiles (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIMobileEMP",
+   "ids": [
+    "GDIMobileEMP"
+   ],
+   "kw_ids": [
+    "GDIMobileEMP"
+   ],
+   "type_key": "Type:GDIMobileEMP",
+   "desc_key": "Desc:GDIMobileEMP",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Mobile EMP Cannon",
+   "type": "Medium Tank. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Fires an EMP Blast disabling Vehicles, Structures\\n     » Only two may be deployed at a time\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Fires an EMP Blast disabling Vehicles, Structures",
+    "Only two may be deployed at a time"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIMoneyCrate",
+   "ids": [
+    "GDIMoneyCrate"
+   ],
+   "kw_ids": [
+    "AlienMoneyCrate",
+    "GDIMoneyCrate",
+    "NODMoneyCrate"
+   ],
+   "type_key": "Type:Crate",
+   "desc_key": "Desc:PlayerMoneyCrate",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Money Crate",
+   "type": "Crate. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Crane\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Donates resources to allies in need\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Donates resources to allies in need"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIOrca",
+   "ids": [
+    "GDIOrca"
+   ],
+   "kw_ids": [
+    "GDIOrca"
+   ],
+   "type_key": "Type:GDIOrca",
+   "desc_key": "Desc:GDIOrca",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Orca Fighter",
+   "type": "Assault Aircraft. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Pulse Scan\\n     » Deploy Sensor Pod\\nUpgrades:\\n     » Ceramic Plating (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Air Supremacy (Airfield)",
+   "notes": [],
+   "unverified": [
+    "Pulse Scan",
+    "Deploy Sensor Pod"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Ceramic Plating (Tech Center); Thermobaric Missiles (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIOrcaBattleFortress",
+   "ids": [
+    "GDIOrcaBattleFortress",
+    "GDIOrcaBattleFortressUnpacking",
+    "GDIOrcaBattleFortressUnpacking_Elite",
+    "GDIOrcaBattleFortressUnpacking_Heroic",
+    "GDIOrcaBattleFortressUnpacking_Veteran",
+    "GDIOrcaBattleFortress_Elite",
+    "GDIOrcaBattleFortress_Heroic",
+    "GDIOrcaBattleFortress_Veteran"
+   ],
+   "kw_ids": [
+    "GDIOrcaBattleFortress",
+    "GDIOrcaBattleFortressUnpacking",
+    "GDIOrcaBattleFortressUnpacking_Elite",
+    "GDIOrcaBattleFortressUnpacking_Heroic",
+    "GDIOrcaBattleFortressUnpacking_Veteran",
+    "GDIOrcaBattleFortress_Elite",
+    "GDIOrcaBattleFortress_Heroic",
+    "GDIOrcaBattleFortress_Veteran"
+   ],
+   "type_key": "Type:GDIOrcaRig",
+   "desc_key": "Desc:GDIOrcaRig",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Orca Rig",
+   "type": "Utility Aircraft. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Repairs nearby Aircraft\\n     » Deploy into a Battle Fortress\\nUpgrades:\\n     » Ceramic Plating (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Repairs nearby Aircraft",
+    "Deploy into a Battle Fortress"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Ceramic Plating (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIOrcaBattleFortressDeployed",
+   "ids": [
+    "GDIOrcaBattleFortressDeployed",
+    "GDIOrcaBattleFortressDeployed_Elite",
+    "GDIOrcaBattleFortressDeployed_Heroic",
+    "GDIOrcaBattleFortressDeployed_Veteran"
+   ],
+   "kw_ids": [
+    "GDIOrcaBattleFortressDeployed",
+    "GDIOrcaBattleFortressDeployed_Elite",
+    "GDIOrcaBattleFortressDeployed_Heroic",
+    "GDIOrcaBattleFortressDeployed_Veteran"
+   ],
+   "type_key": "Type:GDIOrcaBattleFortressDeployed",
+   "desc_key": "Desc:GDIOrcaBattleFortressDeployed",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Orca Battle Fortress",
+   "type": "Heavy Utility Platform. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Repairs nearby Vehicles\\n     » Can Pack up into an Orca Rig\\nUpgrades:\\n     » Battle Drones (Command Post)\\n     » Ceramic Plating (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth",
+    "Repairs nearby Vehicles",
+    "Can Pack up into an Orca Rig"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Ceramic Plating (Tech Center); Thermobaric Missiles (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIPaladinTank",
+   "ids": [
+    "GDIPaladinTank"
+   ],
+   "kw_ids": [
+    "GDIPaladinTank"
+   ],
+   "type_key": "Type:GDIPaladinTank",
+   "desc_key": "Desc:GDIPaladinTank",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Paladin Tank",
+   "type": "Medium Tank. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Select Loadout\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Laser Range-Finder (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Rail Accelerators (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Select Loadout",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "strong vs: text said Infantry, Vehicles, Structures, now Vehicles, Structures",
+    "upgrades in the text but not in the data: Rail Guns (Tech Center); Sonic Weaponry (Space Command Uplink)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIParkedMiniOrca",
+   "ids": [
+    "GDIParkedMiniOrca",
+    "GDIParkedOx"
+   ],
+   "kw_ids": [
+    "GDIParkedMiniOrca",
+    "GDIParkedOx",
+    "NODParkedCarryall",
+    "NODParkedVenom",
+    "NODParkedVertigoBomber"
+   ],
+   "type_key": "Type:NODUnmannedAircraft",
+   "desc_key": "",
+   "new_desc_label": true,
+   "kind": "unit",
+   "name": "Parked Mini-Orca",
+   "type": "Light Aircraft. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIPitbull",
+   "ids": [
+    "GDIPitbull",
+    "GDIPitbull_Veteran"
+   ],
+   "kw_ids": [
+    "GDIPitbull",
+    "GDIPitbull_Veteran"
+   ],
+   "type_key": "Type:GDIPitbull",
+   "desc_key": "Desc:GDIPitbull",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Pitbull",
+   "type": "Light Vehicle. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Thermobaric Missiles (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIPowerPlant",
+   "ids": [
+    "GDIPowerPlant"
+   ],
+   "kw_ids": [
+    "GDIPowerPlant"
+   ],
+   "type_key": "Type:GDIPowerPlant",
+   "desc_key": "Desc:GDIPowerPlant",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Power Plant",
+   "type": "Power Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: +20\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » Barracks\\n     » Command Post\\n     » War Factory\\n     » Watchtower\\nAbilities:\\n     » None\\nUpgrades:\\n     » Advanced Turbines (Command Post)\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIPowerPlantPVEGameMode",
+   "ids": [
+    "GDIPowerPlantPVEGameMode"
+   ],
+   "kw_ids": [
+    "GDIPowerPlantPVEGameMode"
+   ],
+   "type_key": "Type:GDIPowerPlant",
+   "desc_key": "Desc:GDIPowerPlantPVEGameMode",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Power Plant",
+   "type": "Power Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard\\nPower: +30\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » None\\nUpgrades:\\n     » Advanced Turbines (Command Post)\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIPredator",
+   "ids": [
+    "GDIPredator"
+   ],
+   "kw_ids": [
+    "GDIPredator"
+   ],
+   "type_key": "Type:GDIPredatorTank",
+   "desc_key": "Desc:GDIPredatorTank",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Predator Tank",
+   "type": "Medium Tank. Damage Type: CANNON, ROCKET\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Select Loadout\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Laser Range-Finder (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Rail Accelerators (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Select Loadout",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "damage type: text said CANNON, now CANNON, ROCKET",
+    "upgrades in the text but not in the data: Rail Guns (Tech Center); Thermobaric Missiles (Tech Center); Sonic Weaponry (Space Command Uplink)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIReclamatorHub",
+   "ids": [
+    "GDIReclamatorHub",
+    "GDIReclamatorHubPVEGameMode"
+   ],
+   "kw_ids": [
+    "GDIReclamatorHub",
+    "GDIReclamatorHubPVEGameMode"
+   ],
+   "type_key": "Type:GDIReclamatorHub",
+   "desc_key": "Desc:GDIReclamatorHub",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Reclamator Hub",
+   "type": "Advanced Production Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -10\\nRequires: Tech Center\\nProduces:\\n     » Behemoth Walker\\n     » Bulldog\\n     » Falcon\\n     » Guardian MRT\\n     » Heavy Harvester\\n     » Hunter Tank\\n     » MARV\\n     » MCV\\n     » and 13 more\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Repairs nearby Vehicles\\n     » Only one may be built at a time\\nUpgrades:\\n     » Battle Drones (Command Post)\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Repairs nearby Vehicles",
+    "Only one may be built at a time"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIRefinery",
+   "ids": [
+    "GDIRefinery",
+    "GDIRefineryPVEGameMode"
+   ],
+   "kw_ids": [
+    "GDIRefinery",
+    "GDIRefineryPVEGameMode"
+   ],
+   "type_key": "Type:GDIRefinery",
+   "desc_key": "Desc:GDIRefinery",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Tiberium Refinery",
+   "type": "Resource Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -15\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » Command Post\\n     » Heavy Harvester\\n     » War Factory\\nAbilities:\\n     » Comes with a Heavy Harvester\\n     » Processes Tiberium\\n     » Stores 3000 Tiberium\\nUpgrades:\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Comes with a Heavy Harvester",
+    "Processes Tiberium",
+    "Stores 3000 Tiberium"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIRifleSoldier",
+   "ids": [
+    "GDIRifleSoldier",
+    "GDIRifleSoldierSquad",
+    "GDIRifleSoldierSquad_Veteran"
+   ],
+   "kw_ids": [
+    "GDIRifleSoldier",
+    "GDIRifleSoldierSquad",
+    "GDIRifleSoldierSquad_Veteran"
+   ],
+   "type_key": "Type:GDIRiflemanSquad",
+   "desc_key": "Desc:GDIRiflemanSquad",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Rifleman Squad",
+   "type": "Basic Infantry. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Dig In\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Tiberium Field Suits (Command Post)\\n     » HE Ammo (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Dig In",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIRig",
+   "ids": [
+    "GDIRig",
+    "GDIRig_Elite",
+    "GDIRig_Heroic",
+    "GDIRig_Veteran"
+   ],
+   "kw_ids": [
+    "GDIRig",
+    "GDIRig_Elite",
+    "GDIRig_Heroic",
+    "GDIRig_Veteran"
+   ],
+   "type_key": "Type:GDIRig",
+   "desc_key": "Desc:GDIRig",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Rig",
+   "type": "Utility Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Deploy into a Battle Base\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Deploy into a Battle Base",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIRippleRocketBattery",
+   "ids": [
+    "GDIRippleRocketBattery"
+   ],
+   "kw_ids": [
+    "GDIRippleRocketBattery"
+   ],
+   "type_key": "Type:GDIRippleRocketBattery",
+   "desc_key": "Desc:GDIRippleRocketBattery",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Ripple Rocket Battery",
+   "type": "Advanced Artillery Base Defense. Damage Type: ROCKET\\nStrong vs. Vehicles.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -20\\nRequires: Space Command Uplink\\nProduces:\\n     » None\\nResearches:\\n     » Missile Storm Loadout\\n     » Sonic Hailstorm Loadout\\nUnlocks:\\n     » None\\nAbilities:\\n     » Select Loadout\\n     » Detects Stealth\\n     » Only one may be built at a time\\nUpgrades:\\n     » Thermobaric Missiles (Tank Armory)\\n     » Sonic Weaponry (Space Command Uplink)",
+   "notes": [],
+   "unverified": [
+    "Select Loadout",
+    "Detects Stealth",
+    "Only one may be built at a time"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Thermobaric Missiles (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDISandstorm",
+   "ids": [
+    "GDISandstorm"
+   ],
+   "kw_ids": [
+    "GDISandstorm"
+   ],
+   "type_key": "Type:GDISandstorm",
+   "desc_key": "Desc:GDISandstorm",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Sandstorm",
+   "type": "Hovercraft. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Toggle Amphibious Mode\\n     » Immune to Tiberium slow-down effects\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Immune to Tiberium slow-down effects",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Thermobaric Missiles (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDISniper",
+   "ids": [
+    "GDISniper",
+    "GDISniperSquad",
+    "GDISniperSquad_Veteran"
+   ],
+   "kw_ids": [
+    "GDISniper",
+    "GDISniperSquad",
+    "GDISniperSquad_Veteran"
+   ],
+   "type_key": "Type:GDISniperTeam",
+   "desc_key": "Desc:GDISniperTeam",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Sniper Team",
+   "type": "Advanced Infantry. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Stealthed\\n     » Select Loadout\\n     » Detects Stealth\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Tiberium Field Suits (Command Post)\\n     » HE Ammo (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Stealthed",
+    "Select Loadout",
+    "Detects Stealth",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "damage type: text said SNIPER, now GUN",
+    "upgrades in the text but not in the data: Rail Guns (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDISonicTank",
+   "ids": [
+    "GDISonicTank"
+   ],
+   "kw_ids": [
+    "GDISonicTank"
+   ],
+   "type_key": "Type:GDISonicTank",
+   "desc_key": "Desc:GDISonicTank",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Zone Shatterer",
+   "type": "Hovercraft. Damage Type: BLAST\\nStrong vs. Infantry, Structures.",
+   "desc": "Abilities:\\n     » Toggle Amphibious Mode\\n     » Immune to Tiberium slow-down effects\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Resonance Amplifiers (Space Command Uplink)",
+   "notes": [],
+   "unverified": [
+    "Immune to Tiberium slow-down effects",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "damage type: text said GRENADE, now BLAST",
+    "strong vs: text said Infantry, Structures, Tiberium-Based Lifeforms, now Infantry, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDISpaceCommandUplink",
+   "ids": [
+    "GDISpaceCommandUplink"
+   ],
+   "kw_ids": [
+    "GDISpaceCommandUplink"
+   ],
+   "type_key": "Type:GDISpaceCommandUplink",
+   "desc_key": "Desc:GDISpaceCommandUplink",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Space Command Uplink",
+   "type": "Advanced Tech Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -15\\nRequires: Tech Center\\nProduces:\\n     » None\\nResearches:\\n     » Resonance Amplifiers\\n     » Sonic Weaponry\\nUnlocks:\\n     » Arbalest\\n     » Arbiter\\n     » Avalanche\\n     » Kodiak Battlecruiser\\n     » Ripple Rocket Battery\\n     » Spy Satellite\\n     » Zone Commando\\n     » Zone Raiders\\nAbilities:\\n     » Support Power: Zone Trooper Drop Pod\\n     » Support Power: Shockwave Artillery\\n     » Support Power: Call In Kodiak\\n     » Only one may be built at a time\\nUpgrades:\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Support Power: Zone Trooper Drop Pod",
+    "Support Power: Shockwave Artillery",
+    "Support Power: Call In Kodiak",
+    "Only one may be built at a time"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDISurveyor",
+   "ids": [
+    "GDISurveyor",
+    "GDISurveyorPVEGameMode"
+   ],
+   "kw_ids": [
+    "GDISurveyor",
+    "GDISurveyorPVEGameMode"
+   ],
+   "type_key": "Type:GDISurveyor",
+   "desc_key": "Desc:GDISurveyor",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Surveyor",
+   "type": "Utility Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Unpacks into an Outpost\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Unpacks into an Outpost",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDITerraformingStation",
+   "ids": [
+    "GDITerraformingStation"
+   ],
+   "kw_ids": [
+    "GDITerraformingStation"
+   ],
+   "type_key": "Type:GDITerraformingStation",
+   "desc_key": "Desc:GDITerraformingStation",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Sonic Emitter",
+   "type": "Advanced Base Defense. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -15\\nRequires: Tech Center\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\nUpgrades:\\n     » Resonance Amplifiers (Space Command Uplink)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth"
+   ],
+   "contradicted": [
+    "strong vs: text said Vehicles, Structures, Tiberium-Based Lifeforms, now Vehicles, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDITiberiumProcessingPlant",
+   "ids": [
+    "GDITiberiumProcessingPlant"
+   ],
+   "kw_ids": [
+    "GDITiberiumProcessingPlant"
+   ],
+   "type_key": "Type:GDITiberiumProcessingPlant",
+   "desc_key": "Desc:GDITiberiumProcessingPlant",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Tiberium Processing Plant",
+   "type": "Advanced Resource Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -15\\nRequires: Tech Center\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Increases all income by 10%\\n     » Stores 30000 Tiberium\\n     » Only one may be built at a time\\nUpgrades:\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Increases all income by 10%",
+    "Stores 30000 Tiberium",
+    "Only one may be built at a time"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDITiberiumSilo",
+   "ids": [
+    "GDITiberiumSilo"
+   ],
+   "kw_ids": [
+    "GDITiberiumSilo"
+   ],
+   "type_key": "Type:GDITiberiumSilo",
+   "desc_key": "Desc:FSC_GDITiberiumSiloIncome",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Tiberium Silo",
+   "type": "Resource Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Stores Tiberium\\n     » Generates $40 per second\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Stores Tiberium",
+    "Generates $40 per second"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDITitan",
+   "ids": [
+    "GDITitan"
+   ],
+   "kw_ids": [
+    "GDITitan"
+   ],
+   "type_key": "Type:GDITitan",
+   "desc_key": "Desc:GDITitan",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Titan Walker",
+   "type": "Armored Walker. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Select Loadout\\nUpgrades:\\n     » Laser Range-Finder (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)\\n     » Rail Accelerators (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Select Loadout"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIV35Ox",
+   "ids": [
+    "GDIV35Ox",
+    "GDIV35Ox_CallSupportColossusWalker",
+    "GDIV35Ox_CallSupportGDIAirborneGrenades",
+    "GDIV35Ox_CallSupportGDIAirborneRockets",
+    "GDIV35Ox_CallSupportHunterKillerTeam",
+    "GDIV35Ox_CallSupportMedicSupportTeam",
+    "GDIV35Ox_Summoned"
+   ],
+   "kw_ids": [
+    "GDIV35Ox",
+    "GDIV35Ox_CallSupportColossusWalker",
+    "GDIV35Ox_CallSupportGDIAirborneGrenades",
+    "GDIV35Ox_CallSupportGDIAirborneRockets",
+    "GDIV35Ox_CallSupportHunterKillerTeam",
+    "GDIV35Ox_CallSupportMedicSupportTeam",
+    "GDIV35Ox_Summoned"
+   ],
+   "type_key": "Type:GDIOx",
+   "desc_key": "Desc:GDIOx",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Condor Carryall",
+   "type": "Transport Aircraft. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Garrison Infantry",
+    "Can heal garrisoned Infantry"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIWallHub",
+   "ids": [
+    "GDIWallHub"
+   ],
+   "kw_ids": [
+    "AlienWallHub",
+    "GDIWallHub",
+    "NODWallHub"
+   ],
+   "type_key": "Type:GenericWallHub",
+   "desc_key": "Desc:GenericWallHub",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Wall Hub",
+   "type": "Base Defense. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Enables wall construction\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Enables wall construction"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIWallSegment",
+   "ids": [
+    "GDIWallSegment"
+   ],
+   "kw_ids": [
+    "AlienWallSegment",
+    "GDIWallSegment",
+    "NODWallSegment"
+   ],
+   "type_key": "Type:GenericWallSegment",
+   "desc_key": "",
+   "new_desc_label": true,
+   "kind": "structure",
+   "name": "Wall Segment",
+   "type": "Base Defense. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIWarFactory",
+   "ids": [
+    "GDIWarFactory",
+    "GDIWarFactoryPVEGameMode"
+   ],
+   "kw_ids": [
+    "GDIWarFactory",
+    "GDIWarFactoryPVEGameMode"
+   ],
+   "type_key": "Type:GDIWarFactory",
+   "desc_key": "Desc:GDIWarFactory",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "War Factory",
+   "type": "Production Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -8\\nRequires: Power Plant, Tiberium Refinery\\nProduces:\\n     » Behemoth Walker\\n     » Bulldog\\n     » Falcon\\n     » Guardian MRT\\n     » Heavy Harvester\\n     » Hunter Tank\\n     » MCV\\n     » Mammoth Tank\\n     » and 11 more\\nResearches:\\n     » None\\nUnlocks:\\n     » Tank Armory\\nAbilities:\\n     » Repairs nearby Vehicles\\nUpgrades:\\n     » Battle Drones (Command Post)\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Repairs nearby Vehicles"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIWatchTower",
+   "ids": [
+    "GDIWatchTower"
+   ],
+   "kw_ids": [
+    "GDIWatchTower"
+   ],
+   "type_key": "Type:GDIWatchTower",
+   "desc_key": "Desc:GDIWatchTower",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Watchtower",
+   "type": "Base Defense. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -8\\nRequires: Power Plant\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\nUpgrades:\\n     » HE Ammo (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIWolverine",
+   "ids": [
+    "GDIWolverine"
+   ],
+   "kw_ids": [
+    "GDIWolverine"
+   ],
+   "type_key": "Type:GDIWolverine",
+   "desc_key": "Desc:GDIWolverine",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Wolverine",
+   "type": "Light Walker. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Jump Jets\\n     » Call for Transport (Airfield)\\n     » Shoots down missiles and plasma discs\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Nano-Repair Systems (Tank Armory)\\n     » Adaptive Armor (Advanced Battle Lab)",
+   "notes": [],
+   "unverified": [
+    "Call for Transport (Airfield)",
+    "Shoots down missiles and plasma discs"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIZoneDefender",
+   "ids": [
+    "GDIZoneDefender",
+    "GDIZoneDefenderSquad"
+   ],
+   "kw_ids": [
+    "GDIZoneDefender",
+    "GDIZoneDefenderSquad"
+   ],
+   "type_key": "Type:GDIZoneDefender",
+   "desc_key": "Desc:GDIZoneDefender",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Zone Defenders",
+   "type": "Heavy Infantry. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Jump Jets\\n     » Immune to Suppression\\n     » Immune to Tiberium Radiation\\n     » Call for Transport (Airfield)\\n     » Spots targets for Behemoth, Specter, Devastator\\nUpgrades:\\n     » Composite Packs (Command Post)",
+   "notes": [],
+   "unverified": [
+    "Jump Jets",
+    "Immune to Suppression",
+    "Immune to Tiberium Radiation",
+    "Call for Transport (Airfield)",
+    "Spots targets for Behemoth, Specter, Devastator"
+   ],
+   "contradicted": [
+    "strong vs: text said Infantry, Vehicles, Tiberium-Based Lifeforms, now Vehicles, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIZoneRaider",
+   "ids": [
+    "GDIZoneRaider",
+    "GDIZoneRaiderSquad",
+    "GDIZoneRaiderSquad_Veteran"
+   ],
+   "kw_ids": [
+    "GDIZoneRaider",
+    "GDIZoneRaiderSquad",
+    "GDIZoneRaiderSquad_Veteran"
+   ],
+   "type_key": "Type:GDIZoneRaider",
+   "desc_key": "Desc:GDIZoneRaider",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Zone Raiders",
+   "type": "Heavy Infantry. Damage Type: GRENADE, ROCKET\\nStrong vs. Infantry, Structures.",
+   "desc": "Abilities:\\n     » Jump Jets\\n     » Immune to Suppression\\n     » Immune to Tiberium Radiation\\n     » Call for Transport (Airfield)\\n     » Spots targets for Behemoth, Specter, Devastator\\nUpgrades:\\n     » Composite Packs (Command Post)\\n     » Thermobaric Missiles (Tank Armory)\\n     » Resonance Amplifiers (Space Command Uplink)",
+   "notes": [],
+   "unverified": [
+    "Jump Jets",
+    "Immune to Suppression",
+    "Immune to Tiberium Radiation",
+    "Call for Transport (Airfield)",
+    "Spots targets for Behemoth, Specter, Devastator"
+   ],
+   "contradicted": [
+    "damage type: text said GRENADE, now GRENADE, ROCKET",
+    "strong vs: text said Infantry, Structures, Tiberium-Based Lifeforms, now Infantry, Structures",
+    "upgrades in the text but not in the data: Thermobaric Missiles (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIZoneTrooper",
+   "ids": [
+    "GDIZoneTrooper",
+    "GDIZoneTrooperSquad",
+    "GDIZoneTrooperSquad_Veteran"
+   ],
+   "kw_ids": [
+    "GDIZoneTrooper",
+    "GDIZoneTrooperSquad",
+    "GDIZoneTrooperSquad_Veteran"
+   ],
+   "type_key": "Type:GDIZoneTrooper",
+   "desc_key": "Desc:GDIZoneTrooper",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Zone Troopers",
+   "type": "Heavy Infantry. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Jump Jets\\n     » Immune to Suppression\\n     » Immune to Tiberium Radiation\\n     » Call for Transport (Airfield)\\n     » Spots targets for Behemoth, Specter, Devastator\\nUpgrades:\\n     » Composite Packs (Command Post)",
+   "notes": [],
+   "unverified": [
+    "Jump Jets",
+    "Immune to Suppression",
+    "Immune to Tiberium Radiation",
+    "Call for Transport (Airfield)",
+    "Spots targets for Behemoth, Specter, Devastator"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDI_ASATDefense",
+   "ids": [
+    "GDI_ASATDefense"
+   ],
+   "kw_ids": [
+    "GDI_ASATDefense"
+   ],
+   "type_key": "Type:GDI_ASATDefense",
+   "desc_key": "Desc:GDI_ASATDefense",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Spy Satellite",
+   "type": "Strategic Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: Construction Yard, Crane\\nPower: -40\\nRequires: Space Command Uplink\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Global Stealth Scan\\n     » Reveals the whole map\\n     » Only one may be built at a time\\nUpgrades:\\n     » Sonic Repulsion Field (Tank Armory)",
+   "notes": [],
+   "unverified": [
+    "Reveals the whole map",
+    "Only one may be built at a time"
+   ],
+   "contradicted": [
+    "upgrades in the text but not in the data: Sonic Repulsion Field (Tech Center)"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantAPC",
+   "ids": [
+    "MutantAPC"
+   ],
+   "kw_ids": [
+    "MutantAPC"
+   ],
+   "type_key": "Type:MutantAPC",
+   "desc_key": "Desc:MutantAPC",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Salvaged APC",
+   "type": "Transport Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\n     » Deploy into a Bunker\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Propaganda Speakers (Operations Center)",
+   "notes": [],
+   "unverified": [
+    "Garrison Infantry",
+    "Can heal garrisoned Infantry",
+    "Deploy into a Bunker"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantAPCDeployed",
+   "ids": [
+    "MutantAPCDeployed"
+   ],
+   "kw_ids": [
+    "MutantAPCDeployed"
+   ],
+   "type_key": "Type:MutantAPCDeployed",
+   "desc_key": "Desc:MutantAPCDeployed",
+   "new_desc_label": false,
+   "kind": "structure",
+   "name": "Salvaged APC",
+   "type": "Support Structure. Damage Type: None\\nStrong vs. None.",
+   "desc": "Built at: None\\nPower: None\\nRequires: None\\nProduces:\\n     » None\\nResearches:\\n     » None\\nUnlocks:\\n     » None\\nAbilities:\\n     » Detects Stealth\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\n     » Can Pack up into a Salvaged APC\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Propaganda Speakers (Operations Center)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth",
+    "Garrison Infantry",
+    "Can heal garrisoned Infantry",
+    "Can Pack up into a Salvaged APC"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantDevilsTongue",
+   "ids": [
+    "MutantDevilsTongue"
+   ],
+   "kw_ids": [
+    "MutantDevilsTongue"
+   ],
+   "type_key": "Type:MutantDevilsTongue",
+   "desc_key": "Desc:MutantDevilsTongue",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Salvaged Devils Tongue",
+   "type": "Medium Tank. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\n     » Can clear garrisoned Structures\\n     » Weapon can spawn Visceroids\\n     » Weapon slows enemy Treaded Vehicles and Walkers\\n     » Weapon heals allied Tiberium-Based Units\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Liquefied Contamination Mix (Chemical Plant)\\n     » Blue Ichor Agglutination (Technology Assembler)",
+   "notes": [],
+   "unverified": [
+    "Garrison Infantry",
+    "Can heal garrisoned Infantry",
+    "Can clear garrisoned Structures",
+    "Weapon can spawn Visceroids",
+    "Weapon slows enemy Treaded Vehicles and Walkers",
+    "Weapon heals allied Tiberium-Based Units"
+   ],
+   "contradicted": [
+    "strong vs: text said Infantry, Structures, now Infantry"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantFiend",
+   "ids": [
+    "MutantFiend",
+    "MutantFiendBlue",
+    "MutantFiendRed"
+   ],
+   "kw_ids": [
+    "MutantFiend",
+    "MutantFiendBlue",
+    "MutantFiendRed"
+   ],
+   "type_key": "Type:MutantFiend",
+   "desc_key": "Desc:MutantFiend",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Feral Green Tiberian Fiend",
+   "type": "Feral Unit. Damage Type: SNIPER, ROCKET\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Immune to Suppression\\n     » Immune to Tiberium Radiation\\n     » Heals in Tiberium\\n     » Heals itself when attacking enemy Infantry\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Immune to Suppression",
+    "Immune to Tiberium Radiation",
+    "Heals in Tiberium",
+    "Heals itself when attacking enemy Infantry"
+   ],
+   "contradicted": [
+    "damage type: text said ROCKET, now SNIPER, ROCKET",
+    "strong vs: text said Vehicles, now Infantry"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantFiendTamed",
+   "ids": [
+    "MutantFiendSquad",
+    "MutantFiendTamed"
+   ],
+   "kw_ids": [
+    "MutantFiendSquad",
+    "MutantFiendTamed"
+   ],
+   "type_key": "Type:TamedMutantFiend",
+   "desc_key": "Desc:TamedMutantFiend",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Tamed Tiberian Fiends",
+   "type": "Feral Unit. Damage Type: ROCKET\\nStrong vs. Vehicles.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Heals in Tiberium\\n     » Immune to Suppression\\n     » Immune to Tiberium Radiation\\n     » Stealthed in Tiberium Fields\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Composite Packs (Command Post)\\n     » Cybernetic Augmentation (Hand of Nod)\\n     » Advanced Articulators (Stasis Chamber)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth",
+    "Heals in Tiberium",
+    "Immune to Suppression",
+    "Immune to Tiberium Radiation",
+    "Stealthed in Tiberium Fields",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantGhostStalker",
+   "ids": [
+    "MutantGhostStalker"
+   ],
+   "kw_ids": [
+    "MutantGhostStalker"
+   ],
+   "type_key": "Type:MutantGhostStalker",
+   "desc_key": "Desc:MutantGhostStalker",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Ghost Stalker",
+   "type": "Commando. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Heals in Tiberium\\n     » Immune to Mind Control\\n     » Immune to Tiberium Radiation\\n     » Stealthed in Tiberium Fields\\n     » Call for Transport (Airfield)\\n     » Strengthens nearby allied mutant Infantry\\nUpgrades:\\n     » Composite Packs (Command Post)\\n     » Cybernetic Augmentation (Hand of Nod)\\n     » Ichor Plating (Stasis Chamber)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth",
+    "Heals in Tiberium",
+    "Immune to Mind Control",
+    "Immune to Tiberium Radiation",
+    "Stealthed in Tiberium Fields",
+    "Call for Transport (Airfield)",
+    "Strengthens nearby allied mutant Infantry"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantHarrier",
+   "ids": [
+    "MutantHarrier",
+    "MutantHarrier_Summoned"
+   ],
+   "kw_ids": [
+    "MutantHarrier",
+    "MutantHarrier_Summoned"
+   ],
+   "type_key": "Type:MutantHarrier",
+   "desc_key": "Desc:MutantHarrier",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Harrier Transport",
+   "type": "Transport Aircraft. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Garrison Infantry",
+    "Can heal garrisoned Infantry"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantHarrier_SummonedForVehicle",
+   "ids": [
+    "MutantHarrier_SummonedForVehicle"
+   ],
+   "kw_ids": [
+    "MutantHarrier_SummonedForVehicle"
+   ],
+   "type_key": "Type:MutantHarrier",
+   "desc_key": "Desc:MutantHarrierVehicle",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Harrier Transport",
+   "type": "Transport Aircraft. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Garrison Vehicle\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Garrison Vehicle"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantHumvee",
+   "ids": [
+    "MutantHumvee"
+   ],
+   "kw_ids": [
+    "MutantHumvee"
+   ],
+   "type_key": "Type:MutantHumvee",
+   "desc_key": "Desc:MutantHumvee",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Salvaged Humvee",
+   "type": "Light Vehicle. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\n     » Repairs nearby Vehicles and Structures\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Charged Particle Beams (Secret Shrine)\\n     » Blue Ichor Agglutination (Technology Assembler)",
+   "notes": [],
+   "unverified": [
+    "Garrison Infantry",
+    "Can heal garrisoned Infantry",
+    "Repairs nearby Vehicles and Structures",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "damage type: text said GUN, now ROCKET",
+    "strong vs: text said Infantry, Aircraft, now Vehicles, Aircraft"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantMLRS",
+   "ids": [
+    "MutantMLRS"
+   ],
+   "kw_ids": [
+    "MutantMLRS"
+   ],
+   "type_key": "Type:MutantMLRS",
+   "desc_key": "Desc:MutantMLRS",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Salvaged MLRS",
+   "type": "Heavy Artillery Tank. Damage Type: ROCKET\\nStrong vs. Vehicles.",
+   "desc": "Abilities:\\n     » Can clear garrisoned Structures\\n     » Weapon can spawn Visceroids\\n     » Weapon slows enemy Treaded Vehicles and Walkers\\n     » Weapon heals allied Tiberium-Based Units\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Liquefied Contamination Mix (Chemical Plant)\\n     » Blue Ichor Agglutination (Technology Assembler)",
+   "notes": [],
+   "unverified": [
+    "Can clear garrisoned Structures",
+    "Weapon can spawn Visceroids",
+    "Weapon slows enemy Treaded Vehicles and Walkers",
+    "Weapon heals allied Tiberium-Based Units"
+   ],
+   "contradicted": [
+    "strong vs: text said Vehicles, Structures, now Vehicles"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantMammoth",
+   "ids": [
+    "MutantMammoth"
+   ],
+   "kw_ids": [
+    "MutantMammoth"
+   ],
+   "type_key": "Type:MutantMammothTank",
+   "desc_key": "Desc:MutantMammothTank",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Salvaged Mammoth Tank",
+   "type": "Heavy Tank. Damage Type: CANNON\\nStrong vs. Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Garrison Infantry\\n     » Can heal garrisoned Infantry\\nUpgrades:\\n     » Laser Range-Finder (Tank Armory)\\n     » Propaganda Speakers (Operations Center)\\n     » Blue Ichor Agglutination (Technology Assembler)",
+   "notes": [],
+   "unverified": [
+    "Garrison Infantry",
+    "Can heal garrisoned Infantry"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantMarauderSquad",
+   "ids": [
+    "MutantMarauderSquad"
+   ],
+   "kw_ids": [
+    "MutantMarauderSquad"
+   ],
+   "type_key": "Type:NeutralMutantMarauder",
+   "desc_key": "Desc:NeutralMutantMarauder",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Mutant Marauder Squad",
+   "type": "Basic Infantry. Damage Type: GUN\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Heals in Tiberium\\n     » Immune to Tiberium Radiation\\n     » Stealthed in Tiberium Fields\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » HE Ammo (Tank Armory)\\n     » Black Templars (Secret Shrine)\\n     » Ichor Plating (Stasis Chamber)",
+   "notes": [],
+   "unverified": [
+    "Heals in Tiberium",
+    "Immune to Tiberium Radiation",
+    "Stealthed in Tiberium Fields",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "strong vs: text said Infantry, Aircraft, now Infantry"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantPitbull",
+   "ids": [
+    "MutantPitbull"
+   ],
+   "kw_ids": [
+    "MutantPitbull"
+   ],
+   "type_key": "Type:MutantPitbull",
+   "desc_key": "Desc:MutantPitbull",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Salvaged Pitbull",
+   "type": "Light Vehicle. Damage Type: GRENADE, ROCKET\\nStrong vs. Infantry, Aircraft, Structures.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Fire EMP Mortar\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Nano-Repair Systems (Tank Armory)\\n     » Blue Ichor Agglutination (Technology Assembler)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "damage type: text said ROCKET, now GRENADE, ROCKET",
+    "strong vs: text said Vehicles, Aircraft, now Infantry, Aircraft, Structures"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantSalvager",
+   "ids": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode"
+   ],
+   "kw_ids": [
+    "MutantSalvager",
+    "MutantSalvagerPVEGameMode"
+   ],
+   "type_key": "Type:MutantSalvager",
+   "desc_key": "Desc:MutantSalvager",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Mutant Salvager",
+   "type": "Special Infantry. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » Place Booby Trap\\n     » Repair Bridge\\n     » Capture Vehicle\\n     » Capture Walker Husk\\n     » Capture or Repair Structure\\n     » Heals in Tiberium\\n     » Immune to Tiberium Radiation\\n     » Stealthed in Tiberium Fields\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Composite Packs (Command Post)\\n     » Cybernetic Augmentation (Hand of Nod)\\n     » Ichor Plating (Stasis Chamber)",
+   "notes": [],
+   "unverified": [
+    "Place Booby Trap",
+    "Repair Bridge",
+    "Capture Vehicle",
+    "Capture Walker Husk",
+    "Capture or Repair Structure",
+    "Heals in Tiberium",
+    "Immune to Tiberium Radiation",
+    "Stealthed in Tiberium Fields",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantSkirmisher",
+   "ids": [
+    "MutantSkirmisher",
+    "MutantSkirmisherSquad"
+   ],
+   "kw_ids": [
+    "MutantSkirmisher",
+    "MutantSkirmisherSquad"
+   ],
+   "type_key": "Type:MutantSkirmisher",
+   "desc_key": "Desc:MutantSkirmisher",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Mutant Skirmisher Squad",
+   "type": "Advanced Infantry. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Heals in Tiberium\\n     » Immune to Tiberium Radiation\\n     » Stealthed in Tiberium Fields\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Composite Packs (Command Post)\\n     » Black Templars (Secret Shrine)\\n     » Blue Ichor Agglutination (Technology Assembler)",
+   "notes": [],
+   "unverified": [
+    "Heals in Tiberium",
+    "Immune to Tiberium Radiation",
+    "Stealthed in Tiberium Fields",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "strong vs: text said Infantry, Structures, now Infantry"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "MutantViceroid",
+   "ids": [
+    "MutantViceroid",
+    "MutantViceroidSquad"
+   ],
+   "kw_ids": [
+    "MutantViceroid",
+    "MutantViceroidSquad"
+   ],
+   "type_key": "Type:MutantViceroid",
+   "desc_key": "Desc:MutantViceroid",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Mutant Visceroids",
+   "type": "Suicide Infantry. Damage Type: GRENADE\\nStrong vs. Infantry.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Heals in Tiberium\\n     » Immune to Suppression\\n     » Immune to Tiberium Radiation\\n     » Stealthed in Tiberium Fields\\n     » Call for Transport (Airfield)\\nUpgrades:\\n     » Composite Packs (Command Post)\\n     » Cybernetic Augmentation (Hand of Nod)\\n     » Advanced Articulators (Stasis Chamber)",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth",
+    "Heals in Tiberium",
+    "Immune to Suppression",
+    "Immune to Tiberium Radiation",
+    "Stealthed in Tiberium Fields",
+    "Call for Transport (Airfield)"
+   ],
+   "contradicted": [
+    "damage type: text said MINE, now GRENADE",
+    "strong vs: text said Infantry, Vehicles, Structures, now Infantry"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "TiberiumFloater",
+   "ids": [
+    "TiberiumFloater"
+   ],
+   "kw_ids": [
+    "TiberiumFloater"
+   ],
+   "type_key": "Type:TiberiumFloater",
+   "desc_key": "Desc:TiberiumFloater",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "Tiberium Floater",
+   "type": "Feral Unit. Damage Type: ROCKET\\nStrong vs. Vehicles, Aircraft.",
+   "desc": "Abilities:\\n     » Detects Stealth\\n     » Heals in Ion Storms\\nUpgrades:\\n     » None",
+   "notes": [],
+   "unverified": [
+    "Detects Stealth",
+    "Heals in Ion Storms"
+   ],
+   "contradicted": [
+    "strong vs: text said Vehicles, Structures, now Vehicles, Aircraft"
+   ]
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIBattleship",
+   "ids": [
+    "GDIBattleship"
+   ],
+   "kw_ids": [
+    "GDIBattleship"
+   ],
+   "type_key": "Type:GDIBattleship",
+   "desc_key": "desc:GDIBattleship",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "",
+   "type": "Armored Ship. Damage Type: CANNON\\nStrong vs. Infantry, Vehicles, Structures.",
+   "desc": "Abilities:\\n     » Bombard Spotted Target\\nUpgrades:\\n     » None",
+   "notes": [
+    "no XML for this object: curated by hand from its current string"
+   ],
+   "unverified": [
+    "Bombard Spotted Target"
+   ],
+   "contradicted": []
+  },
+  {
+   "faction": "GDI",
+   "ports": [
+    "TW",
+    "KW"
+   ],
+   "primary": "GDIHovercraft",
+   "ids": [
+    "GDIHovercraft"
+   ],
+   "kw_ids": [
+    "GDIHovercraft"
+   ],
+   "type_key": "Type:GDIHovercraft",
+   "desc_key": "desc:GDIHovercraft",
+   "new_desc_label": false,
+   "kind": "unit",
+   "name": "",
+   "type": "Transport Vehicle. Damage Type: None\\nStrong vs. None.",
+   "desc": "Abilities:\\n     » None\\nUpgrades:\\n     » None",
+   "notes": [
+    "no XML for this object: curated by hand from its current string"
+   ],
+   "unverified": [],
+   "contradicted": []
+  }
+ ]
+}

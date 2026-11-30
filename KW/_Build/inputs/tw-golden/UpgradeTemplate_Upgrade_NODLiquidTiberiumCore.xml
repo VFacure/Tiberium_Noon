@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <UpgradeTemplate id="Upgrade_NODLiquidTiberiumCore" DisplayName="UPGRADE:NODLiquidTiberiumCore" Type="OBJECT" BuildTime="5s" BuildCost="500" ResearchSound="NOD_PowerPlantUpgradeMS" ResearchCompleteEvaEvent="None" UnitSpecificSound="" UpgradeFX="" LocalPlayerProductionStartedEvaEvent="None" LocalPlayerBuildOnHoldEvaEvent="BuildOnHold" LocalPlayerBuildCancelledEvaEvent="BuildCancelled" UseObjectTemplateForCostDiscount="" GroupOrder="0" SkirmishAIHeuristic="IMPORTANT" Options="DO_NOT_TRANSFER" WaypointQueueable="False">
+    <GameDependency RequiredModelConditionsAny="" ForbiddenModelConditions="" RequiredObjectStatusAny="">
+      <RequiredObject>NODOperationsCenter</RequiredObject>
+    </GameDependency>
+  </UpgradeTemplate>
+</AssetDeclaration>

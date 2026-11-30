@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <FXParticleSystemTemplate id="FSC_NODEiffelBlueChargedPlasmaShotTrail" Priority="ALWAYS_RENDER" Shader="ADDITIVE" Type="TRAIL" ParticleTexture="FXGDIShellTrail" Drawable="" SlaveSystem="" PerParticleAttachedSystem="" SystemLifetime="5" SortLevel="1" EmitterSound="" IsOneShot="False" IsGroundAligned="False" IsEmitAboveGroundOnly="False" IsParticleUpTowardsEmitter="False" UseMaximumHeight="False">
+    <SlavePosOffset x="0" y="0" z="0" />
+    <Lifetime Type="UNIFORM" Low="99999" High="99999" />
+    <Size Type="UNIFORM" Low="20" High="20" />
+    <StartSizeRate Type="CONSTANT" Low="0" High="0" />
+    <BurstDelay Type="UNIFORM" Low="1000" High="1000" />
+    <BurstCount Type="UNIFORM" Low="1" High="1" />
+    <InitialDelay Type="CONSTANT" Low="0" High="0" />
+    <Colors HouseColorSaturation="0.3" UseHouseColor="False">
+      <Color RelativeAge="0%" Frame="1">
+        <Color r="0.2" g="0.4" b="1" />
+      </Color>
+      <Color RelativeAge="100%" Frame="2">
+        <Color r="0" g="0" b="0" />
+      </Color>
+      <ColorScale Type="CONSTANT" Low="0" High="0" />
+    </Colors>
+    <Wind Motion="NOT_USED" Strength="1" FullStrengthDist="5" ZeroStrengthDist="200" AngleChangeMin="0.05" AngleChangeMax="0.1" PingPongStartAngleMin="0" PingPongStartAngleMax="0.1" PingPongEndAngleMin="5.497787" PingPongEndAngleMax="6.283185" TurbulenceAmplitude="0.01" TurbulenceFrequency="5" />
+    <Physics>
+      <Default Gravity="0" Swirly="False" ParticlesAttachToBone="True">
+        <VelocityDamping Type="UNIFORM" Low="1" High="1" />
+        <DriftVelocity x="0" y="0" z="0" />
+      </Default>
+    </Physics>
+    <Draw>
+      <Trail TrailLife="14" UTile="1" VTile="1" UScrollRate="0" VScrollRate="0" />
+    </Draw>
+    <Volume>
+      <Line IsHollow="False">
+        <StartPoint x="0" y="0" z="5" />
+        <EndPoint x="0" y="0" z="5" />
+      </Line>
+    </Volume>
+    <Velocity>
+      <Ortho>
+        <Position>
+          <x Type="UNIFORM" Low="1" High="1" />
+          <y Type="UNIFORM" Low="0" High="0" />
+          <z Type="UNIFORM" Low="0" High="0" />
+        </Position>
+      </Ortho>
+    </Velocity>
+    <Event />
+    <Update>
+      <Default Rotation="ROTATION_OFF">
+        <SizeRate Type="UNIFORM" Low="-0.1" High="-0.1" />
+        <SizeRateDamping Type="UNIFORM" Low="1" High="1" />
+        <AngleZ Type="UNIFORM" Low="0" High="0" />
+        <AngularRateZ Type="UNIFORM" Low="0" High="0" />
+        <AngularDamping Type="UNIFORM" Low="0" High="0" />
+        <AngleXY Type="UNIFORM" Low="0" High="0" />
+        <AngularRateXY Type="UNIFORM" Low="0" High="0" />
+        <AngularDampingXY Type="UNIFORM" Low="1" High="1" />
+      </Default>
+    </Update>
+  </FXParticleSystemTemplate>
+</AssetDeclaration>

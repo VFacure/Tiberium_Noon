@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="GDI_Titan_CannonFire"
+		Volume="100%"
+		VolumeShift="-9.999999%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-5"
+			High="5" />
+		<Sound
+			Weight="1000">GUTitan_cannFirea</Sound>
+		<Sound
+			Weight="1000">GUTitan_cannFireb</Sound>
+		<Sound
+			Weight="1000">GUTitan_cannFirec</Sound>
+		<Sound
+			Weight="1000">GUTitan_cannFired</Sound>
+		<Sound
+			Weight="1000">GUTitan_cannFiree</Sound>
+		<Sound
+			Weight="1000">GUTitan_cannFiref</Sound>
+		<Sound
+			Weight="1000">GUTitan_cannFireg</Sound>
+		<Sound
+			Weight="1000">GUTitan_cannFireh</Sound>
+		<Sound
+			Weight="1000">GUTitan_cannFirei</Sound>
+		<Sound
+			Weight="1000">GUTitan_cannFirej</Sound>
+	</AudioEvent>
+</AssetDeclaration>

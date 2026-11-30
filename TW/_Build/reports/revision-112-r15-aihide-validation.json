@@ -1,0 +1,273 @@
+{
+  "build": "compile-112-063",
+  "archive_sha256": "85bbc721f3ceb55d5a90edd768f3118ef729956cced65f4d3922ede310bd06be",
+  "passed": true,
+  "failed": [],
+  "checks": [
+    {
+      "check": "candidate archive hash equals the package record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "exactly the four yard command sets and the four yard objects differ from 062",
+      "passed": true,
+      "detail": "['GameObject:GDIConstructionYard', 'GameObject:GDIConstructionYardPVEGameMode', 'GameObject:NODConstructionYard', 'GameObject:NODConstructionYardPVEGameMode', 'LogicCommandSet:GDIConstructionYardCommandSet', 'LogicCommandSet:GDIConstructionYardPVEGameModeCommandSet', 'LogicCommandSet:NODConstructionYardCommandSet', 'LogicCommandSet:NODConstructionYardPVEGameModeCommandSet']"
+    },
+    {
+      "check": "added: the four FR_AI_ yard sets and the two Brutal AI upgrade templates; nothing removed",
+      "passed": true,
+      "detail": "(['LogicCommandSet:FR_AI_GDIConstructionYardCommandSet', 'LogicCommandSet:FR_AI_GDIConstructionYardPVEGameModeCommandSet', 'LogicCommandSet:FR_AI_NODConstructionYardCommandSet', 'LogicCommandSet:FR_AI_NODConstructionYardPVEGameModeCommandSet', 'UpgradeTemplate:Upgrade_BrutalAIMultiPlayer', 'UpgradeTemplate:Upgrade_BrutalAISinglePlayer'], [])"
+    },
+    {
+      "check": "GDIConstructionYardCommandSet: 062 had the dispatch last",
+      "passed": true,
+      "detail": "['Command_FSC_Construct_GDIAvalanche', 'Command_FR_OpeningCrawlerGDI']"
+    },
+    {
+      "check": "GDIConstructionYardCommandSet (human): no dispatch command; every other command in its 062 slot",
+      "passed": true,
+      "detail": "(29, ['Command_FSC_Construct_GDIArbiter', 'Command_FSC_Construct_GDIAvalanche'])"
+    },
+    {
+      "check": "FR_AI_GDIConstructionYardCommandSet: exactly the 062 command list, dispatch last",
+      "passed": true,
+      "detail": "(30, ['Command_FSC_Construct_GDIAvalanche', 'Command_FR_OpeningCrawlerGDI'])"
+    },
+    {
+      "check": "FR_AI_GDIConstructionYardCommandSet: byte-identical body to the 062 set apart from its id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "NODConstructionYardCommandSet: 062 had the dispatch last",
+      "passed": true,
+      "detail": "['Command_FSC_Construct_NODTrebuchetBattery', 'Command_FR_OpeningCrawlerNOD']"
+    },
+    {
+      "check": "NODConstructionYardCommandSet (human): no dispatch command; every other command in its 062 slot",
+      "passed": true,
+      "detail": "(30, ['Command_FSC_Construct_NODObeliskOfRevelation', 'Command_FSC_Construct_NODTrebuchetBattery'])"
+    },
+    {
+      "check": "FR_AI_NODConstructionYardCommandSet: exactly the 062 command list, dispatch last",
+      "passed": true,
+      "detail": "(31, ['Command_FSC_Construct_NODTrebuchetBattery', 'Command_FR_OpeningCrawlerNOD'])"
+    },
+    {
+      "check": "FR_AI_NODConstructionYardCommandSet: byte-identical body to the 062 set apart from its id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GDIConstructionYardPVEGameModeCommandSet: 062 had the dispatch last",
+      "passed": true,
+      "detail": "['Command_FSC_Construct_GDIAvalanche', 'Command_FR_OpeningCrawlerGDI']"
+    },
+    {
+      "check": "GDIConstructionYardPVEGameModeCommandSet (human): no dispatch command; every other command in its 062 slot",
+      "passed": true,
+      "detail": "(29, ['Command_FSC_Construct_GDIArbiter', 'Command_FSC_Construct_GDIAvalanche'])"
+    },
+    {
+      "check": "FR_AI_GDIConstructionYardPVEGameModeCommandSet: exactly the 062 command list, dispatch last",
+      "passed": true,
+      "detail": "(30, ['Command_FSC_Construct_GDIAvalanche', 'Command_FR_OpeningCrawlerGDI'])"
+    },
+    {
+      "check": "FR_AI_GDIConstructionYardPVEGameModeCommandSet: byte-identical body to the 062 set apart from its id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "NODConstructionYardPVEGameModeCommandSet: 062 had the dispatch last",
+      "passed": true,
+      "detail": "['Command_FSC_Construct_NODTrebuchetBattery', 'Command_FR_OpeningCrawlerNOD']"
+    },
+    {
+      "check": "NODConstructionYardPVEGameModeCommandSet (human): no dispatch command; every other command in its 062 slot",
+      "passed": true,
+      "detail": "(30, ['Command_FSC_Construct_NODObeliskOfRevelation', 'Command_FSC_Construct_NODTrebuchetBattery'])"
+    },
+    {
+      "check": "FR_AI_NODConstructionYardPVEGameModeCommandSet: exactly the 062 command list, dispatch last",
+      "passed": true,
+      "detail": "(31, ['Command_FSC_Construct_NODTrebuchetBattery', 'Command_FR_OpeningCrawlerNOD'])"
+    },
+    {
+      "check": "FR_AI_NODConstructionYardPVEGameModeCommandSet: byte-identical body to the 062 set apart from its id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GDIConstructionYard: body holds the new module, its FR_AI_ set and all eleven AI-only triggers (absent in 062)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "GDIConstructionYard: ConflictsWith Upgrade_FSC_FreeCrawlerChosen added (one more occurrence than 062); default set still GDIConstructionYardCommandSet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GDIConstructionYard: same asset references as 062 and the body only grows",
+      "passed": true,
+      "detail": "(16160, 16252)"
+    },
+    {
+      "check": "NODConstructionYard: body holds the new module, its FR_AI_ set and all eleven AI-only triggers (absent in 062)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "NODConstructionYard: ConflictsWith Upgrade_FSC_FreeCrawlerChosen added (one more occurrence than 062); default set still NODConstructionYardCommandSet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "NODConstructionYard: same asset references as 062 and the body only grows",
+      "passed": true,
+      "detail": "(13060, 13152)"
+    },
+    {
+      "check": "GDIConstructionYardPVEGameMode: body holds the new module, its FR_AI_ set and all eleven AI-only triggers (absent in 062)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "GDIConstructionYardPVEGameMode: ConflictsWith Upgrade_FSC_FreeCrawlerChosen added (one more occurrence than 062); default set still GDIConstructionYardPVEGameModeCommandSet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GDIConstructionYardPVEGameMode: same asset references as 062 and the body only grows",
+      "passed": true,
+      "detail": "(16032, 16124)"
+    },
+    {
+      "check": "NODConstructionYardPVEGameMode: body holds the new module, its FR_AI_ set and all eleven AI-only triggers (absent in 062)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "NODConstructionYardPVEGameMode: ConflictsWith Upgrade_FSC_FreeCrawlerChosen added (one more occurrence than 062); default set still NODConstructionYardPVEGameModeCommandSet",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "NODConstructionYardPVEGameMode: same asset references as 062 and the body only grows",
+      "passed": true,
+      "detail": "(12932, 13024)"
+    },
+    {
+      "check": "Upgrade_EasyAISinglePlayer resolves (stock static or this stream)",
+      "passed": true,
+      "detail": "Upgrade_EasyAISinglePlayer"
+    },
+    {
+      "check": "Upgrade_MediumAISinglePlayer resolves (stock static or this stream)",
+      "passed": true,
+      "detail": "Upgrade_MediumAISinglePlayer"
+    },
+    {
+      "check": "Upgrade_HardAISinglePlayer resolves (stock static or this stream)",
+      "passed": true,
+      "detail": "Upgrade_HardAISinglePlayer"
+    },
+    {
+      "check": "Upgrade_BrutalAISinglePlayer resolves (stock static or this stream)",
+      "passed": true,
+      "detail": "Upgrade_BrutalAISinglePlayer"
+    },
+    {
+      "check": "Upgrade_EasyAIMultiPlayer resolves (stock static or this stream)",
+      "passed": true,
+      "detail": "Upgrade_EasyAIMultiPlayer"
+    },
+    {
+      "check": "Upgrade_MediumAIMultiPlayer resolves (stock static or this stream)",
+      "passed": true,
+      "detail": "Upgrade_MediumAIMultiPlayer"
+    },
+    {
+      "check": "Upgrade_HardAIMultiPlayer resolves (stock static or this stream)",
+      "passed": true,
+      "detail": "Upgrade_HardAIMultiPlayer"
+    },
+    {
+      "check": "Upgrade_BrutalAIMultiPlayer resolves (stock static or this stream)",
+      "passed": true,
+      "detail": "Upgrade_BrutalAIMultiPlayer"
+    },
+    {
+      "check": "only the four FR_AI_ yard sets hold Command_FR_OpeningCrawlerGDI/NOD (no set a human can show has it)",
+      "passed": true,
+      "detail": "['LogicCommandSet:FR_AI_GDIConstructionYardCommandSet', 'LogicCommandSet:FR_AI_GDIConstructionYardPVEGameModeCommandSet', 'LogicCommandSet:FR_AI_NODConstructionYardCommandSet', 'LogicCommandSet:FR_AI_NODConstructionYardPVEGameModeCommandSet']"
+    },
+    {
+      "check": "every SkirmishOpeningMove plan byte-identical to 062",
+      "passed": true,
+      "detail": "48"
+    },
+    {
+      "check": "32 opening plans order the dispatch (16 GDI, 16 Nod)",
+      "passed": true,
+      "detail": "32"
+    },
+    {
+      "check": "GameObject:FR_OpeningCrawlerDispatchGDI and Command_FR_OpeningCrawlerGDI byte-identical to 062 and present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Command_FR_OpeningCrawlerGDI builds GameObject:FR_OpeningCrawlerDispatchGDI",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "an FR_AI_ GDI yard set holds Command_FR_OpeningCrawlerGDI",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "GameObject:FR_OpeningCrawlerDispatchNOD and Command_FR_OpeningCrawlerNOD byte-identical to 062 and present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Command_FR_OpeningCrawlerNOD builds GameObject:FR_OpeningCrawlerDispatchNOD",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "an FR_AI_ NOD yard set holds Command_FR_OpeningCrawlerNOD",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "LogicCommandSet:FSC_Consumed_GDIConstructionYardCommandSet byte-identical to 062 (the post-free-crawler menu is unchanged)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "LogicCommandSet:FSC_Consumed_NODConstructionYardCommandSet byte-identical to 062 (the post-free-crawler menu is unchanged)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "mod.str byte-identical to 062",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "archive entry list identical to 062; other entries byte-identical (checked at packaging)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "verify_gameplay.py passes",
+      "passed": true,
+      "detail": "Gameplay source checks passed: 6 crawlers, 34 buildables, 0 defenses\n"
+    }
+  ]
+}

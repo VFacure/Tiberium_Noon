@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-19",
+  "question": "Do the TW tools give the same result from the cloned asset library as from the original recovery folders?",
+  "method": "Each tool run twice: TIBERIUM_NOON_ASSETS unset (<repo>/_assets, the clones) and TIBERIUM_NOON_ASSETS pointing at a scratch folder whose firestorm-unpacked, resonance-unpacked and kw-modsdk-2020 entries were temporary junctions to the original folders (read only; junctions removed afterwards).",
+  "results": [
+    {"tool": "_Balance/build_unit_stats.py", "reads": "firestorm-unpacked/source/streams/StableGameplay", "result": "identical workbooks: 5 sheets, 54,455 cells"},
+    {"tool": "_Build/tools/verify_warfactory_064.py", "reads": "resonance-unpacked/Unpack/tools/manifest.py, resonance-unpacked/Unpack/references/TW", "result": "42/42 checks both runs; validation reports byte-identical"},
+    {"tool": "_Build/tools/verify_gameplay.py", "reads": "kw-modsdk-2020 (2 SDK XML files)", "result": "output byte-identical, passes both runs"}
+  ],
+  "release_build": "Rebuild_Tiberium_Noon.py reads only inputs/*.big, no asset library file.",
+  "clones": {
+    "firestorm-unpacked": {"files": 18520, "bytes": 1140399996, "manifest": "_assets/MANIFEST/firestorm-unpacked.json.gz"},
+    "kw-modsdk-2020": {"files": 2, "manifest": "_assets/MANIFEST/kw-modsdk-2020.json.gz"}
+  }
+}

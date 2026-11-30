@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_NURECKONER_SKN_EP" Hierarchy="NURECKONER_SKL">
+    <SubObject BoneIndex="0" SubObjectID="RURECKONER">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NURECKONER_SKN_EP.RURECKONER</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="41" SubObjectID="TREADSMOVE">
+      <RenderObject>
+        <Mesh>W3DMesh:NURECKONER_SKN.TREADSMOVE</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="40" SubObjectID="TREADSSTOP">
+      <RenderObject>
+        <Mesh>W3DMesh:NURECKONER_SKN.TREADSSTOP</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="39" SubObjectID="TREADSTURNLEFT">
+      <RenderObject>
+        <Mesh>W3DMesh:NURECKONER_SKN.TREADSTURNLEFT</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="38" SubObjectID="TREADSTURNRIGHT">
+      <RenderObject>
+        <Mesh>W3DMesh:NURECKONER_SKN.TREADSTURNRIGHT</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="DOZERBLADE">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NURECKONER_SKN_EP.DOZERBLADE</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="TREDS">
+      <RenderObject>
+        <Mesh>W3DMesh:NURECKONER_SKN.TREDS</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:NURECKONER_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

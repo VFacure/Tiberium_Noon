@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <WeaponTemplate id="FSC_NODIndraElectricalLassoCannon_FirestormIgnition" AttackRange="1000" MinimumAttackRange="400" RangeBonusMinHeight="0" RangeBonus="0" RangeBonusPerFoot="0" RequestAssistRange="0" AcceptableAimDelta="180d" AimDirection="0d" ScatterRadius="0" ScatterLength="0" ScatterTargetScalar="0" WeaponSpeed="100" MinWeaponSpeed="99999" MaxWeaponSpeed="99999" IdleAfterFiringDelaySeconds="-1s" HoldAfterFiringDelaySeconds="0s" WeaponRecoil="0d" MinTargetPitch="-180d" MaxTargetPitch="180d" FireSound="FSC_NOD_IndraElectricalLasso_Fire" FireFX="FSC_FX_NODIndraElectricalLassoCannon" FireVeteranFX="FSC_FX_NODIndraElectricalLassoCannonHeroic" FireFlankFX="" PreAttackFX="" ClipSize="1" ContinuousFireOne="99999" ContinuousFireTwo="99999" ContinuousFireCoastSeconds="0s" AutoReloadWhenIdleSeconds="0s" ShotsPerBarrel="1" RequiredFiringObjectStatus="DEPLOYED" ForbiddenFiringObjectStatus="" ContinueAttackRange="0" SuspendFXDelaySeconds="0s" HitPercentage="100%" HitPassengerPercentage="100%" HealthProportionalResolution="0" MaxAttackPassengers="0" RestrictedHeightRange="0" Flags="NONE" PreAttackType="PER_SHOT" ReAcquireDetailType="PRE_FIRE" AutoReloadsClip="AUTO" SingleAmmoReloadedNotFullSound="" ClipReloadedSound="" RadiusDamageAffects="ALLIES ENEMIES NEUTRALS" ProjectileCollidesWith="ALLIES ENEMIES NEUTRAL STRUCTURES WALLS" AntiMask="ANTI_GROUND" ProjectileStreamName="" ScatterIndependently="False" DisableScatterForTargetsOnWall="False" ScaleWeaponSpeed="False" CanBeDodged="False" HoldDuringReload="False" CanFireWhileMoving="False" CanFireWhileCharging="False" FiringLoopSoundContinuesDuringReload="True" FiringLoopSoundPlaysOnlyForAttackPosition="False" DamageDealtAtSelfPosition="False" CheckStatusFlagsInRangeChecks="False" ProjectileSelf="False" MeleeWeapon="False" ChaseWeapon="False" LeechRangeWeapon="False" HitStoredTarget="False" CapableOfFollowingWaypoints="False" ShowsAmmoPips="False" AllowAttackGarrisonedBldgs="False" PlayFXWhenStealthed="False" IgnoreLinearFirstTarget="False" ForceDisplayPercentReady="False" IsAimingWeapon="False" NoVictimNeeded="False" RotatingTurret="True" PassengerProportionalAttack="False" FinishAttackOnceStarted="True" CannotTargetCastleVictims="False" RequireFollowThru="False" ShareTimers="False" ShouldPlayUnderAttackEvaEvent="True" InstantLoadClipOnActivate="True" LockWhenUsing="False" BombardType="False" UseInnateAttributes="False" StopFiringOnCanBeInvisible="False" ContactWeapon="False">
+    <PreAttackDelay MinSeconds="0.6s" MaxSeconds="0.6s" />
+    <FiringDuration MinSeconds="0.1s" MaxSeconds="0.1s" />
+    <ClipReloadTime MinSeconds="9s" MaxSeconds="9s" />
+    <Nuggets>
+      <ProjectileNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="" RequiredObjectStatus="" WarheadTemplate="FSC_NODIndraElectricalLassoCannonWarhead_FirestormIgnition" ProjectileTemplate="FSC_NODIndraArtillery_ElectricalLasso_Projectile_FirestormIgnition" WeaponLaunchBoneSlotOverride="NO_WEAPON">
+        <VeterancyProjectiles VeterancyLevel="HEROIC" ProjectileTemplate="FSC_NODIndraArtillery_ElectricalLasso_Projectile_Veteran_FirestormIgnition" />
+      </ProjectileNugget>
+      <ProjectileNugget PartitionFilterTestType="EXTENTS_3D" ForbiddenTargetObjectStatus="" ForbiddenTargetModelCondition="" RequiredObjectStatus="" WarheadTemplate="FSC_NODGenericFirestormDummyWeaponWarhead_Artillery" ProjectileTemplate="FSC_NODGenericFirestormDummyProjectile" WeaponLaunchBoneSlotOverride="NO_WEAPON" />
+    </Nuggets>
+    <ScatterRadiusVsType Radius="25">
+      <Filter Rule="NONE" Relationship="" Alignment="NONE" Include="INFANTRY" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+    </ScatterRadiusVsType>
+    <ScatterRadiusVsType Radius="30">
+      <Filter Rule="NONE" Relationship="" Alignment="NONE" Include="VEHICLE" Exclude="" StatusBitFlags="" RejectStatusBitFlags="" AcceptModelCondition="" RejectModelCondition="" />
+    </ScatterRadiusVsType>
+  </WeaponTemplate>
+</AssetDeclaration>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AIStrategicStateDefinition
+		id="G_2_4_NODAssaultInf_Hard_FS"
+		UnitUpgradeMultiplier="0"
+		UnitBuilderCostEffectivenessWeight="0"
+		UnitBuilderMoneyVersusTimePreference="0"
+		UnitBuilderOverallOffensivePreference="0%"
+		UnitBuilderOverallDefensivePreference="0%"
+		UnitBuilderEnemyTowerWeight="0%"
+		UnitBuilderSimpleUnitCap="0">
+		<Heuristic>
+			<ConstantHeuristic
+				Weight="1" />
+		</Heuristic>
+		<TargetHeuristic
+			TargetHeuristic="ClosestStructureHeuristic"
+			WeightMultiplier="1"
+			TargetType="Structure" />
+		<Tactic
+			Tactic="SimpleAttack"
+			TargetType="Structure"
+			Difficulty="EASY MEDIUM HARD BRUTAL">
+			<TeamTemplate
+				MinUnits="9"
+				MaxUnits="9"
+				IncludeKindOf="CAN_ATTACK INFANTRY"
+				ExcludeKindOf="AIRCRAFT VEHICLE"
+				AlwaysRecruit="False"
+				AlwaysRelease="False"
+				AutoReinforce="False" />
+		</Tactic>
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="999%"
+			UnitPreferenceDefensiveModifier="999%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="NODMilitantSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="999%"
+			UnitPreferenceDefensiveModifier="999%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="NODMilitantRocketSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="999%"
+			UnitPreferenceDefensiveModifier="999%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="NODBlackHandSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="NODShadowSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="999%"
+			UnitPreferenceDefensiveModifier="999%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="NODCyborgInfantrySquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="999%"
+			UnitPreferenceDefensiveModifier="999%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="NODTiberiumTrooperSquad" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="NODAttackBike" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="NODScorpionBuggy" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="NODRaiderTank" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="NODFlameTank" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="NODBeamCannon" />
+		<UnitModifierByName
+			UnitBonus="10"
+			UnitPreferenceOffensiveModifier="0%"
+			UnitPreferenceDefensiveModifier="0%"
+			Difficulty="EASY MEDIUM HARD BRUTAL"
+			UnitName="NODStealthTank" />
+	</AIStrategicStateDefinition>
+</AssetDeclaration>

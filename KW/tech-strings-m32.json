@@ -1,0 +1,295 @@
+{
+ "purpose": "M-32: localisation sweep, whole-label before/after (tools/author_m32.py). build_kw_localization.py asserts each label's before text and sets the after text.",
+ "set": {
+  "DESC:GDILaserRangeFinder": {
+   "before": "Upgrades all Predator Tanks, Paladin Tanks, Mammoth Tanks, Colossus Walkers, Zone Lancers, the Zone Commando and the MARV with laser designators\nIncreases vision radius and attack range\n\nLeft-click to begin researching",
+   "after": "Upgrades all GDI infantry and vehicles with laser designators\nIncreases vision radius and attack range\n\nLeft-click to begin researching"
+  },
+  "Desc:AlienAdvancedArticulators": {
+   "before": "Upgrades all Disintegrators, Assimilators, Buzzers, Shock Troopers, Ravagers, and the Mastermind with Advanced Articulators\nIncreases Movement Speed\n\nLeft-click to begin researching",
+   "after": "Upgrades all Scrin infantry with Advanced Articulators\nIncreases Movement Speed\n\nLeft-click to begin researching"
+  },
+  "Desc:AlienAdvancedProduction": {
+   "before": "Allows faster and cheaper production of all Scrin units\nProduces Units 10% faster\nLowers the cost of all scrin units by 10%\n\nLeft-click to begin researching",
+   "after": "Allows faster and cheaper production of all Scrin units from Scrin structures and the Mobile Warp Beacon\nProduces Units 10% faster\nLowers the cost of all scrin units by 10%\n\nLeft-click to begin researching"
+  },
+  "Desc:AlienBlueIchorInfusion": {
+   "before": "Infuses all Disintegrators, Ravagers, Shard Cannons, Shard Missile Batteries, Ichor Contaminators, Devourer Tanks, Ichor Corrupters, Annihilator Tripods, Ichor Wraiths, the Eradicator Hexapod, the Planetary Annihilator, and the Conqueror Battleship with Blue Ichor\nIncreases Attack Damage\n\nTurns Ichor Plating into Blue Ichor Plating\nEnhances the damage output of Planetary Devastation and Ichor Agitation\nEnhances Ichor Corrupter's healing ability\n\nLeft-click to begin researching",
+   "after": "Infuses all Scrin infantry, vehicles and aircraft with Blue Ichor\nIncreases Attack Damage\n\nTurns Ichor Plating into Blue Ichor Plating\nEnhances the damage output of Planetary Devastation and Ichor Agitation\nEnhances Ichor Corrupter's healing ability\n\nLeft-click to begin researching"
+  },
+  "Desc:AlienIchorPlating": {
+   "before": "Upgrades all Buzzers, Disintegrators, Assimilators, Shock Troopers, Ravagers, and the Mastermind with Ichor Plating\nIncreases Armor\nAllows Buzzers to heal Vehicles when combined\n\nLeft-click to begin researching",
+   "after": "Upgrades all Scrin infantry with Ichor Plating\nIncreases Armor\nAllows Buzzers to heal Vehicles when combined\n\nLeft-click to begin researching"
+  },
+  "Desc:AlienTravelerEngines": {
+   "before": "Provides all Devastator Warships, Planetary Assault Carriers, and the Conqueror Battleship with a permanent speed boost\n\nLeft-click to begin researching",
+   "after": "Provides all Devastator Warships, Planetary Assault Carriers, and the Conqueror Battleship (Scrin aircraft) with a permanent speed boost\n\nLeft-click to begin researching"
+  },
+  "Desc:BlackHandBlackTemplars": {
+   "before": "Adds a Black Hand Templar to all Militant Rifle and Rocket Squads\nIncreases the Squad's combat effectiveness\n\nLeft-click to begin researching",
+   "after": "Adds a Black Hand Templar to all Militant Rifle Squads, Militant Rocket Squads and Confessor Cabals (Nod infantry)\nIncreases the Squad's combat effectiveness\n\nLeft-click to begin researching"
+  },
+  "Desc:CorrosiveIchor": {
+   "before": "Upgrades the weapon of all Ichor Contaminators, Ichor Corrupters, and the Ichor Spore Pod to spawn Corrosive Ichor Fields\n\nCorrosive Ichor Fields damage enemy units and turns enemy human Infantry into Visceroids\nHeals allied Tiberium-Based Units\n\nLeft-click to begin researching",
+   "after": "Upgrades the weapon of all Ichor Contaminators, Ichor Corrupters, Ichor Irradiators and Scrin structures (vehicles and structures) to spawn Corrosive Ichor Fields\n\nCorrosive Ichor Fields damage enemy units and turns enemy human Infantry into Visceroids\nHeals allied Tiberium-Based Units\n\nLeft-click to begin researching"
+  },
+  "Desc:GDIBattleDrone": {
+   "before": "Upgrades all Autonomous Repair Drones with a Machine Gun\n\nLeft-click to begin researching",
+   "after": "Upgrades all Autonomous Repair Drones of Combat Engineers, Guardian MRTs, Orca Battle Fortresses and GDI structures with a Machine Gun\n\nLeft-click to begin researching"
+  },
+  "Desc:GDICeramicArmor": {
+   "before": "Upgrades all Aircraft trained from the airfield with Ceramic Plating\nIncreases Armor\n\nLeft-click to begin researching",
+   "after": "Upgrades all GDI aircraft (Firehawk, Hammerhead Gunship, Orca Battle Fortress, Orca Fighter) with Ceramic Plating\nIncreases Armor\n\nLeft-click to begin researching"
+  },
+  "Desc:GDIFieldSuits": {
+   "before": "Upgrades all Riflemen and Missile Squads, Combat Engineers, Grenadier Squads, Sniper Teams, and Combat Medic Teams with Tiberium Field Suits\nIncreases Armor\nProvides immunity to Tiberium Radiation\n\nLeft-click to begin researching",
+   "after": "Upgrades all GDI infantry with Tiberium Field Suits\nIncreases Armor\nProvides immunity to Tiberium Radiation\n\nLeft-click to begin researching"
+  },
+  "Desc:IonEMPStorm": {
+   "before": "Upgrades the Ion weapons of Stormriders, Lightning Spikes, and Storm Columns\nIon weapons now have a chance to cause mechanical units and Structures to become temporarily disabled\nDoes not affect Storm Column's Ion Storm\n\nLeft-click to begin researching",
+   "after": "Upgrades the Ion weapons of Stormriders, Phantasms and Scrin defensive structures (aircraft, vehicles and structures)\nIon weapons now have a chance to cause mechanical units and Structures to become temporarily disabled\nDoes not affect Storm Column's Ion Storm\n\nLeft-click to begin researching"
+  },
+  "Desc:NODBansheeExplosiveMixture": {
+   "before": "Upgrades all Banshee Bombers with Explosive Tiberium Shells that split into smaller bomblets upon contact\n\nLeft-click to begin researching",
+   "after": "Upgrades all Banshee Bombers (Nod aircraft) with Explosive Tiberium Shells that split into smaller bomblets upon contact\n\nLeft-click to begin researching"
+  },
+  "Desc:NODContaminationField": {
+   "before": "Upgrades the weapon of all Tiberium Troopers to spawn Contamination Zones\n\nContamination Zones damage enemy units and turn enemy human Infantry into Visceroids\nHeals allied Tiberium-Based Units\n\nLeft-click to begin researching",
+   "after": "Upgrades the weapons of Cobra Commandos, Liquefier Tanks and Tiberium Troopers (Nod infantry and vehicles) to spawn Contamination Zones\n\nContamination Zones damage enemy units and turn enemy human Infantry into Visceroids\nHeals allied Tiberium-Based Units\n\nLeft-click to begin researching"
+  },
+  "Desc:NODDisruptionModules": {
+   "before": "Upgrades all Disruption Towers, Phantoms, Stealthed Harvesters, and Terror Drones with modules to cloak themselves, bypassing restrictions that the normal employed stealth field wouldn't allow\nLeft-click to begin researching",
+   "after": "Upgrades all Phantoms, Terror Drones, and Stealthed Harvesters (Nod vehicles) with modules to cloak themselves, bypassing restrictions that the normal employed stealth field wouldn't allow\nLeft-click to begin researching"
+  },
+  "Desc:UpgradeAlienDevastation": {
+   "before": "Upgrades all Devastator Warships with Explosive Ichor Shells\nUpgrades all Razorbacks and Planetary Assault Carriers' Drones with Laser Cannons\nIncreases Attack Damage\n\nLeft-click to begin researching",
+   "after": "Upgrades all Devastator Warships with Explosive Ichor Shells\nUpgrades all Razorbacks, Phantasms and the Drones of Planetary Assault Carriers, Mobile Warp Beacons and Conqueror Battleships with Laser Cannons\nIncreases Attack Damage\n\nLeft-click to begin researching"
+  },
+  "Desc:UpgradeBlinkPack": {
+   "before": "Upgrades all Shock Troopers, the Mastermind, the Eradicator Hexapod, and the Conqueror Battleship with Blink Packs\nAllows the unit to teleport around the battlefield\n\nLeft-click icon to begin researching",
+   "after": "Upgrades all Shock Troopers, the Mastermind, the Eradicator Hexapod, Explorers, Reavers and the Conqueror Battleship (Scrin infantry, vehicles and aircraft) with Blink Packs\nAllows the unit to teleport around the battlefield\n\nLeft-click icon to begin researching"
+  },
+  "Desc:UpgradeDozerBlades": {
+   "before": "Upgrades all Scorpion Tanks and Reckoners with Dozer Blades\nIncreases Armor and allows Scorpion Tanks and Reckoners to crush heavy Infantry\nReduces damage taken from Minefields, crush revenge weapons, and negates the slow-down effect of Tiberium Crystals and Tiberium-Based Weapons\n\nLeft-click to begin researching",
+   "after": "Upgrades all Scorpion Tanks and Reckoners (Nod vehicles) with Dozer Blades\nIncreases Armor and allows Scorpion Tanks and Reckoners to crush heavy Infantry\nReduces damage taken from Minefields, crush revenge weapons, and negates the slow-down effect of Tiberium Crystals and Tiberium-Based Weapons\n\nLeft-click to begin researching"
+  },
+  "Desc:UpgradeEmpBurst": {
+   "before": "Upgrades all Raider Buggies, Cyborg Pummelers, and The Cyborg Commando with EMP Coils\n\nLeft-click to begin researching",
+   "after": "Upgrades all Raider Buggies, Cyborg Pummelers, Cyborg Decimators and the Cyborg Commando (Nod infantry and vehicles) with EMP Coils\n\nLeft-click to begin researching"
+  },
+  "Desc:UpgradeForcefieldGenerator": {
+   "before": "Upgrades all Devourer Tanks, Ichor Corrupters, Mechapedes, Mobile Warp Beacons, Annihilator Tripods, Devastator Warships, Planetary Assault Carriers, the Eradicator Hexapod, the Planetary Annihilator, and the Conqueror Battleship with Forcefields\nShield absorbs a portion of damage and one EMP blast\n\nLeft-click to begin researching",
+   "after": "Upgrades all Scrin vehicles and aircraft with Forcefields\nShield absorbs a portion of damage and one EMP blast\n\nLeft-click to begin researching"
+  },
+  "Desc:UpgradeIonRetribution": {
+   "before": "Ichor Harvesters, Explorers, Stingrays, and Stormriders spawn a miniature Ion Storm above their location on death as an act of vengeance upon enemies\n\nLeft-click to begin researching",
+   "after": "Ichor Harvesters, Explorers, Stingrays, and Stormriders (Scrin vehicles and aircraft) spawn a miniature Ion Storm above their location on death as an act of vengeance upon enemies\n\nLeft-click to begin researching"
+  },
+  "Desc:UpgradeIonStormArmor": {
+   "before": "Upgrades all Hive Stalkers, Stormriders, Ichor Wraiths, Mechapedes, Devastator Warships, Planetary Assault Carriers, and the Conqueror Battleship with a permanent Ion Plating-like armor\n\nLeft-click to begin researching",
+   "after": "Upgrades all Scrin infantry, vehicles and aircraft with a permanent Ion Plating-like armor\n\nLeft-click to begin researching"
+  },
+  "Desc:UpgradeMinorForceFieldGenerator": {
+   "before": "Upgrades all Hive Stalkers, Ichor Contaminators, Razorbacks, Ichor Harvesters, Stingrays, Stormriders, and Ichor Wraiths with Attenuated Forcefields\nShield absorbs a portion of damage and one EMP blast\n\nLeft-click to begin researching",
+   "after": "Upgrades all Scrin infantry, vehicles and aircraft with Attenuated Forcefields\nShield absorbs a portion of damage and one EMP blast\n\nLeft-click to begin researching"
+  },
+  "Desc:UpgradeNODQuadTurrets": {
+   "before": "Upgrades all Defense Turret Hubs with an additional turret\n\nLeft-click to begin researching",
+   "after": "Upgrades all Nod defensive structures with an additional turret\n\nLeft-click to begin researching"
+  },
+  "Desc:UpgradeOverlordsCalling": {
+   "before": "Adds an additional member to Shock Trooper and Ravager Squads\nIncreases the Squad's combat effectiveness\n\nLeft-click to begin researching",
+   "after": "Adds an additional member to Shock Trooper and Ravager Squads (Scrin infantry)\nIncreases the Squad's combat effectiveness\n\nLeft-click to begin researching"
+  },
+  "Desc:UpgradeShockPods": {
+   "before": "Upgrades all Shock Troopers and Stormriders with Ion Weapons\nIncreases Attack Damage\nAllows units to deal decent damage vs. Structures\nAllows Shock Troopers to target air units and to charge up Lightning Spikes and Storm Columns\n\nLeft-click to begin researching",
+   "after": "Upgrades all Shock Troopers and Stormriders (Scrin infantry and aircraft) with Ion Weapons\nIncreases Attack Damage\nAllows units to deal decent damage vs. Structures\nAllows Shock Troopers to target air units and to charge up Lightning Spikes and Storm Columns\n\nLeft-click to begin researching"
+  },
+  "UpgradeDesc:ALIENForcefieldGenerators": {
+   "before": "Generates a shield that absorbs a portion of damage and one EMP blast",
+   "after": "Generates a shield that absorbs a portion of damage and one EMP blast\nAffects Scrin vehicles and aircraft."
+  },
+  "UpgradeDesc:AdvancedProduction": {
+   "before": "Allows faster and cheaper production of units",
+   "after": "Allows faster and cheaper production of units\nAffects Scrin structures and the Mobile Warp Beacon."
+  },
+  "UpgradeDesc:AlienAdvancedArticulators": {
+   "before": "Increases Movement Speed",
+   "after": "Increases Movement Speed\nAffects Scrin infantry."
+  },
+  "UpgradeDesc:AlienBlinkPack": {
+   "before": "Allows the unit to teleport to a location on the battlefield",
+   "after": "Allows the unit to teleport to a location on the battlefield\nAffects Scrin infantry, vehicles and aircraft: Shock Trooper, Mastermind, Eradicator Hexapod, Explorer, Reaver, Conqueror Battleship."
+  },
+  "UpgradeDesc:AlienIchorPlating": {
+   "before": "Increases Armor",
+   "after": "Increases Armor\nAffects Scrin infantry."
+  },
+  "UpgradeDesc:AlienMinorForcefieldGenerators": {
+   "before": "Generates a shield that absorbs a portion of damage and one EMP blast",
+   "after": "Generates a shield that absorbs a portion of damage and one EMP blast\nAffects Scrin infantry, vehicles and aircraft."
+  },
+  "UpgradeDesc:BlackHandBlackTemplars": {
+   "before": "Adds a Black Hand Templar to the unit's squad",
+   "after": "Adds a Black Hand Templar to the unit's squad\nAffects Nod infantry: Confessor Cabal, Militant Rifle Squad, Militant Rocket Squad."
+  },
+  "UpgradeDesc:BlueIchorInfusion": {
+   "before": "Increases Attack Damage",
+   "after": "Increases Attack Damage\nAffects Scrin infantry, vehicles and aircraft."
+  },
+  "UpgradeDesc:CeramicArmor": {
+   "before": "Increases Armor",
+   "after": "Increases Armor\nAffects GDI aircraft: Firehawk, Hammerhead Gunship, Orca Battle Fortress, Orca Fighter."
+  },
+  "UpgradeDesc:CorrosiveIchor": {
+   "before": "Upgrades the weapon to spawn a Corrosive Ichor Field",
+   "after": "Upgrades the weapon to spawn a Corrosive Ichor Field\nAffects Scrin vehicles and structures: Ichor Contaminator, Ichor Corrupter, Ichor Irradiator and Scrin structures."
+  },
+  "UpgradeDesc:FSC_BlueTiberiumCatalyst": {
+   "before": "Improves Tiberium weapon damage.",
+   "after": "Improves Tiberium weapon damage.\nAffects Nod infantry, vehicles, aircraft and structures."
+  },
+  "UpgradeDesc:FSC_CyberneticAugmentation": {
+   "before": "Improves Nod infantry armor and movement speed, cyborgs included.",
+   "after": "Improves infantry and cyborg armor and movement speed."
+  },
+  "UpgradeDesc:FSC_FSC_NODElectromagneticPlating": {
+   "before": "Improves the armor and EMP resistance of every Nod vehicle and aircraft except the base roster, and of the Harvester, Terror Drone, Phantom and Defensive Crawler.",
+   "after": "Improves vehicle and aircraft armor and resistance to EMP."
+  },
+  "UpgradeDesc:FSC_GDIArmoryRailgunTechAccelerator": {
+   "before": "Increases railgun rate of fire, Zone Trooper railguns included.",
+   "after": "Increases railgun rate of fire."
+  },
+  "UpgradeDesc:FSC_GDIArmorySonicWeaponry": {
+   "before": "Improves sonic weapons and equips affected cannons with seismic ammunition.",
+   "after": "Improves sonic weapons and equips affected cannons with seismic ammunition.\nAffects GDI infantry and vehicles: Grenadier Squad, Rhino, Wolf."
+  },
+  "UpgradeDesc:FSC_GDIEnhancedResonanceTech": {
+   "before": "Improves sonic weapon damage, Zone Defender sonic cannons included.",
+   "after": "Improves sonic weapon damage."
+  },
+  "UpgradeDesc:FSC_GDIOverkill": {
+   "before": "Increases the damage and blast radius of affected weapons, the Paladin laser included.",
+   "after": "Increases the damage and blast radius of affected weapons.\nAffects GDI vehicles and aircraft."
+  },
+  "UpgradeDesc:FSC_NODChemicalPlantBlueTibCore": {
+   "before": "Improves Tiberium weapons and support powers. Increases Liquid Tiberium Core power output.",
+   "after": "Improves Tiberium weapons and support powers. Increases Liquid Tiberium Core power output.\nAffects Nod infantry, vehicles, aircraft and structures."
+  },
+  "UpgradeDesc:GDIBattleDrone": {
+   "before": "Upgrades Autonomous Repair Drones with a Machine Gun",
+   "after": "Upgrades Autonomous Repair Drones with a Machine Gun\nAffects Combat Engineers, Guardian MRTs, Orca Battle Fortresses and GDI structures."
+  },
+  "UpgradeDesc:GDIFieldSuits": {
+   "before": "Increases Armor\nProvides immunity to Tiberium radiation",
+   "after": "Increases Armor\nProvides immunity to Tiberium radiation\nAffects GDI infantry."
+  },
+  "UpgradeDesc:GDILaserRangeFinder": {
+   "before": "Increases vision radius and attack range",
+   "after": "Increases vision radius and attack range\nAffects GDI infantry and vehicles."
+  },
+  "UpgradeDesc:IonEMPStorm": {
+   "before": "Unit or Structure's Ion weapon has a chance to EMP targets",
+   "after": "Unit or Structure's Ion weapon has a chance to EMP targets\nAffects Scrin aircraft, vehicles and structures: Stormrider, Phantasm and the defensive structures that fire Ion weapons."
+  },
+  "UpgradeDesc:IonRetribution": {
+   "before": "Spawns an Ion storm above the unit when killed",
+   "after": "Spawns an Ion storm above the unit when killed\nAffects Scrin vehicles and aircraft: Ichor Harvester, Explorer, Stingray, Stormrider."
+  },
+  "UpgradeDesc:IonShields": {
+   "before": "Increases Armor",
+   "after": "Increases Armor\nAffects Scrin aircraft: Drone Ship."
+  },
+  "UpgradeDesc:IonStormArmor": {
+   "before": "Increases Armor",
+   "after": "Increases Armor\nAffects Scrin infantry, vehicles and aircraft."
+  },
+  "UpgradeDesc:LaserFencing": {
+   "before": "Increases Armor",
+   "after": "Increases Armor\nAffects Nod structures."
+  },
+  "UpgradeDesc:NODContaminationField": {
+   "before": "Upgrades the weapon to spawn a Contamination Zone",
+   "after": "Upgrades the weapon to spawn a Contamination Zone\nAffects Nod infantry and vehicles: Cobra Commando, Liquefier Tank, Tiberium Troopers."
+  },
+  "UpgradeDesc:NODDisruptionModules": {
+   "before": "Advanced stealth modules that allows the unit or structure to cloak itself bypassing certain restrictions",
+   "after": "Advanced stealth modules that allows the unit or structure to cloak itself bypassing certain restrictions\nAffects Nod vehicles: Phantom, Stealthed Harvester, Terror Drone."
+  },
+  "UpgradeDesc:NODEMPBurst": {
+   "before": "Upgrades the unit with EMP Coils",
+   "after": "Upgrades the unit with EMP Coils\nAffects Nod infantry and vehicles: Cyborg Commando, Cyborg Decimator, Cyborg Pummeler, Raider Buggy."
+  },
+  "UpgradeDesc:NODQuadTurrets": {
+   "before": "Upgrades the Turret Hub with an additional Turret",
+   "after": "Upgrades Nod defensive structures with an additional Turret"
+  },
+  "UpgradeDesc:OverlordsCalling": {
+   "before": "Adds an additional member to the squad",
+   "after": "Adds an additional member to the squad\nAffects Scrin infantry: Ravagers, Shock Troopers."
+  },
+  "UpgradeDesc:PlanetaryDevastation": {
+   "before": "Increases Attack Damage",
+   "after": "Increases Attack Damage\nAffects Devastator Warship, Razorback, Phantasm, Planetary Assault Carrier, Mobile Warp Beacon and Conqueror Battleship."
+  },
+  "UpgradeDesc:PropagandaBuff": {
+   "before": "Heals and increases the combat effectiveness of nearby allied Infantry",
+   "after": "Heals and increases the combat effectiveness of nearby allied Infantry\nAffects Nod vehicles and aircraft: Reckoner, Purifier Warmech, Dark Twilight, Leviathan Airship."
+  },
+  "UpgradeDesc:ScorpionDozerBlades": {
+   "before": "Increases Armor and allows the vehicle to crush heavy Infantry\nReduces damage taken from Mines, crush weapons, and negates the slow-down effect of Tiberium Crystals",
+   "after": "Increases Armor and allows the vehicle to crush heavy Infantry\nReduces damage taken from Mines, crush weapons, and negates the slow-down effect of Tiberium Crystals\nAffects Nod vehicles: Reckoner, Scorpion Tank MK.IV."
+  },
+  "UpgradeDesc:ShockPods": {
+   "before": "Increases Attack Damage",
+   "after": "Increases Attack Damage\nAffects Scrin infantry and aircraft: Shock Troopers, Stormrider."
+  },
+  "UpgradeDesc:SonicRepulsionField": {
+   "before": "Increases Armor",
+   "after": "Increases Armor\nAffects GDI structures."
+  },
+  "UpgradeDesc:ThermobaricMissiles": {
+   "before": "Increases Attack Damage",
+   "after": "Increases Attack Damage\nAffects GDI infantry, vehicles, aircraft and structures."
+  },
+  "UpgradeDesc:TravelerEngines": {
+   "before": "Increases Movement Speed",
+   "after": "Increases Movement Speed\nAffects Scrin aircraft: Conqueror Battleship, Devastator Warship, Planetary Assault Carrier."
+  }
+ },
+ "not_applied": [
+  [
+   "Desc:AlienAdvancedArticulators",
+   "KW text differs; handled by the sweep or by hand"
+  ],
+  [
+   "UpgradeDesc:FSC_CyberneticAugmentation",
+   "KW text differs; handled by the sweep or by hand"
+  ],
+  [
+   "UpgradeDesc:FSC_FSC_NODElectromagneticPlating",
+   "KW text differs; handled by the sweep or by hand"
+  ],
+  [
+   "UpgradeDesc:FSC_GDIArmoryRailgunTechAccelerator",
+   "KW text differs; handled by the sweep or by hand"
+  ],
+  [
+   "UpgradeDesc:FSC_GDIEnhancedResonanceTech",
+   "KW text differs; handled by the sweep or by hand"
+  ],
+  [
+   "Desc:GDILaserRangeFinder",
+   "KW text differs; handled by the sweep or by hand"
+  ],
+  [
+   "UpgradeDesc:FSC_GDIOverkill",
+   "KW text differs; handled by the sweep or by hand"
+  ],
+  [
+   "Desc:NODDisruptionModules",
+   "KW text differs; handled by the sweep or by hand"
+  ]
+ ]
+}

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_AUSHARDWLKR_UGBT_SKN" Hierarchy="AUGWALKER_SKL">
+    <SubObject BoneIndex="0" SubObjectID="SCRINSHARDWALKER">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_AUSHARDWLKR_UGBT_SKN.SCRINSHARDWALKER</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="25" SubObjectID="UG_SHARD">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_AUSHARDWLKR_UGBT_SKN.UG_SHARD</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_AUSHARDWLKR_UGBT_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

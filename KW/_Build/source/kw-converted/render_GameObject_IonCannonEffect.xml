@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <GameObject id="IonCannonEffect" KindOf="NO_COLLIDE UNATTACKABLE NOT_AUTOACQUIRABLE" RadarPriority="INVALID" BuildCompletion="INVALID" FenceWidth="0" FenceXOffset="0" RemoveTerrainRadius="0" EmotionRange="0" PlacementViewAngle="0d" BuildFadeInOnCreateTimeSeconds="0s" FactoryExitWidth="0" FactoryExtraBibWidth="0" Side="GDI" EditorName="IonCannonEffect" EditorSorting="SYSTEM" BountyValue="0" BuildTime="0" BuildFadeInOnCreateTime="0" EnergyProduction="0" EnergyBonus="0" CommandSet="" SelectPortrait="" ButtonImage="" VoicePriority="0" MinZIncreaseForVoiceMoveToHigherGround="-1" CrowdResponse="" CampnessValue="0" CampnessValueRadius="600" Scale="1" HealthBoxScale="1.5" HealthBoxHeightOffset="10" OcclusionDelay="0" LiveCameraPitch="0" FormationWidth="1" FormationDepth="1" InstanceScaleFuzziness="0" ThreatRadius="-1" RamPower="0" RamZMult="1" ShockwaveResistance="0" CommandPoints="0" CommandPointBonus="0" VoiceAttackChargeTimeout="0" MaxDistanceForEngaged="0" EngagedStateTimeout="0" ThreatLevel="1" SlopeLimitIndex="0" PathfindDiameter="-1" SupplyOverride="0" DisplayMeleeDamage="-1" DisplayRangedDamage="-1" HeroSortOrder="2147483647" FiringArc="360" CamouflageDetectionMultiplier="1" SelectionPriority="2147483647" ProductionQueueType="INVALID" BuildPlacementTypeFlag="INVALID" BuildOnRequiredObjectKindOf="" UnitCategory="NONE" WeaponCategory="NONE" HasFiredRecentlyTime="2s" UnitTypeIcon="" ReinvisibilityDelay="4s" BuildCost="0" RefundValue="0" ThreatValue="0" MaxSimultaneousOfType="0" TransportSlotCount="0" IsTrainable="True" IsForbidden="False" IsPrerequisite="False" IsGrabbable="False" IsHarvestable="False" StructureRubbleHeight="0" ForceLuaRegistration="False" ShowHealthInSelectionDecal="False" KeepSelectableWhenDead="False" IsAutoBuilt="False" CanPathThroughGates="True" ShouldClearShotsOnIdle="False" BuildInProximityToSamePlayerStucture="True">
+    <ArmorSet Armor="NoArmor" DamageFX="" Conditions="" />
+    <Draws>
+      <ScriptedModelDraw id="50DF2C46" InitialRecoilSpeed="2" MaxRecoilDistance="3" RecoilDamping="0.4" RecoilSettleSpeed="0.065" MinLODRequired="LOW" ProjectileBoneFeedbackEnabledSlots="" TrackMarks="" DependencySharedModelFlags="" HighDetailLODThreshold="0" LowDetailLODThreshold="0" WadingParticleSys="" AlphaCameraFadeOuterRadius="0" AlphaCameraFadeInnerRadius="0" AlphaCameraAtInnerRadius="100%" StaticSortLevelWhileFading="-1" BirthFadeTime="0" OkToChangeModelColor="False" AnimationsRequirePower="True" UseYAxisForTurretRotation="False" TrackMarksOnlyWhenCorneringQuickly="False" UseProducerTexture="False" NoRotate="False" UseFiringArcRotation="False" Selectable="True" RandomTextureFixedRandomIndex="False" ParticlesAttachedToAnimatedBones="False" ParticleBonesCheckDrawable="False" ShadowForceDisable="False" SwitchModelLODMode="False" StaticModelLODMode="False" ShowShadowWhileContained="False" UseStandardModelNames="False" UseDefaultAnimation="False" BirthFadeAdditive="False" ZWriteDisableOverride="False" MultiPlayerOnly="False" AffectedByStealth="True" InvertStealthOpacity="False" HighDetailOnly="False">
+        <ModelConditionState ParseCondStateType="PARSE_DEFAULT" PortraitImage="" ButtonImage="" RetainSubObjects="False">
+          <Model Name="W3DContainer:FXIONCANNON_FS" ExtraMesh="False" />
+          <Texture Original="FXIonCannon" New="FXTerraformingBeam" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="IonCannonPreExpl_CloudColumn" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="IonCannonPreExpl_Debris" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="IonCannonPreExpl_DustSuck" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="IonCannonPreExpl_Embers" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="IonCannonPreExpl_GroundCloud" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="IonCannonPreExplSmall_CenterGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="FXIonCannonPreExplosionDistortion" PersistID="0" FollowBone="False" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="FXIonCannonPreExplosionDebrisA" PersistID="0" FollowBone="False" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="FXIonCannonPreExplosionDustA" PersistID="0" FollowBone="False" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="FXIonCannonFire" PersistID="0" FollowBone="False" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="FXIonCannonFireGlow" PersistID="0" FollowBone="False" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="FXIonCannonExplosionFlash" PersistID="0" FollowBone="False" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="FXIonCannonExplosionSphere" PersistID="0" FollowBone="False" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="FXIonCannonExplosionDebris" PersistID="0" FollowBone="False" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="NONE" FXParticleSystemTemplate="FXIonCannonExplosionShockwave" PersistID="0" FollowBone="False" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY01" FXParticleSystemTemplate="IonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY01" FXParticleSystemTemplate="IonCannonAuxBeamBaseGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY01" FXParticleSystemTemplate="IonCannonAuxBeamGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY01" FXParticleSystemTemplate="IonCannonAuxBeamSparks" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY01" FXParticleSystemTemplate="IonCannonAuxBeamLightning" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY02" FXParticleSystemTemplate="IonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY02" FXParticleSystemTemplate="IonCannonAuxBeamBaseGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY02" FXParticleSystemTemplate="IonCannonAuxBeamGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY02" FXParticleSystemTemplate="IonCannonAuxBeamSparks" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY02" FXParticleSystemTemplate="IonCannonAuxBeamLightning" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY03" FXParticleSystemTemplate="IonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY03" FXParticleSystemTemplate="IonCannonAuxBeamBaseGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY03" FXParticleSystemTemplate="IonCannonAuxBeamGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY03" FXParticleSystemTemplate="IonCannonAuxBeamSparks" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY03" FXParticleSystemTemplate="IonCannonAuxBeamLightning" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY04" FXParticleSystemTemplate="IonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY04" FXParticleSystemTemplate="IonCannonAuxBeamBaseGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY04" FXParticleSystemTemplate="IonCannonAuxBeamGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY04" FXParticleSystemTemplate="IonCannonAuxBeamSparks" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY04" FXParticleSystemTemplate="IonCannonAuxBeamLightning" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY05" FXParticleSystemTemplate="IonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY05" FXParticleSystemTemplate="IonCannonAuxBeamBaseGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY05" FXParticleSystemTemplate="IonCannonAuxBeamGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY05" FXParticleSystemTemplate="IonCannonAuxBeamSparks" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY05" FXParticleSystemTemplate="IonCannonAuxBeamLightning" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY06" FXParticleSystemTemplate="IonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY06" FXParticleSystemTemplate="IonCannonAuxBeamBaseGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY06" FXParticleSystemTemplate="IonCannonAuxBeamGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY06" FXParticleSystemTemplate="IonCannonAuxBeamSparks" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY06" FXParticleSystemTemplate="IonCannonAuxBeamLightning" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY07" FXParticleSystemTemplate="IonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY07" FXParticleSystemTemplate="IonCannonAuxBeamBaseGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY07" FXParticleSystemTemplate="IonCannonAuxBeamGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY07" FXParticleSystemTemplate="IonCannonAuxBeamSparks" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY07" FXParticleSystemTemplate="IonCannonAuxBeamLightning" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY08" FXParticleSystemTemplate="IonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY08" FXParticleSystemTemplate="IonCannonAuxBeamBaseGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY08" FXParticleSystemTemplate="IonCannonAuxBeamGlow" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY08" FXParticleSystemTemplate="IonCannonAuxBeamSparks" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY08" FXParticleSystemTemplate="IonCannonAuxBeamLightning" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY01" FXParticleSystemTemplate="FXIonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY01" FXParticleSystemTemplate="FXIonCannonAuxBeamDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY02" FXParticleSystemTemplate="FXIonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY02" FXParticleSystemTemplate="FXIonCannonAuxBeamDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY03" FXParticleSystemTemplate="FXIonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY03" FXParticleSystemTemplate="FXIonCannonAuxBeamDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY04" FXParticleSystemTemplate="FXIonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY04" FXParticleSystemTemplate="FXIonCannonAuxBeamDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY05" FXParticleSystemTemplate="FXIonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY05" FXParticleSystemTemplate="FXIonCannonAuxBeamDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY06" FXParticleSystemTemplate="FXIonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY06" FXParticleSystemTemplate="FXIonCannonAuxBeamDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY07" FXParticleSystemTemplate="FXIonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY07" FXParticleSystemTemplate="FXIonCannonAuxBeamDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY08" FXParticleSystemTemplate="FXIonCannonAuxBeamFire" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+          <ParticleSysBone BoneName="BEAMAUXILLERY08" FXParticleSystemTemplate="FXIonCannonAuxBeamDistortion" PersistID="0" FollowBone="True" OnlyIfOnWater="False" OnlyIfOnLand="False" />
+        </ModelConditionState>
+        <AnimationState ParseCondStateType="PARSE_DEFAULT" EnteringStateFX="" FrameForPristineBonePositions="0" ShareAnimation="False" AllowRepeatInRandomPick="False" SimilarRestart="False">
+          <Animation AnimationName="FXIONCANNON" AnimationMode="ONCE" Distance="0" AnimationBlendTime="5" AnimationSpeedFactorMin="1" AnimationSpeedFactorMax="1" WeaponTimingOrdering="PRIMARY_WEAPON" WeaponTimingSlotID="1" AnimationPriority="1" FadeBeginFrame="-1" FadeEndFrame="-1" AnimationMustCompleteBlend="False" UseWeaponTiming="False" FadingIn="False" />
+        </AnimationState>
+      </ScriptedModelDraw>
+    </Draws>
+    <Behaviors>
+      <LifetimeUpdate id="6D14780C" MinLifetime="7.7s" MaxLifetime="7.7s" DeathType="NONE" WaitForWakeUp="False" ScoreKill="False" IgnoreProjectileState="False" />
+      <FXListBehavior id="C74C39D8">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="" />
+        <Event Index="onCreate" FX="FX_GDI_IonCannon_Shockwave" MinThreshold="0" MaxThreshold="0" Direction="Default" OrientToObject="True" ForceUseDoFXObj="False" />
+      </FXListBehavior>
+      <FXListBehavior id="7737AEF1">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="" />
+        <Event Index="onDeath" FX="FX_IonCannon_ScorchNugget" MinThreshold="0" MaxThreshold="0" Direction="Default" OrientToObject="True" ForceUseDoFXObj="False" />
+      </FXListBehavior>
+      <FireWeaponWhenDead id="F6CDA6D3" RequiresAllTriggers="False" RequiresAllConflictingTriggers="False" Permanent="False" WaypointMode="False" WaypointModeTerminal="True" DelayTime="0s" DeathWeapon="IonCannonFinalWeapon" FocusFireKindOfFlag="" InitiallyActive="True" ActiveDuringConstruction="False" ContinueToBezierDestination="False">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="" />
+      </FireWeaponWhenDead>
+      <DestroyObjectsUpdate id="8F501C01" Radius="500">
+        <ObjectFilter Rule="NONE" Relationship="" Alignment="NONE" Include="CIVILIAN_UNIT" Exclude="" />
+      </DestroyObjectsUpdate>
+      <DestroyDie id="20CBA3E0">
+        <DieMuxData ExemptStatus="" RequiredStatus="" DamageAmountRequired="-1" MinKillerAngle="1d" MaxKillerAngle="-1d" DeathTypes="ALL" DeathTypesForbidden="" />
+      </DestroyDie>
+      <FireWeaponUpdate id="1957388F" ActiveWhenDisabled="" HeroModeTrigger="False" ChargingModeTrigger="False" AliveOnly="False">
+        <FireWeaponNugget WeaponName="IonCannonWeapon_Stage1" FireDelay="2.5s" FireInterval="0s" OneShot="True" />
+        <FireWeaponNugget WeaponName="IonCannonWeapon_Stage2" FireDelay="3.1s" FireInterval="0s" OneShot="True" />
+        <FireWeaponNugget WeaponName="IonCannonWeapon_Stage3" FireDelay="3.7s" FireInterval="0s" OneShot="True" />
+        <FireWeaponNugget WeaponName="IonCannonWeapon_Stage4" FireDelay="4.3s" FireInterval="0s" OneShot="True" />
+        <FireWeaponNugget WeaponName="IonCannonWeapon_Stage5" FireDelay="4.9s" FireInterval="0s" OneShot="True" />
+        <FireWeaponNugget WeaponName="IonCannonWeapon_Stage6" FireDelay="5.5s" FireInterval="0s" OneShot="True" />
+      </FireWeaponUpdate>
+    </Behaviors>
+    <Body>
+      <ActiveBody id="B313F576" MaxHealth="100" MaxHealthDamaged="0" MaxHealthReallyDamaged="0" InitialHealth="-1" RecoveryTime="0" DodgePercent="0" EnteringDamagedTransitionTime="0s" EnteringReallyDamagedTransitionTime="0s" GrabFX="" GrabDamage="200" HealingBuffFX="" DamagedAttributeModifier="" ReallyDamagedAttributeModifier="" CheerRadius="200" BurningDeathFX="" UseDefaultDamageSettings="True" RemoveUpgradesOnDeath="False" BurningDeathBehavior="False" />
+    </Body>
+  </GameObject>
+</AssetDeclaration>

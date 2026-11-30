@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <FXParticleSystemTemplate id="FSC_NODLaser_MedHit_Sparks" Priority="ULTRA_HIGH_ONLY" Shader="ADDITIVE" Type="GPU_PARTICLE" ParticleTexture="FXEmbersLight" Drawable="" SlaveSystem="" PerParticleAttachedSystem="" SystemLifetime="20" SortLevel="1" EmitterSound="" IsOneShot="False" IsGroundAligned="False" IsEmitAboveGroundOnly="False" IsParticleUpTowardsEmitter="False" UseMaximumHeight="False">
+    <SlavePosOffset x="0" y="0" z="0" />
+    <Lifetime Type="UNIFORM" Low="5" High="20" />
+    <Size Type="UNIFORM" Low="2" High="3" />
+    <StartSizeRate Type="CONSTANT" Low="0" High="0" />
+    <BurstDelay Type="UNIFORM" Low="1" High="1" />
+    <BurstCount Type="UNIFORM" Low="1" High="1" />
+    <InitialDelay Type="CONSTANT" Low="0" High="0" />
+    <Colors HouseColorSaturation="1" UseHouseColor="False">
+      <Color RelativeAge="0%" Frame="1">
+        <Color r="1" g="0.27451" b="0.290196" />
+      </Color>
+      <Color RelativeAge="9.999999%" Frame="2">
+        <Color r="0.941177" g="0.392157" b="0.403922" />
+      </Color>
+      <Color RelativeAge="100%" Frame="3">
+        <Color r="0" g="0" b="0" />
+      </Color>
+      <ColorScale Type="UNIFORM" Low="10" High="20" />
+    </Colors>
+    <Physics>
+      <Default Gravity="-0.05" Swirly="False" ParticlesAttachToBone="False">
+        <VelocityDamping Type="UNIFORM" Low="0.5" High="0.9" />
+        <DriftVelocity x="0" y="0" z="0" />
+      </Default>
+    </Physics>
+    <Draw>
+      <Gpu Shader="GPUParticle.fx" FramesPerRow="8" TotalFrames="64" DetailTexture="" SpeedMultiplier="0.1" GeometryType="SIMPLE_QUAD" SortParticles="False" />
+    </Draw>
+    <Volume>
+      <Sphere IsHollow="False" Radius="10" />
+    </Volume>
+    <Velocity>
+      <Ortho>
+        <Position>
+          <x Type="UNIFORM" Low="10" High="10" />
+          <y Type="UNIFORM" Low="-5" High="5" />
+          <z Type="UNIFORM" Low="-5" High="5" />
+        </Position>
+      </Ortho>
+    </Velocity>
+    <Event />
+    <Update>
+      <Default Rotation="ROTATION_OFF">
+        <SizeRate Type="UNIFORM" Low="-0.5" High="0" />
+        <SizeRateDamping Type="UNIFORM" Low="0.6" High="1" />
+        <AngleZ Type="UNIFORM" Low="0" High="7" />
+        <AngularRateZ Type="UNIFORM" Low="0" High="0" />
+        <AngularDamping Type="UNIFORM" Low="0" High="0" />
+        <AngleXY Type="UNIFORM" Low="0" High="0" />
+        <AngularRateXY Type="UNIFORM" Low="0" High="0" />
+        <AngularDampingXY Type="UNIFORM" Low="1" High="1" />
+      </Default>
+    </Update>
+  </FXParticleSystemTemplate>
+</AssetDeclaration>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="ALI_Mechapede_MoveSweetener1"
+		Volume="28%"
+		VolumeShift="-9.999999%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="NORMAL"
+		Type="WORLD SHROUDED EVERYONE"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-50"
+			High="-30" />
+		<Delay
+			Low="0"
+			High="200" />
+		<Sound
+			Weight="1000">AUMecha_create1a</Sound>
+		<Sound
+			Weight="1000">AUMecha_create1b</Sound>
+		<Sound
+			Weight="1000">AUMecha_create1c</Sound>
+		<Sound
+			Weight="1000">AUMecha_create1d</Sound>
+		<Sound
+			Weight="1000">AUMecha_create1e</Sound>
+		<Sound
+			Weight="1000">AUMecha_create1f</Sound>
+	</AudioEvent>
+</AssetDeclaration>

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPower_FSC_EmergencyRequisitionsGDI" TargetType="NONE" Flags="SHARED_SYNC IS_PLAYER_POWER" ReloadTime="300s" Money="0" RadiusCursorRadius="100">
+    <GameDependency>
+      <ForbiddenUpgrade>Upgrade_FSC_StartingFundsUsed</ForbiddenUpgrade>
+    </GameDependency>
+  </SpecialPowerTemplate>
+</AssetDeclaration>

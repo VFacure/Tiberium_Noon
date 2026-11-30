@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_NUL_AIRCRAFTK_SKN" Hierarchy="FSC_NUL_AIRCRAFTK_SKL">
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_NUL_AIRCRAFTK_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="NODAIRCRAFTK">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUL_AIRCRAFTK_SKN.NODAIRCRAFTK</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="29" SubObjectID="FXSTROBE">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_NUL_AIRCRAFTK_SKN.FXSTROBE</Mesh>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

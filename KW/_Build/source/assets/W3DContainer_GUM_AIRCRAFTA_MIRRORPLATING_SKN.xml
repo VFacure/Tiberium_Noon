@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_GUM_AIRCRAFTA_MIRRORPLATING_SKN" Hierarchy="FSC_GUM_AIRCRAFTA_SKL">
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_GUM_AIRCRAFTA_MIRRORPLATING_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="GUM_AIRCRAFTA">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUM_AIRCRAFTA_MIRRORPLATING_SKN.GUM_AIRCRAFTA</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="12" SubObjectID="FXSTROBE">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUM_AIRCRAFTA_MIRRORPLATING_SKN.FXSTROBE</Mesh>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

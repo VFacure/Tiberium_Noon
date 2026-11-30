@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <W3DContainer id="FSC_GUVEHICLEA_SKN" Hierarchy="FSC_GUVEHICLEA_SKL">
+    <SubObject BoneIndex="0" SubObjectID="OBBOX">
+      <RenderObject>
+        <CollisionBox>W3DCollisionBox:FSC_GUVEHICLEA_SKN.OBBOX</CollisionBox>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="13" SubObjectID="GUVEHICLEA_AMMO_UPG">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUVEHICLEA_SKN.GUVEHICLEA_AMMO_UPG</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="12" SubObjectID="GUVEHICLEA_GUN_UPG">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUVEHICLEA_SKN.GUVEHICLEA_GUN_UPG</Mesh>
+      </RenderObject>
+    </SubObject>
+    <SubObject BoneIndex="0" SubObjectID="GDI_VEHICLE_A">
+      <RenderObject>
+        <Mesh>W3DMesh:FSC_GUVEHICLEA_SKN.GDI_VEHICLE_A</Mesh>
+      </RenderObject>
+    </SubObject>
+  </W3DContainer>
+</AssetDeclaration>

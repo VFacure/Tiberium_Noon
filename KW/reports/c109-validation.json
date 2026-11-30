@@ -1,0 +1,318 @@
+{
+ "source": {
+  "SpecialPower_FSC_FreeGDIOffensiveCrawler": {
+   "forbidden": [
+    "Upgrade_FSC_FreeCrawlerChosen"
+   ],
+   "needed": []
+  },
+  "SpecialPower_FSC_FreeGDIDefensiveCrawler": {
+   "forbidden": [
+    "Upgrade_FSC_FreeCrawlerChosen"
+   ],
+   "needed": []
+  },
+  "SpecialPower_FSC_FreeGDISupportCrawler": {
+   "forbidden": [
+    "Upgrade_FSC_FreeCrawlerChosen"
+   ],
+   "needed": []
+  },
+  "SpecialPower_FSC_FreeNODOffensiveCrawler": {
+   "forbidden": [
+    "Upgrade_FSC_FreeCrawlerChosen"
+   ],
+   "needed": []
+  },
+  "SpecialPower_FSC_FreeNODDefensiveCrawler": {
+   "forbidden": [
+    "Upgrade_FSC_FreeCrawlerChosen"
+   ],
+   "needed": []
+  },
+  "SpecialPower_FSC_FreeNODSupportCrawler": {
+   "forbidden": [
+    "Upgrade_FSC_FreeCrawlerChosen"
+   ],
+   "needed": []
+  },
+  "SpecialPower_FSC_FreeAlienMobilePortals": {
+   "forbidden": [
+    "Upgrade_FSC_FreeCrawlerChosen"
+   ],
+   "needed": []
+  }
+ },
+ "granters": {
+  "Upgrade_FSC_FreeCrawlerChosen": [
+   "FR_AI_FSC_GDIDefensiveCrawler_Deployed",
+   "FR_AI_FSC_GDIOffensiveCrawler_Deployed",
+   "FR_AI_FSC_GDISupportCrawler_StructureAircraft",
+   "FR_AI_FSC_NODDefensiveCrawler_Deployed",
+   "FR_AI_FSC_NODOffensiveCrawler_Deployed",
+   "FR_AI_FSC_NODSupportCrawler_StructureAircraft",
+   "FSC_FreeCrawlerRetireToken"
+  ],
+  "Upgrade_FSC_FreeCrawlerRetire": [
+   "FSC_FreeCrawlerRetireToken"
+  ]
+ },
+ "choice_token_creators": [
+  "OCL_FR_AIGDIDefensiveCrawler",
+  "OCL_FR_AIGDIOffensiveCrawler",
+  "OCL_FR_AIGDISupportCrawler",
+  "OCL_FR_AINODDefensiveCrawler",
+  "OCL_FR_AINODOffensiveCrawler",
+  "OCL_FR_AINODSupportCrawler",
+  "OCL_FSC_FreeAlienMobilePortals",
+  "OCL_FSC_FreeGDIDefensiveCrawler",
+  "OCL_FSC_FreeGDIOffensiveCrawler",
+  "OCL_FSC_FreeGDISupportCrawler",
+  "OCL_FSC_FreeNODDefensiveCrawler",
+  "OCL_FSC_FreeNODOffensiveCrawler",
+  "OCL_FSC_FreeNODSupportCrawler"
+ ],
+ "maps": [
+  {
+   "map": "cm_1_1_rio_insurrection",
+   "humans": [
+    "PlyrBlackHand",
+    "PlyrNOD"
+   ],
+   "providers": {
+    "PlyrNOD": [
+     "FR_CampaignChoice_0_0",
+     "FR_CampaignChoice_0_1"
+    ],
+    "PlyrBlackHand": [
+     "FR_CampaignChoice_1_0",
+     "FR_CampaignChoice_1_1"
+    ]
+   },
+   "transfers_away_with_return": 0,
+   "findings": []
+  },
+  {
+   "map": "cm_1_2_steel_talons",
+   "humans": [
+    "PlyrGDI",
+    "PlyrNOD"
+   ],
+   "providers": {
+    "PlyrNOD": [
+     "FR_CampaignChoice_0_0",
+     "FR_CampaignChoice_0_1"
+    ],
+    "PlyrGDI": [
+     "FR_CampaignChoice_1_0",
+     "FR_CampaignChoice_1_1"
+    ]
+   },
+   "transfers_away_with_return": 0,
+   "findings": []
+  },
+  {
+   "map": "cm_1_3_brother_marcion",
+   "humans": [
+    "Plyr_NOD_a"
+   ],
+   "providers": {
+    "Plyr_NOD_a": [
+     "FR_CampaignChoice_0_0",
+     "FR_CampaignChoice_0_1"
+    ]
+   },
+   "transfers_away_with_return": 0,
+   "findings": []
+  },
+  {
+   "map": "cm_1_4_tib_research",
+   "humans": [
+    "Plyr_BKH_1"
+   ],
+   "providers": {
+    "Plyr_BKH_1": [
+     "FR_CampaignChoice_0_0",
+     "FR_CampaignChoice_0_1"
+    ]
+   },
+   "transfers_away_with_return": 0,
+   "findings": []
+  },
+  {
+   "map": "cm_2_1_capture_tech",
+   "humans": [
+    "PlyrNOD_1"
+   ],
+   "providers": {
+    "PlyrNOD_1": [
+     "FR_CampaignChoice_0_0",
+     "FR_CampaignChoice_0_1"
+    ]
+   },
+   "transfers_away_with_return": 0,
+   "findings": []
+  },
+  {
+   "map": "cm_2_2_treasury_raid",
+   "humans": [
+    "DummyGDI",
+    "PlyrNOD_1"
+   ],
+   "providers": {
+    "PlyrNOD_1": [
+     "FR_CampaignChoice_0_0",
+     "FR_CampaignChoice_0_1"
+    ],
+    "DummyGDI": [
+     "FR_CampaignChoice_1_0",
+     "FR_CampaignChoice_1_1"
+    ]
+   },
+   "transfers_away_with_return": 0,
+   "findings": []
+  },
+  {
+   "map": "cm_2_3_capture_giraud",
+   "humans": [
+    "PlyrNOD_BKH_A"
+   ],
+   "providers": {
+    "PlyrNOD_BKH_A": [
+     "FR_CampaignChoice_0_0",
+     "FR_CampaignChoice_0_1"
+    ]
+   },
+   "transfers_away_with_return": 0,
+   "findings": []
+  },
+  {
+   "map": "cm_2_4_marv",
+   "humans": [
+    "PlyrGDI",
+    "PlyrNOD"
+   ],
+   "providers": {
+    "PlyrNOD": [
+     "FR_CampaignChoice_0_0",
+     "FR_CampaignChoice_0_1"
+    ],
+    "PlyrGDI": [
+     "FR_CampaignChoice_1_0",
+     "FR_CampaignChoice_1_1"
+    ]
+   },
+   "transfers_away_with_return": 0,
+   "findings": []
+  },
+  {
+   "map": "cm_2_5_temple_prime",
+   "humans": [
+    "PlyrNOD_A"
+   ],
+   "providers": {
+    "PlyrNOD_A": [
+     "FR_CampaignChoice_0_0",
+     "FR_CampaignChoice_0_1"
+    ]
+   },
+   "transfers_away_with_return": 1,
+   "findings": [
+    "'NA2 - Transfer Control of Player to PlyrNod_D' hands teamPlyrNOD_A to PlyrNOD_D; providers returned to PlyrNOD_A"
+   ]
+  },
+  {
+   "map": "cm_2_6_traveler59",
+   "humans": [
+    "PlyrNOD"
+   ],
+   "providers": {
+    "PlyrNOD": [
+     "FR_CampaignChoice_0_0",
+     "FR_CampaignChoice_0_1"
+    ]
+   },
+   "transfers_away_with_return": 0,
+   "findings": []
+  },
+  {
+   "map": "cm_2_7_tacitus_a",
+   "humans": [
+    "PlyrAlien",
+    "PlyrNOD"
+   ],
+   "providers": {
+    "PlyrNOD": [
+     "FR_CampaignChoice_0_0",
+     "FR_CampaignChoice_0_1"
+    ],
+    "PlyrAlien": [
+     "FR_CampaignChoice_1_0",
+     "FR_CampaignChoice_1_1"
+    ]
+   },
+   "transfers_away_with_return": 0,
+   "findings": []
+  },
+  {
+   "map": "cm_3_1_marked_of_kane",
+   "humans": [
+    "PlayerNOD_1"
+   ],
+   "providers": {
+    "PlayerNOD_1": [
+     "FR_CampaignChoice_0_0",
+     "FR_CampaignChoice_0_1"
+    ]
+   },
+   "transfers_away_with_return": 0,
+   "findings": []
+  },
+  {
+   "map": "cm_3_2_tacitus_b",
+   "humans": [
+    "PlyrNOD",
+    "PlyrNOD_MOK",
+    "PlyrZOCOM"
+   ],
+   "providers": {
+    "PlyrNOD_MOK": [
+     "FR_CampaignChoice_0_0",
+     "FR_CampaignChoice_0_1"
+    ],
+    "PlyrNOD": [
+     "FR_CampaignChoice_1_0",
+     "FR_CampaignChoice_1_1"
+    ],
+    "PlyrZOCOM": [
+     "FR_CampaignChoice_2_0",
+     "FR_CampaignChoice_2_1"
+    ]
+   },
+   "transfers_away_with_return": 0,
+   "findings": []
+  },
+  {
+   "map": "map_sp_tutorial_pc",
+   "humans": [
+    "PlyrGDI_Blue"
+   ],
+   "providers": {
+    "PlyrGDI_Blue": [
+     "FR_CampaignChoice_0_0",
+     "FR_CampaignChoice_0_1"
+    ]
+   },
+   "transfers_away_with_return": 0,
+   "findings": []
+  }
+ ],
+ "formation_preview": {
+  "checked_models": 5,
+  "defects": {},
+  "not_in_source_models": 132,
+  "body_models_as_ghost": {}
+ },
+ "failures": [],
+ "pass": true
+}

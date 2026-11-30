@@ -1,0 +1,109 @@
+{
+ "purpose": "Reviewed C-45 queue changes (spell buttons restored); chained after C-43 by the queue validators.",
+ "overrides": [
+  {
+   "queue": "NODTiberiumLiquidationFacilityCommandSet",
+   "file": "_Build\\source\\assets\\LogicCommandSet_NODTiberiumLiquidationFacilityCommandSet.xml",
+   "before_commands": [
+    "Command_PurchaseUpgradeBlueTibCore",
+    "Command_PurchaseUpgradeBlueTibCatalyst",
+    "Command_PurchaseUpgradeContaminationField",
+    "Command_TogglePower",
+    "Command_SelfRepair",
+    "Command_Sell",
+    "Command_FSC_PurchaseRedTiberiumCore"
+   ],
+   "after_commands": [
+    "Command_PurchaseUpgradeBlueTibCore",
+    "Command_PurchaseUpgradeBlueTibCatalyst",
+    "Command_PurchaseUpgradeContaminationField",
+    "Command_TiberiumFacilitySeedTiberium",
+    "Command_ChemicalPlantTibVeinDetonation",
+    "Command_TogglePower",
+    "Command_SelfRepair",
+    "Command_Sell",
+    "Command_FSC_PurchaseRedTiberiumCore"
+   ],
+   "removed_commands": [],
+   "added_commands": [
+    "Command_ChemicalPlantTibVeinDetonation",
+    "Command_TiberiumFacilitySeedTiberium"
+   ]
+  },
+  {
+   "queue": "AlienReactorCommandSet",
+   "file": "_Build\\source\\assets\\LogicCommandSet_AlienReactorCommandSet.xml",
+   "before_commands": [
+    "Command_PurchaseUpgradeForcefieldGenerator",
+    "Command_PurchaseUpgradeBlueIchorInfusion",
+    "Command_PurchaseUpgradeCorrosiveIchor",
+    "Command_PurchaseIonShields",
+    "Command_TogglePower",
+    "Command_SelfRepair",
+    "Command_Sell"
+   ],
+   "after_commands": [
+    "Command_PurchaseUpgradeForcefieldGenerator",
+    "Command_PurchaseUpgradeBlueIchorInfusion",
+    "Command_PurchaseUpgradeCorrosiveIchor",
+    "Command_PurchaseIonShields",
+    "Command_AlienSeedTiberium",
+    "Command_TogglePower",
+    "Command_SelfRepair",
+    "Command_Sell"
+   ],
+   "removed_commands": [],
+   "added_commands": [
+    "Command_AlienSeedTiberium"
+   ]
+  },
+  {
+   "queue": "NODTechAssemblyPlantCommandSet",
+   "file": "_Build\\source\\assets\\LogicCommandSet_NODTechAssemblyPlantCommandSet.xml",
+   "before_commands": [
+    "Command_PurchaseUpgradeTibCoreMissiles",
+    "Command_PurchaseFirestormIgnition",
+    "Command_PurchaseLaserFencing",
+    "Command_TogglePower",
+    "Command_SelfRepair",
+    "Command_Sell"
+   ],
+   "after_commands": [
+    "Command_PurchaseUpgradeTibCoreMissiles",
+    "Command_PurchaseFirestormIgnition",
+    "Command_PurchaseLaserFencing",
+    "Command_CloakingField",
+    "Command_UpgradeNODSignatureGenerator",
+    "Command_TogglePower",
+    "Command_SelfRepair",
+    "Command_Sell"
+   ],
+   "removed_commands": [],
+   "added_commands": [
+    "Command_CloakingField",
+    "Command_UpgradeNODSignatureGenerator"
+   ]
+  },
+  {
+   "queue": "NODVenomCommandSet",
+   "file": "_Build\\source\\kw-converted\\c45_LogicCommandSet_NODVenomCommandSet.xml",
+   "before_commands": [
+    "Command_StanceDrillDown",
+    "Command_ActivateVenomStealth",
+    "Command_AttackMove",
+    "Command_Stop"
+   ],
+   "after_commands": [
+    "Command_StanceDrillDown",
+    "Command_ActivateVenomStealth",
+    "Command_NODSignatureGenerator",
+    "Command_AttackMove",
+    "Command_Stop"
+   ],
+   "removed_commands": [],
+   "added_commands": [
+    "Command_NODSignatureGenerator"
+   ]
+  }
+ ]
+}

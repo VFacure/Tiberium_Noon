@@ -1,0 +1,219 @@
+{
+  "powers": {
+    "SpecialPowerTemplate:SpecialPower_FSC_FreeGDIOffensiveCrawler": {
+      "forbidden_before": [
+        "Upgrade_FSC_FreeCrawlerChosen",
+        "Upgrade_FR_CampaignAIBlocked"
+      ],
+      "forbidden_after": [
+        "Upgrade_FSC_FreeCrawlerChosen"
+      ]
+    },
+    "SpecialPowerTemplate:SpecialPower_FSC_FreeGDIDefensiveCrawler": {
+      "forbidden_before": [
+        "Upgrade_FSC_FreeCrawlerChosen",
+        "Upgrade_FR_CampaignAIBlocked"
+      ],
+      "forbidden_after": [
+        "Upgrade_FSC_FreeCrawlerChosen"
+      ]
+    },
+    "SpecialPowerTemplate:SpecialPower_FSC_FreeGDISupportCrawler": {
+      "forbidden_before": [
+        "Upgrade_FSC_FreeCrawlerChosen",
+        "Upgrade_FR_CampaignAIBlocked"
+      ],
+      "forbidden_after": [
+        "Upgrade_FSC_FreeCrawlerChosen"
+      ]
+    },
+    "SpecialPowerTemplate:SpecialPower_FSC_FreeNODOffensiveCrawler": {
+      "forbidden_before": [
+        "Upgrade_FSC_FreeCrawlerChosen",
+        "Upgrade_FR_CampaignAIBlocked"
+      ],
+      "forbidden_after": [
+        "Upgrade_FSC_FreeCrawlerChosen"
+      ]
+    },
+    "SpecialPowerTemplate:SpecialPower_FSC_FreeNODDefensiveCrawler": {
+      "forbidden_before": [
+        "Upgrade_FSC_FreeCrawlerChosen",
+        "Upgrade_FR_CampaignAIBlocked"
+      ],
+      "forbidden_after": [
+        "Upgrade_FSC_FreeCrawlerChosen"
+      ]
+    },
+    "SpecialPowerTemplate:SpecialPower_FSC_FreeNODSupportCrawler": {
+      "forbidden_before": [
+        "Upgrade_FSC_FreeCrawlerChosen",
+        "Upgrade_FR_CampaignAIBlocked"
+      ],
+      "forbidden_after": [
+        "Upgrade_FSC_FreeCrawlerChosen"
+      ]
+    },
+    "SpecialPowerTemplate:SpecialPower_FSC_FreeAlienMobilePortals": {
+      "forbidden_before": [
+        "Upgrade_FSC_FreeCrawlerChosen",
+        "Upgrade_FR_CampaignAIBlocked"
+      ],
+      "forbidden_after": [
+        "Upgrade_FSC_FreeCrawlerChosen"
+      ]
+    }
+  },
+  "meshes": {
+    "W3DMesh:FSC_Wolf_FormationPreview": {
+      "vertices": 2551,
+      "uv_sets_before": 2,
+      "texture": [
+        "FXFormation",
+        "FXFormation"
+      ],
+      "channel0_before": [
+        -0.6649,
+        1.7983,
+        -0.6545,
+        1.9739
+      ],
+      "unit": "FSC_GDIWolf"
+    },
+    "W3DMesh:FSC_Fix069_NUM_VEHICLEE_FP.NUM_VEHICLEE": {
+      "vertices": 1618,
+      "uv_sets_before": 2,
+      "texture": [
+        "FXFormation",
+        "FXFormation"
+      ],
+      "channel0_before": [
+        -0.2156,
+        1.8105,
+        -0.2275,
+        1.1469
+      ],
+      "unit": "FSC_NODStealthTank_EP1"
+    },
+    "W3DMesh:FSC_Fix069_NUM_VEHICLEE_FP.TREADSSTOP": {
+      "vertices": 220,
+      "uv_sets_before": 2,
+      "texture": [
+        "FXFormation",
+        "FXFormation"
+      ],
+      "channel0_before": [
+        0.0096,
+        3.3354,
+        0.5024,
+        0.993
+      ],
+      "unit": "FSC_NODStealthTank_EP1"
+    },
+    "W3DMesh:FSC_NUARTY_FP": {
+      "vertices": 1179,
+      "uv_sets_before": 1,
+      "texture": [
+        "FXFormation",
+        "FXFormation"
+      ],
+      "channel0_before": [
+        0.1516,
+        0.3084,
+        0.4463,
+        0.5437
+      ],
+      "unit": "FSC_NODIndra"
+    },
+    "W3DMesh:FSC_NUSCORPTANK_FP": {
+      "vertices": 932,
+      "uv_sets_before": 1,
+      "texture": [
+        "FXFormation",
+        "FXFormation"
+      ],
+      "channel0_before": [
+        0.0706,
+        0.2694,
+        0.3535,
+        0.6065
+      ],
+      "unit": "FSC_NODRaiderTank_EP1"
+    },
+    "W3DMesh:FSC_GUTITAN_FP.GUTITAN": {
+      "vertices": 3968,
+      "uv_sets_before": 2,
+      "texture": [
+        "FXFormation3",
+        "FXFormation"
+      ],
+      "channel0_before": [
+        -0.9918,
+        1.0074,
+        -0.9973,
+        1.7286
+      ],
+      "unit": "FSC_GDIColossus"
+    },
+    "W3DMesh:FSC_NUDEVIL_FP.NUDEVIL_FP": {
+      "vertices": 2062,
+      "uv_sets_before": 2,
+      "texture": [
+        "FXFormation3",
+        "FXFormation"
+      ],
+      "channel0_before": [
+        -3.3851,
+        2.5532,
+        -0.9999,
+        1.9076
+      ],
+      "unit": "FSC_NODDevilsTongue"
+    },
+    "W3DMesh:FXIMPCYBORG_FP": {
+      "vertices": 8,
+      "uv_sets_before": 2,
+      "texture": [
+        "FXFormation",
+        "FXFormation"
+      ],
+      "channel0_before": [
+        0.019,
+        0.7877,
+        0.0877,
+        0.9895
+      ],
+      "unit": "FSC_NODEnlightenedSquad"
+    },
+    "W3DMesh:NUPURIFIER_FP.S_GENERATOR": {
+      "vertices": 79,
+      "uv_sets_before": 1,
+      "texture": [
+        "FXFormation",
+        "FXFormation"
+      ],
+      "channel0_before": [
+        0.0243,
+        0.1216,
+        0.0789,
+        0.3045
+      ],
+      "unit": "FSC_NODPurifier"
+    },
+    "W3DMesh:NUTERRORDRONE_FP.NUTERRORDRONE_FP": {
+      "vertices": 2710,
+      "uv_sets_before": 2,
+      "texture": [
+        "FXFormation3",
+        "FXFormation"
+      ],
+      "channel0_before": [
+        0.002,
+        1.2111,
+        0.0069,
+        0.9972
+      ],
+      "unit": "NODTerrorDrone"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <GameObject id="FSC_SupplyCredit" Side="Neutral" EditorSorting="SYSTEM" KindOf="IMMOBILE UNATTACKABLE NO_COLLIDE NOT_AUTOACQUIRABLE IGNORE_FOR_VICTORY" CommandPoints="0" CommandSet="FSC_SupplyCreditCommandSet" ForceLuaRegistration="True">
+    <Behaviors>
+      <SpecialPower id="ModuleTag_Credit" SpecialPowerTemplate="SpecialPower_FSC_SupplyCredit" AvailableAtStart="True" IdleWhenStartingPower="False" />
+      <LifetimeUpdate id="ModuleTag_Timeout" MinLifetime="3s" MaxLifetime="3s" />
+      <DestroyDie id="ModuleTag_Remove" />
+    </Behaviors>
+    <Body>
+      <HighlanderBody id="ModuleTag_Body" MaxHealth="1" />
+    </Body>
+    <AI>
+      <AIUpdate id="ModuleTag_AI" AutoAcquireEnemiesWhenIdle="NO" AILuaEventsList="FSC_SupplyCreditEvents" />
+    </AI>
+    <VisionInfo VisionRange="0" ShroudClearingRange="0" />
+  </GameObject>
+</AssetDeclaration>

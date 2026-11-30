@@ -1,0 +1,92 @@
+{
+  "project": "Tiberium Noon",
+  "edition": "TW",
+  "game": "Command & Conquer 3: Tiberium Wars 1.09 (skudef mod-game 1.9)",
+  "description": "Cross-game mixed fork of Firestorm and Tiberium Resonance; TW edition, one standalone archive",
+  "version": "1.0",
+  "build": {
+    "archive": "Tiberium_Noon.big",
+    "bytes": 3032128459,
+    "sha256": "645ffe6d7983be8614c029cfcbfa349addb0f671adad11edd836f2c7f97f8643",
+    "skudef": "Tiberium_Noon.skudef",
+    "skudef_sha256": "50e21b2ec035d9f9c96d50f6b8790bfe4b831f909fe92e1b59a86c476fd33567",
+    "entries": 7312,
+    "data_build": "compile-112-077",
+    "base": "Firestorm 1.12",
+    "built": "2026-11-30"
+  },
+  "validation": {
+    "verify_merge": "reports/verify-merge-0.1.11.json (42 checks)",
+    "verify_gameplay": "pass (updated for the B-13 airfield commands)",
+    "verify_warfactory_064": "pass (42 checks)",
+    "verify_balance_066": "pass (9 checks)",
+    "verify_b07_067": "pass (17 checks, _Build/reports/verify-b07-067.json)",
+    "verify_b08_068": "pass (56 checks, _Build/reports/verify-b08-068.json)",
+    "verify_b09_069": "pass (27 checks, _Build/reports/verify-b09-069.json)",
+    "verify_m32_070": "pass (20 checks, _Build/reports/verify-m32-070.json)",
+    "verify_b10_071": "pass (31 checks, _Build/reports/verify-b10-071.json)",
+    "verify_b12_072": "pass (108 checks, _Build/reports/verify-b12-072.json)",
+    "verify_b13_073": "pass (39 checks, _Build/reports/verify-b13-073.json)",
+    "verify_c45_074": "pass (4 checks, _Build/reports/verify-c45-074.json)",
+    "verify_b42_077": "pass (31 checks, _Build/reports/verify-b42-077.json)",
+    "validate_campaign_free_crawlers": "pass (3 checks over 43 campaign maps, reports/validate-campaign-free-crawlers.json)",
+    "validate_preview_uvs": "pass (96 of 96 formation previews sample no opaque texel, reports/validate-preview-uvs.json)"
+  },
+  "deployed": {
+    "folder": "Documents/Command & Conquer 3 Tiberium Wars/Mods/Tiberium_Noon",
+    "record": "reports/deployment-0.1.10.json",
+    "rollback": "0.1.9 in Documents/Command & Conquer 3 Tiberium Wars/Tiberium_Noon_Rollback"
+  },
+  "live_tested_by_owner": false,
+  "github_release": null,
+  "main_menu": "stock Tiberium Wars main menu, checked live (reports/live-0.1.2/): stock logo and stock background video; 14 base entries not shipped, gamedata.ini shell map lines and the video.ini main menu video line back to stock, the four Firestorm logo stream assets removed (compile-112-065) (docs/MAIN_MENU_REVERT.md)",
+  "next": "owner live test (docs/TESTING.md items 17-18); Disruption Tower (blocked)",
+  "balance": "Tiberium Silo (GDI, Nod): cost 1000, build time 10, health 6000, income $80/s, cap 2; Scrin Growth Accelerator (AlienSporePod): income $40/s ($80 with Overlord's Blessing), cap 4 (docs/BALANCE_CHANGES.md)",
+  "b07": {
+    "crawler_queues": "War Factory vehicle pool first in the GDI and Nod Defensive Crawler queues; GDI Support Crawler pool in War Factory order (docs/CRAWLERS_AND_SILOS_B07.md)",
+    "ai_opening_silos": "two faction Tiberium Silos with the GDI/Nod AI opening crawler; seen live for the GDI AI (+80 ticks), Nod PENDING LIVE TEST",
+    "tech_audit": "docs/TECH_AUDIT.md (80 techs, 201 units; 8 items need the owner)",
+    "live": "PENDING LIVE TEST for the queues and the tech icons"
+  },
+  "b08": {
+    "tech_coverage": "approved proposal implemented for TW: G1-G6 (G6 option A), N1-N5, S1-S2; S3 no change (docs/TECH_COVERAGE_IMPLEMENTED.md); every proposal unit at 2+ techs (reports/b08/tech-coverage-TW-0.1.5.txt)",
+    "owner_decisions": "all 8 B-07 audit items settled (docs/TECH_AUDIT.md); Disruption Tower effect blocked (Firestorm tower does not decompile), its text no longer claims it",
+    "air_supremacy": "removed entirely (it worked through Lua; button, 3 upgrades, command, modules, Lua, strings)",
+    "jump_jets": "Zone Lancer and Zone Enforcer get the Zone Trooper jump jets; Zone Defender already had them",
+    "live": "PENDING LIVE TEST"
+  },
+  "tech_audit": "docs/TECH_AUDIT.md (refreshed for 0.1.5; reports/b08/)",
+  "b09": {
+    "jump_jet_fumes": "Zone Lancer and Zone Enforcer show the stock Zone Trooper jump FX: trail GDIZTJumpTrailFire + GDIZTJumpTrailSmoke on B_SPINE2, thruster FX on T_BACKPACK / FXJUMPJET01 (docs/JUMP_JET_FUMES.md)",
+    "disruption_tower": "untouched by the owner's order (2026-11-20)",
+    "live": "PENDING LIVE TEST"
+  },
+  "m32": "0.1.7: localisation sweep, strings only (64 labels of data/mod.str; docs/LOCALISATION_SWEEP.md, _shared/docs/BROKEN_TECHS.md). Owner test: read the tech tooltips in game.",
+  "b10": "0.1.8: jump jet fumes for the whole flight (five stock GDIZT jump FX templates: SystemLifetime 270, thruster BurstDelay 8; docs/JUMP_JET_FUMES.md). AI untouched. Owner test: long jump, fumes and trail stay to landing.",
+  "b12": "0.1.9: the owner tweak lists of 2026-11-21 (docs/BALANCE_0.1.10.md, docs/QUEUE_ORDER.md): Zone damage types/balance, queues in one master order, Dropship Bay = Defensive Crawler, Barracks Zone Defender, numbers, walls, crawler range halved, Mammoth MK.II/Eiffel/epics/Rhino/Thunderhead moved, ground Mantis, Scrin carriers at the Mobile Warp Chamber and +10000 funds, stock mission names, stock loading screen. The Combat Support Airfields followed in 0.1.10 (B-13).",
+  "b13": "0.1.10: the vanilla KW Combat Support Airfield (GDIAirSupport) and Air Support Tower (NODAirSupport) ported into TW: 255 KW assets recompiled for the TW schema, 66 byte-copied (same type hash), built from both Support Crawlers (player and AI) next to the silo and wall hub; repair/rearm pads; one sound substituted (docs/BALANCE_0.1.10.md B-13).",
+  "c45": "Six spells restored (docs: _shared/docs/SPELL_PARITY.md): Seed Tiberium, Tiberium Vein Detonation, Ichor Seed, Cloaking Field buttons; Signature Generator on the Nod Venom; Reconstruction Drones on the Scrin Gateway. Owner live test pending.",
+  "b17": {
+    "task": "B-17",
+    "summary": "B-18 correction (0.1.15): no (FS) suffix; the 13 stock maps Firestorm revamped are not restored; 12 vanilla-exclusive stock maps listed (docs/MAPS.md). No data compile.",
+    "validators": "tools/validate_maps.py PASS; verify_merge 47/47",
+    "docs": "docs/MAPS.md",
+    "live_test": "owner: open the skirmish map list"
+  },
+  "b42": {
+    "doc": "docs/B42_CAMPAIGN_CRAWLERS_AND_GHOSTS.md",
+    "data_build": "compile-112-077",
+    "owner_test": "docs/TESTING.md items 19-20",
+    "summary": "free crawler powers forbid only the choice (the campaign AI blocker reached the human through AI hand-overs); ten formation preview meshes drawn the stock way (they sampled opaque FXFormation texels: the red sheet)"
+  },
+  "release_files": {
+    "folder": "build/release",
+    "parts": [
+      "Tiberium_Noon_TW.big.part001",
+      "Tiberium_Noon_TW.big.part002"
+    ],
+    "proof": "reports/release-1.0.json",
+    "doc": "RELEASE_FILES.md"
+  },
+  "changelog": "CHANGELOG.md"
+}

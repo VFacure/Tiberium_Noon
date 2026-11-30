@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <FXList id="FSC_FX_GDIOrcaMKIVRocketHit_HEATFS_Heroic" CullTracking="0s" CullTrackingMin="0" CullTrackingMax="0" PlayEvenIfShrouded="False" Tailorable="False">
+    <NuggetList>
+      <Sound RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Value="FSC_GDI_Mastodon_VehL_CannonImpactExplosion" />
+      <Sound RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Value="GDI_Orca_RocketImpactExplosion" />
+      <Sound RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Value="FSC_Generic_MissileHit_Explosion" />
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="GDIMissleMissFlashHeroic" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="TibCoreMissileHitDistortion" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_HEATFSMissileHitFlash" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_HEATFSMissileHitSmoke" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_HEATFSMissileHitSpark" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIRocket_Med_Hit_Blast" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIRocket_Med_Hit_Debris" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIRocket_Med_Hit_Fire" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIRocket_Med_Hit_Flash" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIRocket_Med_Hit_Light" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ParticleSystem RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Particle="FSC_GDIRocket_Med_Hit_Sparks" Count="1" TargetCoeff="1" SystemLife="-1s" OrientToObject="True" Ricochet="True" AttachToObject="False" CreateAtGroundHeight="False" UseTarget="False" SetTargetMatrix="False" OnlyIfOnWater="False">
+        <Rotate X="0d" Y="0d" Z="0d" />
+        <Offset x="0" y="0" z="0" />
+        <Radius Type="UNIFORM" Low="0" High="0" />
+        <Height Type="UNIFORM" Low="0" High="0" />
+        <InitialDelay Type="CONSTANT" Low="-1" High="-1" />
+      </ParticleSystem>
+      <ViewShake RequiredSecondaryModelConditions="" ExcludedSecondaryModelConditions="" RequiredSourceModelConditions="" ExcludedSourceModelConditions="" Weather="INVALID" StopIfPlayed="False" PlayIfSourceIsStealthed="False" Type="SUBTLE" />
+    </NuggetList>
+  </FXList>
+</AssetDeclaration>

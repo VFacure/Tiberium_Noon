@@ -1,0 +1,1026 @@
+{
+  "imported_buildables": 34,
+  "rows": [
+    {
+      "unit": "FSC_GDIArbalest",
+      "source_asset": "GDIArbalest",
+      "faction": "GDI",
+      "queue": "OTHER_STRUCTURE",
+      "command": "Command_FSC_Construct_GDIArbalest",
+      "commandsets": [
+        "GDIConstructionYardCommandSet",
+        "GDIConstructionYardPVEGameModeCommandSet",
+        "FSC_Consumed_GDIConstructionYardCommandSet",
+        "GDICraneCommandSet",
+        "GDICranePVEGameModeCommandSet"
+      ],
+      "gate": "GDISpaceCommandUplink",
+      "cost": "4000",
+      "build_time": "40",
+      "required_building": "GDISpaceCommandUplink"
+    },
+    {
+      "unit": "FSC_GDIArbiter",
+      "source_asset": "GDIArbiter",
+      "faction": "GDI",
+      "queue": "OTHER_STRUCTURE",
+      "command": "Command_FSC_Construct_GDIArbiter",
+      "commandsets": [
+        "GDIConstructionYardCommandSet",
+        "GDIConstructionYardPVEGameModeCommandSet",
+        "FSC_Consumed_GDIConstructionYardCommandSet",
+        "GDICraneCommandSet",
+        "GDICranePVEGameModeCommandSet"
+      ],
+      "gate": "GDISpaceCommandUplink",
+      "cost": "3500",
+      "build_time": "35",
+      "required_building": "GDISpaceCommandUplink"
+    },
+    {
+      "unit": "FSC_GDIArcus",
+      "source_asset": "GDIArcus",
+      "faction": "GDI",
+      "queue": "AIRCRAFT",
+      "command": "Command_FSC_Construct_GDIArcus",
+      "commandsets": [
+        "GDIAirTowerCommandSet"
+      ],
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft",
+      "cost": "5000",
+      "build_time": "50",
+      "required_uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft"
+    },
+    {
+      "unit": "FSC_GDIAvalanche",
+      "source_asset": "GDIAvalanche",
+      "faction": "GDI",
+      "queue": "OTHER_STRUCTURE",
+      "command": "Command_FSC_Construct_GDIAvalanche",
+      "commandsets": [
+        "GDIConstructionYardCommandSet",
+        "GDIConstructionYardPVEGameModeCommandSet",
+        "FSC_Consumed_GDIConstructionYardCommandSet",
+        "GDICraneCommandSet",
+        "GDICranePVEGameModeCommandSet"
+      ],
+      "gate": "GDISpaceCommandUplink",
+      "cost": "3000",
+      "build_time": "30",
+      "required_building": "GDISpaceCommandUplink"
+    },
+    {
+      "unit": "FSC_GDIBulldog",
+      "source_asset": "GDIBulldog",
+      "faction": "GDI",
+      "queue": "VEHICLE",
+      "command": "Command_FSC_Construct_GDIBulldog",
+      "commandsets": [
+        "GDIReclamatorHubCommandSet",
+        "GDIReclamatorHubPVEGameModeCommandSet",
+        "GDIWarFactoryCommandSet",
+        "GDIWarFactoryPVEGameModeCommandSet"
+      ],
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+      "cost": "800",
+      "build_time": "8",
+      "required_uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle"
+    },
+    {
+      "unit": "FSC_GDIHammerhead_EP1",
+      "source_asset": "GDIHammerhead_EP1",
+      "faction": "GDI",
+      "queue": "AIRCRAFT",
+      "command": "Command_FSC_Construct_GDIHammerhead_EP1",
+      "commandsets": [
+        "GDIAirTowerCommandSet"
+      ],
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft",
+      "cost": "3000",
+      "build_time": "30",
+      "required_uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft"
+    },
+    {
+      "unit": "FSC_GDIHunterTank",
+      "source_asset": "GDIHunterTank",
+      "faction": "GDI",
+      "queue": "VEHICLE",
+      "command": "Command_FSC_Construct_GDIHunterTank",
+      "commandsets": [
+        "GDIReclamatorHubCommandSet",
+        "GDIReclamatorHubPVEGameModeCommandSet",
+        "GDIWarFactoryCommandSet",
+        "GDIWarFactoryPVEGameModeCommandSet"
+      ],
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+      "cost": "1300",
+      "build_time": "13",
+      "required_uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle"
+    },
+    {
+      "unit": "FSC_GDIHurricane",
+      "source_asset": "GDIHurricane",
+      "faction": "GDI",
+      "queue": "AIRCRAFT",
+      "command": "Command_FSC_Construct_GDIHurricane",
+      "commandsets": [
+        "GDIAirTowerCommandSet"
+      ],
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft",
+      "cost": "1500",
+      "build_time": "15",
+      "required_uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft"
+    },
+    {
+      "unit": "FSC_GDIMammothTank_EP1",
+      "source_asset": "GDIMammothTank_EP1",
+      "faction": "GDI",
+      "queue": "VEHICLE",
+      "command": "Command_FSC_Construct_GDIMammothTank_EP1",
+      "commandsets": [
+        "GDIReclamatorHubCommandSet",
+        "GDIReclamatorHubPVEGameModeCommandSet",
+        "GDIWarFactoryCommandSet",
+        "GDIWarFactoryPVEGameModeCommandSet"
+      ],
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+      "cost": "3000",
+      "build_time": "30",
+      "required_uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle"
+    },
+    {
+      "unit": "FSC_GDIMastodon",
+      "source_asset": "GDIMastodon",
+      "faction": "GDI",
+      "queue": "VEHICLE",
+      "command": "Command_FSC_Construct_GDIMastodon",
+      "commandsets": [
+        "GDIReclamatorHubCommandSet",
+        "GDIReclamatorHubPVEGameModeCommandSet",
+        "GDIWarFactoryCommandSet",
+        "GDIWarFactoryPVEGameModeCommandSet"
+      ],
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+      "cost": "3500",
+      "build_time": "35",
+      "required_uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle"
+    },
+    {
+      "unit": "FSC_GDIOrca_EP1",
+      "source_asset": "GDIOrca_EP1",
+      "faction": "GDI",
+      "queue": "AIRCRAFT",
+      "command": "Command_FSC_Construct_GDIOrca_EP1",
+      "commandsets": [
+        "GDIAirTowerCommandSet"
+      ],
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft",
+      "cost": "1300",
+      "build_time": "13",
+      "required_uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft"
+    },
+    {
+      "unit": "FSC_GDIPaladin",
+      "source_asset": "GDIPaladin",
+      "faction": "GDI",
+      "queue": "AIRCRAFT",
+      "command": "Command_FSC_Construct_GDIPaladin",
+      "commandsets": [
+        "GDIAirTowerCommandSet"
+      ],
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft",
+      "cost": "1800",
+      "build_time": "18",
+      "required_uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft"
+    },
+    {
+      "unit": "FSC_GDISheppardTank",
+      "source_asset": "GDISheppardTank",
+      "faction": "GDI",
+      "queue": "VEHICLE",
+      "command": "Command_FSC_Construct_GDISheppardTank",
+      "commandsets": [
+        "GDIReclamatorHubCommandSet",
+        "GDIReclamatorHubPVEGameModeCommandSet",
+        "GDIWarFactoryCommandSet",
+        "GDIWarFactoryPVEGameModeCommandSet"
+      ],
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+      "cost": "1300",
+      "build_time": "13",
+      "required_uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle"
+    },
+    {
+      "unit": "FSC_GDIShockwave",
+      "source_asset": "GDIShockwave",
+      "faction": "GDI",
+      "queue": "VEHICLE",
+      "command": "Command_FSC_Construct_GDIShockwave",
+      "commandsets": [
+        "GDIReclamatorHubCommandSet",
+        "GDIReclamatorHubPVEGameModeCommandSet",
+        "GDIWarFactoryCommandSet",
+        "GDIWarFactoryPVEGameModeCommandSet"
+      ],
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+      "cost": "1800",
+      "build_time": "18",
+      "required_uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle"
+    },
+    {
+      "unit": "FSC_GDIWolf",
+      "source_asset": "GDIWolf",
+      "faction": "GDI",
+      "queue": "VEHICLE",
+      "command": "Command_FSC_Construct_GDIWolf",
+      "commandsets": [
+        "GDIReclamatorHubCommandSet",
+        "GDIReclamatorHubPVEGameModeCommandSet",
+        "GDIWarFactoryCommandSet",
+        "GDIWarFactoryPVEGameModeCommandSet"
+      ],
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+      "cost": "900",
+      "build_time": "9",
+      "required_uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle"
+    },
+    {
+      "unit": "FSC_GDIZoneEnforcerSquad",
+      "source_asset": "GDIZoneEnforcerSquad",
+      "faction": "GDI",
+      "queue": "INFANTRY",
+      "command": "Command_FSC_Construct_GDIZoneEnforcerSquad",
+      "commandsets": [
+        "GDIBarracksCommandSet",
+        "GDIBarracksPVEGameModeCommandSet",
+        "GDIDropshipBayCommandSet"
+      ],
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry",
+      "cost": "900",
+      "build_time": "9",
+      "required_uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry"
+    },
+    {
+      "unit": "FSC_GDIZoneLancerSquad",
+      "source_asset": "GDIZoneLancerSquad",
+      "faction": "GDI",
+      "queue": "INFANTRY",
+      "command": "Command_FSC_Construct_GDIZoneLancerSquad",
+      "commandsets": [
+        "GDIBarracksCommandSet",
+        "GDIBarracksPVEGameModeCommandSet",
+        "GDIDropshipBayCommandSet"
+      ],
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry",
+      "cost": "1600",
+      "build_time": "16",
+      "required_uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry"
+    },
+    {
+      "unit": "FSC_NODBasilisk",
+      "source_asset": "NODBasilisk",
+      "faction": "NOD",
+      "queue": "AIRCRAFT",
+      "command": "Command_FSC_Construct_NODBasilisk",
+      "commandsets": [
+        "NODHangarCommandSet"
+      ],
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft",
+      "cost": "3300",
+      "build_time": "33",
+      "required_uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft"
+    },
+    {
+      "unit": "FSC_NODCenturion",
+      "source_asset": "NODCenturion",
+      "faction": "NOD",
+      "queue": "VEHICLE",
+      "command": "Command_FSC_Construct_NODCenturion",
+      "commandsets": [
+        "NODWarmechFacilityCommandSet",
+        "NODWarmechFacilityPVEGameModeCommandSet",
+        "NODDropZoneCommandSet",
+        "NODDropZonePVEGameModeCommandSet"
+      ],
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle",
+      "cost": "2400",
+      "build_time": "24",
+      "required_uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle"
+    },
+    {
+      "unit": "FSC_NODCobra",
+      "source_asset": "NODCobra",
+      "faction": "NOD",
+      "queue": "AIRCRAFT",
+      "command": "Command_FSC_Construct_NODCobra",
+      "commandsets": [
+        "NODHangarCommandSet"
+      ],
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft",
+      "cost": "1600",
+      "build_time": "16",
+      "required_uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft"
+    },
+    {
+      "unit": "FSC_NODEiffel",
+      "source_asset": "NODEiffel",
+      "faction": "NOD",
+      "queue": "VEHICLE",
+      "command": "Command_FSC_Construct_NODEiffel",
+      "commandsets": [
+        "NODWarmechFacilityCommandSet",
+        "NODWarmechFacilityPVEGameModeCommandSet",
+        "NODDropZoneCommandSet",
+        "NODDropZonePVEGameModeCommandSet"
+      ],
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle",
+      "cost": "3000",
+      "build_time": "30",
+      "required_uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle"
+    },
+    {
+      "unit": "FSC_NODFlameColumn",
+      "source_asset": "NODFlameColumn",
+      "faction": "NOD",
+      "queue": "OTHER_STRUCTURE",
+      "command": "Command_FSC_Construct_NODFlameColumn",
+      "commandsets": [
+        "NODConstructionYardCommandSet",
+        "NODConstructionYardPVEGameModeCommandSet",
+        "FSC_Consumed_NODConstructionYardCommandSet",
+        "NODCraneCommandSet",
+        "NODCranePVEGameModeCommandSet"
+      ],
+      "gate": "NODTiberiumLiquidationFacility",
+      "cost": "2500",
+      "build_time": "25",
+      "required_building": "NODTiberiumLiquidationFacility"
+    },
+    {
+      "unit": "FSC_NODFlameTank_EP1",
+      "source_asset": "NODFlameTank_EP1",
+      "faction": "NOD",
+      "queue": "VEHICLE",
+      "command": "Command_FSC_Construct_NODFlameTank_EP1",
+      "commandsets": [
+        "NODWarmechFacilityCommandSet",
+        "NODWarmechFacilityPVEGameModeCommandSet",
+        "NODDropZoneCommandSet",
+        "NODDropZonePVEGameModeCommandSet"
+      ],
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle",
+      "cost": "1600",
+      "build_time": "16",
+      "required_uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle"
+    },
+    {
+      "unit": "FSC_NODHarpy",
+      "source_asset": "NODHarpy",
+      "faction": "NOD",
+      "queue": "AIRCRAFT",
+      "command": "Command_FSC_Construct_NODHarpy",
+      "commandsets": [
+        "NODHangarCommandSet"
+      ],
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft",
+      "cost": "1000",
+      "build_time": "10",
+      "required_uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft"
+    },
+    {
+      "unit": "FSC_NODIgnitor",
+      "source_asset": "NODIgnitor",
+      "faction": "NOD",
+      "queue": "OTHER_STRUCTURE",
+      "command": "Command_FSC_Construct_NODIgnitor",
+      "commandsets": [
+        "NODConstructionYardCommandSet",
+        "NODConstructionYardPVEGameModeCommandSet",
+        "FSC_Consumed_NODConstructionYardCommandSet",
+        "NODCraneCommandSet",
+        "NODCranePVEGameModeCommandSet"
+      ],
+      "gate": "NODTiberiumLiquidationFacility",
+      "cost": "3500",
+      "build_time": "35",
+      "required_building": "NODTiberiumLiquidationFacility"
+    },
+    {
+      "unit": "FSC_NODMontauk",
+      "source_asset": "NODMontauk",
+      "faction": "NOD",
+      "queue": "VEHICLE",
+      "command": "Command_FSC_Construct_NODMontauk",
+      "commandsets": [
+        "NODWarmechFacilityCommandSet",
+        "NODWarmechFacilityPVEGameModeCommandSet",
+        "NODDropZoneCommandSet",
+        "NODDropZonePVEGameModeCommandSet"
+      ],
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle",
+      "cost": "5500",
+      "build_time": "55",
+      "required_uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle"
+    },
+    {
+      "unit": "FSC_NODObeliskOfRevelation",
+      "source_asset": "NODObeliskOfRevelation",
+      "faction": "NOD",
+      "queue": "OTHER_STRUCTURE",
+      "command": "Command_FSC_Construct_NODObeliskOfRevelation",
+      "commandsets": [
+        "NODConstructionYardCommandSet",
+        "NODConstructionYardPVEGameModeCommandSet",
+        "FSC_Consumed_NODConstructionYardCommandSet",
+        "NODCraneCommandSet",
+        "NODCranePVEGameModeCommandSet"
+      ],
+      "gate": "NODTiberiumLiquidationFacility",
+      "cost": "3000",
+      "build_time": "30",
+      "required_building": "NODTiberiumLiquidationFacility"
+    },
+    {
+      "unit": "FSC_NODSalamander",
+      "source_asset": "NODSalamander",
+      "faction": "NOD",
+      "queue": "AIRCRAFT",
+      "command": "Command_FSC_Construct_NODSalamander",
+      "commandsets": [
+        "NODHangarCommandSet"
+      ],
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft",
+      "cost": "3000",
+      "build_time": "30",
+      "required_uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft"
+    },
+    {
+      "unit": "FSC_NODScorpionTank_EP1",
+      "source_asset": "NODScorpionTank_EP1",
+      "faction": "NOD",
+      "queue": "VEHICLE",
+      "command": "Command_FSC_Construct_NODScorpionTank_EP1",
+      "commandsets": [
+        "NODWarmechFacilityCommandSet",
+        "NODWarmechFacilityPVEGameModeCommandSet",
+        "NODDropZoneCommandSet",
+        "NODDropZonePVEGameModeCommandSet"
+      ],
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle",
+      "cost": "1200",
+      "build_time": "12",
+      "required_uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle"
+    },
+    {
+      "unit": "FSC_NODSiren",
+      "source_asset": "NODSiren",
+      "faction": "NOD",
+      "queue": "AIRCRAFT",
+      "command": "Command_FSC_Construct_NODSiren",
+      "commandsets": [
+        "NODHangarCommandSet"
+      ],
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft",
+      "cost": "1800",
+      "build_time": "18",
+      "required_uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft"
+    },
+    {
+      "unit": "FSC_NODStealthTank_EP1",
+      "source_asset": "NODStealthTank_EP1",
+      "faction": "NOD",
+      "queue": "VEHICLE",
+      "command": "Command_FSC_Construct_NODStealthTank_EP1",
+      "commandsets": [
+        "NODWarmechFacilityCommandSet",
+        "NODWarmechFacilityPVEGameModeCommandSet",
+        "NODDropZoneCommandSet",
+        "NODDropZonePVEGameModeCommandSet"
+      ],
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle",
+      "cost": "2000",
+      "build_time": "20",
+      "required_uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle"
+    },
+    {
+      "unit": "FSC_NODTemplarSquad",
+      "source_asset": "NODTemplarSquad",
+      "faction": "NOD",
+      "queue": "INFANTRY",
+      "command": "Command_FSC_Construct_NODTemplarSquad",
+      "commandsets": [
+        "NODHandOfNODCommandSet",
+        "NODHandOfNODPVEGameModeCommandSet",
+        "NODDropshipBayCommandSet"
+      ],
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+      "cost": "900",
+      "build_time": "9",
+      "required_uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry"
+    },
+    {
+      "unit": "FSC_NODTrebuchetBattery",
+      "source_asset": "NODTrebuchetBattery",
+      "faction": "NOD",
+      "queue": "OTHER_STRUCTURE",
+      "command": "Command_FSC_Construct_NODTrebuchetBattery",
+      "commandsets": [
+        "NODConstructionYardCommandSet",
+        "NODConstructionYardPVEGameModeCommandSet",
+        "FSC_Consumed_NODConstructionYardCommandSet",
+        "NODCraneCommandSet",
+        "NODCranePVEGameModeCommandSet"
+      ],
+      "gate": "NODTiberiumLiquidationFacility",
+      "cost": "1500",
+      "build_time": "15",
+      "required_building": "NODTiberiumLiquidationFacility"
+    },
+    {
+      "unit": "FSC_NODViper",
+      "source_asset": "NODViper",
+      "faction": "NOD",
+      "queue": "AIRCRAFT",
+      "command": "Command_FSC_Construct_NODViper",
+      "commandsets": [
+        "NODHangarCommandSet"
+      ],
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft",
+      "cost": "1300",
+      "build_time": "13",
+      "required_uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft"
+    }
+  ],
+  "commandset_additions": {
+    "GDIConstructionYardCommandSet": [
+      "Command_FSC_Construct_GDIArbalest",
+      "Command_FSC_Construct_GDIArbiter",
+      "Command_FSC_Construct_GDIAvalanche"
+    ],
+    "GDIConstructionYardPVEGameModeCommandSet": [
+      "Command_FSC_Construct_GDIArbalest",
+      "Command_FSC_Construct_GDIArbiter",
+      "Command_FSC_Construct_GDIAvalanche"
+    ],
+    "FSC_Consumed_GDIConstructionYardCommandSet": [
+      "Command_FSC_Construct_GDIArbalest",
+      "Command_FSC_Construct_GDIArbiter",
+      "Command_FSC_Construct_GDIAvalanche"
+    ],
+    "GDICraneCommandSet": [
+      "Command_FSC_Construct_GDIArbalest",
+      "Command_FSC_Construct_GDIArbiter",
+      "Command_FSC_Construct_GDIAvalanche",
+      "Command_ConstructGDITerraformingStation"
+    ],
+    "GDICranePVEGameModeCommandSet": [
+      "Command_FSC_Construct_GDIArbalest",
+      "Command_FSC_Construct_GDIArbiter",
+      "Command_FSC_Construct_GDIAvalanche",
+      "Command_ConstructGDITerraformingStation"
+    ],
+    "GDIAirTowerCommandSet": [
+      "Command_FSC_Construct_GDIArcus",
+      "Command_FSC_Construct_GDIHammerhead_EP1",
+      "Command_FSC_Construct_GDIHurricane",
+      "Command_FSC_Construct_GDIOrca_EP1",
+      "Command_FSC_Construct_GDIPaladin"
+    ],
+    "GDIReclamatorHubCommandSet": [
+      "Command_FSC_Construct_GDIBulldog",
+      "Command_FSC_Construct_GDIHunterTank",
+      "Command_FSC_Construct_GDIMammothTank_EP1",
+      "Command_FSC_Construct_GDIMastodon",
+      "Command_FSC_Construct_GDISheppardTank",
+      "Command_FSC_Construct_GDIShockwave",
+      "Command_FSC_Construct_GDIWolf"
+    ],
+    "GDIReclamatorHubPVEGameModeCommandSet": [
+      "Command_FSC_Construct_GDIBulldog",
+      "Command_FSC_Construct_GDIHunterTank",
+      "Command_FSC_Construct_GDIMammothTank_EP1",
+      "Command_FSC_Construct_GDIMastodon",
+      "Command_FSC_Construct_GDISheppardTank",
+      "Command_FSC_Construct_GDIShockwave",
+      "Command_FSC_Construct_GDIWolf"
+    ],
+    "GDIBarracksCommandSet": [
+      "Command_FSC_Construct_GDIZoneEnforcerSquad",
+      "Command_FSC_Construct_GDIZoneLancerSquad"
+    ],
+    "GDIBarracksPVEGameModeCommandSet": [
+      "Command_FSC_Construct_GDIZoneEnforcerSquad",
+      "Command_FSC_Construct_GDIZoneLancerSquad"
+    ],
+    "NODHangarCommandSet": [
+      "Command_FSC_Construct_NODBasilisk",
+      "Command_FSC_Construct_NODCobra",
+      "Command_FSC_Construct_NODHarpy",
+      "Command_FSC_Construct_NODSalamander",
+      "Command_FSC_Construct_NODSiren",
+      "Command_FSC_Construct_NODViper"
+    ],
+    "NODWarmechFacilityCommandSet": [
+      "Command_FSC_Construct_NODCenturion",
+      "Command_FSC_Construct_NODEiffel",
+      "Command_FSC_Construct_NODFlameTank_EP1",
+      "Command_FSC_Construct_NODMontauk",
+      "Command_FSC_Construct_NODScorpionTank_EP1",
+      "Command_FSC_Construct_NODStealthTank_EP1",
+      "Command_FSC_Regular_NODWidow"
+    ],
+    "NODWarmechFacilityPVEGameModeCommandSet": [
+      "Command_FSC_Construct_NODCenturion",
+      "Command_FSC_Construct_NODEiffel",
+      "Command_FSC_Construct_NODFlameTank_EP1",
+      "Command_FSC_Construct_NODMontauk",
+      "Command_FSC_Construct_NODScorpionTank_EP1",
+      "Command_FSC_Construct_NODStealthTank_EP1",
+      "Command_FSC_Regular_NODWidow"
+    ],
+    "NODHandOfNODCommandSet": [
+      "Command_FSC_Construct_NODTemplarSquad",
+      "Command_PurchaseCyberneticAugmentation"
+    ],
+    "NODHandOfNODPVEGameModeCommandSet": [
+      "Command_FSC_Construct_NODTemplarSquad",
+      "Command_PurchaseCyberneticAugmentation"
+    ],
+    "NODConstructionYardCommandSet": [
+      "Command_FSC_Construct_NODFlameColumn",
+      "Command_FSC_Construct_NODIgnitor",
+      "Command_FSC_Construct_NODObeliskOfRevelation",
+      "Command_FSC_Construct_NODTrebuchetBattery"
+    ],
+    "NODConstructionYardPVEGameModeCommandSet": [
+      "Command_FSC_Construct_NODFlameColumn",
+      "Command_FSC_Construct_NODIgnitor",
+      "Command_FSC_Construct_NODObeliskOfRevelation",
+      "Command_FSC_Construct_NODTrebuchetBattery"
+    ],
+    "FSC_Consumed_NODConstructionYardCommandSet": [
+      "Command_FSC_Construct_NODFlameColumn",
+      "Command_FSC_Construct_NODIgnitor",
+      "Command_FSC_Construct_NODObeliskOfRevelation",
+      "Command_FSC_Construct_NODTrebuchetBattery"
+    ],
+    "NODCraneCommandSet": [
+      "Command_FSC_Construct_NODFlameColumn",
+      "Command_FSC_Construct_NODIgnitor",
+      "Command_FSC_Construct_NODObeliskOfRevelation",
+      "Command_FSC_Construct_NODTrebuchetBattery",
+      "Command_NOD_BuildObeliskOfLight"
+    ],
+    "NODCranePVEGameModeCommandSet": [
+      "Command_FSC_Construct_NODFlameColumn",
+      "Command_FSC_Construct_NODIgnitor",
+      "Command_FSC_Construct_NODObeliskOfRevelation",
+      "Command_FSC_Construct_NODTrebuchetBattery",
+      "Command_NOD_BuildObeliskOfLight"
+    ],
+    "GDIWarFactoryCommandSet": [
+      "Command_FSC_Construct_GDIBulldog",
+      "Command_FSC_Construct_GDIHunterTank",
+      "Command_FSC_Construct_GDIMammothTank_EP1",
+      "Command_FSC_Construct_GDIMastodon",
+      "Command_FSC_Construct_GDISheppardTank",
+      "Command_FSC_Construct_GDIShockwave",
+      "Command_FSC_Construct_GDIWolf"
+    ],
+    "GDIWarFactoryPVEGameModeCommandSet": [
+      "Command_FSC_Construct_GDIBulldog",
+      "Command_FSC_Construct_GDIHunterTank",
+      "Command_FSC_Construct_GDIMammothTank_EP1",
+      "Command_FSC_Construct_GDIMastodon",
+      "Command_FSC_Construct_GDISheppardTank",
+      "Command_FSC_Construct_GDIShockwave",
+      "Command_FSC_Construct_GDIWolf"
+    ],
+    "NODDropZoneCommandSet": [
+      "Command_FSC_Construct_NODCenturion",
+      "Command_FSC_Construct_NODEiffel",
+      "Command_FSC_Construct_NODFlameTank_EP1",
+      "Command_FSC_Construct_NODMontauk",
+      "Command_FSC_Construct_NODScorpionTank_EP1",
+      "Command_FSC_Construct_NODStealthTank_EP1",
+      "Command_FSC_Regular_NODWidow"
+    ],
+    "NODDropZonePVEGameModeCommandSet": [
+      "Command_FSC_Construct_NODCenturion",
+      "Command_FSC_Construct_NODEiffel",
+      "Command_FSC_Construct_NODFlameTank_EP1",
+      "Command_FSC_Construct_NODMontauk",
+      "Command_FSC_Construct_NODScorpionTank_EP1",
+      "Command_FSC_Construct_NODStealthTank_EP1",
+      "Command_FSC_Regular_NODWidow"
+    ],
+    "AlienGatewayCommandSet": [
+      "Command_FSC_Regular_AlienPhantasm",
+      "Command_FSC_Regular_AlienShardWalker"
+    ],
+    "AlienGatewayPVEGameModeCommandSet": [
+      "Command_FSC_Regular_AlienPhantasm",
+      "Command_FSC_Regular_AlienShardWalker"
+    ],
+    "AlienWarpChasmCommandSet": [
+      "Command_FSC_Regular_AlienPhantasm",
+      "Command_FSC_Regular_AlienShardWalker"
+    ],
+    "AlienWarpChasmPVEGameModeCommandSet": [
+      "Command_FSC_Regular_AlienPhantasm",
+      "Command_FSC_Regular_AlienShardWalker"
+    ],
+    "AlienFoundryCommandSet": [
+      "Command_ConstructAlienStormColumn"
+    ],
+    "AlienFoundryPVEGameModeCommandSet": [
+      "Command_ConstructAlienStormColumn"
+    ],
+    "NODTempleCommandSet": [
+      "Command_PurchasePurifyingLaser"
+    ],
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet": [
+      "Command_FSC_Regular_GDIRhino",
+      "Command_FSC_Regular_GDIThunderhead"
+    ],
+    "GDIDropshipBayCommandSet": [
+      "Command_FSC_Regular_GDIRhino",
+      "Command_FSC_Regular_GDIThunderhead",
+      "Command_FSC_Construct_GDIZoneEnforcerSquad",
+      "Command_FSC_Construct_GDIZoneLancerSquad"
+    ],
+    "FSC_NODDefensiveCrawler_DeployedCommandSet": [
+      "Command_FSC_Regular_NODIndra",
+      "Command_FSC_Regular_NODUnderminer"
+    ],
+    "NODDropshipBayCommandSet": [
+      "Command_FSC_Regular_NODIndra",
+      "Command_FSC_Regular_NODUnderminer",
+      "Command_FSC_Construct_NODTemplarSquad"
+    ]
+  },
+  "changed_assets": [
+    "GameObject:FSC_CampaignRosterUnlock",
+    "GameObject:FSC_GDIArbalest",
+    "GameObject:FSC_GDIArbiter",
+    "GameObject:FSC_GDIArcus",
+    "GameObject:FSC_GDIAvalanche",
+    "GameObject:FSC_GDIBulldog",
+    "GameObject:FSC_GDIHammerhead_EP1",
+    "GameObject:FSC_GDIHunterTank",
+    "GameObject:FSC_GDIHurricane",
+    "GameObject:FSC_GDIMammothTank_EP1",
+    "GameObject:FSC_GDIMastodon",
+    "GameObject:FSC_GDIOrca_EP1",
+    "GameObject:FSC_GDIPaladin",
+    "GameObject:FSC_GDISheppardTank",
+    "GameObject:FSC_GDIShockwave",
+    "GameObject:FSC_GDITitan_EP1",
+    "GameObject:FSC_GDIWolf",
+    "GameObject:FSC_GDIZoneEnforcerSquad",
+    "GameObject:FSC_GDIZoneLancerSquad",
+    "GameObject:FSC_NODBasilisk",
+    "GameObject:FSC_NODCenturion",
+    "GameObject:FSC_NODCobra",
+    "GameObject:FSC_NODCyborgCommando_EP1",
+    "GameObject:FSC_NODEiffel",
+    "GameObject:FSC_NODEnlightenedSquad",
+    "GameObject:FSC_NODFlameColumn",
+    "GameObject:FSC_NODFlameTank_EP1",
+    "GameObject:FSC_NODHarpy",
+    "GameObject:FSC_NODHighConfessor",
+    "GameObject:FSC_NODIgnitor",
+    "GameObject:FSC_NODMontauk",
+    "GameObject:FSC_NODObeliskOfRevelation",
+    "GameObject:FSC_NODReaperSquad",
+    "GameObject:FSC_NODSalamander",
+    "GameObject:FSC_NODScorpionTank_EP1",
+    "GameObject:FSC_NODSiren",
+    "GameObject:FSC_NODStealthTank_EP1",
+    "GameObject:FSC_NODTemplarSquad",
+    "GameObject:FSC_NODTrebuchetBattery",
+    "GameObject:FSC_NODViper",
+    "GameObject:GDISpaceCommandUplink",
+    "GameObject:NODTiberiumLiquidationFacility",
+    "LogicCommandSet:AlienDropshipBayCommandSet",
+    "LogicCommandSet:AlienFoundryCommandSet",
+    "LogicCommandSet:AlienFoundryPVEGameModeCommandSet",
+    "LogicCommandSet:AlienGatewayCommandSet",
+    "LogicCommandSet:AlienGatewayPVEGameModeCommandSet",
+    "LogicCommandSet:AlienWarpChasmCommandSet",
+    "LogicCommandSet:AlienWarpChasmPVEGameModeCommandSet",
+    "LogicCommandSet:FSC_Consumed_GDIConstructionYardCommandSet",
+    "LogicCommandSet:FSC_Consumed_NODConstructionYardCommandSet",
+    "LogicCommandSet:GDIAirTowerCommandSet",
+    "LogicCommandSet:GDIBarracksCommandSet",
+    "LogicCommandSet:GDIBarracksPVEGameModeCommandSet",
+    "LogicCommandSet:GDIConstructionYardCommandSet",
+    "LogicCommandSet:GDIConstructionYardPVEGameModeCommandSet",
+    "LogicCommandSet:GDICraneCommandSet",
+    "LogicCommandSet:GDICranePVEGameModeCommandSet",
+    "LogicCommandSet:GDIDropshipBayCommandSet",
+    "LogicCommandSet:GDIReclamatorHubCommandSet",
+    "LogicCommandSet:GDIReclamatorHubPVEGameModeCommandSet",
+    "LogicCommandSet:GDIWarFactoryCommandSet",
+    "LogicCommandSet:GDIWarFactoryPVEGameModeCommandSet",
+    "LogicCommandSet:NODConstructionYardCommandSet",
+    "LogicCommandSet:NODConstructionYardPVEGameModeCommandSet",
+    "LogicCommandSet:NODCraneCommandSet",
+    "LogicCommandSet:NODCranePVEGameModeCommandSet",
+    "LogicCommandSet:NODDropZoneCommandSet",
+    "LogicCommandSet:NODDropZonePVEGameModeCommandSet",
+    "LogicCommandSet:NODDropshipBayCommandSet",
+    "LogicCommandSet:NODHandOfNODCommandSet",
+    "LogicCommandSet:NODHandOfNODPVEGameModeCommandSet",
+    "LogicCommandSet:NODHangarCommandSet",
+    "LogicCommandSet:NODTechAssemblyPlantCommandSet",
+    "LogicCommandSet:NODTempleCommandSet",
+    "LogicCommandSet:NODWarmechFacilityCommandSet",
+    "LogicCommandSet:NODWarmechFacilityPVEGameModeCommandSet",
+    "LogicCommandSet:PlayerSpellBookCommandSet",
+    "SpecialPowerTemplate:SpecialPower_FSC_SpawnNODDefensiveCrawler",
+    "SpecialPowerTemplate:SpecialPower_FSC_SpawnNODOffensiveCrawler",
+    "SpecialPowerTemplate:SpecialPower_FSC_SpawnNODSupportCrawler",
+    "UpgradeTemplate:Upgrade_FSC_GDIImportedUnlocked",
+    "UpgradeTemplate:Upgrade_FSC_NODImportedUnlocked"
+  ],
+  "ordinary_host_requirements_unchanged": true,
+  "skirmish_gate": "Category uplink for imported units ($2000/5s); actual faction top building for imported defenses.",
+  "campaign_gate": "Same requirements; category uplinks cost 0 and take 5 seconds.",
+  "summoned_only_units_excluded": [
+    "NODRaiderTank_EP1",
+    "NODDevilsTongue"
+  ],
+  "runtime_tested": false,
+  "latest_build": "compile-112-004",
+  "unlock_policy": "Only imported infantry, vehicles and aircraft require category uplinks. Imported defenses require the actual faction top building. Native Firestorm prerequisites are original.",
+  "historical_initial_build": "compile-034",
+  "build": "compile-047",
+  "regular_port_additions": {
+    "NODDropZoneCommandSet": [
+      "Command_FSC_Regular_NODWidow"
+    ],
+    "NODDropZonePVEGameModeCommandSet": [
+      "Command_FSC_Regular_NODWidow"
+    ],
+    "NODWarmechFacilityCommandSet": [
+      "Command_FSC_Regular_NODWidow"
+    ],
+    "NODWarmechFacilityPVEGameModeCommandSet": [
+      "Command_FSC_Regular_NODWidow"
+    ],
+    "FSC_NODOffensiveCrawler_DeployedCommandSet": [
+      "Command_FSC_Regular_NODWidow"
+    ],
+    "FSC_NODSupportCrawler_StructureVehicleCommandSet": [
+      "Command_FSC_Regular_NODWidow"
+    ],
+    "AlienGatewayCommandSet": [
+      "Command_FSC_Regular_AlienPhantasm",
+      "Command_FSC_Regular_AlienShardWalker"
+    ],
+    "AlienGatewayPVEGameModeCommandSet": [
+      "Command_FSC_Regular_AlienPhantasm",
+      "Command_FSC_Regular_AlienShardWalker"
+    ],
+    "AlienWarpChasmCommandSet": [
+      "Command_FSC_Regular_AlienPhantasm",
+      "Command_FSC_Regular_AlienShardWalker"
+    ],
+    "AlienWarpChasmPVEGameModeCommandSet": [
+      "Command_FSC_Regular_AlienPhantasm",
+      "Command_FSC_Regular_AlienShardWalker"
+    ],
+    "GDICraneCommandSet": [
+      "Command_ConstructGDITerraformingStation"
+    ],
+    "GDICranePVEGameModeCommandSet": [
+      "Command_ConstructGDITerraformingStation"
+    ],
+    "NODCraneCommandSet": [
+      "Command_NOD_BuildObeliskOfLight"
+    ],
+    "NODCranePVEGameModeCommandSet": [
+      "Command_NOD_BuildObeliskOfLight"
+    ],
+    "AlienFoundryCommandSet": [
+      "Command_ConstructAlienStormColumn"
+    ],
+    "AlienFoundryPVEGameModeCommandSet": [
+      "Command_ConstructAlienStormColumn"
+    ],
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet": [
+      "Command_FSC_Regular_GDIRhino",
+      "Command_FSC_Regular_GDIThunderhead"
+    ],
+    "GDIDropshipBayCommandSet": [
+      "Command_FSC_Regular_GDIRhino",
+      "Command_FSC_Regular_GDIThunderhead"
+    ],
+    "FSC_NODDefensiveCrawler_DeployedCommandSet": [
+      "Command_FSC_Regular_NODIndra",
+      "Command_FSC_Regular_NODUnderminer"
+    ],
+    "NODDropshipBayCommandSet": [
+      "Command_FSC_Regular_NODIndra",
+      "Command_FSC_Regular_NODUnderminer"
+    ]
+  },
+  "commandset_removals": {
+    "NODTechAssemblyPlantCommandSet": [
+      "Command_PurchasePurifyingLaser"
+    ],
+    "NODTempleCommandSet": [
+      "Command_PurchaseCyberneticAugmentation"
+    ],
+    "NODDropZoneCommandSet": [
+      "Command_PurchaseCyberneticAugmentation",
+      "Command_FSC_Regular_NODIndra",
+      "Command_FSC_Regular_NODUnderminer"
+    ],
+    "NODDropZonePVEGameModeCommandSet": [
+      "Command_PurchaseCyberneticAugmentation",
+      "Command_FSC_Regular_NODIndra",
+      "Command_FSC_Regular_NODUnderminer"
+    ],
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet": [
+      "Command_FSC_Regular_GDIRhino",
+      "Command_FSC_Regular_GDIThunderhead",
+      "Command_FSC_Construct_GDITitan_EP1"
+    ],
+    "FSC_GDISupportCrawler_StructureVehicleCommandSet": [
+      "Command_FSC_Regular_GDIRhino",
+      "Command_FSC_Regular_GDIThunderhead",
+      "Command_FSC_Construct_GDITitan_EP1"
+    ],
+    "GDIWarFactoryCommandSet": [
+      "Command_FSC_Regular_GDIRhino",
+      "Command_FSC_Regular_GDIThunderhead",
+      "Command_FSC_Construct_GDITitan_EP1"
+    ],
+    "GDIWarFactoryPVEGameModeCommandSet": [
+      "Command_FSC_Regular_GDIRhino",
+      "Command_FSC_Regular_GDIThunderhead",
+      "Command_FSC_Construct_GDITitan_EP1"
+    ],
+    "GDIReclamatorHubCommandSet": [
+      "Command_FSC_Regular_GDIRhino",
+      "Command_FSC_Regular_GDIThunderhead",
+      "Command_FSC_Construct_GDITitan_EP1"
+    ],
+    "GDIReclamatorHubPVEGameModeCommandSet": [
+      "Command_FSC_Regular_GDIRhino",
+      "Command_FSC_Regular_GDIThunderhead",
+      "Command_FSC_Construct_GDITitan_EP1"
+    ],
+    "FSC_NODOffensiveCrawler_DeployedCommandSet": [
+      "Command_FSC_Regular_NODIndra",
+      "Command_FSC_Regular_NODUnderminer"
+    ],
+    "FSC_NODSupportCrawler_StructureVehicleCommandSet": [
+      "Command_FSC_Regular_NODIndra",
+      "Command_FSC_Regular_NODUnderminer"
+    ],
+    "NODWarmechFacilityCommandSet": [
+      "Command_FSC_Regular_NODIndra",
+      "Command_FSC_Regular_NODUnderminer"
+    ],
+    "NODWarmechFacilityPVEGameModeCommandSet": [
+      "Command_FSC_Regular_NODIndra",
+      "Command_FSC_Regular_NODUnderminer"
+    ]
+  },
+  "regular_port_requirements": {
+    "FSC_GDIRhino": {
+      "kind": "NeededUpgrade",
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry"
+    },
+    "FSC_GDIThunderhead": {
+      "kind": "NeededUpgrade",
+      "gate": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry"
+    },
+    "FSC_NODIndra": {
+      "kind": "NeededUpgrade",
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry"
+    },
+    "FSC_NODUnderminer": {
+      "kind": "NeededUpgrade",
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry"
+    },
+    "FSC_NODWidow": {
+      "kind": "NeededUpgrade",
+      "gate": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle"
+    },
+    "FSC_AlienPhantasm": {
+      "kind": "RequiredObject",
+      "gate": "AlienSignalTransmitter"
+    },
+    "FSC_AlienShardWalker": {
+      "kind": "RequiredObject",
+      "gate": "AlienSignalTransmitter"
+    }
+  },
+  "retired_production_units": [
+    "FSC_GDITitan_EP1"
+  ]
+}

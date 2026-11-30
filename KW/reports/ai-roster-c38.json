@@ -1,0 +1,1938 @@
+{
+ "purpose": "C-38 (A): uplink roster reachable by the KW skirmish AI, from the compiled candidate (docs/AI_ROSTER.md)",
+ "build": "C:\\Users\\Vinicius Facure\\Desktop\\Projects\\Tiberium_Noon\\KW\\_Build\\candidate\\data\\static_mod.manifest",
+ "units": [
+  {
+   "unit": "FSC_GDIArcus",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft",
+   "queue_type": "AIRCRAFT",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_GDIArcus"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "GDIAirTowerCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "GDIAirTowerCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraft"
+   ]
+  },
+  {
+   "unit": "FSC_GDIBulldog",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_GDIBulldog"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "GDIReclamatorHubCommandSet",
+    "GDIReclamatorHubPVEGameModeCommandSet",
+    "GDIWarFactoryCommandSet",
+    "GDIWarFactoryPVEGameModeCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "GDIReclamatorHubCommandSet",
+    "GDIReclamatorHubPVEGameModeCommandSet",
+    "GDIWarFactoryCommandSet",
+    "GDIWarFactoryPVEGameModeCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_GDIHammerhead_EP1",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft",
+   "queue_type": "AIRCRAFT",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_GDIHammerhead_EP1"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "GDIAirTowerCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "GDIAirTowerCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraft"
+   ]
+  },
+  {
+   "unit": "FSC_GDIHunterTank",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_GDIHunterTank"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "GDIReclamatorHubCommandSet",
+    "GDIReclamatorHubPVEGameModeCommandSet",
+    "GDIWarFactoryCommandSet",
+    "GDIWarFactoryPVEGameModeCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "GDIReclamatorHubCommandSet",
+    "GDIReclamatorHubPVEGameModeCommandSet",
+    "GDIWarFactoryCommandSet",
+    "GDIWarFactoryPVEGameModeCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_GDIHurricane",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft",
+   "queue_type": "AIRCRAFT",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_GDIHurricane"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "GDIAirTowerCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "GDIAirTowerCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraft"
+   ]
+  },
+  {
+   "unit": "FSC_GDIMammothTank_EP1",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_GDIMammothTank_EP1"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "GDIReclamatorHubCommandSet",
+    "GDIReclamatorHubPVEGameModeCommandSet",
+    "GDIWarFactoryCommandSet",
+    "GDIWarFactoryPVEGameModeCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "GDIReclamatorHubCommandSet",
+    "GDIReclamatorHubPVEGameModeCommandSet",
+    "GDIWarFactoryCommandSet",
+    "GDIWarFactoryPVEGameModeCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_GDIMastodon",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_GDIMastodon"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "GDIReclamatorHubCommandSet",
+    "GDIReclamatorHubPVEGameModeCommandSet",
+    "GDIWarFactoryCommandSet",
+    "GDIWarFactoryPVEGameModeCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "GDIReclamatorHubCommandSet",
+    "GDIReclamatorHubPVEGameModeCommandSet",
+    "GDIWarFactoryCommandSet",
+    "GDIWarFactoryPVEGameModeCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_GDIOrca_EP1",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft",
+   "queue_type": "AIRCRAFT",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_GDIOrca_EP1"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "GDIAirTowerCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "GDIAirTowerCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraft"
+   ]
+  },
+  {
+   "unit": "FSC_GDIPaladin",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft",
+   "queue_type": "AIRCRAFT",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_GDIPaladin"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "GDIAirTowerCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDISupportCrawler_StructureAircraftCommandSet",
+    "GDIAirTowerCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDISupportCrawler_StructureAircraft"
+   ]
+  },
+  {
+   "unit": "FSC_GDIRhino",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Regular_GDIRhino"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_GDISheppardTank",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_GDISheppardTank"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "GDIReclamatorHubCommandSet",
+    "GDIReclamatorHubPVEGameModeCommandSet",
+    "GDIWarFactoryCommandSet",
+    "GDIWarFactoryPVEGameModeCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "GDIReclamatorHubCommandSet",
+    "GDIReclamatorHubPVEGameModeCommandSet",
+    "GDIWarFactoryCommandSet",
+    "GDIWarFactoryPVEGameModeCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_GDIShockwave",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_GDIShockwave"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "GDIReclamatorHubCommandSet",
+    "GDIReclamatorHubPVEGameModeCommandSet",
+    "GDIWarFactoryCommandSet",
+    "GDIWarFactoryPVEGameModeCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "GDIReclamatorHubCommandSet",
+    "GDIReclamatorHubPVEGameModeCommandSet",
+    "GDIWarFactoryCommandSet",
+    "GDIWarFactoryPVEGameModeCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_GDIThunderhead",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Regular_GDIThunderhead"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_GDITitan_EP1",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_GDITitan_EP1"
+   ],
+   "kw_command_sets": [],
+   "tw_command_sets_frozen": [],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_GDIWolf",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_GDIWolf"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "GDIReclamatorHubCommandSet",
+    "GDIReclamatorHubPVEGameModeCommandSet",
+    "GDIWarFactoryCommandSet",
+    "GDIWarFactoryPVEGameModeCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDIOffensiveCrawler_DeployedCommandSet",
+    "GDIReclamatorHubCommandSet",
+    "GDIReclamatorHubPVEGameModeCommandSet",
+    "GDIWarFactoryCommandSet",
+    "GDIWarFactoryPVEGameModeCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIOffensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_GDIZoneEnforcerSquad",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry",
+   "queue_type": "INFANTRY",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_GDIZoneEnforcerSquad"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIBarracksCommandSet",
+    "GDIBarracksPVEGameModeCommandSet",
+    "GDIDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIBarracksCommandSet",
+    "GDIBarracksPVEGameModeCommandSet",
+    "GDIDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_GDIZoneLancerSquad",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry",
+   "queue_type": "INFANTRY",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_GDIZoneLancerSquad"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIBarracksCommandSet",
+    "GDIBarracksPVEGameModeCommandSet",
+    "GDIDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIBarracksCommandSet",
+    "GDIBarracksPVEGameModeCommandSet",
+    "GDIDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_NODBasilisk",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft",
+   "queue_type": "AIRCRAFT",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODBasilisk"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "NODHangarCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "NODHangarCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ]
+  },
+  {
+   "unit": "FSC_NODCenturion",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODCenturion"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "NODDropZoneCommandSet",
+    "NODDropZonePVEGameModeCommandSet",
+    "NODWarmechFacilityCommandSet",
+    "NODWarmechFacilityPVEGameModeCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "NODDropZoneCommandSet",
+    "NODDropZonePVEGameModeCommandSet",
+    "NODWarmechFacilityCommandSet",
+    "NODWarmechFacilityPVEGameModeCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_NODCobra",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft",
+   "queue_type": "AIRCRAFT",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODCobra"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "NODHangarCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "NODHangarCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ]
+  },
+  {
+   "unit": "FSC_NODCyborgCommando_EP1",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+   "queue_type": "INFANTRY",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODCyborgCommando_EP1"
+   ],
+   "kw_command_sets": [],
+   "tw_command_sets_frozen": [],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_NODEiffel",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODEiffel"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "NODDropZoneCommandSet",
+    "NODDropZonePVEGameModeCommandSet",
+    "NODWarmechFacilityCommandSet",
+    "NODWarmechFacilityPVEGameModeCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "NODDropZoneCommandSet",
+    "NODDropZonePVEGameModeCommandSet",
+    "NODWarmechFacilityCommandSet",
+    "NODWarmechFacilityPVEGameModeCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_NODEnlightenedSquad",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+   "queue_type": "INFANTRY",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODEnlightenedSquad"
+   ],
+   "kw_command_sets": [],
+   "tw_command_sets_frozen": [],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_NODFlameTank_EP1",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODFlameTank_EP1"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "NODDropZoneCommandSet",
+    "NODDropZonePVEGameModeCommandSet",
+    "NODWarmechFacilityCommandSet",
+    "NODWarmechFacilityPVEGameModeCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "NODDropZoneCommandSet",
+    "NODDropZonePVEGameModeCommandSet",
+    "NODWarmechFacilityCommandSet",
+    "NODWarmechFacilityPVEGameModeCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_NODHarpy",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft",
+   "queue_type": "AIRCRAFT",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODHarpy"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "NODHangarCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "NODHangarCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ]
+  },
+  {
+   "unit": "FSC_NODHighConfessor",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+   "queue_type": "INFANTRY",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODHighConfessor"
+   ],
+   "kw_command_sets": [],
+   "tw_command_sets_frozen": [],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_NODIndra",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Regular_NODIndra"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_NODMontauk",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODMontauk"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "NODDropZoneCommandSet",
+    "NODDropZonePVEGameModeCommandSet",
+    "NODWarmechFacilityCommandSet",
+    "NODWarmechFacilityPVEGameModeCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "NODDropZoneCommandSet",
+    "NODDropZonePVEGameModeCommandSet",
+    "NODWarmechFacilityCommandSet",
+    "NODWarmechFacilityPVEGameModeCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_NODReaperSquad",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+   "queue_type": "INFANTRY",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODReaperSquad"
+   ],
+   "kw_command_sets": [],
+   "tw_command_sets_frozen": [],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_NODSalamander",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft",
+   "queue_type": "AIRCRAFT",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODSalamander"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "NODHangarCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "NODHangarCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ]
+  },
+  {
+   "unit": "FSC_NODScorpionTank_EP1",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODScorpionTank_EP1"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "NODDropZoneCommandSet",
+    "NODDropZonePVEGameModeCommandSet",
+    "NODWarmechFacilityCommandSet",
+    "NODWarmechFacilityPVEGameModeCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "NODDropZoneCommandSet",
+    "NODDropZonePVEGameModeCommandSet",
+    "NODWarmechFacilityCommandSet",
+    "NODWarmechFacilityPVEGameModeCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_NODSiren",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft",
+   "queue_type": "AIRCRAFT",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODSiren"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "NODHangarCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "NODHangarCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ]
+  },
+  {
+   "unit": "FSC_NODStealthTank_EP1",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODStealthTank_EP1"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "NODDropZoneCommandSet",
+    "NODDropZonePVEGameModeCommandSet",
+    "NODWarmechFacilityCommandSet",
+    "NODWarmechFacilityPVEGameModeCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "NODDropZoneCommandSet",
+    "NODDropZonePVEGameModeCommandSet",
+    "NODWarmechFacilityCommandSet",
+    "NODWarmechFacilityPVEGameModeCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_NODTemplarSquad",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+   "queue_type": "INFANTRY",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODTemplarSquad"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet",
+    "NODHandOfNODCommandSet",
+    "NODHandOfNODPVEGameModeCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet",
+    "NODHandOfNODCommandSet",
+    "NODHandOfNODPVEGameModeCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_NODUnderminer",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Regular_NODUnderminer"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "FSC_NODViper",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft",
+   "queue_type": "AIRCRAFT",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Construct_NODViper"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "NODHangarCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODSupportCrawler_StructureAircraftCommandSet",
+    "NODHangarCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODSupportCrawler_StructureAircraft"
+   ]
+  },
+  {
+   "unit": "FSC_NODWidow",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_FSC_Regular_NODWidow"
+   ],
+   "kw_command_sets": [
+    "FR_AI_FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "NODDropZoneCommandSet",
+    "NODDropZonePVEGameModeCommandSet",
+    "NODWarmechFacilityCommandSet",
+    "NODWarmechFacilityPVEGameModeCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "FSC_NODOffensiveCrawler_DeployedCommandSet",
+    "NODDropZoneCommandSet",
+    "NODDropZonePVEGameModeCommandSet",
+    "NODWarmechFacilityCommandSet",
+    "NODWarmechFacilityPVEGameModeCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODOffensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "GDIArmadillo",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_ConstructGDIArmadillo"
+   ],
+   "kw_command_sets": [
+    "AllUnitsConstruct_CommandSet",
+    "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "AllUnitsConstruct_CommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "GDICommando_EA",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry",
+   "queue_type": "INFANTRY",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_ConstructGDICommando_EA",
+    "Command_FSC_Construct_GDICommando_EA"
+   ],
+   "kw_command_sets": [
+    "AllUnitsConstruct_CommandSet",
+    "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIBarracksCommandSet",
+    "GDIBarracksPVEGameModeCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "AllUnitsConstruct_CommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "GDIDisruptor",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_ConstructGDIDisruptor"
+   ],
+   "kw_command_sets": [
+    "AllUnitsConstruct_CommandSet",
+    "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "AllUnitsConstruct_CommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "GDIJetpackTrooper",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_ConstructGDIJetpackTrooper"
+   ],
+   "kw_command_sets": [
+    "AllUnitsConstruct_CommandSet",
+    "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "AllUnitsConstruct_CommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "GDIOrcaBattleFortress",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_ConstructGDIOrcaBattleFortress"
+   ],
+   "kw_command_sets": [
+    "AllUnitsConstruct_CommandSet",
+    "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "AllUnitsConstruct_CommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "GDITitan",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_ConstructGDITitan"
+   ],
+   "kw_command_sets": [
+    "AllUnitsConstruct_CommandSet",
+    "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "AllUnitsConstruct_CommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "GDIZoneDefenderSquad",
+   "uplink": "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry",
+   "queue_type": "INFANTRY",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_ConstructGDIZoneDefenderSquad",
+    "Command_FSC_Construct_GDIZoneDefenderSquad"
+   ],
+   "kw_command_sets": [
+    "AllUnitsConstruct_CommandSet",
+    "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIBarracksCommandSet",
+    "GDIBarracksPVEGameModeCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "AllUnitsConstruct_CommandSet",
+    "FSC_GDIDefensiveCrawler_DeployedCommandSet",
+    "GDIDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_GDIDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "NODAvengerTank",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_ConstructNODAvengerTank"
+   ],
+   "kw_command_sets": [
+    "AllUnitsConstruct_CommandSet",
+    "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "AllUnitsConstruct_CommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "NODDecimatorSquad",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+   "queue_type": "INFANTRY",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_ConstructNODDecimatorSquad",
+    "Command_FSC_Construct_NODDecimatorSquad"
+   ],
+   "kw_command_sets": [
+    "AllUnitsConstruct_CommandSet",
+    "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODHandOfNODCommandSet",
+    "NODHandOfNODPVEGameModeCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "AllUnitsConstruct_CommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "NODMantis",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_ConstructNODMantis"
+   ],
+   "kw_command_sets": [
+    "AllUnitsConstruct_CommandSet",
+    "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "AllUnitsConstruct_CommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "NODObliterator",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+   "queue_type": "INFANTRY",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_ConstructNODObliterator",
+    "Command_FSC_Construct_NODObliterator"
+   ],
+   "kw_command_sets": [
+    "AllUnitsConstruct_CommandSet",
+    "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODHandOfNODCommandSet",
+    "NODHandOfNODPVEGameModeCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "AllUnitsConstruct_CommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "NODSpiderDrone",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_ConstructNODSpiderDrone"
+   ],
+   "kw_command_sets": [
+    "AllUnitsConstruct_CommandSet",
+    "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "AllUnitsConstruct_CommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "NODTerrorDrone",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_ConstructNODTerrorDrone"
+   ],
+   "kw_command_sets": [
+    "AllUnitsConstruct_CommandSet",
+    "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "AllUnitsConstruct_CommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ]
+  },
+  {
+   "unit": "NODToxinTank",
+   "uplink": "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+   "queue_type": "VEHICLE",
+   "ai_unit_builder_flag_compiled": true,
+   "build_commands": [
+    "Command_ConstructNODToxinTank"
+   ],
+   "kw_command_sets": [
+    "AllUnitsConstruct_CommandSet",
+    "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "tw_command_sets_frozen": [
+    "AllUnitsConstruct_CommandSet",
+    "FSC_NODDefensiveCrawler_DeployedCommandSet",
+    "NODDropshipBayCommandSet",
+    "NeutralDropshipBayCommandSet"
+   ],
+   "ai_crawler_granting_uplink": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_offers_it": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ],
+   "ai_crawler_has_queue": [
+    "FR_AI_FSC_NODDefensiveCrawler_Deployed"
+   ]
+  }
+ ],
+ "ai_crawlers": {
+  "FR_AI_FSC_GDIOffensiveCrawler_Deployed": {
+   "command_set": "FR_AI_FSC_GDIOffensiveCrawler_DeployedCommandSet",
+   "grants": [
+    "Upgrade_FSC_GDIOrbitalCommandUplink_Vehicle",
+    "Upgrade_FSC_GDIWeaponizedOffensiveCrawlers"
+   ],
+   "queues": [
+    "VEHICLE",
+    "UPGRADE",
+    "OTHER_STRUCTURE"
+   ]
+  },
+  "FR_AI_FSC_GDIDefensiveCrawler_Deployed": {
+   "command_set": "FR_AI_FSC_GDIDefensiveCrawler_DeployedCommandSet",
+   "grants": [
+    "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry",
+    "Upgrade_FSC_GDIWeaponizedDefensiveCrawlers"
+   ],
+   "queues": [
+    "OTHER_STRUCTURE",
+    "INFANTRY",
+    "UPGRADE",
+    "VEHICLE"
+   ]
+  },
+  "FR_AI_FSC_GDISupportCrawler_StructureAircraft": {
+   "command_set": "FR_AI_FSC_GDISupportCrawler_StructureAircraftCommandSet",
+   "grants": [
+    "Upgrade_FSC_GDIOrbitalCommandUplink_Aircraft",
+    "Upgrade_FSC_GDIWeaponizedSupportCrawlers"
+   ],
+   "queues": [
+    "AIRCRAFT",
+    "VEHICLE",
+    "UPGRADE",
+    "OTHER_STRUCTURE"
+   ]
+  },
+  "FR_AI_FSC_NODOffensiveCrawler_Deployed": {
+   "command_set": "FR_AI_FSC_NODOffensiveCrawler_DeployedCommandSet",
+   "grants": [
+    "Upgrade_FSC_NODSubterraneanOperationsUplink_Vehicle",
+    "Upgrade_FSC_NODWeaponizedOffensiveCrawlers"
+   ],
+   "queues": [
+    "VEHICLE",
+    "UPGRADE",
+    "OTHER_STRUCTURE"
+   ]
+  },
+  "FR_AI_FSC_NODDefensiveCrawler_Deployed": {
+   "command_set": "FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet",
+   "grants": [
+    "Upgrade_FSC_NODSubterraneanOperationsUplink_Infantry",
+    "Upgrade_FSC_NODWeaponizedDefensiveCrawlers"
+   ],
+   "queues": [
+    "OTHER_STRUCTURE",
+    "INFANTRY",
+    "UPGRADE",
+    "VEHICLE"
+   ]
+  },
+  "FR_AI_FSC_NODSupportCrawler_StructureAircraft": {
+   "command_set": "FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet",
+   "grants": [
+    "Upgrade_FSC_NODSubterraneanOperationsUplink_Aircraft",
+    "Upgrade_FSC_NODWeaponizedSupportCrawlers"
+   ],
+   "queues": [
+    "AIRCRAFT",
+    "VEHICLE",
+    "UPGRADE",
+    "OTHER_STRUCTURE"
+   ]
+  }
+ },
+ "personalities_by_side": {
+  "Alien": {
+   "family": "Alien",
+   "personalities": [
+    "10AlienOptimal_FS",
+    "11AlienOffensive_FS",
+    "12AlienDefensive_FS",
+    "13AlienGuerilla_FS",
+    "14AlienOverlord_FS",
+    "15AlienNightmare_FS",
+    "16AlienOptimalPVEGameMode_FS",
+    "17AlienOffensivePVEGameMode_FS",
+    "18AlienDefensivePVEGameMode_FS",
+    "19AlienGuerillaPVEGameMode_FS",
+    "20AlienOverlordPVEGameMode_FS",
+    "21AlienNightmarePVEGameMode_FS"
+   ],
+   "uplink_roster": []
+  },
+  "BlackHand": {
+   "family": "NOD",
+   "personalities": [
+    "10NODOptimal_FS_BlackHand",
+    "11NODOffensive_FS_BlackHand",
+    "12NODDefensive_FS_BlackHand",
+    "13NODGuerilla_FS_BlackHand",
+    "14NODOverlord_FS_BlackHand",
+    "15NODNightmare_FS_BlackHand",
+    "16NODOptimalPVEGameMode_FS_BlackHand",
+    "17NODOffensivePVEGameMode_FS_BlackHand",
+    "18NODDefensivePVEGameMode_FS_BlackHand",
+    "19NODGuerillaPVEGameMode_FS_BlackHand",
+    "20NODOverlordPVEGameMode_FS_BlackHand",
+    "21NODNightmarePVEGameMode_FS_BlackHand"
+   ],
+   "uplink_roster": [
+    "FSC_NODBasilisk",
+    "FSC_NODCenturion",
+    "FSC_NODCobra",
+    "FSC_NODCyborgCommando_EP1",
+    "FSC_NODEiffel",
+    "FSC_NODEnlightenedSquad",
+    "FSC_NODFlameTank_EP1",
+    "FSC_NODHarpy",
+    "FSC_NODHighConfessor",
+    "FSC_NODIndra",
+    "FSC_NODMontauk",
+    "FSC_NODReaperSquad",
+    "FSC_NODSalamander",
+    "FSC_NODScorpionTank_EP1",
+    "FSC_NODSiren",
+    "FSC_NODStealthTank_EP1",
+    "FSC_NODTemplarSquad",
+    "FSC_NODUnderminer",
+    "FSC_NODViper",
+    "FSC_NODWidow",
+    "NODAvengerTank",
+    "NODDecimatorSquad",
+    "NODMantis",
+    "NODObliterator",
+    "NODSpiderDrone",
+    "NODTerrorDrone",
+    "NODToxinTank"
+   ]
+  },
+  "GDI": {
+   "family": "GDI",
+   "personalities": [
+    "10GDIOptimal_FS",
+    "11GDIOffensive_FS",
+    "12GDIDefensive_FS",
+    "13GDIGuerilla_FS",
+    "14GDIOverlord_FS",
+    "15GDINightmare_FS",
+    "16GDIOptimalPVEGameMode_FS",
+    "17GDIOffensivePVEGameMode_FS",
+    "18GDIDefensivePVEGameMode_FS",
+    "19GDIGuerillaPVEGameMode_FS",
+    "20GDIOverlordPVEGameMode_FS",
+    "21GDINightmarePVEGameMode_FS"
+   ],
+   "uplink_roster": [
+    "FSC_GDIArcus",
+    "FSC_GDIBulldog",
+    "FSC_GDIHammerhead_EP1",
+    "FSC_GDIHunterTank",
+    "FSC_GDIHurricane",
+    "FSC_GDIMammothTank_EP1",
+    "FSC_GDIMastodon",
+    "FSC_GDIOrca_EP1",
+    "FSC_GDIPaladin",
+    "FSC_GDIRhino",
+    "FSC_GDISheppardTank",
+    "FSC_GDIShockwave",
+    "FSC_GDIThunderhead",
+    "FSC_GDITitan_EP1",
+    "FSC_GDIWolf",
+    "FSC_GDIZoneEnforcerSquad",
+    "FSC_GDIZoneLancerSquad",
+    "GDIArmadillo",
+    "GDICommando_EA",
+    "GDIDisruptor",
+    "GDIJetpackTrooper",
+    "GDIOrcaBattleFortress",
+    "GDITitan",
+    "GDIZoneDefenderSquad"
+   ]
+  },
+  "MarkedOfKane": {
+   "family": "NOD",
+   "personalities": [
+    "10NODOptimal_FS_MarkedOfKane",
+    "11NODOffensive_FS_MarkedOfKane",
+    "12NODDefensive_FS_MarkedOfKane",
+    "13NODGuerilla_FS_MarkedOfKane",
+    "14NODOverlord_FS_MarkedOfKane",
+    "15NODNightmare_FS_MarkedOfKane",
+    "16NODOptimalPVEGameMode_FS_MarkedOfKane",
+    "17NODOffensivePVEGameMode_FS_MarkedOfKane",
+    "18NODDefensivePVEGameMode_FS_MarkedOfKane",
+    "19NODGuerillaPVEGameMode_FS_MarkedOfKane",
+    "20NODOverlordPVEGameMode_FS_MarkedOfKane",
+    "21NODNightmarePVEGameMode_FS_MarkedOfKane"
+   ],
+   "uplink_roster": [
+    "FSC_NODBasilisk",
+    "FSC_NODCenturion",
+    "FSC_NODCobra",
+    "FSC_NODCyborgCommando_EP1",
+    "FSC_NODEiffel",
+    "FSC_NODEnlightenedSquad",
+    "FSC_NODFlameTank_EP1",
+    "FSC_NODHarpy",
+    "FSC_NODHighConfessor",
+    "FSC_NODIndra",
+    "FSC_NODMontauk",
+    "FSC_NODReaperSquad",
+    "FSC_NODSalamander",
+    "FSC_NODScorpionTank_EP1",
+    "FSC_NODSiren",
+    "FSC_NODStealthTank_EP1",
+    "FSC_NODTemplarSquad",
+    "FSC_NODUnderminer",
+    "FSC_NODViper",
+    "FSC_NODWidow",
+    "NODAvengerTank",
+    "NODDecimatorSquad",
+    "NODMantis",
+    "NODObliterator",
+    "NODSpiderDrone",
+    "NODTerrorDrone",
+    "NODToxinTank"
+   ]
+  },
+  "NOD": {
+   "family": "NOD",
+   "personalities": [
+    "10NODOptimal_FS",
+    "11NODOffensive_FS",
+    "12NODDefensive_FS",
+    "13NODGuerilla_FS",
+    "14NODOverlord_FS",
+    "15NODNightmare_FS",
+    "16NODOptimalPVEGameMode_FS",
+    "17NODOffensivePVEGameMode_FS",
+    "18NODDefensivePVEGameMode_FS",
+    "19NODGuerillaPVEGameMode_FS",
+    "20NODOverlordPVEGameMode_FS",
+    "21NODNightmarePVEGameMode_FS"
+   ],
+   "uplink_roster": [
+    "FSC_NODBasilisk",
+    "FSC_NODCenturion",
+    "FSC_NODCobra",
+    "FSC_NODCyborgCommando_EP1",
+    "FSC_NODEiffel",
+    "FSC_NODEnlightenedSquad",
+    "FSC_NODFlameTank_EP1",
+    "FSC_NODHarpy",
+    "FSC_NODHighConfessor",
+    "FSC_NODIndra",
+    "FSC_NODMontauk",
+    "FSC_NODReaperSquad",
+    "FSC_NODSalamander",
+    "FSC_NODScorpionTank_EP1",
+    "FSC_NODSiren",
+    "FSC_NODStealthTank_EP1",
+    "FSC_NODTemplarSquad",
+    "FSC_NODUnderminer",
+    "FSC_NODViper",
+    "FSC_NODWidow",
+    "NODAvengerTank",
+    "NODDecimatorSquad",
+    "NODMantis",
+    "NODObliterator",
+    "NODSpiderDrone",
+    "NODTerrorDrone",
+    "NODToxinTank"
+   ]
+  },
+  "Null": {
+   "family": null,
+   "personalities": [
+    "10RandomOptimal_FS",
+    "11RandomOffensive_FS",
+    "12RandomDefensive_FS",
+    "13RandomGuerilla_FS",
+    "14RandomOverlord_FS",
+    "15RandomNightmare_FS",
+    "16RandomOptimalPVEGameMode_FS",
+    "17RandomOffensivePVEGameMode_FS",
+    "18RandomDefensivePVEGameMode_FS",
+    "19RandomGuerillaPVEGameMode_FS",
+    "20RandomOverlordPVEGameMode_FS",
+    "21RandomNightmarePVEGameMode_FS"
+   ],
+   "uplink_roster": []
+  },
+  "Reaper17": {
+   "family": "Alien",
+   "personalities": [
+    "10AlienOptimal_FS_Reaper17",
+    "11AlienOffensive_FS_Reaper17",
+    "12AlienDefensive_FS_Reaper17",
+    "13AlienGuerilla_FS_Reaper17",
+    "14AlienOverlord_FS_Reaper17",
+    "15AlienNightmare_FS_Reaper17",
+    "16AlienOptimalPVEGameMode_FS_Reaper17",
+    "17AlienOffensivePVEGameMode_FS_Reaper17",
+    "18AlienDefensivePVEGameMode_FS_Reaper17",
+    "19AlienGuerillaPVEGameMode_FS_Reaper17",
+    "20AlienOverlordPVEGameMode_FS_Reaper17",
+    "21AlienNightmarePVEGameMode_FS_Reaper17"
+   ],
+   "uplink_roster": []
+  },
+  "SteelTalons": {
+   "family": "GDI",
+   "personalities": [
+    "10GDIOptimal_FS_SteelTalons",
+    "11GDIOffensive_FS_SteelTalons",
+    "12GDIDefensive_FS_SteelTalons",
+    "13GDIGuerilla_FS_SteelTalons",
+    "14GDIOverlord_FS_SteelTalons",
+    "15GDINightmare_FS_SteelTalons",
+    "16GDIOptimalPVEGameMode_FS_SteelTalons",
+    "17GDIOffensivePVEGameMode_FS_SteelTalons",
+    "18GDIDefensivePVEGameMode_FS_SteelTalons",
+    "19GDIGuerillaPVEGameMode_FS_SteelTalons",
+    "20GDIOverlordPVEGameMode_FS_SteelTalons",
+    "21GDINightmarePVEGameMode_FS_SteelTalons"
+   ],
+   "uplink_roster": [
+    "FSC_GDIArcus",
+    "FSC_GDIBulldog",
+    "FSC_GDIHammerhead_EP1",
+    "FSC_GDIHunterTank",
+    "FSC_GDIHurricane",
+    "FSC_GDIMammothTank_EP1",
+    "FSC_GDIMastodon",
+    "FSC_GDIOrca_EP1",
+    "FSC_GDIPaladin",
+    "FSC_GDIRhino",
+    "FSC_GDISheppardTank",
+    "FSC_GDIShockwave",
+    "FSC_GDIThunderhead",
+    "FSC_GDITitan_EP1",
+    "FSC_GDIWolf",
+    "FSC_GDIZoneEnforcerSquad",
+    "FSC_GDIZoneLancerSquad",
+    "GDIArmadillo",
+    "GDICommando_EA",
+    "GDIDisruptor",
+    "GDIJetpackTrooper",
+    "GDIOrcaBattleFortress",
+    "GDITitan",
+    "GDIZoneDefenderSquad"
+   ]
+  },
+  "Traveler59": {
+   "family": "Alien",
+   "personalities": [
+    "10AlienOptimal_FS_Traveler59",
+    "11AlienOffensive_FS_Traveler59",
+    "12AlienDefensive_FS_Traveler59",
+    "13AlienGuerilla_FS_Traveler59",
+    "14AlienOverlord_FS_Traveler59",
+    "15AlienNightmare_FS_Traveler59",
+    "16AlienOptimalPVEGameMode_FS_Traveler59",
+    "17AlienOffensivePVEGameMode_FS_Traveler59",
+    "18AlienDefensivePVEGameMode_FS_Traveler59",
+    "19AlienGuerillaPVEGameMode_FS_Traveler59",
+    "20AlienOverlordPVEGameMode_FS_Traveler59",
+    "21AlienNightmarePVEGameMode_FS_Traveler59"
+   ],
+   "uplink_roster": []
+  },
+  "ZOCOM": {
+   "family": "GDI",
+   "personalities": [
+    "10GDIOptimal_FS_ZOCOM",
+    "11GDIOffensive_FS_ZOCOM",
+    "12GDIDefensive_FS_ZOCOM",
+    "13GDIGuerilla_FS_ZOCOM",
+    "14GDIOverlord_FS_ZOCOM",
+    "15GDINightmare_FS_ZOCOM",
+    "16GDIOptimalPVEGameMode_FS_ZOCOM",
+    "17GDIOffensivePVEGameMode_FS_ZOCOM",
+    "18GDIDefensivePVEGameMode_FS_ZOCOM",
+    "19GDIGuerillaPVEGameMode_FS_ZOCOM",
+    "20GDIOverlordPVEGameMode_FS_ZOCOM",
+    "21GDINightmarePVEGameMode_FS_ZOCOM"
+   ],
+   "uplink_roster": [
+    "FSC_GDIArcus",
+    "FSC_GDIBulldog",
+    "FSC_GDIHammerhead_EP1",
+    "FSC_GDIHunterTank",
+    "FSC_GDIHurricane",
+    "FSC_GDIMammothTank_EP1",
+    "FSC_GDIMastodon",
+    "FSC_GDIOrca_EP1",
+    "FSC_GDIPaladin",
+    "FSC_GDIRhino",
+    "FSC_GDISheppardTank",
+    "FSC_GDIShockwave",
+    "FSC_GDIThunderhead",
+    "FSC_GDITitan_EP1",
+    "FSC_GDIWolf",
+    "FSC_GDIZoneEnforcerSquad",
+    "FSC_GDIZoneLancerSquad",
+    "GDIArmadillo",
+    "GDICommando_EA",
+    "GDIDisruptor",
+    "GDIJetpackTrooper",
+    "GDIOrcaBattleFortress",
+    "GDITitan",
+    "GDIZoneDefenderSquad"
+   ]
+  }
+ },
+ "units_with_a_data_gap": [
+  "FSC_GDITitan_EP1",
+  "FSC_NODCyborgCommando_EP1",
+  "FSC_NODEnlightenedSquad",
+  "FSC_NODHighConfessor",
+  "FSC_NODReaperSquad"
+ ],
+ "tw_command_sets_missing_in_kw": {
+  "GDICommando_EA": [
+   "GDIDropshipBayCommandSet"
+  ],
+  "GDIZoneDefenderSquad": [
+   "GDIDropshipBayCommandSet"
+  ],
+  "NODDecimatorSquad": [
+   "NODDropshipBayCommandSet"
+  ],
+  "NODObliterator": [
+   "NODDropshipBayCommandSet"
+  ]
+ }
+}

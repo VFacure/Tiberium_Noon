@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="GDI_Wolverine_Footstep2"
+		Volume="20%"
+		VolumeShift="-9.999999%"
+		PerFileVolumeShift="0%"
+		MinVolume="0%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="LOW"
+		Type="WORLD SHROUDED EVERYONE"
+		Control="INTERRUPT"
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="SOUNDFX">
+		<PitchShift
+			Low="-5"
+			High="5" />
+		<Sound
+			Weight="1000">GUWolve_footstep2a</Sound>
+		<Sound
+			Weight="1000">GUWolve_footstep2b</Sound>
+		<Sound
+			Weight="1000">GUWolve_footstep2c</Sound>
+		<Sound
+			Weight="1000">GUWolve_footstep2d</Sound>
+		<Sound
+			Weight="1000">GUWolve_footstep2e</Sound>
+		<Sound
+			Weight="1000">GUWolve_footstep2f</Sound>
+		<Sound
+			Weight="1000">GUWolve_footstep2g</Sound>
+		<Sound
+			Weight="1000">GUWolve_footstep2h</Sound>
+		<Sound
+			Weight="1000">GUWolve_footstep2i</Sound>
+	</AudioEvent>
+</AssetDeclaration>

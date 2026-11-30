@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+	<AudioEvent
+		id="ALI_MutantFiend_VoiceMove"
+		Volume="110%"
+		VolumeShift="0%"
+		PerFileVolumeShift="0%"
+		MinVolume="105%"
+		PlayPercent="100%"
+		Limit="3"
+		Priority="HIGH"
+		Type="WORLD VOICE PLAYER"
+		Control=""
+		MinRange="200"
+		MaxRange="800"
+		LowPassCutoff="0%"
+		ZoomedInOffscreenVolumePercent="50%"
+		ZoomedInOffscreenMinVolumePercent="100%"
+		ZoomedInOffscreenOcclusionPercent="20%"
+		ReverbEffectLevel="100%"
+		DryLevel="100%"
+		SubmixSlider="VOICE">
+		<PitchShift
+			Low="-1"
+			High="1" />
+		<Sound
+			Weight="1000">MUTibFiend_voiMova</Sound>
+		<Sound
+			Weight="1000">MUTibFiend_voiMovb</Sound>
+		<Sound
+			Weight="1000">MUTibFiend_voiMovc</Sound>
+		<Sound
+			Weight="1000">MUTibFiend_voiMovd</Sound>
+		<Sound
+			Weight="1000">MUTibFiend_voiMove</Sound>
+		<Sound
+			Weight="1000">MUTibFiend_voiMovf</Sound>
+		<Sound
+			Weight="1000">MUTibFiend_voiMovg</Sound>
+	</AudioEvent>
+</AssetDeclaration>

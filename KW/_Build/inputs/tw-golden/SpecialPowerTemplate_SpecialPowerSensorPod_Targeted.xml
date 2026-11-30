@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<AssetDeclaration xmlns="uri:ea.com:eala:asset">
+  <SpecialPowerTemplate id="SpecialPowerSensorPod_Targeted" TargetType="OBJECT" Flags="NEEDS_OBJECT_FILTER FOGGED_SHROUDED_CELLS_OK TARGET_NEEDS_OBJECT_STATUS" ReloadTime="60s" InitiateSound="" InitiateAtLocationSound="" ViewObjectDuration="0s" ViewObjectRange="0" RadiusCursorRadius="0" PreventConditions="" RequiredConditions="" DisallowedTargetModelStates="" RequiredTargetObjectStatus="" DisallowedTargetObjectStatus="AIRBORNE_TARGET IN_STASIS OUT_OF_PHASE" MaxCastRange="1000000" MinCastRange="0" ForbiddenObjectRange="0" NameOfVoiceNameToUseAsInitiateIntendToDoVoice="5BED4CE3" RestrictionType="UNRESTRICTED" Money="-500" TimerImage="" ReachableTargetsCircleDisplayRadius="0" WaypointModeTerminal="False">
+    <ObjectFilter Rule="ANY" Relationship="ENEMIES NEUTRAL" Alignment="NONE" Include="STRUCTURE AIRCRAFT VEHICLE" Exclude="">
+      <ExcludeThing>MultiplayerBeacon</ExcludeThing>
+      <ExcludeThing>AlienMultiplayerBeacon</ExcludeThing>
+      <ExcludeThing>AlienCrystalShield</ExcludeThing>
+      <ExcludeThing>AlienWormHole</ExcludeThing>
+    </ObjectFilter>
+    <ForbiddenObjectFilter Rule="UNPARSED" Relationship="" Alignment="NONE" Include="" Exclude="" />
+  </SpecialPowerTemplate>
+</AssetDeclaration>
