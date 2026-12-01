@@ -21,8 +21,8 @@ Version: **1.0**, the first stable release (built, validated and deployed). Curr
 
 ## Install (owner)
 
-Copy `Tiberium_Noon.big` and `Tiberium_Noon.skudef` into
-`Documents\Command & Conquer 3 Kane's Wrath\Mods\Tiberium_Noon\`, then pick **Tiberium_Noon** in the KW mod launcher.
+Copy `Tiberium_Noon.big` and `Tiberium Noon_<version>.skudef` into
+`Documents\Command & Conquer 3 Kane's Wrath\Mods\Tiberium_Noon\`, then pick **Tiberium Noon** in the KW mod launcher.
 To uninstall, delete that folder.
 
 **No DLL or engine patch is needed.** The mod is data only and runs on any Kane's Wrath 1.2 (retail, The First
@@ -42,7 +42,7 @@ python ../_shared/clone_assets.py resonance-unpacked   # once: clone the third-p
 python Rebuild_Tiberium_Noon.py compile-noon-005
 ```
 
-The build writes `_Build/ai-candidates/<name>.big` and `Tiberium_Noon.skudef`;
+The build writes `_Build/ai-candidates/<name>.big` and `Tiberium Noon_<version>.skudef`;
 `python tools/deploy_build.py <name>` promotes it to `build/` and installs it. It runs every validator on the way and stops
 on the first failure. Promoting a build to `Tiberium_Noon.big` is a separate step. See `BUILDING.md` for the stages,
 the validators, the path setting and the equivalence proofs.

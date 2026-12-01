@@ -5,7 +5,7 @@ Windows, Python 3.11 or later, standard library only. About 3.1 GB free disk for
 ## The release build
 
 ```powershell
-python Rebuild_Tiberium_Noon.py        # build/Tiberium_Noon.big, build/Tiberium_Noon.skudef, build/SHA256SUMS, build/build-report.json
+python Rebuild_Tiberium_Noon.py        # build/Tiberium_Noon.big, build/Tiberium Noon_<version>.skudef, build/SHA256SUMS, build/build-report.json
 python tools/verify_merge.py           # the equivalence proof, writes reports/verify-merge-<version>.json
 ```
 
@@ -40,7 +40,7 @@ Both are local files and never go to git (third-party content). Keep a copy of e
    `data/ini/video.ini` back at the stock `MainMenu` video (the base had `Filename = NONE`); replaces the
    version label in `data/mod.str` with `Tiberium Noon V<version>` (`docs/MAIN_MENU_REVERT.md`).
 4. Writes a BIG4 archive, then reads every entry back and compares it to its source (round trip).
-5. Writes `Tiberium_Noon.skudef` (`mod-game 1.9`, `add-big Tiberium_Noon.big`), `SHA256SUMS` and the build report.
+5. Writes `Tiberium Noon_<version>.skudef` (`mod-game 1.9`, `add-big Tiberium_Noon.big`), `SHA256SUMS` and the build report.
 
 The version is the `VERSION` constant in `Rebuild_Tiberium_Noon.py`.
 

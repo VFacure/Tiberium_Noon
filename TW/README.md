@@ -4,7 +4,7 @@ Tiberium Noon is a **cross-game mixed fork of Firestorm and Tiberium Resonance**
 folder is the **Tiberium Wars** edition. The Kane's Wrath edition lives in [`../KW/`](../KW/). The two editions are one
 family: same name, same roster, same credits. They are built, versioned and tested separately.
 
-The TW edition is one standalone archive, `Tiberium_Noon.big`, started by `Tiberium_Noon.skudef` on stock
+The TW edition is one standalone archive, `Tiberium_Noon.big`, started by `Tiberium Noon_<version>.skudef` on stock
 *Tiberium Wars* 1.09 (the skudef's `mod-game 1.9`). Everything the game needs is in that one archive: the Firestorm 1.12
 base (interface, art, audio, maps) and the Tiberium Noon data on top (roster, crawlers, AI, balance, the 43 campaign
 missions). With one archive and no separate base, every part of the mod can now be edited, campaign missions included.
@@ -21,9 +21,9 @@ owner's live checks are in `docs/TESTING.md`.
 ## Install
 
 1. Close the game.
-2. Copy `Tiberium_Noon.big` and `Tiberium_Noon.skudef` (from `build/`, or from a release) into
+2. Copy `Tiberium_Noon.big` and `Tiberium Noon_<version>.skudef` (from `build/`, or from a release) into
    `Documents\Command & Conquer 3 Tiberium Wars\Mods\Tiberium_Noon\`.
-3. Start *Tiberium Wars*, open **Game Browser / Mods** and pick **Tiberium_Noon**.
+3. Start *Tiberium Wars*, open **Game Browser / Mods** and pick **Tiberium Noon**.
 
 To uninstall, delete that folder. Other mods in `Mods\` are not affected.
 
@@ -35,7 +35,7 @@ Wars 1.9 does. Nothing in Tiberium Noon is missing.
 
 ## Build
 
-`python Rebuild_Tiberium_Noon.py` writes `build/Tiberium_Noon.big`, `build/Tiberium_Noon.skudef`,
+`python Rebuild_Tiberium_Noon.py` writes `build/Tiberium_Noon.big`, `build/Tiberium Noon_<version>.skudef`,
 `build/SHA256SUMS` and `build/build-report.json`, then `python tools/verify_merge.py` proves the result. Details,
 inputs and the authoring pipeline are in [`BUILDING.md`](BUILDING.md). What goes into a GitHub release is in
 [`RELEASE_FILES.md`](RELEASE_FILES.md).

@@ -2,7 +2,7 @@
 
 `python Rebuild_Tiberium_Noon.py <fresh-build-name>` runs the whole build: it authors the faction templates and
 subfaction aliases, compiles core and mode glue, assembles real payloads, stages cdata, patches missions, runs every
-validator and writes one BIG to `_Build/ai-candidates/<name>.big` plus `Tiberium_Noon.skudef`. It does not launch the game or
+validator and writes one BIG to `_Build/ai-candidates/<name>.big` plus `Tiberium Noon_<version>.skudef`. It does not launch the game or
 deploy. `--resume <tool.py>` restarts from a step.
 
 Inputs: the prepared `_Build` folders (definitions, frozen references, compiler/runtime in `_Build/tools/runner`,

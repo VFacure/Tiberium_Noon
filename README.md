@@ -36,14 +36,16 @@ can check them against `SHA256SUMS`.
 
 **Kane's Wrath (patched to 1.02)**
 1. Create `Documents\Command & Conquer 3 Kane's Wrath\Mods\Tiberium_Noon\`.
-2. Put `Tiberium_Noon_KW.big` and `Tiberium_Noon_KW.skudef` in it, renamed to `Tiberium_Noon.big` and `Tiberium_Noon.skudef`.
-3. Start Kane's Wrath, open the mod launcher and choose Tiberium_Noon.
+2. Put `Tiberium_Noon_KW.big` and `Tiberium_Noon_KW.skudef` in it, renamed to `Tiberium_Noon.big` and `Tiberium Noon_1.0.skudef`
+   (the launcher reads the skudef name as *name_version*, so keep the space and the version).
+3. Start Kane's Wrath, open the mod launcher and choose Tiberium Noon.
 
 **Tiberium Wars (patched to 1.09)**
 1. The archive is over 2 GiB, so it comes in two parts. Join them in order (Windows command prompt):
    `copy /b Tiberium_Noon_TW.big.part001 + Tiberium_Noon_TW.big.part002 Tiberium_Noon.big`
 2. Create `Documents\Command & Conquer 3 Tiberium Wars\Mods\Tiberium_Noon\`.
-3. Put `Tiberium_Noon.big` in it, and `Tiberium_Noon_TW.skudef` renamed to `Tiberium_Noon.skudef`.
+3. Put `Tiberium_Noon.big` in it, and `Tiberium_Noon_TW.skudef` renamed to `Tiberium Noon_1.0.skudef`
+   (keep the space and the version: the launcher shows that name as the mod's name and version).
 4. Start Tiberium Wars and choose the mod under Game Browser, then Mods.
 
 To uninstall, delete the `Tiberium_Noon` folder.

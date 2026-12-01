@@ -19,7 +19,9 @@ def sha(p):
         for block in iter(lambda:f.read(4*1024*1024),b''):h.update(block)
     return h.hexdigest()
 assert sha(archive)==package['sha256']
-runtime=[archive]+[F/n for n in ['Tiberium_Noon.skudef','README.md','THIRD_PARTY_ASSETS.md']]
+# The launcher reads the skudef file name as <mod name>_<mod version>, so the name holds no underscore.
+sku='Tiberium Noon_'+json.loads((F/'branding.json').read_text(encoding='utf-8'))['version']+'.skudef'
+runtime=[archive]+[F/n for n in [sku,'README.md','THIRD_PARTY_ASSETS.md']]
 rz=out/f'Tiberium_Noon-{version}.zip'
 with zipfile.ZipFile(rz,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=1,allowZip64=True) as z:
     for p in runtime:z.write(p,'Tiberium_Noon.big' if p==archive else p.name)

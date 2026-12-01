@@ -1,4 +1,4 @@
-"""Build Tiberium Noon (TW): one standalone Tiberium_Noon.big and its Tiberium_Noon.skudef.
+"""Build Tiberium Noon (TW): one standalone Tiberium_Noon.big and its "Tiberium Noon_<version>.skudef".
 
 Inputs (read-only, in inputs/):
   compile-112-064.big  the final stable addon build (v1.12-r11 of the predecessor project)
@@ -28,7 +28,8 @@ BASE = HERE / 'inputs' / 'Firestorm_1.12.big'
 INPUTS = HERE / 'inputs' / 'INPUTS.json'
 OUT = HERE / 'build'
 BIG_NAME = 'Tiberium_Noon.big'
-SKUDEF_NAME = 'Tiberium_Noon.skudef'
+# The launcher reads the skudef file name as <mod name>_<mod version>, so the name holds no underscore.
+SKUDEF_NAME = f'Tiberium Noon_{VERSION}.skudef'
 SKUDEF = f'mod-game 1.9\r\nadd-big {BIG_NAME}\r\n'.encode('ascii')
 
 STR_PATH = 'data/mod.str'

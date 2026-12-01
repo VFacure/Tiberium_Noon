@@ -27,7 +27,7 @@ edition reads, imports or names files of the other; something both need goes to 
 | `BACKLOG.md`, `DECISIONS.md` | yes | Work waiting to be distributed; questions for the owner (answered after `A:`). |
 | `Rebuild_Tiberium_Noon.py` | yes | The one release build command. It writes only into `build/`. |
 | `inputs/` | `INPUTS.json` only | Read-only input archives, pinned by size and sha256 in `INPUTS.json`. The build refuses a mismatch. |
-| `build/` | no | The current build: `Tiberium_Noon.big`, `Tiberium_Noon.skudef`, `SHA256SUMS`, `build-report.json`. |
+| `build/` | no | The current build: `Tiberium_Noon.big`, `Tiberium Noon_<version>.skudef`, `SHA256SUMS`, `build-report.json`. |
 | `tools/` | yes | The edition's own build and check tools (archive reader/writer, release validators; the asset-library tools `asset_paths.py` and `clone_assets.py` live in `_shared/`). |
 | `_Build/` | sources, configs, tools, small reports | The authoring pipeline: `source/` (authored game XML), roster/config JSON, `tools/` (stream tools, gameplay validators, SAGE toolchain), `reports/` (evidence of past compiles), `compile-<series>-<NNN>/` (compiled streams, local), `ai-candidates/` (built archives of past compiles, the current one and one rollback, local). |
 | `_Balance/` | yes | Balance design notes, owner decisions, per-change notes (`UPPER_CASE_TOPIC.md`), stats tools and sheets. |
@@ -38,7 +38,7 @@ edition reads, imports or names files of the other; something both need goes to 
 
 ## Naming
 
-- **Release files:** `Tiberium_Noon.big` and `Tiberium_Noon.skudef`, installed in `Documents\<game>\Mods\Tiberium_Noon\`.
+- **Release files:** `Tiberium_Noon.big` and `Tiberium Noon_<version>.skudef` (the launcher reads *name_version* from it), installed in `Documents\<game>\Mods\Tiberium_Noon\`.
   In a repository release they carry an edition suffix: `Tiberium_Noon_TW.big`, `Tiberium_Noon_KW.big`, and so on.
 - **Versions:** `MAJOR.MINOR.PATCH` per edition (TW and KW are versioned separately). The main-menu label reads
   `Tiberium Noon V<version>`.

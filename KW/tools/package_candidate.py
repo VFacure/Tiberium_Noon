@@ -36,6 +36,10 @@ with pending.open('rb') as f:
             block=f.read(min(left,4*1024*1024));assert block;h.update(block);left-=len(block)
         assert h.hexdigest()==hashes[row['name']],row['name']
 pending.replace(dest)
-(F/'Tiberium_Noon.skudef').write_bytes(b'mod-game 1.2\r\nadd-big Tiberium_Noon.big\r\n')
+# The launcher reads the skudef file name as <mod name>_<mod version>, so the name holds no underscore.
+sku='Tiberium Noon_'+json.loads((F/'branding.json').read_text(encoding='utf-8'))['version']+'.skudef'
+for old in F.glob('*.skudef'):
+    if old.name!=sku:old.unlink()
+(F/sku).write_bytes(b'mod-game 1.2\r\nadd-big Tiberium_Noon.big\r\n')
 report={'archive':dest.name,'bytes':size,'sha256':sha(dest),'entries':len(files),'entry_sha256':hashes,'campaign_maps':14,'requires_original_resonance_archive':False,'requires_firestorm_base_archive':False,'core_build':assembly['build'],'mode_build':assembly['mode_build'],'games_launched':False,'stage':'offline_verified_candidate','created_at':datetime.datetime.now().astimezone().isoformat()}
 (B/'reports/package-validation.json').write_text(json.dumps(report,indent=2));print('Packaged and independently re-read',len(files),'entries;',size,'bytes;',report['sha256'])
