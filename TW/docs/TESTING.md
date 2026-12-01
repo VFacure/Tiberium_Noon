@@ -75,4 +75,9 @@ Report anything that differs from v1.12-r11. A difference is a bug of the merge,
     faint, striped ghost of the Wolf shows, with no coloured sheet on the ground. Same for the Stealth Tank EP1, Indra, Raider
     Tank EP1, Colossus, Devil's Tongue, Enlightened squad, Purifier and Terror Drone.
 
-**OWNER TEST (2026-11-30):** items 19-20 were built and proven in the data only; workers do not boot the game.
+21. **Formation ghosts of 40 more units (1.0.1, `docs/FORMATION_GHOSTS.md`).** Owner test: build a Hunter Tank, hold the right
+    button and drag to draw a formation move: a faint, striped Predator-shaped ghost shows, with no coloured sheet. Spot-check a
+    Rhino, a crawler (an MCV-shaped ghost), an Arcus or Orca EP1 (an Orca ghost), a Centurion (an Avatar ghost) and a Cobra (a
+    Venom ghost).
+
+**OWNER TEST (2026-11-30):** items 19-21 were built and proven in the data only; workers do not boot the game.

@@ -36,7 +36,7 @@
   {
    "check": "FSC_GDIZoneLancer State_JumpJetInitiate: every FX is the Zone Trooper's in this state",
    "passed": true,
-   "detail": "({'GDIZTJumpStartDist', 'GDIZTJumpStartFire'}, {'GDIZTJumpStartDist', 'GDIZTJumpStartFire'})"
+   "detail": "({'GDIZTJumpStartFire', 'GDIZTJumpStartDist'}, {'GDIZTJumpStartFire', 'GDIZTJumpStartDist'})"
   },
   {
    "check": "FSC_GDIZoneLancer State_JumpJetJumping: no FX before",
@@ -56,7 +56,7 @@
   {
    "check": "FSC_GDIZoneLancer State_JumpJetJumping: every FX is the Zone Trooper's in this state",
    "passed": true,
-   "detail": "({'GDIZTFireFire', 'GDIZTJumpTrailFire', 'GDIZTFireDust', 'GDIZTFireDist', 'GDIZTJumpTrailSmoke'}, {'GDIZTFireFire', 'GDIZTJumpTrailFire', 'GDIZTFireDust', 'GDIZTFireDist', 'GDIZTJumpTrailSmoke'})"
+   "detail": "({'GDIZTFireFire', 'GDIZTJumpTrailSmoke', 'GDIZTFireDist', 'GDIZTFireDust', 'GDIZTJumpTrailFire'}, {'GDIZTFireFire', 'GDIZTJumpTrailSmoke', 'GDIZTFireDist', 'GDIZTFireDust', 'GDIZTJumpTrailFire'})"
   },
   {
    "check": "FSC_GDIZoneLancer: other states' FX unchanged",
@@ -91,7 +91,7 @@
   {
    "check": "FSC_GDIZoneEnforcer State_JumpJetInitiate: every FX is the Zone Trooper's in this state",
    "passed": true,
-   "detail": "({'GDIZTJumpStartDist', 'GDIZTJumpStartFire'}, {'GDIZTJumpStartDist', 'GDIZTJumpStartFire'})"
+   "detail": "({'GDIZTJumpStartFire', 'GDIZTJumpStartDist'}, {'GDIZTJumpStartFire', 'GDIZTJumpStartDist'})"
   },
   {
    "check": "FSC_GDIZoneEnforcer State_JumpJetJumping: no FX before",
@@ -111,7 +111,7 @@
   {
    "check": "FSC_GDIZoneEnforcer State_JumpJetJumping: every FX is the Zone Trooper's in this state",
    "passed": true,
-   "detail": "({'GDIZTFireFire', 'GDIZTJumpTrailFire', 'GDIZTFireDust', 'GDIZTFireDist', 'GDIZTJumpTrailSmoke'}, {'GDIZTFireFire', 'GDIZTJumpTrailFire', 'GDIZTFireDust', 'GDIZTFireDist', 'GDIZTJumpTrailSmoke'})"
+   "detail": "({'GDIZTFireFire', 'GDIZTJumpTrailSmoke', 'GDIZTFireDist', 'GDIZTFireDust', 'GDIZTJumpTrailFire'}, {'GDIZTFireFire', 'GDIZTJumpTrailSmoke', 'GDIZTFireDist', 'GDIZTFireDust', 'GDIZTJumpTrailFire'})"
   },
   {
    "check": "FSC_GDIZoneEnforcer: other states' FX unchanged",

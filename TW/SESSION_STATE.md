@@ -237,3 +237,17 @@ Objects found (TW names):
 - `tools/split_release.py` (new): `build/release/` holds `Tiberium_Noon_TW.big.part001` (2,000,000,000 B) and `.part002`
   (1,032,128,459 B), `Tiberium_Noon_TW.skudef`, `SHA256SUMS`; the join reproduces the archive (`reports/release-1.0.json`).
 - KW release copies: already in `KW/build/release/` from the KW 1.0 build (1,415,660,486 B, under 2 GiB), hashes re-checked.
+
+## 2026-11-30 -> TW 1.0.1: formation ghosts drawn with body models
+
+- Owner report: the Hunter Tank's formation ghost is a red sheet. Cause: its ghost state names the body model. A scan of the
+  whole archive (every GameObject and ghost mesh decompiled) found 40 mod units with the same cause: body models, mod `_FP`
+  meshes drawn with the unit shader (Objects*.fx), or no ghost state on the main draw. Stock previews carry tangents too, so the
+  test is the shader. `docs/FORMATION_GHOSTS.md`.
+- Each ghost points at the stock preview of the nearest stock unit (Predator, Mammoth, Juggernaut, Pitbull, Orca, Hammerhead,
+  the two MCVs, Avatar, Raider Tank, Flame Tank, Venom, Vertigo); the Underminer's radar draw ghosts FXINVISBONE.
+- `compile-112-078` (`author_ghosts_078.py` -> `build_ghosts_078.py`): 40 units changed, 26,576 assets byte-identical, every gained
+  reference equal to the stock unit's, sha `b5768f61...`; reproducible from source (change markers derived from content).
+  `verify_ghosts_078.py` 42/42. New `tools/validate_ghost_models.py`: fails 41 on 1.0, passes on 1.0.1.
+- `build/Tiberium_Noon.big` 1.0.1: 3,032,130,617 B, sha `0efbdc2e...`. The KW edition's own validator passes (0 body models as
+  ghost); its check reads source meshes by vertex format, so the shader check may be worth running on KW too.

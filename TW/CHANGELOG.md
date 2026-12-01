@@ -1,5 +1,15 @@
 # Changelog: Tiberium Noon, Tiberium Wars edition
 
+## 1.0.1 (2026-11-30)
+
+**Fixes**
+- Formation ghosts: 40 units drew their body model as the formation-move ghost (a large coloured sheet, reported on the Hunter
+  Tank) or had no ghost state at all. Each now shows the stock preview of the nearest stock unit: the Hunter, Paladin,
+  Sheppard and Shockwave tanks, the Rhino and Thunderhead (all ranks), Juggernaut and Mammoth EP1, Mastodon, Bulldog, the GDI and
+  Nod crawlers (also while the Support Crawler flies), Arcus, Orca EP1, Paladin, Hurricane, Hammerhead EP1, Centurion, Eiffel,
+  Montauk, Underminer, Scorpion Tank EP1, Widow, Flame Tank EP1, Cobra, Harpy, Salamander and Basilisk
+  (`docs/FORMATION_GHOSTS.md`).
+
 ## 1.0 (2026-11-30): first stable release
 
 No gameplay change from 0.1.16: the version label is the only difference. Everything below came after the fork

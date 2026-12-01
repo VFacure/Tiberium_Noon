@@ -11,9 +11,10 @@ missions). With one archive and no separate base, every part of the mod can now 
 
 ## Status
 
-Version **1.0**, the first stable release: the data build `compile-112-077` merged with its Firestorm 1.12 base into one
-archive. The mod name label reads *Tiberium Noon V1.0*. What changed since the fork is in [`CHANGELOG.md`](CHANGELOG.md);
-the proof of the build is `reports/verify-merge-1.0.json`, and the owner's live checks are in `docs/TESTING.md`.
+Version **1.0.1**: the first stable release (1.0) with the formation ghosts of 40 units fixed. The data build
+`compile-112-078` is merged with its Firestorm 1.12 base into one archive. The mod name label reads *Tiberium Noon V1.0.1*. What
+changed since the fork is in [`CHANGELOG.md`](CHANGELOG.md); the proof of the build is `reports/verify-merge-1.0.1.json`, and the
+owner's live checks are in `docs/TESTING.md`.
 
 `STATUS.json` holds the machine-readable state; `SESSION_STATE.md` is the running log of the current work.
 
