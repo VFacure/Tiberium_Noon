@@ -1,0 +1,33 @@
+{
+  "build": "compile-112-079",
+  "task": "Zone Defender gate",
+  "gained_references": {
+    "GameObject:GDIZoneDefenderSquad": []
+  },
+  "lost_references": {
+    "GameObject:GDIZoneDefenderSquad": []
+  },
+  "method": "incremental merge into the shipped 078 stream (new vs control compile, control equal to shipped up to float rounding); the changed unit replaces its shipped copy; any gained reference is one the Zone Lancer holds; dependency order; alias regenerated; text and scripts unchanged",
+  "changed_assets": [
+    "GameObject:GDIZoneDefenderSquad"
+  ],
+  "shipped_bytes_restored": {},
+  "assets_total": 26611,
+  "untouched_assets_byte_identical": 26610,
+  "alias_assets": 26611,
+  "archive": "%USERPROFILE%\\Desktop\\Projects\\Tiberium_Noon\\TW\\_Build\\ai-candidates\\compile-112-079.big",
+  "bytes": 2051526682,
+  "sha256": "2335e6904acfe98a2d74d1ac96e6ac75924cd99b918c2950925400c3ad79fcb2",
+  "entries": 2566,
+  "entries_changed": [
+    "data/mod.bin",
+    "data/mod.manifest",
+    "data/mod.relo",
+    "data/mod_l.manifest"
+  ],
+  "other_entries_byte_identical": 2562,
+  "previous_build": "compile-112-078",
+  "previous_sha256": "b5768f616803c27159ff38007b5d4088137a7d0ed9720cc533389c19d088358a",
+  "created_at": "2026-12-11T19:31:51.056239-03:00",
+  "passed": true
+}

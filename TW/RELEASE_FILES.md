@@ -3,11 +3,11 @@
 A Tiberium Noon release carries the files of both editions. The TW edition contributes exactly these, from
 `build/` after `Rebuild_Tiberium_Noon.py` and a passing `tools/verify_merge.py`:
 
-| Release asset name | Built file | Version 1.0.1 sha256 | Bytes |
+| Release asset name | Built file | Version 1.0.2 sha256 | Bytes |
 |---|---|---|---|
-| `Tiberium_Noon_TW.big` (whole, joined) | `build/Tiberium_Noon.big` | `0efbdc2e21fb1532f7b79aa2475256b5f2c0e30bbb838c2e08baa72dd4489a2f` | 3,032,130,617 |
-| `Tiberium_Noon_TW.big.part001` | part 1 of `build/Tiberium_Noon.big` | `a92e79ecfbc4b200d44e50e4673f8d6b83a026352246def3cf827479f0b82985` | 2,000,000,000 |
-| `Tiberium_Noon_TW.big.part002` | part 2 of `build/Tiberium_Noon.big` | `41b1053b109f09c72704b7cf92689435ed397b13d0e9d0eac3f62eb7748acb1d` | 1,032,130,617 |
+| `Tiberium_Noon_TW.big` (whole, joined) | `build/Tiberium_Noon.big` | `3e830bd91f8fe45a1273999a91eb5387facb945ff377d76eeb0a0829ab962cc3` | 3,032,130,617 |
+| `Tiberium_Noon_TW.big.part001` | part 1 of `build/Tiberium_Noon.big` | `9c0fdc61148c1f3bdf3ec0ae9fcbbb82f5d8a592ce2e46a0956a339471484361` | 2,000,000,000 |
+| `Tiberium_Noon_TW.big.part002` | part 2 of `build/Tiberium_Noon.big` | `776a43fc55f5959fa3f8597f03fdbac87c60a97d5528b4c061706c673bf75086` | 1,032,130,617 |
 | `Tiberium_Noon_TW.skudef` | `build/Tiberium_Noon.skudef` | `50e21b2ec035d9f9c96d50f6b8790bfe4b831f909fe92e1b59a86c476fd33567` | 41 |
 
 `python tools/split_release.py` writes these files to `build/release/` with their `SHA256SUMS` and proves that the parts, joined in order, give back the archive's hash and size (`reports/release-<version>.json`).

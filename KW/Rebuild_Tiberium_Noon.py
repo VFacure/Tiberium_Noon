@@ -20,6 +20,7 @@ steps.insert(next(i for i,s in enumerate(steps) if s[0]=='validate_presentation.
 steps.insert(next(i for i,s in enumerate(steps) if s[0]=='validate_command_queues.py')+1,('validate_queue_order.py',[]))  # C-43: master queue order
 steps.insert(next(i for i,s in enumerate(steps) if s[0]=='validate_byte_colours.py')+1,('validate_c46.py',[]))  # C-46: the nine themed uplinks
 steps.insert(next(i for i,s in enumerate(steps) if s[0]=='validate_kw_campaigns.py')+1,('validate_c109.py',[]))  # C-109: free crawlers kept, formation ghosts
+steps.insert(next(i for i,s in enumerate(steps) if s[0]=='validate_c109.py')+1,('validate_zone_defender_gate.py',[]))  # Zone Defenders gated like Lancers and Enforcers
 if '--resume' in sys.argv:
     start=sys.argv[sys.argv.index('--resume')+1];assert start in [s[0] for s in steps],start
     steps=steps[next(i for i,s in enumerate(steps) if s[0]==start):]

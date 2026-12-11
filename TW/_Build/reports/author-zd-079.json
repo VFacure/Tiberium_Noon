@@ -1,0 +1,27 @@
+{
+  "GDIZoneDefenderSquad": {
+    "gate_before": {
+      "required_object": [
+        "GDISpaceCommandUplink"
+      ]
+    },
+    "gate_after": {
+      "needed_upgrade": [
+        "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry"
+      ]
+    },
+    "source": "GameObject_GDIZoneDefenderSquad.xml"
+  },
+  "peers": {
+    "FSC_GDIZoneLancerSquad": {
+      "needed_upgrade": [
+        "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry"
+      ]
+    },
+    "FSC_GDIZoneEnforcerSquad": {
+      "needed_upgrade": [
+        "Upgrade_FSC_GDIOrbitalCommandUplink_Infantry"
+      ]
+    }
+  }
+}

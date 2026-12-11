@@ -61,7 +61,7 @@ The live test is simple: **Tiberium Noon 0.1.4 must play exactly like the final 
 **OWNER TEST (2026-11-20):** item 16 was built and proven in the data only; workers no longer boot the game.
 
 Report anything that differs from v1.12-r11. A difference is a bug of the merge, since the data is the same.
-17. **The earlier tweak lists (0.1.9, `docs/BALANCE_0.1.10.md`).** Owner test: GDI/Nod Dropship Bay lists equal the Defensive Crawler's; the GDI Barracks builds Zone Defender (needs the Space Command Uplink) and Zone Commando;
+17. **The earlier tweak lists (0.1.9, `docs/BALANCE_0.1.10.md`).** Owner test: GDI/Nod Dropship Bay lists equal the Defensive Crawler's; the GDI Barracks builds Zone Defender (needs the Orbital Command Uplink (Defensive) since 1.0.2) and Zone Commando;
     Mammoth MK.II and Eiffel come only from their powers; MARV, Mammoth Walker, Redeemer, Dark Twilight only from the hubs; Rhino and Thunderhead only from the Reclamator Hub (Advanced Battle Lab);
     ground Mantis in the Nod Defensive Crawler and Bay; Wall Hub in every crawler; Scrin Mobile Warp Chamber builds the Carrier and the Devastator, Ichor Allocation gives $10,000;
     campaign mission names are the stock ones; the skirmish loading screen is the stock one. Not in this build: the Combat Support Airfields (DECISIONS.md).
@@ -81,3 +81,7 @@ Report anything that differs from v1.12-r11. A difference is a bug of the merge,
     Venom ghost).
 
 **OWNER TEST (2026-11-30):** items 19-21 were built and proven in the data only; workers do not boot the game.
+
+22. **Zone Defender requirement (1.0.2, `docs/ZONE_DEFENDER_GATE.md`).** Owner test: as GDI, the Zone Defenders are greyed out in
+    the Defensive Crawler and the Barracks until the Defensive Crawler has researched the Orbital Command Uplink (Defensive), exactly
+    like the Zone Lancers and Zone Enforcers; a Space Command Uplink alone does not unlock them. PENDING LIVE TEST.

@@ -3,17 +3,17 @@
   "edition": "TW",
   "game": "Command & Conquer 3: Tiberium Wars 1.09 (skudef mod-game 1.9)",
   "description": "Cross-game mixed fork of Firestorm and Tiberium Resonance; TW edition, one standalone archive",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "build": {
     "archive": "Tiberium_Noon.big",
     "bytes": 3032130617,
-    "sha256": "0efbdc2e21fb1532f7b79aa2475256b5f2c0e30bbb838c2e08baa72dd4489a2f",
-    "skudef": "Tiberium_Noon.skudef",
+    "sha256": "3e830bd91f8fe45a1273999a91eb5387facb945ff377d76eeb0a0829ab962cc3",
+    "skudef": "Tiberium Noon_1.0.2.skudef",
     "skudef_sha256": "50e21b2ec035d9f9c96d50f6b8790bfe4b831f909fe92e1b59a86c476fd33567",
     "entries": 7312,
-    "data_build": "compile-112-078",
+    "data_build": "compile-112-079",
     "base": "Firestorm 1.12",
-    "built": "2026-11-30"
+    "built": "2026-12-11"
   },
   "validation": {
     "verify_merge": "reports/verify-merge-0.1.11.json (42 checks)",
@@ -34,8 +34,8 @@
   },
   "deployed": {
     "folder": "Documents/Command & Conquer 3 Tiberium Wars/Mods/Tiberium_Noon",
-    "record": "reports/deployment-0.1.10.json",
-    "rollback": "0.1.9 in Documents/Command & Conquer 3 Tiberium Wars/Tiberium_Noon_Rollback"
+    "record": "reports/deployment-1.0.2.json",
+    "rollback": "1.0.1 in Documents/Command & Conquer 3 Tiberium Wars/Tiberium_Noon_Rollback"
   },
   "live_tested_by_owner": false,
   "github_release": null,
@@ -85,7 +85,7 @@
       "Tiberium_Noon_TW.big.part001",
       "Tiberium_Noon_TW.big.part002"
     ],
-    "proof": "reports/release-1.0.1.json",
+    "proof": "reports/release-1.0.2.json",
     "doc": "RELEASE_FILES.md"
   },
   "changelog": "CHANGELOG.md",
@@ -95,5 +95,12 @@
     "owner_test": "docs/TESTING.md item 21",
     "validator": "tools/validate_ghost_models.py",
     "summary": "40 units whose formation ghost was their body model (or that had no ghost state) show the stock preview of the nearest stock unit"
+  },
+  "zone_defender_gate": {
+    "doc": "docs/ZONE_DEFENDER_GATE.md",
+    "data_build": "compile-112-079",
+    "owner_test": "docs/TESTING.md item 22",
+    "validator": "_Build/tools/verify_zd_079.py; _Build/tools/verify_gameplay.py",
+    "summary": "Zone Defenders need Upgrade_FSC_GDIOrbitalCommandUplink_Infantry (Orbital Command Uplink (Defensive)) like the Zone Lancers and Enforcers, instead of the Space Command Uplink"
   }
 }

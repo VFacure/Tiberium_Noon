@@ -35,7 +35,7 @@ def game_running():
 
 def main():
     plan = '--plan' in sys.argv
-    sums = {l.split()[1].lstrip('*'): l.split()[0] for l in (R.OUT / 'SHA256SUMS').read_text().splitlines() if l.strip()}
+    sums = {l.split(None, 1)[1].strip().lstrip('*'): l.split()[0] for l in (R.OUT / 'SHA256SUMS').read_text().splitlines() if l.strip()}
     for f in FILES: assert sha(R.OUT / f) == sums[f], f'build/{f} does not match build/SHA256SUMS'
     installed = {f: (MOD / f).stat().st_size for f in FILES if (MOD / f).exists()}
     old_rb = {f: (RB / f).stat().st_size for f in FILES if (RB / f).exists()}

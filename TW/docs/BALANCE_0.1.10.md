@@ -29,6 +29,8 @@ was dead there because it needed a crawler-only research. Call: it now needs the
 (a crawler-only player now needs the structure too, as for the Commando). TW has no subfactions, so there are no aliases.
 - `GDIZoneDefenderSquad`: `GameDependency` NeededUpgrade `Upgrade_FSC_GDIOrbitalCommandUplink_Infantry` (a crawler-only research, so the Barracks button was dead) -> RequiredObject `GDISpaceCommandUplink`, the same requirement as the Zone Commando (`GDICommando`).
 
+*Superseded in 1.0.2: the Zone Defender needs the Orbital Command Uplink (Defensive) again, like the Zone Lancer and Enforcer (`ZONE_DEFENDER_GATE.md`).*
+
 ## 5. Numbers
 - GDI Falcon (`GDIFalcon`, weapons `GDIFalconRocketWeapon` and `GDIFalconThermobaricRocketWeapon`): `ClipReloadTime` 3 s / 3.2 s -> 2 s / 2.1333 s (rate of fire x1.5; clip size 1, no other delay).
 - GDI Resonator = the Thunderhead's laser resonator weapon (`FSC_GDIThunderhead_LaserResonatorWeapon`, `..._Deployed`): every DamageNugget `Damage` x1.2 (FSC_GDIThunderhead_LaserResonatorWeapon: 2400 -> 2880; FSC_GDIThunderhead_LaserResonatorWeapon_Deployed: 2400 -> 2880).

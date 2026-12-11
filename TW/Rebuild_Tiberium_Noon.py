@@ -22,8 +22,8 @@ sys.path.insert(0, str(HERE / 'tools'))
 import bigfile  # noqa: E402
 import map_metadata  # noqa: E402
 
-VERSION = '1.0.1'
-ADDON = HERE / 'inputs' / 'compile-112-078.big'
+VERSION = '1.0.2'
+ADDON = HERE / 'inputs' / 'compile-112-079.big'
 BASE = HERE / 'inputs' / 'Firestorm_1.12.big'
 INPUTS = HERE / 'inputs' / 'INPUTS.json'
 OUT = HERE / 'build'

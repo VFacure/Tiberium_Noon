@@ -44,7 +44,7 @@ can check them against `SHA256SUMS`.
 1. The archive is over 2 GiB, so it comes in two parts. Join them in order (Windows command prompt):
    `copy /b Tiberium_Noon_TW.big.part001 + Tiberium_Noon_TW.big.part002 Tiberium_Noon.big`
 2. Create `Documents\Command & Conquer 3 Tiberium Wars\Mods\Tiberium_Noon\`.
-3. Put `Tiberium_Noon.big` in it, and `Tiberium_Noon_TW.skudef` renamed to `Tiberium Noon_1.0.skudef`
+3. Put `Tiberium_Noon.big` in it, and `Tiberium_Noon_TW.skudef` renamed to `Tiberium Noon_1.0.2.skudef`
    (keep the space and the version: the launcher shows that name as the mod's name and version).
 4. Start Tiberium Wars and choose the mod under Game Browser, then Mods.
 

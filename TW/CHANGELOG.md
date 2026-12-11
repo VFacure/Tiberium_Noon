@@ -1,5 +1,11 @@
 # Changelog: Tiberium Noon, Tiberium Wars edition
 
+## 1.0.2 (2026-12-11)
+
+**Changes**
+- Zone Defenders now need the Orbital Command Uplink (Defensive), like Zone Lancers and Zone Enforcers, instead of the Space
+  Command Uplink. They stay in every queue they were in (`docs/ZONE_DEFENDER_GATE.md`).
+
 ## 1.0.1 (2026-11-30)
 
 **Fixes**

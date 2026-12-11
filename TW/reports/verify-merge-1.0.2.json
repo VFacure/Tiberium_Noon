@@ -1,0 +1,269 @@
+{
+ "version": "1.0.2",
+ "archive": "Tiberium_Noon.big",
+ "archive_sha256": "3e830bd91f8fe45a1273999a91eb5387facb945ff377d76eeb0a0829ab962cc3",
+ "passed": true,
+ "failed": [],
+ "checks": [
+  {
+   "check": "input compile-112-079.big matches its pinned sha256",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "input Firestorm_1.12.big matches its pinned sha256",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "archive below the 4 GiB BIG4 limit",
+   "passed": true,
+   "detail": "3032130617"
+  },
+  {
+   "check": "no duplicate path in the merged archive",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "the 14 main menu and 6 loading screen entries of the base are the only paths not shipped (docs/MAIN_MENU_REVERT.md, B-12)",
+   "passed": true,
+   "detail": "['data/aptui/aptsource/loadscreen.swf', 'data/aptui/loadscreen.bin', 'data/aptui/loadscreen.imp', 'data/aptui/loadscreen.manifest', 'data/aptui/loadscreen.relo', 'data/aptui/loadscreen.version', 'data/aptui/mainmenu.bin', 'data/aptui/mainmenu.imp', 'data/aptui/mainmenu.manifest', 'data/aptui/mainmenu.relo', 'data/aptui/mainmenu.version', 'data/maps/official/fs_mainmenu_shellmap/fs_mainmenu_shellmap.map', 'data/maps/official/fs_mainmenu_shellmap/fs_mainmenu_shellmap.tga', 'data/maps/official/fs_mainmenu_shellmap/map.version', 'data/maps/official/fs_mainmenu_shellmap/map.xml', 'data/maps/official/fs_mainmenu_shellmap/map_12.bin', 'data/maps/official/fs_mainmenu_shellmap/map_12.imp', 'data/maps/official/fs_mainmenu_shellmap/map_12.manifest', 'data/maps/official/fs_mainmenu_shellmap/map_12.relo', 'data/maps/official/fs_mainmenu_shellmap/overrides.xml']"
+  },
+  {
+   "check": "no entry lost and none invented: merged paths == 064 paths + base paths - the 20 dropped entries",
+   "passed": true,
+   "detail": "{'lost': [], 'invented': []}"
+  },
+  {
+   "check": "stored path spellings kept as in their source archive",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "every entry equals the entry the game read before (7312 compared), except the intended ones",
+   "passed": true,
+   "detail": "['data/mod.str', 'data/ini/gamedata.ini', 'data/ini/video.ini', 'data/mapmetadata.bin', 'data/mapmetadata.manifest', 'data/mapmetadata.relo']"
+  },
+  {
+   "check": "data/mod.str differs only by the version label (Firestorm V1.12 -> Tiberium Noon V1.0.2)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/ini/gamedata.ini differs only by the shell map lines (back to the stock Maps/ShellMap1 and Assault.map)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/ini/video.ini differs only by the main menu video (Filename = NONE -> MainMenu, as in the stock file)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "data/mapmetadata.* equals the base stream with the [FS] prefixes removed and the stock Multiplayer asset appended (docs/MAPS.md)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "209 base paths are shadowed by the 064 build (3 of them byte-identical)",
+   "passed": true,
+   "detail": "(209, ['data/ini/playertemplate.ini', 'data/mod.version', 'data/mod_l.version'])"
+  },
+  {
+   "check": "the compiled data stream (data/mod.* and data/mod_l.*) is byte-identical to the addon input (compile-112-079)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "the data stream holds the same 26,611 assets as the addon input, same names and hashes",
+   "passed": true,
+   "detail": "26611"
+  },
+  {
+   "check": "C-47: the data stream is in dependency order (no asset references a later asset of the same stream; the game loads such a reference as NULL)",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "inputs/compile-112-064.big (the rollback input) matches its pinned sha256",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "the addon input holds exactly the entries of 064, and only data/mod.*, data/mod_l.* and (B-08) the two Lua script files differ",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "the addon stream is the 064 stream minus the four Firestorm main menu logo assets and the four Air Supremacy assets, plus the three B-08 assets, every other asset with the same name and hashes (except the B-07 and B-08 assets)",
+   "passed": true,
+   "detail": "26297"
+  },
+  {
+   "check": "the 43 campaign maps of the 064 build are present, every entry of their folders as the game read it",
+   "passed": true,
+   "detail": "(43, ['map_sp_alien_1_1_london', 'map_sp_alien_1_2_munich', 'map_sp_alien_1_3_croatia', 'map_sp_alien_1_5_italy', 'map_sp_aliens_1_1_london'])"
+  },
+  {
+   "check": "skudef loads only the merged archive with the TW 1.9 game version",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-065.big is the build recorded by build-menu-065.json",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-066.big is the build recorded by build-balance-066.json (previous build: 065)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-067.big is the build recorded by build-b07-067.json (previous build: 066)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-068.big is the build recorded by build-b08-068.json (previous build: 067)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-069.big is the build recorded by build-b09-069.json (previous build: 068)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-070.big is the build recorded by build-m32-070.json (previous build: 069)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-071.big is the build recorded by build-b10-071.json (previous build: 070)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-072.big is the build recorded by build-b12-072.json (previous build: 071)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-073.big is the build recorded by build-b13-073.json (previous build: 072)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-074.big is the build recorded by build-c45-074.json (previous build: 073)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-079.big is the build recorded by build-zd-079.json (previous build: 078)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-078.big is the build recorded by build-ghosts-078.json (previous build: 077)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-077.big is the build recorded by build-b42-077.json (previous build: 076)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-076.big is the build recorded by build-c47-076.json (previous build: 075)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-075.big is the build recorded by build-c48-075.json (previous build: 074)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "inputs/compile-112-064.big is the build the 064 validators check",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "_Build/tools/verify_gameplay.py passes",
+   "passed": true,
+   "detail": "Gameplay source checks passed: 6 crawlers, 34 buildables, 0 defenses\n"
+  },
+  {
+   "check": "_Build/tools/verify_warfactory_064.py passes",
+   "passed": true,
+   "detail": " NODSuperweaponAndMegaUnitRush_FS unchanged (it never ordered the War Factory) \nPASS NODSuperweaponAndMegaUnitRushPVEGameMode_FS unchanged (it never ordered the War Factory) \nPASS AI can build what its plans order: FR_AI_NODConstructionYardCommandSet holds Command_NOD_BuildDropZone \nPASS AI can build what its plans order: FR_AI_NODConstructionYardPVEGameModeCommandSet holds Command_NOD_BuildDropZonePVEGameMode \nPASS mod.str byte-identical to 063 \nPASS archive entry list identical to 063; other entries byte-identical (checked at packaging) \nPASS verify_gameplay.py passes \n42 checks; ALL PASSED\n"
+  },
+  {
+   "check": "_Build/tools/verify_balance_066.py passes",
+   "passed": true,
+   "detail": "ers from 065 only by 5 attribute(s): BuildCost=\"500\" -> BuildCost=\"1000\", BuildTime=\"5\" -> BuildTime=\"10\", MaxSimultaneousOfType=\"8\" -> MaxSimultaneousOfType=\"2\", MaxHealth=\"3000\" -> MaxHealth=\"6000\", DepositAmount=\"40\" -> DepositAmount=\"80\" \nPASS decompiled GameObject:AlienSporePod: the XML differs from 065 only by 1 attribute(s): DepositAmount=\"80\" -> DepositAmount=\"40\" \nPASS data/mod.str: same keys, exactly the three income descriptions differ \nPASS each description differs only by its number text \nPASS archive: only data/mod.* and data/mod_l.* entries differ from 065 \n9 checks; ALL PASSED\n"
+  },
+  {
+   "check": "_Build/tools/verify_b07_067.py passes",
+   "passed": true,
+   "detail": "st:FR_OCL_SelectInitialCrawlerNOD: two NODTiberiumSilo nuggets (offsets -110,+75 and -110,-75, same two gates, no IGNORE_ALL_OBJECTS) before the unchanged crawler nugget \nPASS FSC_NODCenturion: the only XML change is the second DisplayUpgrade, CPB -> Electromagnetic Plating \nPASS data/mod.str: the same keys in the same order (duplicates included) \nPASS data/mod.str: exactly the edited keys differ \nPASS each changed string differs only by its added lines and the Tank Armory -> Tech Center corrections \nPASS archive: only data/mod.* and data/mod_l.* entries differ from 066 \n17 checks; ALL PASSED\n"
+  },
+  {
+   "check": "_Build/tools/verify_b08_068.py passes",
+   "passed": true,
+   "detail": "he edited ones \nPASS mod.str: every edited key is exactly its edit applied to the 067 (or stock) text \nPASS mod.str: no Air Supremacy text left \nPASS data/scripts/scripts.lua: only Air Supremacy lines removed, nothing added \nPASS data/scripts/scriptevents.xml: only Air Supremacy lines removed, nothing added \nPASS grep: no AirSupremacy in the decompiled 068 stream (all GameObjects, upgrades, commands, command sets, button store) \nPASS grep: no AirSupremacy in _Build/source \nPASS archive: only data/mod.*, data/mod_l.* and the two scripts changed; every other entry byte-identical \n56 / 56 passed\n"
+  },
+  {
+   "check": "_Build/tools/verify_b09_069.py passes",
+   "passed": true,
+   "detail": "\nPASS FSC_GDIZoneEnforcer State_JumpJetJumping: the specified FX after \nPASS FSC_GDIZoneEnforcer State_JumpJetJumping: Zone Trooper attributes \nPASS FSC_GDIZoneEnforcer State_JumpJetJumping: every FX is the Zone Trooper's in this state \nPASS FSC_GDIZoneEnforcer: other states' FX unchanged \nPASS FSC_GDIZoneEnforcer: everything else identical (the diff is only the inserted ParticleSysBones) \nPASS FSC_GDIZoneEnforcer: bones FXJUMPJET01, B_SPINE2 in W3DHierarchy_GUS_INFANTRYS_SKL.xml \nPASS Zone Trooper reference draw available \nPASS archive: only the stream and alias entries changed \n27/27 passed\n"
+  },
+  {
+   "check": "_Build/tools/verify_m32_070.py passes",
+   "passed": true,
+   "detail": "dentical to 069\nPASS data/mod_l.relo byte-identical to 069\nPASS data/mod.version byte-identical to 069\nPASS data/mod_l.version byte-identical to 069\nPASS same number of entries, same labels in the same order\nPASS exactly the logged labels differ (64)\nPASS each differing entry equals the logged new text and the logged old text\nPASS every byte outside the changed texts is unchanged\nPASS no changed text names an individual structure or the Disruption Tower\nPASS every changed text keeps its Left-click line and its colour/format tokens\nPASS inputs pin = build report = the archive\n20/20 checks pass\n"
+  },
+  {
+   "check": "_Build/tools/verify_b10_071.py passes",
+   "passed": true,
+   "detail": "nchanged \nPASS GDIZTLandDust unchanged \nPASS FSC_GDIZoneLancer unchanged \nPASS FSC_GDIZoneEnforcer unchanged \nPASS GDIZoneTrooper unchanged \nPASS GDIZoneDefender unchanged \nPASS GameObject_GDIZoneTrooper.xml: State_JumpJetJumping still draws the trail FX by id \nPASS GameObject_GDIZoneDefender.xml: State_JumpJetJumping still draws the trail FX by id \nPASS GameObject_GDIZoneLancer.xml: State_JumpJetJumping still draws the trail FX by id \nPASS GameObject_GDIZoneEnforcer.xml: State_JumpJetJumping still draws the trail FX by id \nPASS archive: only the stream and alias entries changed \n31/31 passed\n"
+  },
+  {
+   "check": "_Build/tools/verify_b12_072.py passes",
+   "passed": true,
+   "detail": "has the Wall Hub \nPASS FR_AI_FSC_NODDefensiveCrawler_DeployedCommandSet has the Wall Hub \nPASS FSC_NODOffensiveCrawler_DeployedCommandSet has the Wall Hub \nPASS FR_AI_FSC_NODOffensiveCrawler_DeployedCommandSet has the Wall Hub \nPASS FSC_NODSupportCrawler_StructureAircraftCommandSet has the Wall Hub \nPASS FR_AI_FSC_NODSupportCrawler_StructureAircraftCommandSet has the Wall Hub \nPASS Nod Defensive Crawler builds the ground Mantis \nPASS Mobile Warp Chamber builds the Carrier and the Devastator \nPASS archive: same entries \nPASS archive: only data/mod.* and data/mod_l.* differ \n108/108 checks pass\n"
+  },
+  {
+   "check": "_Build/tools/verify_b13_073.py passes",
+   "passed": true,
+   "detail": "rt: cost 500, command set NODAirSupportCommandSet \nPASS NODAirSupport: recall command \nPASS Command_ConstructNODAirSupport builds NODAirSupport \nPASS portraits use the ported atlases \nPASS the Air Support Tower selects with the TW Hangar sound \nPASS string Name:GDIAirSupport \nPASS string Type:GDIAirSupport \nPASS string Desc:GDIAirSupport \nPASS string Name:NODAirSupport \nPASS string Type:NODAirSupport \nPASS string Desc:NODAirSupport \nPASS validate_queue_order on the decompile of the new stream \nPASS archive: same entries \nPASS archive: only data/mod.* and data/mod_l.* differ \n39/39 checks pass\n"
+  },
+  {
+   "check": "_Build/tools/verify_c45_074.py passes",
+   "passed": true,
+   "detail": "PASS diff {\"changed\": [\"GameObject:AlienGateway\", \"GameObject:NODVenom\", \"LogicCommandSet:AlienReactorCommandSet\", \"LogicCommandSet:NODTechAssemblyPlantCommandSet\", \"LogicCommandSet:NODTiberiumLiquidationFacilityCommandSet\", \"LogicCommandSet:NODVenomCommandSet\"], \"added\": [], \"removed\": [], \"untouched\": 26603\nPASS sets {\"sets\": 4, \"problems\": {}}\nPASS modules {\"venom_added\": [\"SpecialPowerTemplate:NODSignatureGenerator\"], \"gateway_added\": [\"ObjectCreationList:OCL_SpecialPowerAlienRepairDrones\", \"SpecialPowerTemplate:SpecialPowerAlienRepairDrones\"]}\nPASS hosts {\"problems\": []}\nALL PASS\n"
+  },
+  {
+   "check": "_Build/tools/verify_c48_075.py passes",
+   "passed": true,
+   "detail": "lityButtonTemplateStore:UnitAbilityButtonTemplateStore_FS\"], \"added\": [\"LogicCommand:Command_BattleshipBombard\", \"LogicCommandSet:GDIBattleshipCommandSet\"], \"removed\": [], \"untouched\": 26608}\nPASS set {\"got\": [\"Command_StanceDrillDown\", \"Command_BattleshipBombard\", \"Command_Stop\", \"Command_AttackMove\", \"Command_GDIBattleship_RemoveLocomotor\", \"Command_BattleshipBombardFORINTRO\"], \"want\": [\"Command_StanceDrillDown\", \"Command_BattleshipBombard\", \"Command_Stop\", \"Command_AttackMove\", \"Command_GDIBat\nPASS command {\"refs\": [\"SpecialPowerTemplate:SpecialPower_BattleshipSpotTargetBombard\"]}\nALL PASS\n"
+  },
+  {
+   "check": "_Build/tools/verify_ghosts_078.py passes",
+   "passed": true,
+   "detail": "r: the 078 unit is the 077 unit with only its ghost edited\nPASS FSC_NODSalamander: the 078 unit is the 077 unit with only its ghost edited\nPASS FSC_NODScorpionTank_EP1: the 078 unit is the 077 unit with only its ghost edited\nPASS FSC_NODSupportCrawler: the 078 unit is the 077 unit with only its ghost edited\nPASS FSC_NODSupportCrawler_VehicleToStructureAircraft: the 078 unit is the 077 unit with only its ghost edited\nPASS FSC_NODUnderminer: the 078 unit is the 077 unit with only its ghost edited\nPASS FSC_NODWidow: the 078 unit is the 077 unit with only its ghost edited\n42/42 checks; ALL PASSED\n"
+  },
+  {
+   "check": "_Build/tools/verify_zd_079.py passes",
+   "passed": true,
+   "detail": "PASS the same assets as the 078 stream (none added or removed)\nPASS exactly the Zone Defender changed (1 asset)\nPASS GDIZoneDefenderSquad: the 079 unit is the 078 unit with only its gate edited\nPASS the Zone Defender, Zone Lancer and Zone Enforcer need the same thing: ([], ['Upgrade_FSC_GDIOrbitalCommandUplink_Infantry'])\n4/4 checks; ALL PASSED\n"
+  },
+  {
+   "check": "no file of the TW tree names a predecessor project",
+   "passed": true,
+   "detail": "[]"
+  }
+ ]
+}

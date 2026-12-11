@@ -1,0 +1,17 @@
+{
+ "passed": true,
+ "checks": [
+  {
+   "passed": true,
+   "check": "source: all three squads need only Upgrade_FSC_GDIOrbitalCommandUplink_Infantry ({'GDIZoneDefenderSquad': ([], ['Upgrade_FSC_GDIOrbitalCommandUplink_Infantry']), 'FSC_GDIZoneLancerSquad': ([], ['Upgrade_FSC_GDIOrbitalCommandUplink_Infantry']), 'FSC_GDIZoneEnforcerSquad': ([], ['Upgrade_FSC_GDIOrbitalCommandUplink_Infantry'])})"
+  },
+  {
+   "passed": true,
+   "check": "compiled: all three squads are in the candidate stream"
+  },
+  {
+   "passed": true,
+   "check": "compiled: each squad holds the uplink once and the Space Command Uplink never ({'GDIZoneDefenderSquad': (1, 0), 'FSC_GDIZoneEnforcerSquad': (1, 0), 'FSC_GDIZoneLancerSquad': (1, 0)})"
+  }
+ ]
+}

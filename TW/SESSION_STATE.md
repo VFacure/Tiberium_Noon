@@ -251,3 +251,13 @@ Objects found (TW names):
   `verify_ghosts_078.py` 42/42. New `tools/validate_ghost_models.py`: fails 41 on 1.0, passes on 1.0.1.
 - `build/Tiberium_Noon.big` 1.0.1: 3,032,130,617 B, sha `0efbdc2e...`. The KW edition's own validator passes (0 body models as
   ghost); its check reads source meshes by vertex format, so the shader check may be worth running on KW too.
+
+## 2026-12-11
+
+- 1.0.2: the Zone Defenders need the Orbital Command Uplink (Defensive) like the Zone Lancers and Enforcers (owner's call), in
+  data build `compile-112-079` (`docs/ZONE_DEFENDER_GATE.md`). author/build/verify_zd_079: the control compile equals the shipped
+  078 bytes; only `GameObject:GDIZoneDefenderSquad` changed (26,610 assets byte-identical, no reference gained or lost); verify
+  4/4. verify_merge 52/52 (verify_gameplay now asserts the Defender's gate equals the Lancer's and Enforcer's);
+  validate_campaign_free_crawlers, validate_ghost_models and validate_preview_uvs pass. split_release and deploy now read the
+  versioned skudef name (`Tiberium Noon_<version>.skudef`) from `build/SHA256SUMS`. Deployed with 1.0.1 as the rollback. The
+  KW edition already gated the unit this way; `KW/tools/validate_zone_defender_gate.py` checks its source and compiled stream.

@@ -130,6 +130,7 @@ def main():
         b08 |= set(c45r['changed_assets'] + c45r['override_assets'] + c45r['new_assets'])  # C-45 (verify_c45_074.py)
         b08 |= set(json.loads((TW / '_Build/reports/build-b42-077.json').read_text(encoding='utf-8'))['changed_assets'])  # B-42 (verify_b42_077.py)
         b08 |= set(json.loads((TW / '_Build/reports/build-ghosts-078.json').read_text(encoding='utf-8'))['changed_assets'])  # formation ghosts (verify_ghosts_078.py)
+        b08 |= set(json.loads((TW / '_Build/reports/build-zd-079.json').read_text(encoding='utf-8'))['changed_assets'])  # Zone Defender gate (verify_zd_079.py)
         b08 |= {x['name'] for x in read_manifest(TW.parent / '_assets/kw-airfield/bin/kw_airfield.manifest')[1]}  # the binary KW airfield assets (B-13): verify_b13_073.py proves them
         # B-07 and B-08 recompiled their assets (new hashes); verify_b07_067.py and verify_b08_068.py prove their content
         kb = lambda a: (a['name'],) if a['name'] in b07 or a['name'] in b08 else key(a)
@@ -179,6 +180,9 @@ def main():
     m74 = json.loads((TW / '_Build/reports/build-c45-074.json').read_text())
     chk('inputs/compile-112-074.big is the build recorded by build-c45-074.json (previous build: 073)',
         pinned['compile-112-074.big']['sha256'] == m74['sha256'] and m74['previous_sha256'] == pinned['compile-112-073.big']['sha256'])
+    m79 = json.loads((TW / '_Build/reports/build-zd-079.json').read_text(encoding='utf-8'))
+    chk('inputs/compile-112-079.big is the build recorded by build-zd-079.json (previous build: 078)',
+        pinned['compile-112-079.big']['sha256'] == m79['sha256'] and m79['previous_sha256'] == pinned['compile-112-078.big']['sha256'])
     m78 = json.loads((TW / '_Build/reports/build-ghosts-078.json').read_text(encoding='utf-8'))
     chk('inputs/compile-112-078.big is the build recorded by build-ghosts-078.json (previous build: 077)',
         pinned['compile-112-078.big']['sha256'] == m78['sha256'] and m78['previous_sha256'] == pinned['compile-112-077.big']['sha256'])
@@ -192,7 +196,7 @@ def main():
     chk('inputs/compile-112-075.big is the build recorded by build-c48-075.json (previous build: 074)',
         pinned['compile-112-075.big']['sha256'] == m75['sha256'] and m75['previous_sha256'] == pinned['compile-112-074.big']['sha256'])
     chk('inputs/compile-112-064.big is the build the 064 validators check', pinned['compile-112-064.big']['sha256'] == pkg['sha256'])
-    for script in ('verify_gameplay.py', 'verify_warfactory_064.py', 'verify_balance_066.py', 'verify_b07_067.py', 'verify_b08_068.py', 'verify_b09_069.py', 'verify_m32_070.py', 'verify_b10_071.py', 'verify_b12_072.py', 'verify_b13_073.py', 'verify_c45_074.py', 'verify_c48_075.py', 'verify_ghosts_078.py'):
+    for script in ('verify_gameplay.py', 'verify_warfactory_064.py', 'verify_balance_066.py', 'verify_b07_067.py', 'verify_b08_068.py', 'verify_b09_069.py', 'verify_m32_070.py', 'verify_b10_071.py', 'verify_b12_072.py', 'verify_b13_073.py', 'verify_c45_074.py', 'verify_c48_075.py', 'verify_ghosts_078.py', 'verify_zd_079.py'):
         r = subprocess.run([sys.executable, script], capture_output=True, text=True, cwd=TW / '_Build/tools')
         chk(f'_Build/tools/{script} passes', r.returncode == 0, (r.stdout + r.stderr)[-600:])
 

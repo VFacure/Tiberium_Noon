@@ -34,11 +34,11 @@ def sha(path):
 
 
 def main():
-    sums = {l.split()[1].lstrip('*'): l.split()[0] for l in (BUILD / 'SHA256SUMS').read_text().splitlines() if l.strip()}
+    sums = {l.split(None, 1)[1].strip().lstrip('*'): l.split()[0] for l in (BUILD / 'SHA256SUMS').read_text().splitlines() if l.strip()}
     src = BUILD / 'Tiberium_Noon.big'
     whole = sha(src)
     assert whole == sums['Tiberium_Noon.big'], 'build/Tiberium_Noon.big does not match build/SHA256SUMS'
-    assert sha(BUILD / 'Tiberium_Noon.skudef') == sums['Tiberium_Noon.skudef']
+    assert sha(BUILD / R.SKUDEF_NAME) == sums[R.SKUDEF_NAME]
     if OUT.exists(): shutil.rmtree(OUT)
     OUT.mkdir(parents=True)
     size, parts = src.stat().st_size, []
@@ -58,7 +58,7 @@ def main():
             parts.append(part)
             if left: break
     assert all(p.stat().st_size < 2 ** 31 for p in parts)
-    shutil.copy2(BUILD / 'Tiberium_Noon.skudef', OUT / SKUDEF)
+    shutil.copy2(BUILD / R.SKUDEF_NAME, OUT / SKUDEF)
     # The join: the parts in order must give back the archive, byte for byte.
     h, joined = hashlib.sha256(), 0
     for p in parts:
