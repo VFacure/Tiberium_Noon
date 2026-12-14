@@ -20,11 +20,11 @@ from asset_paths import ASSETS_ROOT, MANIFESTS, PROJECTS  # noqa: E402
 
 CLONES = {
     # slug: (source folder, [relative paths: files or directories], editions that read it)
-    'resonance-unpacked': (PROJECTS / 'Tiberium Resonance Unpacked',
+    'resonance-unpacked': (PROJECTS / 'CNC3-TW_Misc' / 'Tiberium Resonance Unpacked',
                            ['Unpack/references/TW', 'Unpack/tools/manifest.py',
                             # the stock FXFormation atlas: TW/tools/validate_preview_uvs.py reads its alpha (B-42)
                             'Unpack/art/textures/Income__data__static_mod/FXFormation__5de773e0.dds'], ['KW', 'TW']),
-    'firestorm-unpacked': (PROJECTS / 'Firestorm Unpacked', ['source/streams/StableGameplay'], ['TW']),
+    'firestorm-unpacked': (PROJECTS / 'CNC3-TW_Misc' / 'Firestorm Unpacked', ['source/streams/StableGameplay'], ['TW']),
     'kw-modsdk-2020': (Path.home() / 'Documents/Codex/2026-09-13/hi-early-today-we-worked-on/work/KanesWrath-MODSDK-2020',
                        ['_CnC3_SDK/CnC3Xml/GlobalData/LogicCommand.xml',
                         '_CnC3_SDK/CnC3Xml/NOD/Structures/NODDisruptionTower.xml'], ['TW']),
