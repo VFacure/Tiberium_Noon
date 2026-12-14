@@ -59,7 +59,6 @@ the validators, the path setting and the equivalence proofs.
 | `branding.json` | the visible mod-identity strings |
 | `balance-strings.json` | reviewed balance text changes in the tooltips |
 | `RELEASE_FILES.md` | what this edition puts in a release |
-| `SESSION_STATE.md` | running notes for agents |
 
 ## Test list for the owner
 

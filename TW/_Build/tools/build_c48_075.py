@@ -30,7 +30,7 @@ ROOT = D / 'release-root'
 F = ['bin', 'imp', 'relo', 'references', 'type_hash']
 same = lambda a, b: all(a[f] == b[f] for f in F)
 TWBUILD = B / 'tools/runner/TwBuild.exe'
-LOCK = B.parent.parent.parent / 'Magi Harness/COMPILE.lock'
+LOCK = Path(os.environ.get('MAGI_HARNESS', r'C:\Magi Harness')) / 'COMPILE.lock'
 AUTH = json.loads((B / 'reports/author-c48-075.json').read_text(encoding='utf-8'))
 LOGTXT = (B / 'reports/author-c48-075.txt').read_text(encoding='utf-8').splitlines()
 AUTH.setdefault('removed', []); AUTH.setdefault('text_edits', {}); AUTH.setdefault('text_delete', [])

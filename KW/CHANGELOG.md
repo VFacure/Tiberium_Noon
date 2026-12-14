@@ -41,4 +41,4 @@ No gameplay change from 0.1.13: the version label is the only difference. Everyt
 **Interface**
 - KW's stock main menu and front end; the in-game HUD in the Firestorm look, with a UI palette per side (0.1.6).
 
-Details per version are in `SESSION_STATE.md` and `docs/`.
+Details per version are in `docs/`.

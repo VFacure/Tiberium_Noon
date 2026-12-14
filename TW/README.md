@@ -17,8 +17,6 @@ The mod name label reads *Tiberium Noon V1.0.2*. What changed since the fork is 
 the build is `reports/verify-merge-1.0.2.json`, and the
 owner's live checks are in `docs/TESTING.md`.
 
-`STATUS.json` holds the machine-readable state; `SESSION_STATE.md` is the running log of the current work.
-
 ## Install
 
 1. Close the game.
